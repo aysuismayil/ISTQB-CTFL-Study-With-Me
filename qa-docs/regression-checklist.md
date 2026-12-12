@@ -27,6 +27,7 @@ Run this after every change to the website or to question files. Tick only what 
 - [ ] No red errors in DevTools Console
 
 ## After deploy to GitHub Pages
+_Last done: 2026-12-11, run 7 in the test execution report (all passed in Chrome on macOS)._
 - [ ] Site opens at `https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/`
 - [ ] Data files load (lessons and quizzes show, no "Something went wrong")
 - [ ] External links open (ISTQB, glossary, GitHub issues)

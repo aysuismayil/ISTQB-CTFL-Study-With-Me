@@ -1,7 +1,7 @@
 # Test Cases — Study Website (v0.1)
 
 **Feature under test:** ISTQB CTFL — Study With Me website (`docs/`)
-**Last automated run:** 2026-12-11 (run 6, final release check for v1.0)
+**Last automated run:** 2026-12-11 (run 7, post-deployment smoke test on the live website)
 
 Automation also includes `A-rel` = `tests/e2e_release.py` (release suite).
 **Test basis:** Project requirements in the main README and [test plan](test-plan.md)
@@ -62,3 +62,4 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-REL-005 | Release simulation (visitor view after verification) | Test browser marks content as Verified (fake page 999); files unchanged | 1. Open Home, Chapter 01, lessons, quizzes, progress, Chapter 04 2. Phone size | No reviewer labels or warnings. Page numbers shown. Quiz open without Reviewer Mode (35 questions). Progress works. Chapter 04 still Coming Soon. No sideways scroll on phone | A-rel | Passed |
 | TC-REL-006 | Real public view with verified data | Content verified (see verification report) | 1. `node tools/check-release.js` 2. Open Home, Chapter 01, all lessons, coverage, quiz without Reviewer Mode 3. Answer all 35 | Checker says READY. No reviewer labels. Each lesson shows its printed page. Quiz is public with 35 questions. Every feedback panel shows the verified page | A-rel, tool | Passed |
 | TC-VER-001 | Learning objectives match the official syllabus | — | 1. Run unit tests | All 64 LO codes, K-levels, wording and pages match `tests/fixtures/ctfl-v4.0.1-learning-objectives.json` (taken from Syllabus v4.0.1). Totals 14 K1 / 42 K2 / 8 K3 | A-unit | Passed |
+| TC-DEP-001 | Live website post-deployment smoke test | GitHub Pages on (`main` / `/docs`) | 1. Open https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/ 2. Run the live checks (files, Home, menu, link crawl, Coming Soon labels, lessons, all 35 questions in Study and Exam Mode, progress, phone width) | All site files load over HTTPS. All checks of run 7 pass. All 35 verified questions are open without Reviewer Mode | Script in the owner's Chrome (macOS) | Passed |
