@@ -20,6 +20,16 @@
     reviewMode = sessionStorage.getItem('swm-review') === '1';
   } catch (e) { reviewMode = new URLSearchParams(location.search).get('review') === '1'; }
 
+  function setReviewMode(on) {
+    reviewMode = on;
+    try { if (on) sessionStorage.setItem('swm-review', '1'); else sessionStorage.removeItem('swm-review'); } catch (e) { /* ignore */ }
+  }
+
+  /* Labels for a published chapter that has not been verified yet */
+  function reviewBadge(ch) {
+    return ch.complete ? badge('Reviewed', 'done') : badge('Reviewer preview — not verified', 'warn');
+  }
+
   /* ---------- helpers ---------- */
 
   function h(tag, attrs, children) {
@@ -41,6 +51,10 @@
   function pad(n) { return (n < 10 ? '0' : '') + n; }
 
   function load(path) {
+    if (!cache[path] && location.protocol === 'file:' && window.SWM_DATA && window.SWM_DATA[path]) {
+      // Opened by double-click: browsers block fetch() on file:// pages, so use the bundled copy.
+      cache[path] = Promise.resolve(JSON.parse(JSON.stringify(window.SWM_DATA[path])));
+    }
     if (!cache[path]) {
       cache[path] = fetch('data/' + path, { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error('Could not load ' + path + ' (HTTP ' + r.status + ')');
@@ -165,7 +179,7 @@
     var chapters = h('div', { class: 'grid' }, syl.chapters.map(function (ch) {
       return h('div', { class: 'card' }, [
         h('h3', {}, [h('a', { href: '#/chapter/' + ch.number }, ['Chapter ' + pad(ch.number) + ' — ' + ch.title])]),
-        h('p', {}, [statusBadge(ch), ' ', ch.status === 'Available' ? badge('Content review: ' + ch.contentReview, 'warn') : null]),
+        h('p', {}, [statusBadge(ch), ' ', ch.status === 'Available' ? reviewBadge(ch) : null]),
         h('p', { text: ch.learningObjectives.length + ' learning objectives · ' + ch.examQuestions + ' exam questions' })
       ]);
     }));
@@ -269,9 +283,9 @@
         ]);
       }));
       setPage(title, [
-        h('p', {}, [statusBadge(ch), ' ', badge('Content review: ' + ch.contentReview, 'warn')]),
+        h('p', {}, [statusBadge(ch), ' ', reviewBadge(ch)]),
         h('p', { class: 'lead', text: 'Exam questions from this chapter: ' + ch.examQuestions + ' of 40.' }),
-        ch.complete ? null : h('div', { class: 'notice warn', text: 'This chapter is published as a first draft. It is not marked complete until its content has been reviewed against the official syllabus. Page numbers are not verified yet.' }),
+        ch.complete ? null : h('div', { class: 'notice warn', id: 'reviewer-preview-notice', text: 'Reviewer preview: this chapter is a first draft, not a completed public lesson. It is not marked complete until its content has been reviewed against the official syllabus. Learning objectives, K-levels and page numbers are not verified yet.' }),
         h('h2', { text: 'Lessons' }),
         topics,
         h('div', { class: 'btn-row' }, [h('a', { class: 'btn', href: '#/quiz/ch01-practice' }, ['Start chapter practice quiz'])]),
@@ -299,10 +313,11 @@
     var prev = content.topics[idx - 1], next = content.topics[idx + 1];
     var nodes = [
       h('p', {}, [h('a', { href: '#/chapter/' + ch.number }, ['← Chapter ' + pad(ch.number) + ' — ' + ch.title])]),
+      ch.complete ? null : h('p', { class: 'notice warn', text: 'Reviewer preview: draft lesson, not yet verified against the official syllabus.' }),
       h('div', { class: 'lesson-meta' }, [
         badge('Syllabus v' + syl.syllabusVersion + ', section ' + t.syllabusSection),
         t.syllabusPage ? badge('Printed page ' + t.syllabusPage, 'done') : badge('Page number: not verified yet', 'warn'),
-        badge('Draft — not reviewed', 'warn')
+        badge('Reviewer preview — not verified', 'warn')
       ]),
       h('section', { class: 'lesson-section' }, [
         h('h2', { text: '1. Learning objectives' }),
@@ -425,7 +440,11 @@
       setPage('Interactive Quizzes', [
         reviewMode ? h('div', { class: 'notice warn', role: 'status', id: 'review-banner' }, [
           h('strong', { text: 'Reviewer preview is ON. ' }), 'Draft questions are shown so they can be checked. They are not verified. ',
-          h('a', { href: '?review=0#/quizzes' }, ['Turn off preview'])
+          h('button', { type: 'button', class: 'btn secondary', id: 'btn-review-off', onclick: function () { setReviewMode(false); route(); } }, ['Turn off reviewer preview'])
+        ]) : null,
+        !reviewMode && window.SWM_PREVIEW_BUILD ? h('div', { class: 'notice', id: 'review-toggle' }, [
+          'This is a private reviewer build. ',
+          h('button', { type: 'button', class: 'btn secondary', id: 'btn-review-on', onclick: function () { setReviewMode(true); route(); } }, ['Turn on reviewer preview (show Draft questions)'])
         ]) : null,
         h('p', { class: 'lead', text: 'Short chapter practice. This is not a full mock exam.' }),
         h('ul', {}, [

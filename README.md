@@ -29,7 +29,7 @@ An interactive, beginner-friendly study site built from this repo.
 ### Available Chapters
 | Chapter | Exam questions* | Status |
 |---|---|---|
-| 01 — Fundamentals of Testing | 8 | ✅ Available (first draft, content review pending) |
+| 01 — Fundamentals of Testing | 8 | Available — **reviewer preview** (first draft, not verified yet) |
 | 02 — Testing Throughout the SDLC | 6 | Coming Soon |
 | 03 — Static Testing | 4 | Coming Soon |
 | 04 — Test Analysis and Design | 11 | Coming Soon |
@@ -53,7 +53,7 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 ### Weekly Study Updates
 | Week | What I did |
 |---|---|
-| Dec 8–14, 2026 | Built the study website (v0.1). Chapter 01 first draft + 10 draft practice questions. |
+| Dec 8–14, 2026 | Built the study website (v0.1). Chapter 01 first draft (reviewer preview) + 10 draft practice questions. |
 
 ---
 
@@ -209,15 +209,17 @@ Please never share real exam questions or exam dumps.
 2. For a new question set, add one entry to `docs/data/question-sets.json`.
 3. Set `reviewStatus` to `Draft`, `Reviewed`, `Verified`, or `Archived`. A `Verified` question must have a `syllabusPage`.
 4. Run `npm test`. It checks every question file.
-5. Run `node tools/build-coverage-md.js` to update the coverage matrix.
+5. Run `node tools/build-data-bundle.js` (keeps the double-click version up to date) and `node tools/build-coverage-md.js` (updates the coverage matrix).
 
 ## Run the Website on Your Computer
 
-The site needs a small local web server (browsers block data files on `file://` pages).
+**Easiest (Mac or Windows):** double-click `docs/index.html`. It opens in your browser and works without any setup.
+For Reviewer Mode, add `?review=1` before the `#` in the address bar (see below).
 
+**With a local web server** (closest to GitHub Pages):
 ```bash
 python3 -m http.server 8000 --directory docs
-# then open http://localhost:8000/
+# then open http://localhost:8000/   (Reviewer Mode: http://localhost:8000/?review=1#/quizzes)
 ```
 
 Run the tests:

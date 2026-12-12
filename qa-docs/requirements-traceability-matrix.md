@@ -11,6 +11,7 @@ Status comes from the [test execution report](test-execution-report.md).
 | REQ-CNT-01 | Unfinished chapters say "Coming Soon", published say "Available" | TC-CNT-001 | Passed |
 | REQ-CNT-02 | No chapter marked complete before review | TC-CNT-001, TC-DATA-001 | Passed |
 | REQ-CNT-03 | Exam question split per chapter shown (8/6/4/11/9/2) | TC-CNT-002, TC-DATA-001 | Passed (display). Split itself **not verified** against official tables |
+| REQ-CNT-07 | Chapter 01 clearly marked as reviewer preview until verified | TC-CNT-005 | Passed |
 | REQ-CNT-04 | Chapter 01 lessons have all 9 parts | TC-CNT-003 | Passed |
 | REQ-CNT-05 | LO coverage matrix for all six chapters | TC-CNT-004 | Passed |
 | REQ-CNT-06 | No invented page numbers | TC-DATA-001 | Passed |
@@ -23,6 +24,7 @@ Status comes from the [test execution report](test-execution-report.md).
 | REQ-QZ-07 | Quiz restart | TC-QZ-009 | Passed |
 | REQ-QZ-08 | Only Verified questions in public quizzes | TC-QZ-006 | Passed |
 | REQ-QZ-09 | Invalid question data handled | TC-QZ-012, TC-QZ-013 | Partly tested (unit only) |
+| REQ-QZ-11 | Reviewers can preview Draft questions; public visitors cannot | TC-QZ-006, TC-QZ-014 | Passed |
 | REQ-QZ-10 | Mock exam settings: 40 q / 60 min / pass 26, target 34 shown separately | TC-DATA-001 (config only) | Config present. Full mock exam is Coming Soon |
 | REQ-PR-01 | Progress dashboard with all 7 items | TC-PR-001 | Passed |
 | REQ-PR-02 | Reset with confirmation | TC-PR-002 | Passed |
@@ -30,4 +32,5 @@ Status comes from the [test execution report](test-execution-report.md).
 | REQ-UI-01 | Responsive: desktop, tablet, mobile | TC-UI-001, TC-UI-002, TC-UI-003 | Partly tested (mobile viewport only) |
 | REQ-UI-05 | Keyboard navigation and accessibility | TC-A11Y-001, TC-A11Y-002, TC-A11Y-003 | Partly tested (no screen reader yet) |
 | REQ-LNK-01 | No broken links | TC-LNK-001, TC-LNK-002 | Partly tested (external links not run) |
+| REQ-GEN-02 | Site can be opened locally on a Mac without setup | TC-GEN-002, TC-GEN-003 | Partly tested (real Mac not run) |
 | REQ-GEN-01 | No console errors | TC-GEN-001 | Passed |

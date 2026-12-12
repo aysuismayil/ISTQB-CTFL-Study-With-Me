@@ -31,6 +31,8 @@ Use the same structure as in Jira.
 
 ## Example (real bug found during v0.1 testing)
 
+All four bugs found during development are recorded in the [test execution report](test-execution-report.md#bugs-found-during-development).
+
 **ID:** BUG-003
 **Summary:** "Skip to main content" link opens "Page not found"
 **Environment:** Chrome (headless, Playwright), local server, branch `feature/github-pages-site`

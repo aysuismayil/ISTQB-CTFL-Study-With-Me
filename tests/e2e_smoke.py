@@ -63,6 +63,7 @@ with sync_playwright() as p:
     page.goto(BASE + "#/chapter/1")
     page.wait_for_selector("text=Lessons")
     check("TC-CNT-001", "Chapter 01 is Available and not complete", "Available" in page.inner_text("main") and "not marked complete" in page.inner_text("main"))
+    check("TC-CNT-005", "Chapter 01 is labeled as a reviewer preview", "Reviewer preview" in page.inner_text("main") and page.locator("#reviewer-preview-notice").count() == 1)
 
     page.goto(BASE + "#/chapter/1/1.3")
     page.wait_for_selector("#btn-topic-quiz")
@@ -183,6 +184,40 @@ with sync_playwright() as p:
     page.keyboard.press("Tab")
     page.keyboard.press("Enter")
     check("TC-A11Y-002", "Submit with keyboard", page.locator(".feedback").count() == 1)
+
+    # Reviewer build toggle (only when SWM_PREVIEW_BUILD is set, e.g. the private preview)
+    rb = browser.new_context(viewport={"width": 1280, "height": 900})
+    rb.add_init_script("window.SWM_PREVIEW_BUILD = true;")
+    rp = rb.new_page()
+    rp.goto(BASE + "#/quizzes")
+    rp.wait_for_selector("#btn-review-on")
+    rp.click("#btn-review-on")
+    rp.wait_for_selector("#review-banner")
+    check("TC-QZ-014", "Reviewer build: toggle shows Draft questions", rp.locator("a.btn", has_text="Open quiz").count() == 1)
+    rp.click("#btn-review-off")
+    rp.wait_for_selector("#btn-review-on")
+    check("TC-QZ-014", "Reviewer build: toggle hides them again", "No verified questions yet" in rp.inner_text("main"))
+    rb.close()
+    page.goto(BASE + "#/quizzes")
+    page.wait_for_selector("main h1")
+    check("TC-QZ-014", "Normal build has no reviewer toggle", page.locator("#btn-review-on").count() == 0)
+
+    # Double-click (file://) mode
+    docs = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "docs", "index.html"))
+    fp = ctx.new_page()
+    ferr = []
+    fp.on("pageerror", lambda e: ferr.append(str(e)))
+    fp.goto("file://" + docs + "?review=1#/quiz/ch01-practice")
+    fp.wait_for_selector("#btn-start")
+    fp.click("#btn-start")
+    fp.wait_for_selector("#q-text")
+    fp.click("label[for='opt-CH01-Q001-c']")
+    fp.click("#btn-submit")
+    check("TC-GEN-002", "Opened from disk (file://): quiz works", fp.locator(".feedback.ok").count() == 1 and not ferr, "; ".join(ferr))
+    fp.goto("file://" + docs + "#/coverage")
+    fp.wait_for_selector("#coverage-summary")
+    check("TC-GEN-002", "Opened from disk: coverage page loads", fp.locator(".coverage-table tbody tr").count() == 64)
+    fp.close()
 
     # Mobile
     m = browser.new_context(viewport={"width": 375, "height": 740}, is_mobile=True, has_touch=True)

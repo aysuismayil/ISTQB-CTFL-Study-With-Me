@@ -1,6 +1,7 @@
 # Test Cases — Study Website (v0.1)
 
 **Feature under test:** ISTQB CTFL — Study With Me website (`docs/`)
+**Last automated run:** 2026-12-11 (run 2)
 **Test basis:** Project requirements in the main README and [test plan](test-plan.md)
 **Status values:** Passed · Failed · Not run · Blocked
 **Rule:** A test case is marked Passed only if it was actually executed. See the [test execution report](test-execution-report.md).
@@ -15,6 +16,7 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-CNT-001 | Chapter status labels | Site is running | 1. Open Chapter 01 2. Open Chapter 03 | Ch 01 shows "Available" and a "not marked complete" note. Ch 03 shows "Coming Soon" and the outline only | A-e2e | Passed |
 | TC-CNT-002 | Exam question split | Site is running | 1. Open Home 2. Read "Exam questions per chapter" | 8, 6, 4, 11, 9, 2, total 40, plus a "Not verified yet" note | A-e2e | Passed |
 | TC-CNT-003 | Lesson has all 9 parts | Site is running | 1. Open lesson 1.3 | LOs, explanation, example, terms, mistakes, exam tips, syllabus reference, page status, "Start Practice Quiz" button | A-e2e | Passed |
+| TC-CNT-005 | Chapter 01 shown as reviewer preview | Chapter 01 not verified (`complete: false`) | 1. Open Home 2. Open Chapter 01 3. Open a lesson | "Reviewer preview — not verified" label on Home, chapter page and lesson pages. Notice says it is not a completed public lesson | A-e2e | Passed |
 | TC-CNT-004 | Coverage matrix lists every LO | Site is running | 1. Open Learning Objective Coverage | One row per learning objective in `syllabus.json` (64 rows) | A-e2e | Passed |
 | TC-QZ-001 | Correct answer selection (Study Mode) | Reviewer preview on (`?review=1`) | 1. Start Ch 01 quiz in Study Mode 2. Pick C on Q1 3. Submit | Option C turns green, "Correct!" feedback, explanation for every option, section and page status shown | A-e2e | Passed |
 | TC-QZ-002 | Incorrect answer selection | Same as above | 1. On Q2 pick A 2. Submit | A turns red, correct option B turns green, "Not quite." feedback | A-unit, A-e2e | Passed |
@@ -29,6 +31,7 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-QZ-011 | Timer turns red in last minute | Exam Mode with timer | 1. Wait until under 60 seconds | Timer text turns red | Manual | Not run |
 | TC-QZ-012 | Invalid question data is skipped | Edit a question file: bad correct id, 1 option, unknown status, duplicate id | 1. Validate the set | Invalid questions are rejected with clear errors; valid ones still load | A-unit | Passed (unit level only) |
 | TC-QZ-013 | Invalid question data in the browser | Put a broken question in the JSON | 1. Open the quiz | Broken question is skipped, warning in console, page does not crash | Manual | Not run |
+| TC-QZ-014 | Reviewer preview toggle only in reviewer build | 1) Normal site 2) Build with `SWM_PREVIEW_BUILD = true` | 1. Open Interactive Quizzes on each 2. In the reviewer build, turn preview on, then off | Normal site has no toggle. Reviewer build: ON shows Draft questions with a warning banner, OFF hides them | A-e2e | Passed |
 | TC-PR-001 | Progress saving | Fresh browser | 1. Mark lesson 1.1 complete 2. Finish 2 quizzes 3. Open My Progress 4. Reload | Shows 1 / 5 lessons, 2 attempts, latest and best scores, weak topics. Data still there after reload | A-unit, A-e2e | Passed |
 | TC-PR-002 | LocalStorage reset | Progress exists | 1. Click Reset 2. Cancel 3. Click Reset 4. Confirm | Cancel keeps data. Confirm clears it (0 / 5) | A-e2e | Passed |
 | TC-PR-003 | Corrupt saved data | Put invalid JSON in the LocalStorage key | 1. Open My Progress | Page loads with empty progress, no crash | A-unit | Passed (unit level only) |
@@ -41,4 +44,7 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-LNK-001 | Internal links | Site is running | 1. Open all menu pages | No internal link leads to "Page not found" | A-e2e | Passed |
 | TC-LNK-002 | External links | Internet access | 1. Click every link to istqb.org, glossary, GitHub, ASTQB, AT*SQA | All open the right page, no 404 | Manual | Not run |
 | TC-GEN-001 | No console errors | Site is running | 1. Run the full e2e suite | No JavaScript errors or failed requests in the console | A-e2e | Passed |
+| TC-GEN-002 | Site works when opened by double-click (file://) | No web server | 1. Open `docs/index.html` from disk with `?review=1` 2. Answer Q1 3. Open coverage page | Quiz works and gives feedback, coverage page shows 64 rows, no JavaScript errors | A-e2e (Chrome) | Passed |
+| TC-GEN-003 | Double-click on a real Mac | macOS, Safari and Chrome | 1. Unzip 2. Double-click `docs/index.html` 3. Take a quiz | Same as TC-GEN-002 | Manual | Not run |
 | TC-DATA-001 | Data files are consistent | — | 1. Run unit tests | Exam split totals 40, LO codes unique, every question links to a known LO, no chapter marked complete, no invented page numbers | A-unit | Passed |
+| TC-DATA-002 | Data bundle matches JSON files | — | 1. Run unit tests | `data-bundle.js` holds exactly the same data as `docs/data/*.json` | A-unit | Passed |

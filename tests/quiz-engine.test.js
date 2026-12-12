@@ -140,3 +140,19 @@ test('TC-DATA-001 data files: valid questions, LO links, exam split totals 40', 
   assert.deepStrictEqual(c1.topics.map((t) => t.id), ['1.1', '1.2', '1.3', '1.4', '1.5']);
   c1.topics.forEach((t) => assert.strictEqual(t.syllabusPage, null, 'no invented page numbers'));
 });
+
+test('TC-DATA-002 data bundle (for double-click use) matches the JSON files', () => {
+  const vm = require('node:vm');
+  const sandbox = { window: {} };
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'docs', 'assets', 'js', 'data-bundle.js'), 'utf8'), sandbox);
+  const bundle = sandbox.window.SWM_DATA;
+  const files = [];
+  (function walk(dir, prefix) {
+    fs.readdirSync(dir).forEach((n) => {
+      const full = path.join(dir, n), rel = prefix ? prefix + '/' + n : n;
+      if (fs.statSync(full).isDirectory()) walk(full, rel); else if (n.endsWith('.json')) files.push(rel);
+    });
+  })(DATA, '');
+  assert.deepStrictEqual(Object.keys(bundle).sort(), files.sort(), 'same files');
+  files.forEach((f) => assert.deepStrictEqual(JSON.parse(JSON.stringify(bundle[f])), read(f), f + ' is up to date (run node tools/build-data-bundle.js)'));
+});
