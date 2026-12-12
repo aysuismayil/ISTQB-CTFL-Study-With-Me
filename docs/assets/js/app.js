@@ -30,6 +30,9 @@
     return ch.complete ? badge('Reviewed', 'done') : badge('Reviewer preview — not verified', 'warn');
   }
 
+  /* A lesson is public-ready only when a reviewer verified it and added the printed page number. */
+  function topicVerified(t) { return t.reviewStatus === 'Verified' && !!t.syllabusPage; }
+
   /* ---------- helpers ---------- */
 
   function h(tag, attrs, children) {
@@ -339,7 +342,7 @@
         return h('div', { class: 'card' }, [
           h('h3', {}, [h('a', { href: '#/chapter/' + num + '/' + t.id }, [t.id + ' ' + t.title])]),
           t.subsections.length ? h('p', { text: t.subsections.map(function (s) { return s.id + ' ' + s.title; }).join(' · ') }) : null,
-          h('p', {}, [done ? badge('Lesson completed', 'done') : badge('Not completed yet', 'soon')])
+          h('p', {}, [done ? badge('Lesson completed', 'done') : badge('Not completed yet', 'soon'), ' ', topicVerified(t) ? null : badge('Reviewer preview', 'warn')])
         ]);
       }));
       setPage(title, [
@@ -373,11 +376,11 @@
     var prev = content.topics[idx - 1], next = content.topics[idx + 1];
     var nodes = [
       h('p', {}, [h('a', { href: '#/chapter/' + ch.number }, ['← Chapter ' + pad(ch.number) + ' — ' + ch.title])]),
-      ch.complete ? null : h('p', { class: 'notice warn', text: 'Reviewer preview: draft lesson, not yet verified against the official syllabus.' }),
+      topicVerified(t) ? null : h('p', { class: 'notice warn', id: 'lesson-review-notice', text: 'Reviewer preview: draft lesson, not yet verified against the official syllabus.' }),
       h('div', { class: 'lesson-meta' }, [
         badge('Syllabus v' + syl.syllabusVersion + ', section ' + t.syllabusSection),
         t.syllabusPage ? badge('Printed page ' + t.syllabusPage, 'done') : badge('Page number: not verified yet', 'warn'),
-        badge('Reviewer preview — not verified', 'warn')
+        topicVerified(t) ? null : badge('Reviewer preview — not verified', 'warn')
       ]),
       h('section', { class: 'lesson-section' }, [
         h('h2', { text: '1. Learning objectives' }),

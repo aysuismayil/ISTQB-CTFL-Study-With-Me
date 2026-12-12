@@ -4,7 +4,29 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 3 — 2026-12-11 (current)
+## Run 4 — 2026-12-11 (current) — release testing for v1.0
+Changes tested: 25 new Chapter 01 questions (35 total), lesson-level release switch, release readiness checker, README "Start Learning" section.
+
+| Suite | Checks | Passed | Failed |
+|---|---|---|---|
+| Unit (`npm test`) | 13 tests | 13 | 0 |
+| Browser smoke (`tests/e2e_smoke.py`) | 60 checks | 60 | 0 |
+| Browser release (`tests/e2e_release.py`) | 24 checks | 24 | 0 |
+| Release readiness (`node tools/check-release.js`) | — | — | **NOT READY: 10 blockers** (expected: content not verified yet) |
+| Manual test cases | 10 | — | 9 Not run, 1 Blocked |
+
+Release checklist (what was actually executed):
+- Navigation and internal links: crawled 21 pages from Home, none broken. Repo file links all exist.
+- Every Chapter 01 quiz: all 35 questions answered right and wrong in Study Mode, all 35 in Exam Mode, and the quiz button on all 5 lessons.
+- Scoring and explanations: 35/35, 0/35, and 18/35 all correct. Every option of every question shows its explanation.
+- Mobile: 375 px phone, 8 views, no sideways scroll.
+- Progress tracking: lesson completion, attempts, latest and best scores, reset.
+- Unfinished chapters: Chapters 02–06 show Coming Soon on their pages and in the menu.
+- Visitor view after verification: checked by simulation only (TC-REL-005). The real release (TC-REL-006) is Blocked until content is verified.
+
+No product bugs found in run 4. Four problems were in the new test scripts and were fixed in the tests: a wrong guess of the number of repo links (7, not 8), reopening the same URL (the browser does not reload it), reading the old page heading before the new page loaded (timing race), and counting hidden explanation text from the mode-picker screen.
+
+## Run 3 — 2026-12-11
 Changes tested: homepage "Final Exam Preparation — Official ISTQB Sample Exams" section, new Practice Exams roadmap page, sample exam data file. Full regression suite re-run.
 
 | Suite | Checks | Passed | Failed |

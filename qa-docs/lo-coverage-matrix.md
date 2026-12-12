@@ -15,20 +15,20 @@ Legend: ✅ Reviewed · 📝 Draft (written, not reviewed) · ⬜ Not yet
 
 | LO | K | Learning objective | Study notes | Practical example | Verified questions | Draft questions | LO checked vs syllabus |
 |---|---|---|---|---|---|---|---|
-| FL-1.1.1 | K1 | Identify typical test objectives | 📝 Draft | 📝 Draft | 0 | 1 | ⬜ |
-| FL-1.1.2 | K2 | Differentiate testing from debugging | 📝 Draft | 📝 Draft | 0 | 1 | ⬜ |
-| FL-1.2.1 | K2 | Exemplify why testing is necessary | 📝 Draft | 📝 Draft | 0 | 0 | ⬜ |
+| FL-1.1.1 | K1 | Identify typical test objectives | 📝 Draft | 📝 Draft | 0 | 3 | ⬜ |
+| FL-1.1.2 | K2 | Differentiate testing from debugging | 📝 Draft | 📝 Draft | 0 | 3 | ⬜ |
+| FL-1.2.1 | K2 | Exemplify why testing is necessary | 📝 Draft | 📝 Draft | 0 | 2 | ⬜ |
 | FL-1.2.2 | K1 | Recall the relation between testing and quality assurance | 📝 Draft | 📝 Draft | 0 | 1 | ⬜ |
-| FL-1.2.3 | K2 | Distinguish between root cause, error, defect, and failure | 📝 Draft | 📝 Draft | 0 | 1 | ⬜ |
-| FL-1.3.1 | K2 | Explain the seven testing principles | 📝 Draft | 📝 Draft | 0 | 2 | ⬜ |
-| FL-1.4.1 | K2 | Summarize the different test activities and tasks | 📝 Draft | 📝 Draft | 0 | 1 | ⬜ |
-| FL-1.4.2 | K2 | Explain the impact of context on the test process | 📝 Draft | 📝 Draft | 0 | 0 | ⬜ |
-| FL-1.4.3 | K2 | Differentiate the testware that supports the test activities | 📝 Draft | 📝 Draft | 0 | 0 | ⬜ |
+| FL-1.2.3 | K2 | Distinguish between root cause, error, defect, and failure | 📝 Draft | 📝 Draft | 0 | 3 | ⬜ |
+| FL-1.3.1 | K2 | Explain the seven testing principles | 📝 Draft | 📝 Draft | 0 | 7 | ⬜ |
+| FL-1.4.1 | K2 | Summarize the different test activities and tasks | 📝 Draft | 📝 Draft | 0 | 5 | ⬜ |
+| FL-1.4.2 | K2 | Explain the impact of context on the test process | 📝 Draft | 📝 Draft | 0 | 1 | ⬜ |
+| FL-1.4.3 | K2 | Differentiate the testware that supports the test activities | 📝 Draft | 📝 Draft | 0 | 2 | ⬜ |
 | FL-1.4.4 | K2 | Explain the value of maintaining traceability | 📝 Draft | 📝 Draft | 0 | 1 | ⬜ |
-| FL-1.4.5 | K2 | Compare the different roles in testing | 📝 Draft | 📝 Draft | 0 | 0 | ⬜ |
-| FL-1.5.1 | K2 | Give examples of the generic skills required for testing | 📝 Draft | 📝 Draft | 0 | 0 | ⬜ |
-| FL-1.5.2 | K1 | Recall the advantages of the whole team approach | 📝 Draft | 📝 Draft | 0 | 1 | ⬜ |
-| FL-1.5.3 | K2 | Distinguish the benefits and drawbacks of independence of testing | 📝 Draft | 📝 Draft | 0 | 1 | ⬜ |
+| FL-1.4.5 | K2 | Compare the different roles in testing | 📝 Draft | 📝 Draft | 0 | 1 | ⬜ |
+| FL-1.5.1 | K2 | Give examples of the generic skills required for testing | 📝 Draft | 📝 Draft | 0 | 2 | ⬜ |
+| FL-1.5.2 | K1 | Recall the advantages of the whole team approach | 📝 Draft | 📝 Draft | 0 | 2 | ⬜ |
+| FL-1.5.3 | K2 | Distinguish the benefits and drawbacks of independence of testing | 📝 Draft | 📝 Draft | 0 | 2 | ⬜ |
 
 ## Chapter 2 — Testing Throughout the Software Development Lifecycle
 

@@ -8,6 +8,8 @@ Run this after every change to the website or to question files. Tick only what 
 - [ ] `npm test` → all unit tests pass
 - [ ] Start server: `npm run serve`
 - [ ] `python3 tests/e2e_smoke.py` → all checks pass
+- [ ] `python3 tests/e2e_release.py` → all checks pass
+- [ ] Before a release: `node tools/check-release.js` → READY
 
 ## Manual smoke (10 minutes)
 - [ ] Home shows CTFL name, Syllabus v4.0.1, owner name, GitHub link

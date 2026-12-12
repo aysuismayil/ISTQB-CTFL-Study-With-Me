@@ -37,3 +37,7 @@ Status comes from the [test execution report](test-execution-report.md).
 | REQ-LNK-01 | No broken links | TC-LNK-001, TC-LNK-002 | Partly tested (external links not run) |
 | REQ-GEN-02 | Site can be opened locally on a Mac without setup | TC-GEN-002, TC-GEN-003 | Partly tested (real Mac not run) |
 | REQ-GEN-01 | No console errors | TC-GEN-001 | Passed |
+| REQ-REL-01 | Chapter 01 has 35 original questions (6/6/7/10/6) with LO, K-level, and explanation for every option | TC-DATA-004, TC-REL-001, TC-REL-002 | Passed (questions are Draft until verified) |
+| REQ-REL-02 | After verification, Chapter 01 and its quizzes are public without Reviewer Mode and without reviewer warnings | TC-REL-005, TC-REL-006 | Passed in simulation. Real release Blocked (content not verified) |
+| REQ-REL-03 | No unverified content published | TC-QZ-006, TC-DATA-004, `tools/check-release.js` | Passed (checker reports NOT READY) |
+| REQ-LNK-02 | Links to repository files work | TC-LNK-003 | Passed |

@@ -1,7 +1,9 @@
 # Test Cases — Study Website (v0.1)
 
 **Feature under test:** ISTQB CTFL — Study With Me website (`docs/`)
-**Last automated run:** 2026-12-11 (run 3)
+**Last automated run:** 2026-12-11 (run 4)
+
+Automation also includes `A-rel` = `tests/e2e_release.py` (release suite).
 **Test basis:** Project requirements in the main README and [test plan](test-plan.md)
 **Status values:** Passed · Failed · Not run · Blocked
 **Rule:** A test case is marked Passed only if it was actually executed. See the [test execution report](test-execution-report.md).
@@ -44,10 +46,18 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-A11Y-001 | Skip link | Fresh page load | 1. Press Tab 2. Press Enter | Skip link gets focus first. Enter moves focus to main content without changing the page | A-e2e | Passed |
 | TC-A11Y-002 | Keyboard-only quiz | Study Mode | 1. Use Arrow keys to pick an answer 2. Tab to Submit 3. Press Enter | Answer is selected and submitted with keyboard only | A-e2e | Passed |
 | TC-A11Y-003 | Screen reader check | NVDA or VoiceOver | 1. Take a quiz with a screen reader | Question, options, feedback and timer are announced | Manual | Not run |
-| TC-LNK-001 | Internal links | Site is running | 1. Open all menu pages | No internal link leads to "Page not found" | A-e2e | Passed |
+| TC-LNK-001 | Internal links | Site is running | 1. Open all menu pages 2. Crawl every `#/` link from Home | No internal link leads to "Page not found" (21 pages crawled). External links open in a new tab with `rel=noopener` | A-e2e, A-rel | Passed |
+| TC-LNK-003 | Links to repository files | — | 1. Run unit tests | Every repo file the site links to exists (study plan, error log, practice exams, resources, examples, chapter folders, issue templates) | A-unit | Passed |
 | TC-LNK-002 | External links | Internet access | 1. Click every link to istqb.org, glossary, GitHub, ASTQB, AT*SQA | All open the right page, no 404 | Manual | Not run |
 | TC-GEN-001 | No console errors | Site is running | 1. Run the full e2e suite | No JavaScript errors or failed requests in the console | A-e2e | Passed |
 | TC-GEN-002 | Site works when opened by double-click (file://) | No web server | 1. Open `docs/index.html` from disk with `?review=1` 2. Answer Q1 3. Open coverage page | Quiz works and gives feedback, coverage page shows 64 rows, no JavaScript errors | A-e2e (Chrome) | Passed |
 | TC-GEN-003 | Double-click on a real Mac | macOS, Safari and Chrome | 1. Unzip 2. Double-click `docs/index.html` 3. Take a quiz | Same as TC-GEN-002 | Manual | Not run |
 | TC-DATA-001 | Data files are consistent | — | 1. Run unit tests | Exam split totals 40, LO codes unique, every question links to a known LO, no chapter marked complete, no invented page numbers | A-unit | Passed |
 | TC-DATA-002 | Data bundle matches JSON files | — | 1. Run unit tests | `data-bundle.js` holds exactly the same data as `docs/data/*.json` | A-unit | Passed |
+| TC-DATA-004 | Chapter 01 question bank | — | 1. Run unit tests | 35 questions: 6/6/7/10/6 per section; every Chapter 01 LO has a question; K-level matches the LO; correct options explained as correct; answers spread over A–D; none marked Verified | A-unit | Passed |
+| TC-REL-001 | Every Chapter 01 question, all correct (Study Mode) | Reviewer Mode | 1. Answer all 35 correctly | Each one: green, "Correct!", explanation for every option, section shown. Final 35 / 35 (100%) | A-rel | Passed |
+| TC-REL-002 | Every Chapter 01 question, all wrong (Study Mode) | Reviewer Mode | 1. Answer all 35 wrongly 2. Review mistakes | Each one: red on picked, green on right answer. Final 0 / 35. Review mistakes lists 35 | A-rel | Passed |
+| TC-REL-003 | Exam Mode scoring with all 35 | Reviewer Mode, no timer | 1. Answer every second question correctly 2. Submit | No answers shown before submit. 18 / 35. Grid 18 green, 17 red. Review mistakes lists 17 | A-rel | Passed |
+| TC-REL-004 | Lesson quiz buttons | Reviewer Mode | 1. On each lesson 1.1–1.5 click "Start Practice Quiz" | Quiz for that section with 6, 6, 7, 10, 6 questions | A-rel | Passed |
+| TC-REL-005 | Release simulation (visitor view after verification) | Test browser marks content as Verified (fake page 999); files unchanged | 1. Open Home, Chapter 01, lessons, quizzes, progress, Chapter 04 2. Phone size | No reviewer labels or warnings. Page numbers shown. Quiz open without Reviewer Mode (35 questions). Progress works. Chapter 04 still Coming Soon. No sideways scroll on phone | A-rel | Passed |
+| TC-REL-006 | Real release with verified data | Coach has verified content | 1. `node tools/check-release.js` 2. Run all suites | Checker says READY. All tests pass | Manual | Blocked (content not verified yet) |

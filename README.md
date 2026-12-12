@@ -8,6 +8,22 @@ I'm studying for the exam right now. **I have not taken or passed it yet.** I'll
 
 ---
 
+## 🚀 Start Learning — Interactive Website
+
+**Website (expected GitHub Pages URL):** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/
+
+> ⏳ **Not live yet.** The website is ready for review, but it is not deployed. This link will work after the first release is approved and GitHub Pages is turned on.
+
+What you can do there:
+- 📘 Read **Chapter 01 — Fundamentals of Testing** in simple English, with real QA examples (login, checkout, Jira, Postman)
+- ✅ Practice with **35 original interactive questions** in Study Mode or Exam Mode, with an explanation for every answer
+- 📈 Track your own progress (saved only in your browser)
+- 🎯 Follow the roadmap to the four official ISTQB sample exams
+
+**New chapters, practical examples, and quizzes will be added regularly.** Chapters 02–06 are Coming Soon.
+
+---
+
 ## 🌐 Study Website
 
 An interactive, beginner-friendly study site built from this repo.
@@ -29,7 +45,7 @@ An interactive, beginner-friendly study site built from this repo.
 ### Available Chapters
 | Chapter | Exam questions* | Status |
 |---|---|---|
-| 01 — Fundamentals of Testing | 8 | Available — **reviewer preview** (first draft, not verified yet) |
+| 01 — Fundamentals of Testing | 8 | **Reviewer preview** — lessons 1.1–1.5 and 35 practice questions written, waiting for verification |
 | 02 — Testing Throughout the SDLC | 6 | Coming Soon |
 | 03 — Static Testing | 4 | Coming Soon |
 | 04 — Test Analysis and Design | 11 | Coming Soon |
@@ -63,7 +79,7 @@ The website is released step by step. Chapter 01 becomes public after it has bee
 ### Weekly Study Updates
 | Week | What I did |
 |---|---|
-| Dec 8–14, 2026 | Built the study website (v0.1). Chapter 01 first draft (reviewer preview) + 10 draft practice questions. Added the official sample exam roadmap. |
+| Dec 8–14, 2026 | Built the study website. Chapter 01 lessons (reviewer preview) + 35 draft practice questions. Added the official sample exam roadmap. |
 
 ---
 
@@ -219,7 +235,8 @@ Please never share real exam questions or exam dumps.
 2. For a new question set, add one entry to `docs/data/question-sets.json`.
 3. Set `reviewStatus` to `Draft`, `Reviewed`, `Verified`, or `Archived`. A `Verified` question must have a `syllabusPage`.
 4. Run `npm test`. It checks every question file.
-5. Run `node tools/build-data-bundle.js` (keeps the double-click version up to date) and `node tools/build-coverage-md.js` (updates the coverage matrix).
+5. Run `node tools/check-release.js` to see what still blocks a release.
+6. Run `node tools/build-data-bundle.js` (keeps the double-click version up to date) and `node tools/build-coverage-md.js` (updates the coverage matrix).
 
 ## Run the Website on Your Computer
 

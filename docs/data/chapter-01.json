@@ -5,7 +5,7 @@
   "verification": {
     "learningObjectives": "unverified",
     "pageNumbers": "unverified",
-    "note": "Learning objectives come from syllabus.json. Page numbers are left empty on purpose until they are checked against the official printed CTFL Syllabus v4.0.1."
+    "note": "Each topic stays Draft until a reviewer checks it against the official printed CTFL Syllabus v4.0.1 and adds the page number. Then set reviewStatus to Verified."
   },
   "topics": [
     {
@@ -82,7 +82,8 @@
         "If a question says \"find the cause\" or \"fix the code\", that is debugging, not testing.",
         "Watch for answers that say testing can prove there are no defects. That is always wrong."
       ],
-      "quizSection": "1.1"
+      "quizSection": "1.1",
+      "reviewStatus": "Draft"
     },
     {
       "id": "1.2",
@@ -178,7 +179,8 @@
         "Order to remember: root cause → error → defect → failure.",
         "Preventive + process = QA. Corrective + product = QC (testing)."
       ],
-      "quizSection": "1.2"
+      "quizSection": "1.2",
+      "reviewStatus": "Draft"
     },
     {
       "id": "1.3",
@@ -236,7 +238,8 @@
         "Most principle questions are scenarios. Look for the key idea: same tests again = tests wear out; one module with most bugs = defects cluster; wrong product built = absence-of-defects fallacy.",
         "Older study materials say \"pesticide paradox\". Syllabus v4.0 uses \"tests wear out\"."
       ],
-      "quizSection": "1.3"
+      "quizSection": "1.3",
+      "reviewStatus": "Draft"
     },
     {
       "id": "1.4",
@@ -360,7 +363,8 @@
         "Learn the testware list per activity. Exams often ask which work product comes from which activity.",
         "\"Test conditions\" = analysis. \"Test cases\" = design. \"Test procedures and suites\" = implementation. \"Test logs\" = execution."
       ],
-      "quizSection": "1.4"
+      "quizSection": "1.4",
+      "reviewStatus": "Draft"
     },
     {
       "id": "1.5",
@@ -441,7 +445,8 @@
         "For independence questions, check whether the answer is a benefit (different biases, challenges assumptions) or a drawback (isolation, bottleneck, less developer responsibility).",
         "Skill questions often focus on communication: neutral, factual, and constructive defect reporting."
       ],
-      "quizSection": "1.5"
+      "quizSection": "1.5",
+      "reviewStatus": "Draft"
     }
   ],
   "reviewStatus": "Draft"

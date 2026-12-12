@@ -169,3 +169,38 @@ test('TC-DATA-003 official sample exams: 4 cards, 160 questions, links only', ()
   const sets = read('question-sets.json');
   assert.ok(sets.sets.every((x) => !/sample/i.test(x.id)), 'official exams are not quiz sets');
 });
+
+test('TC-DATA-004 Chapter 01 question bank: 35 questions, 6/6/7/10/6, every LO covered', () => {
+  const qs = read('questions/chapter-01-practice.json').questions;
+  assert.strictEqual(qs.length, 35);
+  const per = {};
+  qs.forEach((q) => { const s = q.section.slice(0, 3); per[s] = (per[s] || 0) + 1; });
+  assert.deepStrictEqual(per, { '1.1': 6, '1.2': 6, '1.3': 7, '1.4': 10, '1.5': 6 });
+  const syl = read('syllabus.json');
+  const ch1 = syl.chapters[0].learningObjectives;
+  const k = Object.fromEntries(ch1.map((l) => [l.code, l.kLevel]));
+  ch1.forEach((lo) => assert.ok(qs.some((q) => q.learningObjective === lo.code), lo.code + ' has a question'));
+  qs.forEach((q) => {
+    assert.strictEqual(q.kLevel, k[q.learningObjective], q.id + ' K-level matches its LO');
+    q.correctAnswers.forEach((c) => assert.match(q.optionExplanations[c], /^Correct/, q.id + ' correct option explained as correct'));
+    q.options.filter((o) => !q.correctAnswers.includes(o.id)).forEach((o) => assert.doesNotMatch(q.optionExplanations[o.id], /^Correct/, q.id + ' wrong option not called correct'));
+    assert.notStrictEqual(q.reviewStatus, 'Verified', 'nothing marked Verified without review');
+  });
+  const pos = {};
+  qs.filter((q) => q.correctAnswers.length === 1).forEach((q) => { pos[q.correctAnswers[0]] = (pos[q.correctAnswers[0]] || 0) + 1; });
+  Object.values(pos).forEach((n) => assert.ok(n >= 5, 'correct answers spread over A-D'));
+  assert.strictEqual(Object.keys(pos).length, 4);
+});
+
+test('TC-LNK-003 links from the site to repository files point to files that exist', () => {
+  const app = fs.readFileSync(path.join(__dirname, '..', 'docs', 'assets', 'js', 'app.js'), 'utf8');
+  const repoRoot = path.join(__dirname, '..');
+  const files = [...app.matchAll(/REPO_FILE \+ '([^']+)'/g)].map((m) => m[1]);
+  const fromExamples = [...app.matchAll(/'(practical-qa-examples\/[^']+\.md)'/g)].map((m) => m[1]);
+  const all = [...new Set(files.concat(fromExamples))];
+  assert.ok(all.length >= 7, 'found repo links: ' + all.length);
+  all.forEach((f) => assert.ok(fs.existsSync(path.join(repoRoot, f)), 'exists: ' + f));
+  const syl = read('syllabus.json');
+  syl.chapters.forEach((c) => assert.ok(fs.existsSync(path.join(repoRoot, c.repoFolder, 'README.md')), c.repoFolder));
+  ['bug_report.md', 'content_correction.md', 'feature_request.md'].forEach((t) => assert.ok(fs.existsSync(path.join(repoRoot, '.github', 'ISSUE_TEMPLATE', t)), t));
+});

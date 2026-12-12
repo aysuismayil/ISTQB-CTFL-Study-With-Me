@@ -110,7 +110,7 @@ with sync_playwright() as p:
     page.goto(BASE + "?review=1#/quiz/ch01-practice")
     page.click("#btn-start")
     page.wait_for_selector("#q-text")
-    check("TC-QZ-001", "Study Mode shows question 1 of 10", "Question 1 of 10" in page.inner_text(".quiz-top"))
+    check("TC-QZ-001", "Study Mode shows question 1 of 35", "Question 1 of 35" in page.inner_text(".quiz-top"))
     check("TC-QZ-001", "Submit disabled until an answer is selected", page.is_disabled("#btn-submit"))
     page.click("label[for='opt-CH01-Q001-c']")
     page.click("#btn-submit")
@@ -153,7 +153,7 @@ with sync_playwright() as p:
     page.fill("#timer-minutes", "1")
     page.click("#btn-start")
     page.wait_for_selector("#quiz-timer")
-    check("TC-QZ-007", "Section quiz has 2 questions", "Question 1 of 2" in page.inner_text(".quiz-top"))
+    check("TC-QZ-007", "Section quiz has 7 questions", "Question 1 of 7" in page.inner_text(".quiz-top"))
     page.click("label[for='opt-CH01-Q005-b']")
     check("TC-QZ-007", "Exam Mode gives no feedback before submit", page.locator(".feedback").count() == 0 and page.locator(".is-correct").count() == 0)
     page.click("#btn-mark")
@@ -162,7 +162,7 @@ with sync_playwright() as p:
     page.clock.run_for(61000)
     page.wait_for_selector("#final-score")
     check("TC-QZ-010", "Timer expiry auto-submits", "Time is up" in page.inner_text("main"))
-    check("TC-QZ-010", "Exam score counts all questions (1 / 2)", page.inner_text("#final-score").startswith("1 / 2"), page.inner_text("#final-score"))
+    check("TC-QZ-010", "Exam score counts all questions (1 / 7)", page.inner_text("#final-score").startswith("1 / 7"), page.inner_text("#final-score"))
     shot(page, "05-exam-results.png")
 
     # Progress

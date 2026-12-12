@@ -16,6 +16,7 @@
 |---|---|---|
 | Component (logic) | Unit tests for the quiz engine, progress store, and data files | Node.js test runner |
 | System (UI) | Browser smoke tests on desktop and phone viewports | Playwright + Chrome |
+| Release | Every question right and wrong, Exam Mode scoring, link crawl, visitor-view simulation | Playwright + Chrome, `tools/check-release.js` |
 | Manual | Real devices, screen reader, external links, look and feel | Browser, phone |
 
 Test design techniques used: equivalence partitioning (single vs. multiple answer, Verified vs. Draft), boundary values (timer at 0 seconds, 1 vs. 2 selected answers), state transitions (question: not answered → answered → submitted/locked), error guessing (double submit, corrupt saved data, skip link vs. hash routing).
@@ -30,6 +31,7 @@ Test design techniques used: equivalence partitioning (single vs. multiple answe
 
 ## 6. Exit criteria (for merging to `main`)
 - All automated tests pass.
+- `node tools/check-release.js` reports READY (all Chapter 01 content verified by a reviewer).
 - No open Critical or High bugs.
 - Manual checks in the [regression checklist](regression-checklist.md) done at least once.
 
