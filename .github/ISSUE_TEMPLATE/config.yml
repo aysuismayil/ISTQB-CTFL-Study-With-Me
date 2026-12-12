@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official ISTQB CTFL documents
+    url: https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/
+    about: Syllabus, sample exams, and exam rules from ISTQB.

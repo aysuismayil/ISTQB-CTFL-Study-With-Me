@@ -8,6 +8,55 @@ I'm studying for the exam right now. **I have not taken or passed it yet.** I'll
 
 ---
 
+## 🌐 Study Website
+
+An interactive, beginner-friendly study site built from this repo.
+
+**Expected URL (after GitHub Pages is turned on):** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/
+
+- **Certification:** ISTQB® Certified Tester Foundation Level (CTFL)
+- **Syllabus:** v4.0.1
+- Free, no sign-up, no tracking. Your progress is saved only in your own browser.
+
+### How to Start Studying
+1. Open the website and read the **Home** page (exam facts and the six chapters).
+2. Go to **Chapter 01 — Fundamentals of Testing** and read each lesson (1.1 to 1.5).
+3. At the end of each lesson, click **Start Practice Quiz**.
+4. Click **Mark lesson as completed** when you're done.
+5. Check **My Progress** to see your scores and the topics that need more work.
+6. Always read the official syllabus too. The site helps you learn. It does not replace the syllabus.
+
+### Available Chapters
+| Chapter | Exam questions* | Status |
+|---|---|---|
+| 01 — Fundamentals of Testing | 8 | ✅ Available (first draft, content review pending) |
+| 02 — Testing Throughout the SDLC | 6 | Coming Soon |
+| 03 — Static Testing | 4 | Coming Soon |
+| 04 — Test Analysis and Design | 11 | Coming Soon |
+| 05 — Managing the Test Activities | 9 | Coming Soon |
+| 06 — Test Tools | 2 | Coming Soon |
+| **Total** | **40** | |
+
+\* Still needs to be checked against the official ISTQB "Exam Structures and Rules Tables".
+
+A chapter is marked **complete** only after its content has been reviewed. The goal is full syllabus coverage, tracked in the [Learning Objective Coverage Matrix](qa-docs/lo-coverage-matrix.md).
+
+### Interactive Quiz Instructions
+- **Study Mode:** one question at a time. Submit to see right away if you're correct (green) or not (red), with an explanation for every option and the syllabus section.
+- **Exam Mode:** answers stay hidden until you submit. You can set a timer, mark questions for review, jump between questions, and then review your mistakes.
+- Multiple-answer questions tell you how many answers to pick ("Select TWO answers").
+- Chapter quizzes are **practice**, not full mock exams. Full mock exams (40 questions, 60 minutes, official pass mark 26/40) are Coming Soon. My personal readiness target of 34/40 is shown separately. It is not an official rule.
+- All questions are **original and unofficial**. Only questions with status **Verified** appear in public quizzes.
+
+**For reviewers:** open the site with `?review=1` at the end of the URL (for example `.../ISTQB-CTFL-Study-With-Me/?review=1#/quizzes`) to preview Draft questions. Use `?review=0` to turn it off.
+
+### Weekly Study Updates
+| Week | What I did |
+|---|---|
+| Dec 8–14, 2026 | Built the study website (v0.1). Chapter 01 first draft + 10 draft practice questions. |
+
+---
+
 ## Why I Made This Repo
 
 - To keep my study plan, notes, and progress in one place
@@ -122,6 +171,11 @@ More details, including document versions: [resources](resources/)
 | [progress-tracker/](progress-tracker/) | Checklist of chapters, sample exams, and targets |
 | [error-log/](error-log/) | Every wrong answer and what I learned from it |
 | [community-recommendations/](community-recommendations/) | Tips from other testers (not guarantees) |
+| [docs/](docs/) | The study website (HTML, CSS, JavaScript, JSON data) for GitHub Pages |
+| [qa-docs/](qa-docs/) | My QA work for the website: test plan, test cases, RTM, bug template, execution report, LO coverage matrix |
+| [tests/](tests/) | Automated tests (unit tests and browser smoke tests) |
+| [tools/](tools/) | Small helper scripts (builds the LO coverage matrix) |
+| [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/) | Templates for bug reports, content corrections, and feature requests |
 
 ---
 
@@ -135,7 +189,59 @@ More details, including document versions: [resources](resources/)
 
 ---
 
+## How to Report an Issue
+
+Found a bug on the website, a mistake in a lesson, or a wrong syllabus reference? Please [open an issue](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me/issues/new/choose) and pick a template:
+- **Bug report** — something on the website doesn't work
+- **Content correction** — a lesson, question, or reference looks wrong
+- **Feature request** — an idea to make studying better
+
+Please never share real exam questions or exam dumps.
+
+## How to Contribute
+
+- Suggestions and corrections are very welcome through issues or pull requests.
+- New practice questions must be **original**. Don't copy questions from official sample exams, apps, books, or websites. If you want to test the same learning objective, write a new question in your own words.
+- Every question needs a syllabus section, learning objective, and explanation for each option. It stays **Draft** until it is checked against the official syllabus (including the printed page number). Only **Verified** questions go public.
+
+### How to Add Questions (no code changes)
+1. Add questions to a JSON file in `docs/data/questions/` (copy the format from `chapter-01-practice.json`).
+2. For a new question set, add one entry to `docs/data/question-sets.json`.
+3. Set `reviewStatus` to `Draft`, `Reviewed`, `Verified`, or `Archived`. A `Verified` question must have a `syllabusPage`.
+4. Run `npm test`. It checks every question file.
+5. Run `node tools/build-coverage-md.js` to update the coverage matrix.
+
+## Run the Website on Your Computer
+
+The site needs a small local web server (browsers block data files on `file://` pages).
+
+```bash
+python3 -m http.server 8000 --directory docs
+# then open http://localhost:8000/
+```
+
+Run the tests:
+```bash
+npm test                      # unit tests (Node.js 18+)
+python3 tests/e2e_smoke.py    # browser tests (pip install playwright && playwright install chromium; server must be running)
+```
+
+## Turn On GitHub Pages
+
+1. Merge the website branch into `main`.
+2. On GitHub, open the repo → **Settings** → **Pages**.
+3. Under **Build and deployment**, choose **Source: Deploy from a branch**.
+4. Choose **Branch: `main`** and **Folder: `/docs`**, then click **Save**.
+5. Wait 1–2 minutes. The site will be at `https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/`.
+6. Run the "After deploy" part of the [regression checklist](qa-docs/regression-checklist.md).
+
+All paths in the site are relative, so it works under the repository name.
+
+---
+
 ## Disclaimer
+
+This is an independent educational project created for ISTQB CTFL exam preparation. It is not affiliated with or endorsed by ISTQB. Original practice questions are unofficial and are designed to support learning based on the CTFL Syllabus v4.0.1.
 
 ISTQB® is a registered trademark of the International Software Testing Qualifications Board. This is a personal study repository. It is not affiliated with or endorsed by ISTQB, ASTQB, or AT\*SQA. All official content belongs to its owners.
 

@@ -1,0 +1,142 @@
+// Unit tests for the quiz engine, progress store and data files.
+// Run: node --test tests/
+const test = require('node:test');
+const assert = require('node:assert');
+const fs = require('node:fs');
+const path = require('node:path');
+const E = require('../docs/assets/js/quiz-engine.js');
+const P = require('../docs/assets/js/storage.js');
+
+const DATA = path.join(__dirname, '..', 'docs', 'data');
+const read = (f) => JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8'));
+
+function q(id, correct, extra) {
+  return Object.assign({
+    id, chapter: 1, section: '1.3', question: 'Q ' + id,
+    options: [{ id: 'a', text: 'A' }, { id: 'b', text: 'B' }, { id: 'c', text: 'C' }, { id: 'd', text: 'D' }],
+    correctAnswers: correct, explanation: 'x', syllabusVersion: '4.0.1', sourceType: 'Original', reviewStatus: 'Verified', syllabusPage: 20
+  }, extra || {});
+}
+
+test('TC-QZ-001 single answer: correct and incorrect', () => {
+  const s = E.createSession([q('q1', ['b'])], { mode: 'study' });
+  E.selectOption(s, 'q1', 'a');
+  E.selectOption(s, 'q1', 'b'); // replaces
+  assert.deepStrictEqual(s.answers.q1, ['b']);
+  assert.strictEqual(E.submitAnswer(s, 'q1'), true);
+  const s2 = E.createSession([q('q1', ['b'])], { mode: 'study' });
+  E.selectOption(s2, 'q1', 'c');
+  assert.strictEqual(E.submitAnswer(s2, 'q1'), false);
+});
+
+test('TC-QZ-002 multiple answer: needs exact count and exact set', () => {
+  const s = E.createSession([q('q1', ['a', 'c'])], { mode: 'study' });
+  E.selectOption(s, 'q1', 'a');
+  assert.strictEqual(E.canSubmit(s, 'q1'), false);
+  E.selectOption(s, 'q1', 'b');
+  assert.strictEqual(E.selectOption(s, 'q1', 'c'), false, 'cannot pick more than required');
+  E.selectOption(s, 'q1', 'b'); // untoggle
+  E.selectOption(s, 'q1', 'c');
+  assert.strictEqual(E.submitAnswer(s, 'q1'), true);
+  assert.strictEqual(E.isCorrect(q('x', ['a', 'c']), ['a', 'b']), false);
+});
+
+test('TC-QZ-003 no double counting when submitting twice', () => {
+  const s = E.createSession([q('q1', ['a']), q('q2', ['a'])], { mode: 'study' });
+  E.selectOption(s, 'q1', 'a');
+  E.submitAnswer(s, 'q1');
+  assert.strictEqual(E.submitAnswer(s, 'q1'), null);
+  assert.strictEqual(E.selectOption(s, 'q1', 'b'), false, 'answer is locked');
+  assert.deepStrictEqual(E.score(s), { correct: 1, answered: 1, total: 2 });
+});
+
+test('TC-QZ-004 exam mode hides score until finished, then counts all', () => {
+  const s = E.createSession([q('q1', ['a']), q('q2', ['b']), q('q3', ['c'])], { mode: 'exam', passScore: 2, targetScore: 3 });
+  E.selectOption(s, 'q1', 'a');
+  E.selectOption(s, 'q2', 'a');
+  assert.strictEqual(E.submitAnswer(s, 'q1'), null, 'no per-question submit in exam mode');
+  assert.strictEqual(E.score(s).answered, 0);
+  E.toggleMark(s, 'q3');
+  assert.ok(s.marked.q3);
+  const r = E.finish(s);
+  assert.strictEqual(r.correct, 1);
+  assert.strictEqual(r.total, 3);
+  assert.strictEqual(r.passed, false);
+  assert.strictEqual(r.reachedTarget, false);
+  assert.deepStrictEqual(r.mistakes, ['q2', 'q3']);
+  assert.strictEqual(E.selectOption(s, 'q3', 'c'), false, 'locked after finish');
+});
+
+test('TC-QZ-005 timer counts down and stops at zero', () => {
+  const s = E.createSession([q('q1', ['a'])], { mode: 'exam', timeLimitSec: 60, now: 0 });
+  assert.strictEqual(E.timeLeft(s, 30000), 30);
+  assert.strictEqual(E.timeLeft(s, 999999), 0);
+});
+
+test('TC-QZ-006 only Verified questions appear by default', () => {
+  const list = [q('v', ['a']), q('d', ['a'], { reviewStatus: 'Draft' }), q('r', ['a'], { reviewStatus: 'Reviewed' }), q('x', ['a'], { reviewStatus: 'Archived' })];
+  assert.deepStrictEqual(E.filterForQuiz(list).map((x) => x.id), ['v']);
+  assert.deepStrictEqual(E.filterForQuiz(list, { includeDrafts: true }).map((x) => x.id), ['v', 'd', 'r']);
+  assert.strictEqual(E.filterForQuiz([q('s', ['a'], { section: '1.1.2' })], { section: '1.1' }).length, 1);
+  assert.strictEqual(E.filterForQuiz([q('s', ['a'], { section: '1.10' })], { section: '1.1' }).length, 0);
+});
+
+test('TC-QZ-007 invalid question data is rejected', () => {
+  const bad = [
+    q('b1', ['z']),
+    Object.assign(q('b2', ['a']), { options: [{ id: 'a', text: 'A' }] }),
+    q('b3', ['a'], { reviewStatus: 'Done' }),
+    q('b4', ['a'], { syllabusPage: null }),
+    q('ok', ['a']), q('ok', ['a'])
+  ];
+  const rep = E.validateSet(bad);
+  assert.strictEqual(rep.valid.length, 1);
+  assert.strictEqual(rep.invalid.length, 5);
+  assert.ok(rep.invalid.find((i) => i.index === 5).errors.some((e) => e.includes('Duplicate')));
+});
+
+test('TC-PR-001 progress: record, best, attempts, weak topics, reset', () => {
+  const mem = { s: {}, getItem(k) { return this.s[k] || null; }, setItem(k, v) { this.s[k] = v; }, removeItem(k) { delete this.s[k]; } };
+  const st = P.makeStore(mem);
+  st.setLessonComplete('1.1', true);
+  st.recordQuiz({ setId: 'x', title: 'X', mode: 'study', correct: 8, total: 10, bySection: { '1.3': { correct: 1, total: 3 } } });
+  st.recordQuiz({ setId: 'x', title: 'X', mode: 'exam', correct: 5, total: 10, bySection: {} });
+  const p = st.get();
+  assert.strictEqual(p.quizzes.x.attempts, 2);
+  assert.strictEqual(p.quizzes.x.best.pct, 80);
+  assert.strictEqual(p.quizzes.x.latest.pct, 50);
+  assert.deepStrictEqual(st.weakSections(), ['1.3']);
+  assert.ok(st.isLessonComplete('1.1'));
+  st.reset();
+  assert.deepStrictEqual(st.get().quizzes, {});
+  mem.s[st.KEY] = '{broken json';
+  assert.deepStrictEqual(st.get().lessons, {}, 'corrupt data falls back to empty');
+});
+
+test('TC-DATA-001 data files: valid questions, LO links, exam split totals 40', () => {
+  const syl = read('syllabus.json');
+  assert.strictEqual(syl.chapters.length, 6);
+  const split = syl.chapters.map((c) => c.examQuestions);
+  assert.deepStrictEqual(split, [8, 6, 4, 11, 9, 2]);
+  assert.strictEqual(split.reduce((a, b) => a + b, 0), syl.exam.questions);
+  const loCodes = new Set(syl.chapters.flatMap((c) => c.learningObjectives.map((l) => l.code)));
+  assert.strictEqual(loCodes.size, syl.chapters.reduce((a, c) => a + c.learningObjectives.length, 0), 'LO codes unique');
+  syl.chapters.forEach((c) => {
+    assert.ok(['Available', 'Coming Soon'].includes(c.status));
+    assert.strictEqual(c.complete, false, 'no chapter marked complete before review');
+  });
+  const sets = read('question-sets.json');
+  sets.sets.forEach((s) => {
+    const d = read(s.file);
+    const rep = E.validateSet(d.questions);
+    assert.deepStrictEqual(rep.invalid, []);
+    d.questions.forEach((x) => {
+      assert.ok(loCodes.has(x.learningObjective), x.id + ' links to a known LO');
+      assert.ok(x.reviewStatus !== 'Verified' || x.syllabusPage, 'verified needs page');
+      x.options.forEach((o) => assert.ok(x.optionExplanations[o.id], x.id + ' explains option ' + o.id));
+    });
+  });
+  const c1 = read('chapter-01.json');
+  assert.deepStrictEqual(c1.topics.map((t) => t.id), ['1.1', '1.2', '1.3', '1.4', '1.5']);
+  c1.topics.forEach((t) => assert.strictEqual(t.syllabusPage, null, 'no invented page numbers'));
+});

@@ -2,7 +2,9 @@
 
 > My personal notes, in my own words. For the official text, always use the [ISTQB Syllabus v4.0.1](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/).
 
-**Status:** ⬜ Not started
+**Status:** 📝 First draft published on the study website — content review pending (not complete yet)
+
+**Website lessons:** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/1 (after GitHub Pages is turned on)
 
 ## Sections
 | Section | Topic | Notes | Status |

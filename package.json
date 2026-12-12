@@ -1,0 +1,9 @@
+{
+  "name": "istqb-ctfl-study-with-me",
+  "private": true,
+  "description": "Static GitHub Pages study site for ISTQB CTFL v4.0.1. No build step.",
+  "scripts": {
+    "test": "node --test tests/quiz-engine.test.js",
+    "serve": "python3 -m http.server 8000 --directory docs"
+  }
+}

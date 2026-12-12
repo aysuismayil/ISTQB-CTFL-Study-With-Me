@@ -1,0 +1,448 @@
+{
+  "chapter": 1,
+  "title": "Fundamentals of Testing",
+  "syllabusVersion": "4.0.1",
+  "verification": {
+    "learningObjectives": "unverified",
+    "pageNumbers": "unverified",
+    "note": "Learning objectives come from syllabus.json. Page numbers are left empty on purpose until they are checked against the official printed CTFL Syllabus v4.0.1."
+  },
+  "topics": [
+    {
+      "id": "1.1",
+      "title": "What is Testing?",
+      "syllabusSection": "1.1",
+      "syllabusPage": null,
+      "subsections": [
+        {
+          "id": "1.1.1",
+          "title": "Test Objectives"
+        },
+        {
+          "id": "1.1.2",
+          "title": "Testing and Debugging"
+        }
+      ],
+      "explanation": [
+        {
+          "heading": "1.1.1 Test Objectives",
+          "paragraphs": [
+            "Testing is more than running the app and clicking buttons. It is a set of activities that help us find problems and check the quality of the software and its documents.",
+            "Testing can be static (we review something without running it, like a user story or code) or dynamic (we run the software).",
+            "Typical goals of testing: find defects and trigger failures, check that requirements are met, check the product works the way users and other stakeholders expect, reduce the risk of poor quality, build confidence, check legal or contract rules, reach the coverage we need, and give people good information so they can make decisions.",
+            "The goals depend on the context. A quick startup app and a banking app will not have the same test goals."
+          ]
+        },
+        {
+          "heading": "1.1.2 Testing and Debugging",
+          "paragraphs": [
+            "Testing shows that a problem exists. Debugging is what developers do to find the cause and fix it.",
+            "With dynamic testing, debugging usually means: reproduce the failure, diagnose it (find the root cause), and fix it. After the fix, a tester runs confirmation testing (is it really fixed?) and often regression testing (did the fix break anything else?).",
+            "With static testing, we find the defect directly in the work product, so there is no failure to reproduce. The developer just removes the defect."
+          ]
+        }
+      ],
+      "example": {
+        "title": "Login bug in a mobile app",
+        "steps": [
+          "I test the login screen and see that a valid user gets \"Invalid password\" when the email has capital letters. That is testing: I found a failure.",
+          "I write a Jira bug with steps to reproduce, actual result, and expected result.",
+          "The developer reproduces it, finds that the email is compared case-sensitively, and fixes the code. That is debugging.",
+          "I re-test the same steps (confirmation testing) and run my login regression checklist (regression testing)."
+        ]
+      },
+      "terms": [
+        {
+          "term": "Testing",
+          "meaning": "Activities to find defects and evaluate the quality of software and related work products."
+        },
+        {
+          "term": "Static testing",
+          "meaning": "Testing without running the code, for example reviewing a user story."
+        },
+        {
+          "term": "Dynamic testing",
+          "meaning": "Testing by running the software."
+        },
+        {
+          "term": "Debugging",
+          "meaning": "Finding, analyzing, and removing the cause of a failure. Usually done by developers."
+        },
+        {
+          "term": "Confirmation testing",
+          "meaning": "Re-testing to check that a fix really works."
+        }
+      ],
+      "mistakes": [
+        "Thinking testing is only running the software. Reviews are testing too.",
+        "Thinking testers do debugging. In ISTQB terms, debugging is a development activity.",
+        "Mixing up confirmation testing (re-test the fix) and regression testing (check nothing else broke)."
+      ],
+      "examTips": [
+        "If a question says \"find the cause\" or \"fix the code\", that is debugging, not testing.",
+        "Watch for answers that say testing can prove there are no defects. That is always wrong."
+      ],
+      "quizSection": "1.1"
+    },
+    {
+      "id": "1.2",
+      "title": "Why is Testing Necessary?",
+      "syllabusSection": "1.2",
+      "syllabusPage": null,
+      "subsections": [
+        {
+          "id": "1.2.1",
+          "title": "Testing’s Contributions to Success"
+        },
+        {
+          "id": "1.2.2",
+          "title": "Testing and Quality Assurance (QA)"
+        },
+        {
+          "id": "1.2.3",
+          "title": "Errors, Defects, Failures, and Root Causes"
+        }
+      ],
+      "explanation": [
+        {
+          "heading": "1.2.1 Testing’s Contributions to Success",
+          "paragraphs": [
+            "Testing finds defects early and in a cost-effective way, so they can be fixed before users see them.",
+            "Testing gives information about quality at different stages, which helps the team decide things like \"Are we ready to release?\"",
+            "Testers also speak for the users. We think about how real people will use the product.",
+            "Sometimes testing is required by a contract, a law, or an industry rule."
+          ]
+        },
+        {
+          "heading": "1.2.2 Testing and Quality Assurance (QA)",
+          "paragraphs": [
+            "People often say \"QA\" when they mean testing. In ISTQB terms they are different.",
+            "Testing is a form of quality control (QC). QC is product-focused and corrective: we check the product and fix what is wrong.",
+            "QA is process-focused and preventive: it improves the way we work, so fewer defects happen in the first place. Everyone on the team is responsible for QA.",
+            "Test results help both: QC uses them to fix defects, and QA uses them as feedback on how well the process works."
+          ]
+        },
+        {
+          "heading": "1.2.3 Errors, Defects, Failures, and Root Causes",
+          "paragraphs": [
+            "An error (mistake) is a human action, like misreading a requirement.",
+            "A defect (bug, fault) is the result of the error inside a work product: code, a requirement, a test case.",
+            "A failure is what we see when the system does not do what it should, for example a wrong total. Not every defect causes a failure every time.",
+            "Failures can also come from the environment, for example radiation or electromagnetic fields, not only from defects.",
+            "A root cause is the basic reason the problem happened, for example no time for requirement reviews. Root cause analysis helps prevent similar defects."
+          ]
+        }
+      ],
+      "example": {
+        "title": "Wrong discount in an e-commerce checkout",
+        "steps": [
+          "Root cause: the team skipped the requirements review because of a tight deadline.",
+          "Error: the developer misread \"10% off orders over $50\" as \"over or equal to $50\".",
+          "Defect: the code uses >= 50 instead of > 50.",
+          "Failure: a customer with a cart of exactly $50.00 gets a discount they should not get.",
+          "Prevention idea (QA): add a short requirements review step to the sprint process."
+        ]
+      },
+      "terms": [
+        {
+          "term": "Error (mistake)",
+          "meaning": "A human action that produces a wrong result."
+        },
+        {
+          "term": "Defect (bug, fault)",
+          "meaning": "A flaw in a work product, caused by an error."
+        },
+        {
+          "term": "Failure",
+          "meaning": "The system does not do what it should. Visible behavior."
+        },
+        {
+          "term": "Root cause",
+          "meaning": "The main, basic reason a problem happened."
+        },
+        {
+          "term": "Quality assurance (QA)",
+          "meaning": "Process-focused, preventive activities."
+        },
+        {
+          "term": "Quality control (QC)",
+          "meaning": "Product-focused, corrective activities. Testing is a form of QC."
+        }
+      ],
+      "mistakes": [
+        "Using \"QA\" and \"testing\" as the same thing on the exam.",
+        "Calling the wrong total on screen a defect. What the user sees is the failure.",
+        "Thinking every failure comes from a defect. Environment conditions can cause failures too."
+      ],
+      "examTips": [
+        "Order to remember: root cause → error → defect → failure.",
+        "Preventive + process = QA. Corrective + product = QC (testing)."
+      ],
+      "quizSection": "1.2"
+    },
+    {
+      "id": "1.3",
+      "title": "Testing Principles",
+      "syllabusSection": "1.3",
+      "syllabusPage": null,
+      "subsections": [],
+      "explanation": [
+        {
+          "heading": "The seven principles",
+          "paragraphs": [
+            "1. Testing shows the presence, not the absence of defects. Testing can find bugs, but it can never prove there are zero bugs. Example: 200 checkout tests passed. That does not mean checkout has no bugs.",
+            "2. Exhaustive testing is impossible. We cannot test every input and every combination. Example: a registration form with 8 fields has too many combinations. We use test techniques, priorities, and risk to choose.",
+            "3. Early testing saves time and money. Defects found early (in requirements or design) are cheaper to fix. Example: I review a user story and find a missing rule for expired coupons before any code is written.",
+            "4. Defects cluster together. A small number of modules usually has most of the defects. Example: most bugs in our app are in the payment module, so we test it more.",
+            "5. Tests wear out. If we run the same tests again and again, they find fewer new defects. Example: our regression suite has found nothing new for months, so we update and add test cases.",
+            "6. Testing is context dependent. There is no one way to test everything. Example: a medical app needs much more formal testing than a simple recipe app.",
+            "7. Absence-of-defects fallacy. Finding and fixing many defects does not guarantee success. If the product does not meet users' needs, it can still fail. Example: a shopping cart works perfectly but users wanted guest checkout, and it is missing."
+          ]
+        }
+      ],
+      "example": {
+        "title": "Principles in a real sprint",
+        "steps": [
+          "Early testing: I join backlog refinement and ask questions about the new \"Save cart\" story.",
+          "Defects cluster: past Jira bugs show the cart and payment area break most often, so I plan more tests there.",
+          "Tests wear out: I update old regression cases because they no longer find anything new.",
+          "Exhaustive testing is impossible: I use equivalence partitioning for the quantity field instead of trying every number."
+        ]
+      },
+      "terms": [
+        {
+          "term": "Exhaustive testing",
+          "meaning": "Testing all possible inputs and preconditions. Not possible in practice."
+        },
+        {
+          "term": "Defect clustering",
+          "meaning": "Most defects are found in a small number of components."
+        },
+        {
+          "term": "Tests wear out",
+          "meaning": "Repeating the same tests finds fewer new defects over time (older name: pesticide paradox)."
+        },
+        {
+          "term": "Absence-of-defects fallacy",
+          "meaning": "Thinking that a product is good just because it has few defects."
+        }
+      ],
+      "mistakes": [
+        "Choosing \"testing proves the software is correct\". Testing cannot prove the absence of defects.",
+        "Mixing up \"tests wear out\" and \"defects cluster together\".",
+        "Thinking the absence-of-defects fallacy means \"there are no defects\". It means \"no defects is not enough\"."
+      ],
+      "examTips": [
+        "Most principle questions are scenarios. Look for the key idea: same tests again = tests wear out; one module with most bugs = defects cluster; wrong product built = absence-of-defects fallacy.",
+        "Older study materials say \"pesticide paradox\". Syllabus v4.0 uses \"tests wear out\"."
+      ],
+      "quizSection": "1.3"
+    },
+    {
+      "id": "1.4",
+      "title": "Test Activities, Testware and Test Roles",
+      "syllabusSection": "1.4",
+      "syllabusPage": null,
+      "subsections": [
+        {
+          "id": "1.4.1",
+          "title": "Test Activities and Tasks"
+        },
+        {
+          "id": "1.4.2",
+          "title": "Test Process in Context"
+        },
+        {
+          "id": "1.4.3",
+          "title": "Testware"
+        },
+        {
+          "id": "1.4.4",
+          "title": "Traceability between the Test Basis and Testware"
+        },
+        {
+          "id": "1.4.5",
+          "title": "Roles in Testing"
+        }
+      ],
+      "explanation": [
+        {
+          "heading": "1.4.1 Test Activities and Tasks",
+          "paragraphs": [
+            "Test planning: decide the test goals and the approach to reach them.",
+            "Test monitoring and control: check progress against the plan (monitoring) and take action when needed (control).",
+            "Test analysis: study the test basis (requirements, user stories) and decide WHAT to test. The output is test conditions.",
+            "Test design: decide HOW to test. Turn test conditions into test cases, test data, and coverage items.",
+            "Test implementation: get everything ready to run, like test procedures, test suites, automated scripts, the test environment, and an execution schedule.",
+            "Test execution: run the tests, compare actual and expected results, log results, and report defects.",
+            "Test completion: at the end of a release or project, archive useful testware, close the environment, collect lessons learned, and write a test completion report.",
+            "These activities often overlap or repeat. They do not have to happen one strictly after another."
+          ]
+        },
+        {
+          "heading": "1.4.2 Test Process in Context",
+          "paragraphs": [
+            "How we test depends on the context. Things that change our test process include: the stakeholders, the team's skills and experience, the business domain and its risks, technical factors (type of software, architecture), project limits (time, budget, scope), the organization, the SDLC, and the tools we have."
+          ]
+        },
+        {
+          "heading": "1.4.3 Testware",
+          "paragraphs": [
+            "Testware is everything we create during testing. Each activity has its own testware:",
+            "Planning: test plan, schedule, risk register, entry and exit criteria.",
+            "Monitoring and control: test progress reports, control directives, risk information.",
+            "Analysis: prioritized test conditions (for example acceptance criteria) and defect reports about problems in the test basis.",
+            "Design: prioritized test cases, test charters, coverage items, test data and environment requirements.",
+            "Implementation: test procedures, automated test scripts, test suites, test data, test execution schedule, test environment items such as stubs and drivers.",
+            "Execution: test logs and defect reports.",
+            "Completion: test completion report, action items, lessons learned, change requests."
+          ]
+        },
+        {
+          "heading": "1.4.4 Traceability",
+          "paragraphs": [
+            "Traceability means we can link the test basis (requirements, user stories) to our testware (test conditions, test cases), test results, and defects.",
+            "Why it helps: we can see test coverage (which requirements have tests), do impact analysis (if a requirement changes, which tests change), support audits, and make test reports easier for stakeholders to understand."
+          ]
+        },
+        {
+          "heading": "1.4.5 Roles in Testing",
+          "paragraphs": [
+            "The syllabus describes two main roles.",
+            "Test management role: responsible for the test process, the test team, and leading the test activities. Focus is on planning, monitoring and control, and completion.",
+            "Testing role: responsible for the engineering (technical) side of testing. Focus is on analysis, design, implementation, and execution.",
+            "Different people can take these roles, or one person can take both, depending on the context."
+          ]
+        }
+      ],
+      "example": {
+        "title": "From user story to bug report (login and registration)",
+        "steps": [
+          "Analysis: I read the registration story and list test conditions: valid sign-up, email already used, weak password, missing required fields.",
+          "Design: for \"weak password\" I write test cases with test data like 7 characters (too short) and 8 characters (minimum).",
+          "Implementation: I group the cases into a \"Registration\" suite in TestRail and prepare test accounts.",
+          "Execution: I run the suite, log results, and report a Jira bug when the API in Postman accepts a 7-character password.",
+          "Traceability: each test case is linked to the user story ID, so I can show which acceptance criteria are covered."
+        ]
+      },
+      "terms": [
+        {
+          "term": "Test basis",
+          "meaning": "What we use to create tests, for example requirements or user stories."
+        },
+        {
+          "term": "Test condition",
+          "meaning": "Something we want to test (the WHAT)."
+        },
+        {
+          "term": "Test case",
+          "meaning": "Preconditions, inputs, actions, and expected results to test a condition (the HOW)."
+        },
+        {
+          "term": "Test procedure",
+          "meaning": "The order in which we run test cases, with any setup steps."
+        },
+        {
+          "term": "Testware",
+          "meaning": "All work products created during testing."
+        },
+        {
+          "term": "Traceability",
+          "meaning": "The links between the test basis, testware, results, and defects."
+        }
+      ],
+      "mistakes": [
+        "Mixing up analysis (WHAT to test) and design (HOW to test).",
+        "Putting test procedures in design. They belong to implementation.",
+        "Thinking the test activities must always run in a fixed order."
+      ],
+      "examTips": [
+        "Learn the testware list per activity. Exams often ask which work product comes from which activity.",
+        "\"Test conditions\" = analysis. \"Test cases\" = design. \"Test procedures and suites\" = implementation. \"Test logs\" = execution."
+      ],
+      "quizSection": "1.4"
+    },
+    {
+      "id": "1.5",
+      "title": "Essential Skills and Good Practices in Testing",
+      "syllabusSection": "1.5",
+      "syllabusPage": null,
+      "subsections": [
+        {
+          "id": "1.5.1",
+          "title": "Generic Skills Required for Testing"
+        },
+        {
+          "id": "1.5.2",
+          "title": "Whole Team Approach"
+        },
+        {
+          "id": "1.5.3",
+          "title": "Independence of Testing"
+        }
+      ],
+      "explanation": [
+        {
+          "heading": "1.5.1 Generic Skills Required for Testing",
+          "paragraphs": [
+            "Good testers have testing knowledge, and they are careful, curious, and pay attention to details.",
+            "Communication is very important: active listening, being a team player, and explaining problems clearly.",
+            "Other useful skills: analytical and critical thinking, creativity, technical knowledge, and domain knowledge.",
+            "Testers often bring \"bad news\" (bugs). People can feel criticized, so we report defects in a neutral, factual, and friendly way. We talk about the product, not the person."
+          ]
+        },
+        {
+          "heading": "1.5.2 Whole Team Approach",
+          "paragraphs": [
+            "In the whole team approach, anyone with the right skills can do any task, and everyone is responsible for quality.",
+            "Testers work closely with business people (for example to write acceptance tests) and with developers (for example on the test strategy and automation).",
+            "Benefits: better communication and collaboration, the team uses everyone's skills together, and quality becomes everyone's job.",
+            "It is not always the best choice. For example, safety-critical systems may need a high level of test independence."
+          ]
+        },
+        {
+          "heading": "1.5.3 Independence of Testing",
+          "paragraphs": [
+            "Independence can be at different levels: no independence (the author tests their own work), some (a teammate tests it), high (testers from outside the team but inside the company), very high (testers from outside the company).",
+            "Benefits: independent testers have different biases than the author, so they find different kinds of failures. They also question assumptions made during development.",
+            "Drawbacks: independent testers can be isolated from the team, communication can suffer, the relationship can become \"us vs. them\", developers may feel less responsible for quality, and testers may be seen as a bottleneck or blamed for delays.",
+            "Most projects use a mix of levels, for example developers do component testing and a separate team does system testing."
+          ]
+        }
+      ],
+      "example": {
+        "title": "Reporting a bug in a friendly way (Jira)",
+        "steps": [
+          "Bad: \"Your code is broken again. Cart total is wrong.\"",
+          "Better: \"Summary: Cart total ignores coupon after quantity change. Steps to reproduce: 1) Add item, 2) Apply coupon SAVE10, 3) Change quantity to 2. Actual: total shows full price. Expected: 10% off the new total. Environment: Chrome 131, staging.\"",
+          "Whole team: I pair with the developer to agree on acceptance criteria before the next sprint, so this kind of bug is less likely."
+        ]
+      },
+      "terms": [
+        {
+          "term": "Whole team approach",
+          "meaning": "Everyone on the team shares responsibility for quality."
+        },
+        {
+          "term": "Independence of testing",
+          "meaning": "Separating who builds from who tests, to reduce bias."
+        },
+        {
+          "term": "Confirmation bias",
+          "meaning": "Seeing what we expect to see. It makes it hard for authors to find their own defects."
+        }
+      ],
+      "mistakes": [
+        "Thinking more independence is always better. It has drawbacks too.",
+        "Forgetting that developers lose a sense of responsibility for quality is a listed drawback.",
+        "Thinking the whole team approach means \"no testers\". Testers are still part of the team."
+      ],
+      "examTips": [
+        "For independence questions, check whether the answer is a benefit (different biases, challenges assumptions) or a drawback (isolation, bottleneck, less developer responsibility).",
+        "Skill questions often focus on communication: neutral, factual, and constructive defect reporting."
+      ],
+      "quizSection": "1.5"
+    }
+  ],
+  "reviewStatus": "Draft"
+}

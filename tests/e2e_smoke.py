@@ -1,0 +1,210 @@
+"""Browser smoke tests for the study site.
+
+Run:
+  python3 -m http.server 8000 --directory docs &
+  python3 tests/e2e_smoke.py            # needs: pip install playwright && playwright install chromium
+
+Each check prints PASS or FAIL with the test case ID from qa-docs/test-cases.md.
+"""
+import os
+import sys
+from playwright.sync_api import sync_playwright
+
+BASE = os.environ.get("BASE_URL", "http://localhost:8000/")
+SHOTS = os.environ.get("SHOTS_DIR", "")
+results = []
+
+
+def check(tc, name, ok, detail=""):
+    results.append((tc, name, bool(ok), detail))
+    print(("PASS" if ok else "FAIL"), tc, name, detail)
+
+
+def shot(page, name):
+    if SHOTS:
+        page.screenshot(path=os.path.join(SHOTS, name), full_page=True)
+
+
+with sync_playwright() as p:
+    kw = {}
+    if os.path.exists("/usr/bin/google-chrome"):
+        kw["executable_path"] = "/usr/bin/google-chrome"
+    browser = p.chromium.launch(**kw)
+    ctx = browser.new_context(viewport={"width": 1280, "height": 900})
+    page = ctx.new_page()
+    errors = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
+
+    # Home
+    page.goto(BASE + "#/home")
+    page.wait_for_selector("#cert-name")
+    check("TC-NAV-001", "Home shows certification name", "Certified Tester Foundation Level" in page.inner_text("#cert-name"))
+    check("TC-NAV-001", "Home shows syllabus version", "v4.0.1" in page.inner_text("#syllabus-version"))
+    dist = page.inner_text("#distribution-table")
+    check("TC-CNT-002", "Exam split 8/6/4/11/9/2 = 40 shown", all(s in dist for s in ["8", "6", "4", "11", "9", "2", "40"]))
+    shot(page, "01-home-desktop.png")
+
+    # Navigation through every menu item
+    links = page.eval_on_selector_all("#nav-list a", "els => els.map(e => e.getAttribute('href'))")
+    check("TC-NAV-002", "Menu has 16 items", len(links) == 16, str(len(links)))
+    bad = []
+    for href in links:
+        page.goto(BASE + href)
+        page.wait_for_selector("main h1")
+        title = page.inner_text("main h1")
+        if "not found" in title.lower() or "went wrong" in title.lower():
+            bad.append(href)
+    check("TC-NAV-002", "Every menu page loads", not bad, ",".join(bad))
+
+    page.goto(BASE + "#/chapter/3")
+    page.wait_for_selector("main h1")
+    check("TC-CNT-001", "Unfinished chapter says Coming Soon", "Coming Soon" in page.inner_text("main"))
+    page.goto(BASE + "#/chapter/1")
+    page.wait_for_selector("text=Lessons")
+    check("TC-CNT-001", "Chapter 01 is Available and not complete", "Available" in page.inner_text("main") and "not marked complete" in page.inner_text("main"))
+
+    page.goto(BASE + "#/chapter/1/1.3")
+    page.wait_for_selector("#btn-topic-quiz")
+    body = page.inner_text("main")
+    check("TC-CNT-003", "Lesson has all 9 parts", all(s in body for s in ["1. Learning objectives", "2. Simple explanation", "3. Practical QA example", "4. Important terms", "5. Common mistakes", "6. Exam tips", "Official syllabus reference", "not verified yet", "Start Practice Quiz"]))
+    shot(page, "02-lesson-1.3.png")
+
+    page.goto(BASE + "#/coverage")
+    page.wait_for_selector("#coverage-summary")
+    rows = page.eval_on_selector_all(".coverage-table tbody tr", "els => els.length")
+    check("TC-CNT-004", "Coverage matrix lists all LOs", rows == 64, str(rows))
+
+    # Public quiz: drafts hidden
+    page.goto(BASE + "#/quizzes")
+    page.wait_for_selector("main h1")
+    check("TC-QZ-006", "Public quiz page hides Draft questions", "No verified questions yet" in page.inner_text("main"))
+    page.goto(BASE + "#/quiz/ch01-practice")
+    page.wait_for_selector("#no-questions")
+    check("TC-QZ-006", "Direct quiz URL shows no Draft questions", True)
+
+    # Reviewer preview, Study Mode
+    page.goto(BASE + "?review=1#/quizzes")
+    page.wait_for_selector("#review-banner")
+    page.goto(BASE + "?review=1#/quiz/ch01-practice")
+    page.click("#btn-start")
+    page.wait_for_selector("#q-text")
+    check("TC-QZ-001", "Study Mode shows question 1 of 10", "Question 1 of 10" in page.inner_text(".quiz-top"))
+    check("TC-QZ-001", "Submit disabled until an answer is selected", page.is_disabled("#btn-submit"))
+    page.click("label[for='opt-CH01-Q001-c']")
+    page.click("#btn-submit")
+    check("TC-QZ-001", "Correct answer turns green", page.locator(".option.is-correct").count() == 1 and page.locator(".feedback.ok").count() == 1)
+    check("TC-QZ-003", "Score 1 / 1 after one correct", "Score: 1 / 1" in page.inner_text("#quiz-score"))
+    check("TC-QZ-001", "Feedback shows section and page status", "section 1.1.1" in page.inner_text(".feedback") and "not verified yet" in page.inner_text(".feedback"))
+    shot(page, "03-study-correct.png")
+    check("TC-QZ-003", "Inputs locked after submit (no double count)", page.is_disabled("#opt-CH01-Q001-a"))
+    page.click("#btn-next")
+    page.click("label[for='opt-CH01-Q002-a']")
+    page.click("#btn-submit")
+    check("TC-QZ-002", "Wrong answer turns red, right one green", page.locator(".option.is-incorrect").count() == 1 and page.locator(".option.is-correct").count() == 1)
+    check("TC-QZ-003", "Score 1 / 2", "Score: 1 / 2" in page.inner_text("#quiz-score"))
+    page.click("#btn-prev")
+    check("TC-QZ-003", "Going back keeps score 1 / 2", "Score: 1 / 2" in page.inner_text("#quiz-score"))
+    # Multiple-answer question (Q8)
+    page.click("#btn-next")
+    for _ in range(6):
+        page.click("#btn-next")
+    check("TC-QZ-004", "Multiple-answer hint says Select TWO", "Select TWO answers." in page.inner_text(".select-hint"))
+    page.click("label[for='opt-CH01-Q008-a']")
+    check("TC-QZ-004", "Submit disabled with 1 of 2 picked", page.is_disabled("#btn-submit"))
+    page.click("label[for='opt-CH01-Q008-c']")
+    page.click("#btn-submit")
+    check("TC-QZ-004", "Both correct options green", page.locator(".option.is-correct").count() == 2)
+    page.click("#btn-finish")
+    page.wait_for_selector("#final-score")
+    check("TC-QZ-005", "Study results count only submitted answers", page.inner_text("#final-score").startswith("2 / 3"), page.inner_text("#final-score"))
+    page.click("#btn-review-mistakes")
+    check("TC-QZ-008", "Review mistakes shows 1 question", page.locator(".quiz-review .card").count() == 1)
+    page.click("#btn-back-results")
+    page.click("#btn-restart")
+    check("TC-QZ-009", "Restart shows setup again", page.is_visible("#quiz-setup"))
+
+    # Exam Mode with timer expiry (clock fast-forward)
+    page.clock.install()
+    page.goto(BASE + "?review=1#/quiz/ch01-practice?section=1.3")
+    page.wait_for_selector("#btn-start")
+    page.check("#mode-exam")
+    page.fill("#timer-minutes", "1")
+    page.click("#btn-start")
+    page.wait_for_selector("#quiz-timer")
+    check("TC-QZ-007", "Section quiz has 2 questions", "Question 1 of 2" in page.inner_text(".quiz-top"))
+    page.click("label[for='opt-CH01-Q005-b']")
+    check("TC-QZ-007", "Exam Mode gives no feedback before submit", page.locator(".feedback").count() == 0 and page.locator(".is-correct").count() == 0)
+    page.click("#btn-mark")
+    check("TC-QZ-007", "Mark for review works", page.locator(".badge.warn", has_text="Marked for review").count() == 1)
+    shot(page, "04-exam-mode.png")
+    page.clock.run_for(61000)
+    page.wait_for_selector("#final-score")
+    check("TC-QZ-010", "Timer expiry auto-submits", "Time is up" in page.inner_text("main"))
+    check("TC-QZ-010", "Exam score counts all questions (1 / 2)", page.inner_text("#final-score").startswith("1 / 2"), page.inner_text("#final-score"))
+    shot(page, "05-exam-results.png")
+
+    # Progress
+    page.goto(BASE + "#/chapter/1/1.1")
+    page.click("#btn-lesson-done")
+    page.goto(BASE + "#/progress")
+    page.wait_for_selector("#progress-table")
+    pt = page.inner_text("#progress-table")
+    check("TC-PR-001", "Progress shows completed lesson and attempts", "1 / 5" in pt and "Number of attempts\t2" in pt, pt.replace("\n", " | "))
+    page.reload()
+    page.wait_for_selector("#progress-table")
+    check("TC-PR-001", "Progress survives reload", "1 / 5" in page.inner_text("#progress-table"))
+    page.click("#btn-reset")
+    page.click("#btn-reset-no")
+    check("TC-PR-002", "Cancel reset keeps data", "1 / 5" in page.inner_text("#progress-table"))
+    page.click("#btn-reset")
+    page.click("#btn-reset-yes")
+    page.wait_for_selector("#progress-table")
+    check("TC-PR-002", "Reset clears progress", "0 / 5" in page.inner_text("#progress-table"))
+
+    # Keyboard: skip link + Tab into menu + radio by keyboard
+    fresh = ctx.new_page()
+    fresh.goto(BASE + "#/home")
+    fresh.wait_for_selector("#cert-name")
+    fresh.keyboard.press("Tab")
+    check("TC-A11Y-001", "First Tab focuses skip link", fresh.evaluate("document.activeElement.className") == "skip-link")
+    fresh.keyboard.press("Enter")
+    check("TC-A11Y-001", "Skip link moves focus to main, page stays", fresh.evaluate("document.activeElement.id") == "main" and "#/home" in fresh.url and fresh.locator("#cert-name").count() == 1)
+    fresh.close()
+    page.goto(BASE + "?review=1#/quiz/ch01-practice")
+    page.focus("#btn-start")
+    page.keyboard.press("Enter")
+    page.wait_for_selector("#q-text")
+    page.focus("#opt-CH01-Q001-a")
+    page.keyboard.press("ArrowDown")
+    page.keyboard.press("ArrowDown")
+    checked = page.evaluate("document.querySelector('input[name=\"q-CH01-Q001\"]:checked').value")
+    check("TC-A11Y-002", "Arrow keys pick an answer", checked == "c", checked)
+    page.keyboard.press("Tab")
+    page.keyboard.press("Enter")
+    check("TC-A11Y-002", "Submit with keyboard", page.locator(".feedback").count() == 1)
+
+    # Mobile
+    m = browser.new_context(viewport={"width": 375, "height": 740}, is_mobile=True, has_touch=True)
+    mp = m.new_page()
+    mp.goto(BASE + "#/home")
+    mp.wait_for_selector("#cert-name")
+    check("TC-UI-001", "Mobile: menu hidden until toggled", not mp.is_visible("#site-nav"))
+    mp.click(".menu-toggle")
+    check("TC-UI-001", "Mobile: menu opens", mp.is_visible("#site-nav"))
+    overflow = mp.evaluate("document.documentElement.scrollWidth > window.innerWidth + 1")
+    check("TC-UI-001", "Mobile: no sideways scroll on home", not overflow)
+    mp.click(".menu-toggle")
+    shot(mp, "06-home-mobile.png")
+    mp.goto(BASE + "?review=1#/quiz/ch01-practice")
+    mp.click("#btn-start")
+    mp.wait_for_selector("#q-text")
+    check("TC-UI-001", "Mobile: no sideways scroll in quiz", not mp.evaluate("document.documentElement.scrollWidth > window.innerWidth + 1"))
+    shot(mp, "07-quiz-mobile.png")
+
+    check("TC-GEN-001", "No JavaScript errors in console", not errors, "; ".join(errors[:3]))
+    browser.close()
+
+failed = [r for r in results if not r[2]]
+print("\n%d checks, %d passed, %d failed" % (len(results), len(results) - len(failed), len(failed)))
+sys.exit(1 if failed else 0)

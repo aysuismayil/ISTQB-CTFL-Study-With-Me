@@ -1,0 +1,11 @@
+{
+  "note": "Terms in my own words. For official definitions, always check the ISTQB Glossary.",
+  "terms": [
+    { "term": "Error (mistake)", "meaning": "A human mistake, like a developer misreading a requirement.", "chapter": 1 },
+    { "term": "Defect (bug)", "meaning": "The problem that ends up in the code or document because of an error.", "chapter": 1 },
+    { "term": "Failure", "meaning": "What the user sees when a defect runs, like a crash or wrong total.", "chapter": 1 },
+    { "term": "Root cause", "meaning": "The main reason the error happened in the first place.", "chapter": 1 },
+    { "term": "Confirmation testing", "meaning": "Re-testing a fixed bug to check that the fix works.", "chapter": 2 },
+    { "term": "Regression testing", "meaning": "Checking that a change didn't break anything that worked before.", "chapter": 2 }
+  ]
+}

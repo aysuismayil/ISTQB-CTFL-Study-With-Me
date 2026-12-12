@@ -1,0 +1,437 @@
+{
+  "setId": "ch01-practice",
+  "syllabusVersion": "4.0.1",
+  "questions": [
+    {
+      "id": "CH01-Q001",
+      "chapter": 1,
+      "section": "1.1.1",
+      "learningObjective": "FL-1.1.1",
+      "kLevel": "K1",
+      "kLevelVerified": false,
+      "question": "Which of the following is a typical test objective?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proving that the software has no defects"
+        },
+        {
+          "id": "b",
+          "text": "Finding the root cause of a failure and fixing the code"
+        },
+        {
+          "id": "c",
+          "text": "Giving stakeholders information so they can make informed decisions"
+        },
+        {
+          "id": "d",
+          "text": "Writing the user stories for the next sprint"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Giving stakeholders enough information to make decisions (for example, \"can we release?\") is one of the typical test objectives.",
+      "optionExplanations": {
+        "a": "Wrong. Testing can show that defects are present, but it can never prove there are none.",
+        "b": "Wrong. Finding the cause and fixing the code is debugging, a development activity.",
+        "c": "Correct. This is a typical test objective.",
+        "d": "Wrong. Writing user stories is not a test objective. Testers may review them, but they don't own them."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": null,
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+    },
+    {
+      "id": "CH01-Q002",
+      "chapter": 1,
+      "section": "1.1.2",
+      "learningObjective": "FL-1.1.2",
+      "kLevel": "K2",
+      "kLevelVerified": false,
+      "question": "A tester reports that the shopping cart total is wrong. A developer reproduces the problem, finds a rounding mistake in the code, and fixes it. What did the developer do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confirmation testing"
+        },
+        {
+          "id": "b",
+          "text": "Debugging"
+        },
+        {
+          "id": "c",
+          "text": "Regression testing"
+        },
+        {
+          "id": "d",
+          "text": "Test analysis"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Reproducing a failure, finding its cause, and fixing it is debugging.",
+      "optionExplanations": {
+        "a": "Wrong. Confirmation testing happens after the fix, to check the fix works. It's usually done by a tester.",
+        "b": "Correct. Reproduce, diagnose, and fix = debugging.",
+        "c": "Wrong. Regression testing checks that the change did not break other parts.",
+        "d": "Wrong. Test analysis decides what to test, based on the test basis."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": null,
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+    },
+    {
+      "id": "CH01-Q003",
+      "chapter": 1,
+      "section": "1.2.3",
+      "learningObjective": "FL-1.2.3",
+      "kLevel": "K2",
+      "kLevelVerified": false,
+      "question": "A developer misunderstood a requirement and coded the free-shipping rule as \"orders of $50 or more\" instead of \"orders over $50\". A customer with a $50.00 order gets free shipping. Which is the FAILURE?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The developer misunderstanding the requirement"
+        },
+        {
+          "id": "b",
+          "text": "The wrong comparison in the code"
+        },
+        {
+          "id": "c",
+          "text": "The customer with a $50.00 order getting free shipping"
+        },
+        {
+          "id": "d",
+          "text": "There was no time to review the requirement"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "A failure is the wrong behavior we can see when the system runs. Here, the $50.00 order gets free shipping.",
+      "optionExplanations": {
+        "a": "Wrong. A human misunderstanding is an error (mistake).",
+        "b": "Wrong. The wrong code is the defect.",
+        "c": "Correct. This is the visible wrong behavior: a failure.",
+        "d": "Wrong. Not having time to review is a possible root cause."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": null,
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+    },
+    {
+      "id": "CH01-Q004",
+      "chapter": 1,
+      "section": "1.2.2",
+      "learningObjective": "FL-1.2.2",
+      "kLevel": "K1",
+      "kLevelVerified": false,
+      "question": "Which statement about testing and quality assurance (QA) is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing is a form of quality control, while QA focuses on improving processes"
+        },
+        {
+          "id": "b",
+          "text": "QA and testing are two names for the same activity"
+        },
+        {
+          "id": "c",
+          "text": "QA is only the responsibility of the test team"
+        },
+        {
+          "id": "d",
+          "text": "Testing is process-focused and preventive"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Testing is a form of quality control (product-focused, corrective). QA is process-focused and preventive.",
+      "optionExplanations": {
+        "a": "Correct.",
+        "b": "Wrong. In ISTQB terms they are different. Many companies mix them up, but the exam does not.",
+        "c": "Wrong. QA is the responsibility of everyone on the project.",
+        "d": "Wrong. That describes QA, not testing."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": null,
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+    },
+    {
+      "id": "CH01-Q005",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": false,
+      "question": "Your team has run the same login regression suite every sprint for a year. It has not found a new defect in months, but users still report login bugs. Which testing principle does this show?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Defects cluster together"
+        },
+        {
+          "id": "b",
+          "text": "Tests wear out"
+        },
+        {
+          "id": "c",
+          "text": "Exhaustive testing is impossible"
+        },
+        {
+          "id": "d",
+          "text": "Early testing saves time and money"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "When the same tests are repeated many times, they find fewer new defects. The tests need to be updated or new ones added.",
+      "optionExplanations": {
+        "a": "Wrong. Defect clustering is about most defects being in a few modules.",
+        "b": "Correct. Repeating the same tests finds fewer new defects over time.",
+        "c": "Wrong. This principle is about not being able to test all combinations.",
+        "d": "Wrong. This principle is about testing as early as possible in the lifecycle."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": null,
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+    },
+    {
+      "id": "CH01-Q006",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": false,
+      "question": "After three releases, Jira shows that most production defects came from the payment module, although it is a small part of the app. Which principle is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Absence-of-defects fallacy"
+        },
+        {
+          "id": "b",
+          "text": "Testing is context dependent"
+        },
+        {
+          "id": "c",
+          "text": "Defects cluster together"
+        },
+        {
+          "id": "d",
+          "text": "Testing shows the presence, not the absence of defects"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "A small number of components often contains most of the defects. Testers can use this to focus their testing.",
+      "optionExplanations": {
+        "a": "Wrong. This fallacy is about thinking few defects means the product is good.",
+        "b": "Wrong. This principle says different contexts need different testing.",
+        "c": "Correct.",
+        "d": "Wrong. This principle is about testing not being able to prove there are no defects."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": null,
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+    },
+    {
+      "id": "CH01-Q007",
+      "chapter": 1,
+      "section": "1.4.1",
+      "learningObjective": "FL-1.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": false,
+      "question": "A QA engineer reads a new registration user story and lists what needs to be tested: valid sign-up, email already used, weak password, and empty required fields. Which test activity is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test planning"
+        },
+        {
+          "id": "b",
+          "text": "Test analysis"
+        },
+        {
+          "id": "c",
+          "text": "Test implementation"
+        },
+        {
+          "id": "d",
+          "text": "Test execution"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Deciding WHAT to test (identifying test conditions from the test basis) is test analysis.",
+      "optionExplanations": {
+        "a": "Wrong. Planning sets the objectives and the approach.",
+        "b": "Correct. The list is a set of test conditions.",
+        "c": "Wrong. Implementation prepares testware for running, like test procedures and suites.",
+        "d": "Wrong. Execution is running the tests."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": null,
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+    },
+    {
+      "id": "CH01-Q008",
+      "chapter": 1,
+      "section": "1.4.4",
+      "learningObjective": "FL-1.4.4",
+      "kLevel": "K2",
+      "kLevelVerified": false,
+      "question": "Which TWO of the following are benefits of keeping traceability between requirements and test cases?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It helps you see which requirements are covered by tests"
+        },
+        {
+          "id": "b",
+          "text": "It removes the need for test reports"
+        },
+        {
+          "id": "c",
+          "text": "It helps you find which tests are affected when a requirement changes"
+        },
+        {
+          "id": "d",
+          "text": "It guarantees that all defects will be found"
+        }
+      ],
+      "correctAnswers": [
+        "a",
+        "c"
+      ],
+      "explanation": "Traceability supports coverage evaluation and impact analysis of changes. It also helps audits and makes reports easier to understand.",
+      "optionExplanations": {
+        "a": "Correct. Coverage evaluation.",
+        "b": "Wrong. Traceability makes reports clearer. It doesn't replace them.",
+        "c": "Correct. Impact analysis.",
+        "d": "Wrong. Nothing can guarantee that all defects are found."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": null,
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+    },
+    {
+      "id": "CH01-Q009",
+      "chapter": 1,
+      "section": "1.5.3",
+      "learningObjective": "FL-1.5.3",
+      "kLevel": "K2",
+      "kLevelVerified": false,
+      "question": "Which is a possible DRAWBACK of independent testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testers bring a different point of view than the author"
+        },
+        {
+          "id": "b",
+          "text": "Developers may feel less responsible for quality"
+        },
+        {
+          "id": "c",
+          "text": "Testers can question assumptions made during development"
+        },
+        {
+          "id": "d",
+          "text": "Independent testers may find different types of failures"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "One drawback of independence is that developers may lose their sense of responsibility for quality, because someone else is testing.",
+      "optionExplanations": {
+        "a": "Wrong. This is a benefit.",
+        "b": "Correct. This is a drawback.",
+        "c": "Wrong. This is a benefit.",
+        "d": "Wrong. This is a benefit."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": null,
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+    },
+    {
+      "id": "CH01-Q010",
+      "chapter": 1,
+      "section": "1.5.2",
+      "learningObjective": "FL-1.5.2",
+      "kLevel": "K1",
+      "kLevelVerified": false,
+      "question": "What is an advantage of the whole team approach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testers no longer need to be involved"
+        },
+        {
+          "id": "b",
+          "text": "Only the test team is responsible for quality"
+        },
+        {
+          "id": "c",
+          "text": "Better communication and collaboration in the team"
+        },
+        {
+          "id": "d",
+          "text": "It always gives the highest level of test independence"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "The whole team approach improves communication and collaboration, uses everyone's skills, and makes quality everyone's job.",
+      "optionExplanations": {
+        "a": "Wrong. Testers are still important team members.",
+        "b": "Wrong. In this approach everyone is responsible for quality.",
+        "c": "Correct.",
+        "d": "Wrong. It usually means less independence, which is why it isn't right for every context."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": null,
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+    }
+  ]
+}
