@@ -1,7 +1,7 @@
 # Test Cases — Study Website (v0.1)
 
 **Feature under test:** ISTQB CTFL — Study With Me website (`docs/`)
-**Last automated run:** 2026-12-11 (run 2)
+**Last automated run:** 2026-12-11 (run 3)
 **Test basis:** Project requirements in the main README and [test plan](test-plan.md)
 **Status values:** Passed · Failed · Not run · Blocked
 **Rule:** A test case is marked Passed only if it was actually executed. See the [test execution report](test-execution-report.md).
@@ -17,6 +17,9 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-CNT-002 | Exam question split | Site is running | 1. Open Home 2. Read "Exam questions per chapter" | 8, 6, 4, 11, 9, 2, total 40, plus a "Not verified yet" note | A-e2e | Passed |
 | TC-CNT-003 | Lesson has all 9 parts | Site is running | 1. Open lesson 1.3 | LOs, explanation, example, terms, mistakes, exam tips, syllabus reference, page status, "Start Practice Quiz" button | A-e2e | Passed |
 | TC-CNT-005 | Chapter 01 shown as reviewer preview | Chapter 01 not verified (`complete: false`) | 1. Open Home 2. Open Chapter 01 3. Open a lesson | "Reviewer preview — not verified" label on Home, chapter page and lesson pages. Notice says it is not a completed public lesson | A-e2e | Passed |
+| TC-CNT-006 | Home: Final Exam Preparation section | Site is running | 1. Open Home 2. Scroll past the six chapters | Section "Final Exam Preparation — Official ISTQB Sample Exams" comes after the chapters, with the given intro, 4 cards (A–D) each showing 40 questions, 60 minutes, 26/40 (65%), 34/40 (85%), Status: Coming Soon. Total 160 official practice questions. Official vs. original quizzes explained. Release plan note shown | A-e2e | Passed |
+| TC-CNT-007 | Practice Exams page shows the preparation roadmap | Site is running | 1. Open Practice Exams | 5 steps: learn chapters → chapter quizzes (unofficial) → 4 official sample exams (160 questions) → review mistakes → readiness check. Official vs. original explained | A-e2e | Passed |
+| TC-CNT-008 | No official questions or answer keys stored | — | 1. Run unit tests | Sample exam data holds only name, size, time, scores, status, and link. No questions or answers. Official exams are not quiz sets | A-unit | Passed |
 | TC-CNT-004 | Coverage matrix lists every LO | Site is running | 1. Open Learning Objective Coverage | One row per learning objective in `syllabus.json` (64 rows) | A-e2e | Passed |
 | TC-QZ-001 | Correct answer selection (Study Mode) | Reviewer preview on (`?review=1`) | 1. Start Ch 01 quiz in Study Mode 2. Pick C on Q1 3. Submit | Option C turns green, "Correct!" feedback, explanation for every option, section and page status shown | A-e2e | Passed |
 | TC-QZ-002 | Incorrect answer selection | Same as above | 1. On Q2 pick A 2. Submit | A turns red, correct option B turns green, "Not quite." feedback | A-unit, A-e2e | Passed |

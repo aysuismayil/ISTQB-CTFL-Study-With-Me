@@ -4,7 +4,19 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 2 — 2026-12-11 (current)
+## Run 3 — 2026-12-11 (current)
+Changes tested: homepage "Final Exam Preparation — Official ISTQB Sample Exams" section, new Practice Exams roadmap page, sample exam data file. Full regression suite re-run.
+
+| Suite | Checks | Passed | Failed |
+|---|---|---|---|
+| Unit (`npm test`) | 11 tests | 11 | 0 |
+| Browser smoke (`tests/e2e_smoke.py`) | 60 checks | 60 | 0 |
+| Manual test cases | 9 | — | 9 Not run |
+
+New automated checks: TC-CNT-006, TC-CNT-007, TC-CNT-008 and a mobile check for the Practice Exams page. All earlier checks still pass (no regressions). No new bugs.
+Design note (not a bug): on desktop the 4 exam cards first showed as 3 + 1. Changed to a 2 × 2 grid (1 column on phones) before the final run.
+
+## Run 2 — 2026-12-11
 Changes tested: Chapter 01 "Reviewer preview" labels, reviewer preview toggle (reviewer build only), double-click (file://) support, data bundle.
 
 | Suite | Checks | Passed | Failed |

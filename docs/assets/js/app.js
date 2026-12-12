@@ -172,9 +172,59 @@
     });
   }
 
+  /* ---------- official sample exams (links only, never official questions) ---------- */
+
+  function pct(a, b) { return Math.round((a / b) * 100); }
+
+  function sampleExamCards(se) {
+    return h('div', { class: 'grid', id: 'sample-exam-cards' }, se.exams.map(function (ex) {
+      return h('div', { class: 'card sample-exam' }, [
+        h('h3', { text: ex.name }),
+        h('p', {}, [badge('Official ISTQB'), ' ', ex.status === 'Coming Soon' ? badge('Coming Soon', 'soon') : badge(ex.status)]),
+        h('ul', {}, [
+          h('li', { text: ex.questions + ' questions' }),
+          h('li', { text: ex.minutes + ' minutes' }),
+          h('li', { text: 'Official passing score: ' + ex.passScore + '/' + ex.questions + ' (' + pct(ex.passScore, ex.questions) + '%)' }),
+          h('li', { text: 'Recommended readiness target: ' + ex.readinessTarget + '/' + ex.questions + ' (' + pct(ex.readinessTarget, ex.questions) + '%)' }),
+          h('li', { text: 'Status: ' + ex.status })
+        ]),
+        ex.officialUrl ? ext(ex.officialUrl, 'Open on the official ISTQB site') : h('p', { class: 'lead', text: 'Official link: coming soon' })
+      ]);
+    }));
+  }
+
+  function sampleExamTotal(se) {
+    return se.exams.reduce(function (a, e) { return a + e.questions; }, 0);
+  }
+
+  function officialVsOriginal() {
+    return h('div', { class: 'grid', id: 'official-vs-original' }, [
+      h('div', { class: 'card' }, [
+        h('h3', {}, ['Our chapter quizzes ', badge('Unofficial', 'soon')]),
+        h('ul', {}, [
+          h('li', { text: 'Original questions written for this project' }),
+          h('li', { text: 'Interactive on this site: Study Mode and Exam Mode' }),
+          h('li', { text: 'Short practice for one chapter or section' })
+        ])
+      ]),
+      h('div', { class: 'card' }, [
+        h('h3', {}, ['Official sample exams ', badge('Official ISTQB')]),
+        h('ul', {}, [
+          h('li', { text: 'Written and published by ISTQB' }),
+          h('li', { text: 'Taken from the official ISTQB materials, not on this site' }),
+          h('li', { text: 'Full exams: 40 questions, 60 minutes, all six chapters' })
+        ])
+      ])
+    ]);
+  }
+
   /* ---------- pages ---------- */
 
   function pageHome(syl) {
+    return load('sample-exams.json').then(function (se) { renderHome(syl, se); });
+  }
+
+  function renderHome(syl, se) {
     var ex = syl.exam;
     var chapters = h('div', { class: 'grid' }, syl.chapters.map(function (ch) {
       return h('div', { class: 'card' }, [
@@ -205,6 +255,16 @@
       ]),
       h('h2', { text: 'The six syllabus chapters' }),
       chapters,
+      h('p', { class: 'notice', id: 'release-plan', text: 'This website is released step by step. Chapter 01 becomes public after it has been verified. Chapters 02–06 are Coming Soon.' }),
+      h('section', { id: 'final-exam-prep', 'aria-labelledby': 'final-exam-prep-title' }, [
+        h('h2', { id: 'final-exam-prep-title', text: se.title }),
+        h('p', { text: se.intro }),
+        sampleExamCards(se),
+        h('p', { class: 'score-big', style: 'font-size:1.2rem', id: 'sample-exam-total', text: 'Total: ' + sampleExamTotal(se) + ' official practice questions (' + se.exams.length + ' exams × 40)' }),
+        h('p', { text: se.note + ' ' + se.readinessTargetNote }),
+        officialVsOriginal(),
+        h('div', { class: 'btn-row' }, [h('a', { class: 'btn secondary', href: '#/practice-exams' }, ['See the full preparation roadmap'])])
+      ]),
       h('h2', { text: 'About the exam' }),
       h('div', { class: 'table-wrap' }, [h('table', {}, [
         h('tbody', {}, [
@@ -510,18 +570,42 @@
   }
 
   function pagePracticeExams(syl) {
-    var m = syl.exam;
-    setPage('Practice Exams', [
-      h('p', { class: 'lead', text: 'Chapter practice and full mock exams are different things.' }),
-      h('div', { class: 'grid' }, [
-        h('div', { class: 'card' }, [h('h3', { text: 'Chapter practice' }), h('p', { text: 'Short quizzes for one chapter or section. Good for learning. Available now for Chapter 01.' }), h('a', { class: 'btn secondary', href: '#/quizzes' }, ['Go to quizzes'])]),
-        h('div', { class: 'card' }, [h('h3', {}, ['Full mock exam ', badge('Coming Soon', 'soon')]), h('p', { text: m.questions + ' questions, ' + m.minutes + ' minutes, questions spread across all six chapters like the real exam.' }), h('p', { text: 'Official passing score: ' + m.passScore + '/' + m.questions + '. My personal readiness target: ' + m.readinessTarget + '/' + m.questions + ' (not official).' })])
-      ]),
-      h('h2', { text: 'Official ISTQB sample exams' }),
-      h('p', { text: 'The official Sample Exams A, B, C, and D are free on the ISTQB website. They are not copied here, and their answer keys are not published here.' }),
-      h('p', {}, [ext(OFFICIAL_CTFL, 'Download the official sample exams')]),
-      h('p', {}, ['My logged results: ', ext(REPO_FILE + 'practice-exams/README.md', 'practice-exams on GitHub')])
-    ]);
+    return load('sample-exams.json').then(function (se) {
+      var m = syl.exam;
+      function step(n, title, kind, body) {
+        return h('li', { class: 'card roadmap-step' }, [h('h3', {}, ['Step ' + n + ': ' + title + ' ', kind])].concat(body));
+      }
+      setPage('Practice Exams', [
+        h('p', { class: 'lead', text: 'Your preparation roadmap: learn each chapter, practice with our chapter quizzes, then test yourself with the four official ISTQB sample exams.' }),
+        h('ol', { id: 'prep-roadmap', style: 'list-style:none;padding:0;margin:0' }, [
+          step(1, 'Learn each chapter', badge('This site'), [
+            h('p', { text: 'Read the lessons for all six chapters together with the official syllabus. Chapter 01 is a reviewer preview right now. Chapters 02–06 are Coming Soon.' }),
+            h('a', { class: 'btn secondary', href: '#/chapter/1' }, ['Go to Chapter 01'])
+          ]),
+          step(2, 'Practice with chapter quizzes', badge('Unofficial', 'soon'), [
+            h('p', { text: 'Short, original quizzes for one chapter or section, with Study Mode and Exam Mode. They help you learn. They are not official exams.' }),
+            h('a', { class: 'btn secondary', href: '#/quizzes' }, ['Go to chapter quizzes'])
+          ]),
+          step(3, 'Take the four official sample exams', badge('Official ISTQB'), [
+            h('p', { text: se.intro }),
+            sampleExamCards(se),
+            h('p', { class: 'score-big', style: 'font-size:1.2rem', text: 'Total: ' + sampleExamTotal(se) + ' official practice questions' }),
+            h('p', { text: se.note })
+          ]),
+          step(4, 'Review every mistake', badge('This site'), [
+            h('p', { text: 'After each exam, go back to the right syllabus section for every wrong answer. Log the exam name and question number only, never the question text.' }),
+            h('p', {}, [ext(REPO_FILE + 'error-log/README.md', 'Error log on GitHub'), ' · ', ext(REPO_FILE + 'practice-exams/README.md', 'My logged exam results')])
+          ]),
+          step(5, 'Check your readiness', badge('Recommendation', 'soon'), [
+            h('p', { text: 'Official passing score: ' + m.passScore + '/' + m.questions + ' (' + pct(m.passScore, m.questions) + '%). Recommended readiness target: ' + m.readinessTarget + '/' + m.questions + ' (' + pct(m.readinessTarget, m.questions) + '%) on fresh exams before booking the real exam.' }),
+            h('p', { text: se.readinessTargetNote })
+          ])
+        ]),
+        h('h2', { text: 'Official vs. original questions' }),
+        officialVsOriginal(),
+        h('p', {}, ['Official documents: ', ext(OFFICIAL_CTFL, 'ISTQB CTFL v4.0 page')])
+      ]);
+    });
   }
 
   function pageExamples() {

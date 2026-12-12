@@ -43,6 +43,18 @@ with sync_playwright() as p:
     check("TC-NAV-001", "Home shows syllabus version", "v4.0.1" in page.inner_text("#syllabus-version"))
     dist = page.inner_text("#distribution-table")
     check("TC-CNT-002", "Exam split 8/6/4/11/9/2 = 40 shown", all(s in dist for s in ["8", "6", "4", "11", "9", "2", "40"]))
+    sec = page.inner_text("#final-exam-prep")
+    check("TC-CNT-006", "Home: Final Exam Preparation section after chapters",
+          page.evaluate("(() => { const c = document.querySelector('.grid'); const f = document.getElementById('final-exam-prep'); return !!(c && f && (c.compareDocumentPosition(f) & Node.DOCUMENT_POSITION_FOLLOWING)); })()")
+          and "Final Exam Preparation — Official ISTQB Sample Exams" in sec and "After completing all six chapters" in sec)
+    cards = page.locator("#final-exam-prep .sample-exam")
+    texts = [cards.nth(i).inner_text() for i in range(cards.count())]
+    check("TC-CNT-006", "Home: 4 sample exam cards A-D", cards.count() == 4 and all(("Official Sample Exam " + x) in t for x, t in zip("ABCD", texts)))
+    check("TC-CNT-006", "Home: each card has 40 q, 60 min, 26/40 (65%), 34/40 (85%), Coming Soon",
+          all(all(k in t for k in ["40 questions", "60 minutes", "Official passing score: 26/40 (65%)", "Recommended readiness target: 34/40 (85%)", "Status: Coming Soon"]) for t in texts))
+    check("TC-CNT-006", "Home: total 160 official practice questions", "160 official practice questions" in page.inner_text("#sample-exam-total"))
+    check("TC-CNT-006", "Home: official vs original quizzes explained", "Unofficial" in page.inner_text("#final-exam-prep #official-vs-original") and "Written and published by ISTQB" in sec)
+    check("TC-CNT-006", "Home: gradual release note", "Chapter 01 becomes public after it has been verified" in page.inner_text("#release-plan"))
     shot(page, "01-home-desktop.png")
 
     # Navigation through every menu item
@@ -56,6 +68,14 @@ with sync_playwright() as p:
         if "not found" in title.lower() or "went wrong" in title.lower():
             bad.append(href)
     check("TC-NAV-002", "Every menu page loads", not bad, ",".join(bad))
+
+    page.goto(BASE + "#/practice-exams")
+    page.wait_for_selector("#prep-roadmap")
+    rm = page.inner_text("#prep-roadmap")
+    check("TC-CNT-007", "Practice Exams: 5-step roadmap", page.locator("#prep-roadmap > li").count() == 5 and "Step 3: Take the four official sample exams" in rm)
+    check("TC-CNT-007", "Practice Exams: 4 official cards and 160 total", page.locator("#prep-roadmap .sample-exam").count() == 4 and "160 official practice questions" in rm)
+    check("TC-CNT-007", "Practice Exams: official vs original explained", page.locator("#official-vs-original").count() == 1)
+    shot(page, "08-practice-exams.png")
 
     page.goto(BASE + "#/chapter/3")
     page.wait_for_selector("main h1")
@@ -229,6 +249,12 @@ with sync_playwright() as p:
     check("TC-UI-001", "Mobile: menu opens", mp.is_visible("#site-nav"))
     overflow = mp.evaluate("document.documentElement.scrollWidth > window.innerWidth + 1")
     check("TC-UI-001", "Mobile: no sideways scroll on home", not overflow)
+    mp.goto(BASE + "#/practice-exams")
+    mp.wait_for_selector("#prep-roadmap")
+    check("TC-UI-001", "Mobile: no sideways scroll on Practice Exams", not mp.evaluate("document.documentElement.scrollWidth > window.innerWidth + 1"))
+    shot(mp, "09-practice-exams-mobile.png")
+    mp.goto(BASE + "#/home")
+    mp.wait_for_selector("#cert-name")
     mp.click(".menu-toggle")
     shot(mp, "06-home-mobile.png")
     mp.goto(BASE + "?review=1#/quiz/ch01-practice")

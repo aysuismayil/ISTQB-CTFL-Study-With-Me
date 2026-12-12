@@ -12,6 +12,9 @@ Status comes from the [test execution report](test-execution-report.md).
 | REQ-CNT-02 | No chapter marked complete before review | TC-CNT-001, TC-DATA-001 | Passed |
 | REQ-CNT-03 | Exam question split per chapter shown (8/6/4/11/9/2) | TC-CNT-002, TC-DATA-001 | Passed (display). Split itself **not verified** against official tables |
 | REQ-CNT-07 | Chapter 01 clearly marked as reviewer preview until verified | TC-CNT-005 | Passed |
+| REQ-CNT-08 | Homepage "Final Exam Preparation" section with 4 official sample exam cards and 160-question total | TC-CNT-006 | Passed |
+| REQ-CNT-09 | Practice Exams page shows the preparation roadmap | TC-CNT-007 | Passed |
+| REQ-CNT-10 | Official questions and answer keys are never reproduced; official vs. original clearly separated | TC-CNT-006, TC-CNT-007, TC-CNT-008 | Passed |
 | REQ-CNT-04 | Chapter 01 lessons have all 9 parts | TC-CNT-003 | Passed |
 | REQ-CNT-05 | LO coverage matrix for all six chapters | TC-CNT-004 | Passed |
 | REQ-CNT-06 | No invented page numbers | TC-DATA-001 | Passed |

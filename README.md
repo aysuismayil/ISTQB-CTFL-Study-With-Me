@@ -50,10 +50,20 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 
 **For reviewers:** open the site with `?review=1` at the end of the URL (for example `.../ISTQB-CTFL-Study-With-Me/?review=1#/quizzes`) to preview Draft questions. Use `?review=0` to turn it off.
 
+### Final Exam Preparation — Official ISTQB Sample Exams
+After all six chapters, the plan is to practice with the **four official ISTQB CTFL sample exams (A, B, C, D)** — 160 official questions in total. Each one has 40 questions and 60 minutes. Official passing score: 26/40 (65%). Recommended readiness target: 34/40 (85%) — this is the project's recommendation, not an official rule.
+
+- They are **official ISTQB materials**. The site only links to them. Official questions and answer keys are never copied here.
+- They are different from this site's **chapter quizzes**, which are original, unofficial, and interactive.
+- Status on the site: Coming Soon. To add an official link, set `officialUrl` for that exam in `docs/data/sample-exams.json`, then run `node tools/build-data-bundle.js`.
+
+### Release Plan
+The website is released step by step. Chapter 01 becomes public after it has been verified. Chapters 02–06 stay Coming Soon until they are written and reviewed.
+
 ### Weekly Study Updates
 | Week | What I did |
 |---|---|
-| Dec 8–14, 2026 | Built the study website (v0.1). Chapter 01 first draft (reviewer preview) + 10 draft practice questions. |
+| Dec 8–14, 2026 | Built the study website (v0.1). Chapter 01 first draft (reviewer preview) + 10 draft practice questions. Added the official sample exam roadmap. |
 
 ---
 

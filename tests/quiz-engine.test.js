@@ -156,3 +156,16 @@ test('TC-DATA-002 data bundle (for double-click use) matches the JSON files', ()
   assert.deepStrictEqual(Object.keys(bundle).sort(), files.sort(), 'same files');
   files.forEach((f) => assert.deepStrictEqual(JSON.parse(JSON.stringify(bundle[f])), read(f), f + ' is up to date (run node tools/build-data-bundle.js)'));
 });
+
+test('TC-DATA-003 official sample exams: 4 cards, 160 questions, links only', () => {
+  const se = read('sample-exams.json');
+  assert.deepStrictEqual(se.exams.map((e) => e.name), ['Official Sample Exam A', 'Official Sample Exam B', 'Official Sample Exam C', 'Official Sample Exam D']);
+  assert.strictEqual(se.exams.reduce((a, e) => a + e.questions, 0), 160);
+  const allowed = ['id', 'name', 'questions', 'minutes', 'passScore', 'readinessTarget', 'status', 'officialUrl'];
+  se.exams.forEach((e) => {
+    assert.deepStrictEqual([e.questions, e.minutes, e.passScore, e.readinessTarget, e.status], [40, 60, 26, 34, 'Coming Soon']);
+    assert.deepStrictEqual(Object.keys(e).filter((k) => !allowed.includes(k)), [], 'no question or answer content stored');
+  });
+  const sets = read('question-sets.json');
+  assert.ok(sets.sets.every((x) => !/sample/i.test(x.id)), 'official exams are not quiz sets');
+});

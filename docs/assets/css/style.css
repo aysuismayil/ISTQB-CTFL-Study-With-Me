@@ -132,6 +132,10 @@ h3 { font-size: 1.08rem; margin: 20px 0 8px; }
   gap: 14px;
 }
 .grid .card { margin: 0; }
+#sample-exam-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 560px) { #sample-exam-cards { grid-template-columns: minmax(0, 1fr); } }
+.sample-exam ul { padding-left: 1.2em; margin: 8px 0; }
+.roadmap-step { list-style: none; }
 .card h3 { margin-top: 0; }
 
 .badge {
