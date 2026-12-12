@@ -1,0 +1,145 @@
+# Test Execution Report
+
+**Build:** branch `feature/github-pages-site` (not merged to `main`, GitHub Pages not turned on)
+**Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
+**Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
+
+## Run 6 — 2026-12-11 (current) — final release check for v1.0 (Chapter 01)
+Changes tested: homepage release note now says Chapter 01 is available; README "Start here" link. No feature or design changes.
+
+| Suite | Checks | Passed | Failed |
+|---|---|---|---|
+| Release readiness (`node tools/check-release.js`) | 13 checks | 13 OK | **READY**, 0 blockers |
+| Unit (`npm test`) | 14 tests | 14 | 0 |
+| Browser smoke (`tests/e2e_smoke.py`) | 63 checks | 63 | 0 |
+| Browser release (`tests/e2e_release.py`) | 30 checks | 30 | 0 |
+| Manual test cases | 9 | — | 9 Not run |
+
+Confirmed in this run: all 35 verified questions open without Reviewer Mode (TC-REL-006); Chapters 02–06 Coming Soon on their pages and in the menu (TC-CNT-001); Official Sample Exams A–D Coming Soon (TC-CNT-006, TC-CNT-007); homepage says Chapter 01 is available (TC-CNT-006). No product bugs found.
+Release decision: owner approved the content verification report and the merge of Pull Request #1 on 2026-12-11.
+
+## Known manual testing limitations (v1.0)
+
+These were **not** tested. They are not marked Passed anywhere.
+
+| Area | What was not tested | Why | Test case |
+|---|---|---|---|
+| Browsers | Safari, Firefox, Edge | Automated tests ran in Google Chrome (headless) only | — |
+| Real devices | iPhone, Android phone, tablet | Only phone and desktop *sizes* were tested in Chrome (375 × 740 and 1280 × 900) | TC-UI-002, TC-UI-003 |
+| Opening by double-click on a Mac | `docs/index.html` opened from disk in Safari or Chrome on macOS | Tested with `file://` in Chrome on Linux only (TC-GEN-002) | TC-GEN-003 |
+| Screen readers | VoiceOver, NVDA | No screen reader in the test environment. Keyboard-only use was tested (TC-A11Y-001, TC-A11Y-002) | TC-A11Y-003 |
+| External links | istqb.org, glossary.istqb.org, ASTQB, AT*SQA, GitHub issue templates | The test environment could not reach these sites. Links are checked for format and `rel="noopener"` only | TC-LNK-002 |
+| Timer color | Timer turns red in the last minute | Not automated | TC-QZ-011 |
+| Active menu highlight | Current menu item looks highlighted | Checked in code (`aria-current`), not looked at by a person | TC-NAV-003 |
+| Broken question data in the browser | A malformed question file loaded in the page | Validation is unit-tested (TC-QZ-012); the page behavior is not | TC-QZ-013 |
+| Live website | Everything on the real GitHub Pages URL | Not deployed yet. Run the "After deploy" part of the regression checklist once Pages is on | Regression checklist |
+| Official glossary | Glossary terms against glossary.istqb.org | The official glossary was not provided; terms were checked against the syllabus only | — |
+
+## Run 5 — 2026-12-11 — after content verification
+Changes tested: Chapter 01 content verified against the official Syllabus v4.0.1 and Exam Structures & Rules Tables v1.21 (see [content verification report](content-verification-report.md)). 6 LO wordings, 54 lesson edits, 11 question corrections, page numbers added, Chapter 01 released from reviewer preview.
+
+| Suite | Checks | Passed | Failed |
+|---|---|---|---|
+| Unit (`npm test`) | 14 tests | 14 | 0 |
+| Browser smoke (`tests/e2e_smoke.py`) | 63 checks | 63 | 0 |
+| Browser release (`tests/e2e_release.py`) | 30 checks | 30 | 0 |
+| Release readiness (`node tools/check-release.js`) | 13 checks | 13 OK | **READY**, 0 blockers |
+| Manual test cases | 9 | — | 9 Not run |
+
+Tests updated for the verified state (they now check the verified behavior instead of the draft behavior): TC-CNT-003 (lesson shows printed page), TC-CNT-005 (no reviewer labels once verified), TC-QZ-001 (feedback shows page 15), TC-QZ-006 and TC-QZ-014 (a test-only Draft question proves Draft content stays hidden). New: TC-VER-001 (unit) and TC-REL-006 (real public view, previously Blocked).
+No product bugs found in run 5.
+
+## Run 4 — 2026-12-11 — release testing for v1.0
+Changes tested: 25 new Chapter 01 questions (35 total), lesson-level release switch, release readiness checker, README "Start Learning" section.
+
+| Suite | Checks | Passed | Failed |
+|---|---|---|---|
+| Unit (`npm test`) | 13 tests | 13 | 0 |
+| Browser smoke (`tests/e2e_smoke.py`) | 60 checks | 60 | 0 |
+| Browser release (`tests/e2e_release.py`) | 24 checks | 24 | 0 |
+| Release readiness (`node tools/check-release.js`) | — | — | **NOT READY: 10 blockers** (expected: content not verified yet) |
+| Manual test cases | 10 | — | 9 Not run, 1 Blocked |
+
+Release checklist (what was actually executed):
+- Navigation and internal links: crawled 21 pages from Home, none broken. Repo file links all exist.
+- Every Chapter 01 quiz: all 35 questions answered right and wrong in Study Mode, all 35 in Exam Mode, and the quiz button on all 5 lessons.
+- Scoring and explanations: 35/35, 0/35, and 18/35 all correct. Every option of every question shows its explanation.
+- Mobile: 375 px phone, 8 views, no sideways scroll.
+- Progress tracking: lesson completion, attempts, latest and best scores, reset.
+- Unfinished chapters: Chapters 02–06 show Coming Soon on their pages and in the menu.
+- Visitor view after verification: checked by simulation only (TC-REL-005). The real release (TC-REL-006) is Blocked until content is verified.
+
+No product bugs found in run 4. Four problems were in the new test scripts and were fixed in the tests: a wrong guess of the number of repo links (7, not 8), reopening the same URL (the browser does not reload it), reading the old page heading before the new page loaded (timing race), and counting hidden explanation text from the mode-picker screen.
+
+## Run 3 — 2026-12-11
+Changes tested: homepage "Final Exam Preparation — Official ISTQB Sample Exams" section, new Practice Exams roadmap page, sample exam data file. Full regression suite re-run.
+
+| Suite | Checks | Passed | Failed |
+|---|---|---|---|
+| Unit (`npm test`) | 11 tests | 11 | 0 |
+| Browser smoke (`tests/e2e_smoke.py`) | 60 checks | 60 | 0 |
+| Manual test cases | 9 | — | 9 Not run |
+
+New automated checks: TC-CNT-006, TC-CNT-007, TC-CNT-008 and a mobile check for the Practice Exams page. All earlier checks still pass (no regressions). No new bugs.
+Design note (not a bug): on desktop the 4 exam cards first showed as 3 + 1. Changed to a 2 × 2 grid (1 column on phones) before the final run.
+
+## Run 2 — 2026-12-11
+Changes tested: Chapter 01 "Reviewer preview" labels, reviewer preview toggle (reviewer build only), double-click (file://) support, data bundle.
+
+| Suite | Checks | Passed | Failed |
+|---|---|---|---|
+| Unit (`npm test`) | 10 tests | 10 | 0 |
+| Browser smoke (`tests/e2e_smoke.py`) | 50 checks | 50 | 0 |
+| Manual test cases | 9 | — | 9 Not run |
+
+New automated checks in run 2: TC-CNT-005, TC-QZ-014, TC-GEN-002, TC-DATA-002. All passed on the first try. No new bugs.
+
+## Run 1 — 2026-12-11 (commit `3bc224c`)
+| Suite | Checks | Passed | Failed |
+|---|---|---|---|
+| Unit (`npm test`) | 9 tests | 9 | 0 (after fixes) |
+| Browser smoke (`tests/e2e_smoke.py`) | 44 checks | 44 | 0 (after fixes) |
+| Manual test cases | 8 | — | 8 Not run |
+
+First pass results before fixes: unit 8/9 passed (BUG-001), browser 39/43 then 42/43 (BUG-002, BUG-003, BUG-004 and two test-script mistakes). Two failures were mistakes in the test script itself (expected 17 menu items instead of 16; pressed Tab twice instead of once). The script was corrected. These were not product bugs.
+
+## Bugs found during development
+
+### BUG-001 — Exam timer ignored a start time of 0
+- **Severity / Priority:** Medium / Medium
+- **Found by:** unit test TC-QZ-010 (timer), run 1
+- **Steps:** create an Exam Mode session with a 60-second limit and start time `0`, then ask for time left at 30 seconds.
+- **Actual result:** time left was about 1,797,037,297 seconds. The code treated `0` as "no start time" and used the current clock instead.
+- **Expected result:** 30 seconds left.
+- **Fix:** check `typeof value === 'number'` instead of `value || Date.now()` in `quiz-engine.js` (`createSession` and `timeLeft`).
+- **Retest:** unit test passed. Browser timer-expiry test (TC-QZ-010) passed. **Status: Fixed and verified.**
+
+### BUG-002 — First Tab did not reach the "Skip to main content" link
+- **Severity / Priority:** Medium / High (accessibility)
+- **Found by:** TC-A11Y-001, run 1
+- **Steps:** open Home in a fresh tab, press Tab once.
+- **Actual result:** focus went past the skip link, because the page moved focus to the page heading on first load.
+- **Expected result:** the skip link is the first thing focused.
+- **Fix:** the page heading gets focus only after the user moves to another page, not on first load (`app.js`, `setPage`).
+- **Retest:** TC-A11Y-001 passed. **Status: Fixed and verified.**
+
+### BUG-003 — Skip link opened "Page not found"
+- **Severity / Priority:** Medium / High
+- **Found by:** TC-A11Y-001 while retesting BUG-002, run 1
+- **Steps:** open Home, press Tab, press Enter on "Skip to main content".
+- **Actual result:** the URL changed to `#main` and the router showed "Page not found".
+- **Expected result:** focus moves to the main content and the current page stays.
+- **Fix:** the skip link now moves focus with JavaScript and does not change the URL (`app.js`).
+- **Retest:** new check "Skip link moves focus to main, page stays" passed. **Status: Fixed and verified.**
+
+### BUG-004 — Missing favicon caused a 404 error in the console
+- **Severity / Priority:** Low / Low
+- **Found by:** TC-GEN-001 (no console errors), run 1
+- **Steps:** open any page with DevTools Console open.
+- **Actual result:** "Failed to load resource: 404 (File not found)" for `/favicon.ico`.
+- **Expected result:** no errors in the console.
+- **Fix:** added an empty favicon link in `index.html`.
+- **Retest:** TC-GEN-001 passed. **Status: Fixed and verified.**
+
+## Not run yet (manual)
+See "Known manual testing limitations (v1.0)" above.

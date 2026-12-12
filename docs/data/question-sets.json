@@ -1,0 +1,14 @@
+{
+  "sets": [
+    {
+      "id": "ch01-practice",
+      "title": "Chapter 01 \u2014 Fundamentals of Testing: Practice",
+      "chapter": 1,
+      "type": "chapter-practice",
+      "file": "questions/chapter-01-practice.json",
+      "defaultMinutes": 15,
+      "label": "Unofficial original practice questions"
+    }
+  ],
+  "mockExams": []
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Final Exam Preparation — Official ISTQB Sample Exams",
+  "intro": "After completing all six chapters, you can test your knowledge with four official ISTQB CTFL sample exams. Practice under exam conditions, review your mistakes, and build confidence before taking the real exam.",
+  "note": "Official sample exams are published by ISTQB. This site only links to them. Official questions and answer keys are never copied here.",
+  "readinessTargetNote": "The readiness target is this project's recommendation, not an official ISTQB rule.",
+  "exams": [
+    { "id": "sample-a", "name": "Official Sample Exam A", "questions": 40, "minutes": 60, "passScore": 26, "readinessTarget": 34, "status": "Coming Soon", "officialUrl": null },
+    { "id": "sample-b", "name": "Official Sample Exam B", "questions": 40, "minutes": 60, "passScore": 26, "readinessTarget": 34, "status": "Coming Soon", "officialUrl": null },
+    { "id": "sample-c", "name": "Official Sample Exam C", "questions": 40, "minutes": 60, "passScore": 26, "readinessTarget": 34, "status": "Coming Soon", "officialUrl": null },
+    { "id": "sample-d", "name": "Official Sample Exam D", "questions": 40, "minutes": 60, "passScore": 26, "readinessTarget": 34, "status": "Coming Soon", "officialUrl": null }
+  ]
+}

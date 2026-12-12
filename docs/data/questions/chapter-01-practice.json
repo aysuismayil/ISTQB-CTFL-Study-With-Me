@@ -1,0 +1,1512 @@
+{
+  "setId": "ch01-practice",
+  "syllabusVersion": "4.0.1",
+  "questions": [
+    {
+      "id": "CH01-Q001",
+      "chapter": 1,
+      "section": "1.1.1",
+      "learningObjective": "FL-1.1.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which of the following is a typical test objective?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proving that the software has no defects"
+        },
+        {
+          "id": "b",
+          "text": "Finding the root cause of a failure and fixing the code"
+        },
+        {
+          "id": "c",
+          "text": "Giving stakeholders information so they can make informed decisions"
+        },
+        {
+          "id": "d",
+          "text": "Writing the user stories for the next sprint"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Giving stakeholders enough information to make decisions (for example, \"can we release?\") is one of the typical test objectives.",
+      "optionExplanations": {
+        "a": "Wrong. Testing can show that defects are present, but it can never prove there are none.",
+        "b": "Wrong. Finding the cause of a failure and fixing it is debugging, which is a separate, non-testing activity.",
+        "c": "Correct. This is a typical test objective.",
+        "d": "Wrong. Writing user stories is not a test objective. Testers may review them, but they don't own them."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "15",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.1, p. 15. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q002",
+      "chapter": 1,
+      "section": "1.1.2",
+      "learningObjective": "FL-1.1.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester reports that the shopping cart total is wrong. A developer reproduces the problem, finds a rounding mistake in the code, and fixes it. What did the developer do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confirmation testing"
+        },
+        {
+          "id": "b",
+          "text": "Debugging"
+        },
+        {
+          "id": "c",
+          "text": "Regression testing"
+        },
+        {
+          "id": "d",
+          "text": "Test analysis"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Reproducing a failure, diagnosing it (finding the defect), and fixing the defect is debugging.",
+      "optionExplanations": {
+        "a": "Wrong. Confirmation testing happens after the fix, to check that it works. It is best done by the same person who ran the first test.",
+        "b": "Correct. Reproduce, diagnose, and fix = debugging.",
+        "c": "Wrong. Regression testing checks that the change did not break other parts.",
+        "d": "Wrong. Test analysis decides what to test, based on the test basis."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "16",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.2, p. 16. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q003",
+      "chapter": 1,
+      "section": "1.2.3",
+      "learningObjective": "FL-1.2.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A developer misunderstood a requirement and coded the free-shipping rule as \"orders of $50 or more\" instead of \"orders over $50\". A customer with a $50.00 order gets free shipping. Which is the FAILURE?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The developer misunderstanding the requirement"
+        },
+        {
+          "id": "b",
+          "text": "The wrong comparison in the code"
+        },
+        {
+          "id": "c",
+          "text": "The customer with a $50.00 order getting free shipping"
+        },
+        {
+          "id": "d",
+          "text": "There was no time to review the requirement"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "A failure is the wrong behavior we can see when the system runs. Here, the $50.00 order gets free shipping.",
+      "optionExplanations": {
+        "a": "Wrong. A human misunderstanding is an error (mistake).",
+        "b": "Wrong. The wrong code is the defect.",
+        "c": "Correct. This is the visible wrong behavior: a failure.",
+        "d": "Wrong. Not having time to review is a possible root cause."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "17",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.3, p. 17. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q004",
+      "chapter": 1,
+      "section": "1.2.2",
+      "learningObjective": "FL-1.2.2",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which statement about testing and quality assurance (QA) is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing is a form of quality control, while QA focuses on improving processes"
+        },
+        {
+          "id": "b",
+          "text": "QA and testing are two names for the same activity"
+        },
+        {
+          "id": "c",
+          "text": "QA is only the responsibility of the test team"
+        },
+        {
+          "id": "d",
+          "text": "Testing is process-focused and preventive"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Testing is product-oriented and corrective, and it is a major form of quality control. QA is process-oriented and preventive.",
+      "optionExplanations": {
+        "a": "Correct.",
+        "b": "Wrong. In ISTQB terms they are different. Many companies mix them up, but the exam does not.",
+        "c": "Wrong. QA is the responsibility of everyone on the project.",
+        "d": "Wrong. That describes QA, not testing."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "17",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.2, p. 17. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q005",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Your team has run the same login regression suite every sprint for a year. It has not found a new defect in months, but users still report login bugs. Which testing principle does this show?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Defects cluster together"
+        },
+        {
+          "id": "b",
+          "text": "Tests wear out"
+        },
+        {
+          "id": "c",
+          "text": "Exhaustive testing is impossible"
+        },
+        {
+          "id": "d",
+          "text": "Early testing saves time and money"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "When the same tests are repeated many times, they find fewer new defects. The tests need to be updated or new ones added.",
+      "optionExplanations": {
+        "a": "Wrong. Defect clustering is about most defects being in a few modules.",
+        "b": "Correct. Repeating the same tests finds fewer new defects over time.",
+        "c": "Wrong. This principle is about not being able to test all combinations.",
+        "d": "Wrong. This principle is about testing as early as possible in the lifecycle."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "18",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q006",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "After three releases, Jira shows that most production defects came from the payment module, although it is a small part of the app. Which principle is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Absence-of-defects fallacy"
+        },
+        {
+          "id": "b",
+          "text": "Testing is context dependent"
+        },
+        {
+          "id": "c",
+          "text": "Defects cluster together"
+        },
+        {
+          "id": "d",
+          "text": "Testing shows the presence, not the absence of defects"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "A small number of components often contains most of the defects. Testers can use this to focus their testing.",
+      "optionExplanations": {
+        "a": "Wrong. This fallacy is about thinking few defects means the product is good.",
+        "b": "Wrong. This principle says different contexts need different testing.",
+        "c": "Correct.",
+        "d": "Wrong. This principle is about testing not being able to prove there are no defects."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "18",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q007",
+      "chapter": 1,
+      "section": "1.4.1",
+      "learningObjective": "FL-1.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A QA engineer reads a new registration user story and lists what needs to be tested: valid sign-up, email already used, weak password, and empty required fields. Which test activity is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test planning"
+        },
+        {
+          "id": "b",
+          "text": "Test analysis"
+        },
+        {
+          "id": "c",
+          "text": "Test implementation"
+        },
+        {
+          "id": "d",
+          "text": "Test execution"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Deciding WHAT to test (identifying test conditions from the test basis) is test analysis.",
+      "optionExplanations": {
+        "a": "Wrong. Planning sets the objectives and the approach.",
+        "b": "Correct. The list is a set of test conditions.",
+        "c": "Wrong. Implementation prepares testware for running, like test procedures and suites.",
+        "d": "Wrong. Execution is running the tests."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "19",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.1, p. 19. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q008",
+      "chapter": 1,
+      "section": "1.4.4",
+      "learningObjective": "FL-1.4.4",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which TWO of the following are benefits of keeping traceability between requirements and test cases?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It helps you see which requirements are covered by tests"
+        },
+        {
+          "id": "b",
+          "text": "It removes the need for test reports"
+        },
+        {
+          "id": "c",
+          "text": "It helps you find which tests are affected when a requirement changes"
+        },
+        {
+          "id": "d",
+          "text": "It guarantees that all defects will be found"
+        }
+      ],
+      "correctAnswers": [
+        "a",
+        "c"
+      ],
+      "explanation": "Traceability supports coverage evaluation and impact analysis of changes. It also helps audits and makes reports easier to understand.",
+      "optionExplanations": {
+        "a": "Correct. Coverage evaluation.",
+        "b": "Wrong. Traceability makes reports clearer. It doesn't replace them.",
+        "c": "Correct. Impact analysis.",
+        "d": "Wrong. Nothing can guarantee that all defects are found."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "20–21",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.4, p. 20–21. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q009",
+      "chapter": 1,
+      "section": "1.5.3",
+      "learningObjective": "FL-1.5.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which is a possible DRAWBACK of independent testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testers bring a different point of view than the author"
+        },
+        {
+          "id": "b",
+          "text": "Developers may feel less responsible for quality"
+        },
+        {
+          "id": "c",
+          "text": "Testers can question assumptions made during development"
+        },
+        {
+          "id": "d",
+          "text": "Independent testers may find different types of failures"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "One drawback of independence is that developers may lose their sense of responsibility for quality, because someone else is testing.",
+      "optionExplanations": {
+        "a": "Wrong. This is a benefit.",
+        "b": "Correct. This is a drawback.",
+        "c": "Wrong. This is a benefit.",
+        "d": "Wrong. This is a benefit."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "23",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.3, p. 23. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q010",
+      "chapter": 1,
+      "section": "1.5.2",
+      "learningObjective": "FL-1.5.2",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "What is an advantage of the whole team approach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testers no longer need to be involved"
+        },
+        {
+          "id": "b",
+          "text": "Only the test team is responsible for quality"
+        },
+        {
+          "id": "c",
+          "text": "Better communication and collaboration in the team"
+        },
+        {
+          "id": "d",
+          "text": "It always gives the highest level of test independence"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "The whole team approach improves communication and collaboration, uses everyone's skills, and makes quality everyone's job.",
+      "optionExplanations": {
+        "a": "Wrong. Testers are still important team members.",
+        "b": "Wrong. In this approach everyone is responsible for quality.",
+        "c": "Correct.",
+        "d": "Wrong. It usually means less independence, which is why it isn't right for every context."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "22",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.2, p. 22. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q011",
+      "chapter": 1,
+      "section": "1.1.1",
+      "learningObjective": "FL-1.1.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which of the following is NOT a typical test objective?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Evaluating work products such as requirements and user stories"
+        },
+        {
+          "id": "b",
+          "text": "Triggering failures and finding defects"
+        },
+        {
+          "id": "c",
+          "text": "Building confidence in the quality of the test object"
+        },
+        {
+          "id": "d",
+          "text": "Fixing the defects that were found in the code"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Fixing defects is part of debugging, a separate activity from testing. It is not a test objective.",
+      "optionExplanations": {
+        "a": "Wrong choice for NOT. Evaluating work products is a typical test objective.",
+        "b": "Wrong choice for NOT. Triggering failures and finding defects is a typical test objective.",
+        "c": "Wrong choice for NOT. Building confidence in quality is a typical test objective.",
+        "d": "Correct. Fixing defects is debugging, not a test objective."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "15",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.1, p. 15. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q012",
+      "chapter": 1,
+      "section": "1.1.1",
+      "learningObjective": "FL-1.1.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "A QA engineer reviews a new checkout user story before any code is written and finds that the rule for expired coupons is missing. Which typical test objective does this review support?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Evaluating work products such as requirements and user stories"
+        },
+        {
+          "id": "b",
+          "text": "Verifying that the test object complies with legal requirements"
+        },
+        {
+          "id": "c",
+          "text": "Fixing the defects in the code"
+        },
+        {
+          "id": "d",
+          "text": "Proving that the checkout has no defects"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Evaluating work products such as requirements, user stories, designs, and code is a typical test objective. A review is static testing, so no code needs to run.",
+      "optionExplanations": {
+        "a": "Correct. Reviewing a user story evaluates a work product. This is static testing, and it is still testing.",
+        "b": "Wrong. Nothing in this review is about legal requirements.",
+        "c": "Wrong. Fixing defects is debugging, not a test objective. Also, no code exists yet.",
+        "d": "Wrong. Testing can never prove that there are no defects."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "15",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.1, p. 15. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q013",
+      "chapter": 1,
+      "section": "1.1.2",
+      "learningObjective": "FL-1.1.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "During a requirements review, a tester finds a defect in the requirement for password rules. What does debugging involve in this case?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reproducing the failure in the test environment"
+        },
+        {
+          "id": "b",
+          "text": "Diagnosing the failure by reading the application logs"
+        },
+        {
+          "id": "c",
+          "text": "Running the full regression suite"
+        },
+        {
+          "id": "d",
+          "text": "Removing the defect from the requirement"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "When static testing finds a defect, debugging is about removing it. There is no failure to reproduce or diagnose.",
+      "optionExplanations": {
+        "a": "Wrong. There is no failure to reproduce, because nothing was executed.",
+        "b": "Wrong. Diagnosis is needed for failures found by dynamic testing, not here.",
+        "c": "Wrong. Regression testing is a test activity, not debugging.",
+        "d": "Correct. The defect is simply removed from the work product."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "16",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.2, p. 16. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q014",
+      "chapter": 1,
+      "section": "1.1.2",
+      "learningObjective": "FL-1.1.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester finds that the \"Forgot password\" email is never sent. Which sequence is typical after this failure is reported?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confirmation testing, reproduce the failure, fix it, then diagnose"
+        },
+        {
+          "id": "b",
+          "text": "Fix the code, find the defect, reproduce the failure, then regression testing"
+        },
+        {
+          "id": "c",
+          "text": "Reproduce the failure, diagnose it (find the defect), fix the defect, then confirmation testing"
+        },
+        {
+          "id": "d",
+          "text": "Find the defect, run regression testing, reproduce the failure, then fix it"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "After dynamic testing triggers a failure, debugging is: reproduce the failure, diagnose it (find the defect), and fix the defect. Then confirmation testing checks the fix, and regression testing can check that nothing else broke.",
+      "optionExplanations": {
+        "a": "Wrong. Confirmation testing comes after the fix, not first.",
+        "b": "Wrong. You can't fix the defect before you find it.",
+        "c": "Correct. This is the typical order.",
+        "d": "Wrong. Regression testing comes after the fix."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "16",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.2, p. 16. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q015",
+      "chapter": 1,
+      "section": "1.2.1",
+      "learningObjective": "FL-1.2.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which is the BEST example of how testing contributes to project success?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testers guarantee that the released software has no defects"
+        },
+        {
+          "id": "b",
+          "text": "Testers review user stories before coding and find unclear acceptance criteria early"
+        },
+        {
+          "id": "c",
+          "text": "Testers decide the release date on their own"
+        },
+        {
+          "id": "d",
+          "text": "Testing removes the need for developers to review their code"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Finding defects early, for example in user stories, is a cost-effective way to improve quality.",
+      "optionExplanations": {
+        "a": "Wrong. Testing can never guarantee zero defects.",
+        "b": "Correct. Early, cost-effective defect detection is a key contribution of testing.",
+        "c": "Wrong. Testers give information for decisions. They don't decide the release date alone.",
+        "d": "Wrong. Testing doesn't replace other quality activities."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "16",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.1, p. 16. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q016",
+      "chapter": 1,
+      "section": "1.2.1",
+      "learningObjective": "FL-1.2.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A company that builds medical device software must test it because a government regulation requires it. Which contribution of testing does this show?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing helps the team represent users"
+        },
+        {
+          "id": "b",
+          "text": "Testing is a form of quality assurance"
+        },
+        {
+          "id": "c",
+          "text": "Testing finds defects at the lowest possible cost"
+        },
+        {
+          "id": "d",
+          "text": "Testing may be required to meet contractual, legal, or regulatory requirements"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Sometimes testing is required by a contract, a law, or a regulation. This is one of the reasons testing is necessary.",
+      "optionExplanations": {
+        "a": "Wrong. Testers do represent users, but that is not what this scenario describes.",
+        "b": "Wrong. Testing is a form of quality control, not quality assurance.",
+        "c": "Wrong. Cost is not the point of this scenario.",
+        "d": "Correct. The regulation makes testing mandatory."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "17",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.1, p. 17. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q017",
+      "chapter": 1,
+      "section": "1.2.3",
+      "learningObjective": "FL-1.2.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Analysis shows that many defects in a tax calculation module happened because developers never received training on tax rules. What is the lack of training?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A root cause"
+        },
+        {
+          "id": "b",
+          "text": "A defect"
+        },
+        {
+          "id": "c",
+          "text": "A failure"
+        },
+        {
+          "id": "d",
+          "text": "An error"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "A root cause is the basic reason a problem happened. Fixing it (giving training) helps prevent similar defects in the future.",
+      "optionExplanations": {
+        "a": "Correct. The missing training is the underlying root cause.",
+        "b": "Wrong. A defect is the wrong code or document that results from the error.",
+        "c": "Wrong. A failure is the wrong behavior seen when the system runs.",
+        "d": "Wrong. An error is the human mistake itself, like misunderstanding one tax rule."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "17",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.3, p. 17. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q018",
+      "chapter": 1,
+      "section": "1.2.3",
+      "learningObjective": "FL-1.2.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which statement about defects and failures is TRUE?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Every defect always causes a failure"
+        },
+        {
+          "id": "b",
+          "text": "A failure is a human mistake made by a developer"
+        },
+        {
+          "id": "c",
+          "text": "Failures can also be caused by environmental conditions, such as radiation"
+        },
+        {
+          "id": "d",
+          "text": "Defects can only exist in source code"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Not all failures come from defects. Environmental conditions, like radiation or electromagnetic fields, can also cause failures.",
+      "optionExplanations": {
+        "a": "Wrong. A defect may never cause a failure, for example if that code is never run.",
+        "b": "Wrong. A human mistake is an error, not a failure.",
+        "c": "Correct.",
+        "d": "Wrong. Defects can be in requirements, test cases, designs, and other work products too."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "17",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.3, p. 17. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q019",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A registration form has 10 fields, and each field accepts many different values. The project manager asks the team to test every possible combination. Which principle explains why this is not realistic?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Early testing saves time and money"
+        },
+        {
+          "id": "b",
+          "text": "Defects cluster together"
+        },
+        {
+          "id": "c",
+          "text": "Tests wear out"
+        },
+        {
+          "id": "d",
+          "text": "Exhaustive testing is impossible"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Testing everything is not possible, except in trivial cases. Test techniques, test case prioritization, and risk-based testing help focus the effort.",
+      "optionExplanations": {
+        "a": "Wrong. Early testing is about when we test, not how much.",
+        "b": "Wrong. Defect clustering is about most defects being in a few components.",
+        "c": "Wrong. Tests wear out is about repeating the same tests.",
+        "d": "Correct."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "18",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q020",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A defect in a requirement is found during a review and fixed in 15 minutes. The same defect found in production would need a hotfix, a new release, and customer support. Which principle does this show?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing is context dependent"
+        },
+        {
+          "id": "b",
+          "text": "Early testing saves time and money"
+        },
+        {
+          "id": "c",
+          "text": "Absence-of-defects fallacy"
+        },
+        {
+          "id": "d",
+          "text": "Testing shows the presence, not the absence of defects"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Defects removed early don't cause more defects in later work products, and fewer failures happen later, which lowers the cost of quality.",
+      "optionExplanations": {
+        "a": "Wrong. Context dependence means different products need different testing.",
+        "b": "Correct.",
+        "c": "Wrong. This fallacy is about thinking few defects means a good product.",
+        "d": "Wrong. This principle is about what testing can prove."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "18",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q021",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team writes formal, detailed test cases for an online banking app, but mostly uses exploratory testing for a small marketing website. Which principle does this show?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Defects cluster together"
+        },
+        {
+          "id": "b",
+          "text": "Exhaustive testing is impossible"
+        },
+        {
+          "id": "c",
+          "text": "Testing is context dependent"
+        },
+        {
+          "id": "d",
+          "text": "Tests wear out"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "There is no single right way to test. The approach depends on the context, like the risks and the type of product.",
+      "optionExplanations": {
+        "a": "Wrong. Nothing here is about where defects are found.",
+        "b": "Wrong. Nothing here is about testing every combination.",
+        "c": "Correct.",
+        "d": "Wrong. Nothing here is about repeating the same tests."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "18",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q022",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "All test cases for a new shopping app passed, and almost no defects are open. After release, customers don't use the app because it doesn't support guest checkout, which they expected. Which principle does this show?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Early testing saves time and money"
+        },
+        {
+          "id": "b",
+          "text": "Tests wear out"
+        },
+        {
+          "id": "c",
+          "text": "Defects cluster together"
+        },
+        {
+          "id": "d",
+          "text": "Absence-of-defects fallacy"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Testing the requirements and fixing defects (verification) does not guarantee success. The system must also meet users' needs and business goals, so validation is needed too.",
+      "optionExplanations": {
+        "a": "Wrong. The problem is not when testing started.",
+        "b": "Wrong. The problem is not repeated tests.",
+        "c": "Wrong. The problem is not where defects are.",
+        "d": "Correct."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "18",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q023",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A manager says: \"All 500 regression tests passed, so we can guarantee there are no defects in this release.\" Which principle shows that this statement is wrong?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing shows the presence, not the absence of defects"
+        },
+        {
+          "id": "b",
+          "text": "Defects cluster together"
+        },
+        {
+          "id": "c",
+          "text": "Testing is context dependent"
+        },
+        {
+          "id": "d",
+          "text": "Exhaustive testing is impossible"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Testing can show that defects exist, but it can't prove there are none. Passing tests reduce the risk of undetected defects, but they don't remove it.",
+      "optionExplanations": {
+        "a": "Correct.",
+        "b": "Wrong. Clustering is about where defects are.",
+        "c": "Wrong. Context is about choosing the right testing approach.",
+        "d": "Close, but not the best answer. This principle is about not testing everything. The statement is about proving zero defects."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "17",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 17. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q024",
+      "chapter": 1,
+      "section": "1.4.1",
+      "learningObjective": "FL-1.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A QA engineer turns the test condition \"password is too short\" into test cases with inputs of 7 and 8 characters. Which test activity is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test analysis"
+        },
+        {
+          "id": "b",
+          "text": "Test design"
+        },
+        {
+          "id": "c",
+          "text": "Test implementation"
+        },
+        {
+          "id": "d",
+          "text": "Test execution"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Turning test conditions into test cases (the HOW) is test design. Test design also defines test data requirements. The actual test data is created during test implementation.",
+      "optionExplanations": {
+        "a": "Wrong. Analysis identifies test conditions (the WHAT).",
+        "b": "Correct.",
+        "c": "Wrong. Implementation prepares testware to run, like test procedures and suites.",
+        "d": "Wrong. Execution is running the tests."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "19",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.1, p. 19. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q025",
+      "chapter": 1,
+      "section": "1.4.1",
+      "learningObjective": "FL-1.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Before a sprint's test run, a QA engineer groups test cases into test suites in TestRail, puts them in order, and prepares the test environment and test accounts. Which test activity is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test planning"
+        },
+        {
+          "id": "b",
+          "text": "Test design"
+        },
+        {
+          "id": "c",
+          "text": "Test completion"
+        },
+        {
+          "id": "d",
+          "text": "Test implementation"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Creating or getting test data, organizing test cases into test procedures and suites, arranging the test execution schedule, and preparing the test environment are part of test implementation.",
+      "optionExplanations": {
+        "a": "Wrong. Planning sets objectives and the approach.",
+        "b": "Wrong. Design creates test cases and defines test data requirements.",
+        "c": "Wrong. Completion happens at the end, for example after a release.",
+        "d": "Correct."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "19",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.1, p. 19. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q026",
+      "chapter": 1,
+      "section": "1.4.1",
+      "learningObjective": "FL-1.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "After a release, the QA lead archives useful testware, shuts down the test environment, collects lessons learned, and writes a summary report. Which test activity is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test execution"
+        },
+        {
+          "id": "b",
+          "text": "Test monitoring and control"
+        },
+        {
+          "id": "c",
+          "text": "Test completion"
+        },
+        {
+          "id": "d",
+          "text": "Test analysis"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "These tasks happen at project milestones, like a release, and are part of test completion.",
+      "optionExplanations": {
+        "a": "Wrong. Execution is running tests and logging results.",
+        "b": "Wrong. Monitoring and control happen during the project, comparing progress with the plan.",
+        "c": "Correct.",
+        "d": "Wrong. Analysis decides what to test."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "19",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.1, p. 19. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q027",
+      "chapter": 1,
+      "section": "1.4.1",
+      "learningObjective": "FL-1.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Mid-sprint, the QA lead sees that only 40% of planned tests are done, so she moves a second tester to the checkout feature. Which test activity is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test monitoring and control"
+        },
+        {
+          "id": "b",
+          "text": "Test planning"
+        },
+        {
+          "id": "c",
+          "text": "Test implementation"
+        },
+        {
+          "id": "d",
+          "text": "Test design"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Monitoring checks progress against the plan. Control takes action to meet the test objectives, like moving people.",
+      "optionExplanations": {
+        "a": "Correct.",
+        "b": "Wrong. Planning happens before, when objectives and the approach are set.",
+        "c": "Wrong. Implementation prepares testware for running.",
+        "d": "Wrong. Design creates test cases."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "19",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.1, p. 19. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q028",
+      "chapter": 1,
+      "section": "1.4.2",
+      "learningObjective": "FL-1.4.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A startup must release its mobile app in two weeks with only one tester, so the team chooses a lightweight, risk-based test approach. Which context factor influenced the test process the MOST?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Traceability between the test basis and testware"
+        },
+        {
+          "id": "b",
+          "text": "Defect clustering"
+        },
+        {
+          "id": "c",
+          "text": "Independence of testing"
+        },
+        {
+          "id": "d",
+          "text": "Project constraints, such as time and resources"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Project constraints like scope, time, budget, and resources are context factors that change how we test.",
+      "optionExplanations": {
+        "a": "Wrong. Traceability is not the reason for the choice here.",
+        "b": "Wrong. Defect clustering is a testing principle, not the main factor here.",
+        "c": "Wrong. Independence is not the deciding factor here.",
+        "d": "Correct."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "19–20",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.2, p. 19–20. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q029",
+      "chapter": 1,
+      "section": "1.4.3",
+      "learningObjective": "FL-1.4.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which testware is typically produced during test execution?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test plan"
+        },
+        {
+          "id": "b",
+          "text": "Test logs"
+        },
+        {
+          "id": "c",
+          "text": "Test conditions"
+        },
+        {
+          "id": "d",
+          "text": "Test completion report"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Test execution produces test logs, and defect reports for any failures.",
+      "optionExplanations": {
+        "a": "Wrong. A test plan comes from test planning.",
+        "b": "Correct.",
+        "c": "Wrong. Test conditions come from test analysis.",
+        "d": "Wrong. A test completion report comes from test completion."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "20",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.3, p. 20. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q030",
+      "chapter": 1,
+      "section": "1.4.3",
+      "learningObjective": "FL-1.4.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Test charters for exploratory testing and coverage items are created during which test activity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test analysis"
+        },
+        {
+          "id": "b",
+          "text": "Test implementation"
+        },
+        {
+          "id": "c",
+          "text": "Test design"
+        },
+        {
+          "id": "d",
+          "text": "Test execution"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Test design produces test cases, test charters, coverage items, and test data and environment requirements.",
+      "optionExplanations": {
+        "a": "Wrong. Analysis produces test conditions.",
+        "b": "Wrong. Implementation produces test procedures, suites, scripts, and the execution schedule.",
+        "c": "Correct.",
+        "d": "Wrong. Execution produces test logs and defect reports."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "20",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.3, p. 20. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q031",
+      "chapter": 1,
+      "section": "1.4.5",
+      "learningObjective": "FL-1.4.5",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which task mainly belongs to the testing role, and not to the test management role?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Writing the test completion report"
+        },
+        {
+          "id": "b",
+          "text": "Writing the test plan"
+        },
+        {
+          "id": "c",
+          "text": "Monitoring test progress and taking control actions"
+        },
+        {
+          "id": "d",
+          "text": "Designing test cases"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "The testing role focuses on the technical side: test analysis, design, implementation, and execution. The test management role focuses on planning, monitoring and control, and completion.",
+      "optionExplanations": {
+        "a": "Wrong. Test completion is mainly a test management task.",
+        "b": "Wrong. Planning is mainly a test management task.",
+        "c": "Wrong. Monitoring and control are mainly test management tasks.",
+        "d": "Correct."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "21",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.5, p. 21. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q032",
+      "chapter": 1,
+      "section": "1.5.1",
+      "learningObjective": "FL-1.5.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which is the BEST way for a tester to report a defect to a developer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Describe the facts neutrally: steps, actual result, expected result, and environment"
+        },
+        {
+          "id": "b",
+          "text": "Say that the developer was careless again"
+        },
+        {
+          "id": "c",
+          "text": "Report it only to the manager, so the developer is not upset"
+        },
+        {
+          "id": "d",
+          "text": "Wait until the end of the project and report all defects together"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Good communication is a key tester skill. Defects should be reported in a neutral, fact-based way that focuses on the product, not the person.",
+      "optionExplanations": {
+        "a": "Correct.",
+        "b": "Wrong. This blames the person and hurts teamwork.",
+        "c": "Wrong. Hiding information from the developer slows down the fix.",
+        "d": "Wrong. Late reporting makes defects more expensive to fix."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "22",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.1, p. 22. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q033",
+      "chapter": 1,
+      "section": "1.5.1",
+      "learningObjective": "FL-1.5.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester notices that the cart total changes by one cent after the same coupon is applied and removed twice. Which generic skill helped the MOST?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Contract negotiation"
+        },
+        {
+          "id": "b",
+          "text": "Attention to detail"
+        },
+        {
+          "id": "c",
+          "text": "Graphic design"
+        },
+        {
+          "id": "d",
+          "text": "Budget planning"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Being careful, curious, and paying attention to details helps testers find defects that others miss.",
+      "optionExplanations": {
+        "a": "Wrong. Not a skill that helps find this kind of defect.",
+        "b": "Correct.",
+        "c": "Wrong. Not a skill that helps find this kind of defect.",
+        "d": "Wrong. Not a skill that helps find this kind of defect."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "21",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.1, p. 21. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q034",
+      "chapter": 1,
+      "section": "1.5.3",
+      "learningObjective": "FL-1.5.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which is a BENEFIT of independent testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Independent testers may be isolated from the development team"
+        },
+        {
+          "id": "b",
+          "text": "Developers may feel less responsible for quality"
+        },
+        {
+          "id": "c",
+          "text": "Independent testers can recognize different kinds of failures because they have different biases than the author"
+        },
+        {
+          "id": "d",
+          "text": "Independent testers may be seen as a bottleneck"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Independent testers bring different backgrounds, perspectives, and biases, so they can find failures the author might miss.",
+      "optionExplanations": {
+        "a": "Wrong. This is a drawback.",
+        "b": "Wrong. This is a drawback.",
+        "c": "Correct.",
+        "d": "Wrong. This is a drawback."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "23",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.3, p. 23. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q035",
+      "chapter": 1,
+      "section": "1.5.2",
+      "learningObjective": "FL-1.5.2",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "In the whole team approach, who is responsible for quality?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the testers"
+        },
+        {
+          "id": "b",
+          "text": "Only the product owner"
+        },
+        {
+          "id": "c",
+          "text": "Only the QA manager"
+        },
+        {
+          "id": "d",
+          "text": "Everyone on the team"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "In the whole team approach, everyone on the team shares responsibility for quality.",
+      "optionExplanations": {
+        "a": "Wrong. Testers are not the only ones responsible.",
+        "b": "Wrong. The product owner is not the only one responsible.",
+        "c": "Wrong. Quality is not only the QA manager's job.",
+        "d": "Correct."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "22",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.2, p. 22. Answer, LO, and K-level checked."
+    }
+  ]
+}
