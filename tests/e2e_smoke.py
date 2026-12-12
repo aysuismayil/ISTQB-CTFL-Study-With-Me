@@ -66,7 +66,7 @@ with sync_playwright() as p:
           all(all(k in t for k in ["40 questions", "60 minutes", "Official passing score: 26/40 (65%)", "Recommended readiness target: 34/40 (85%)", "Status: Coming Soon"]) for t in texts))
     check("TC-CNT-006", "Home: total 160 official practice questions", "160 official practice questions" in page.inner_text("#sample-exam-total"))
     check("TC-CNT-006", "Home: official vs original quizzes explained", "Unofficial" in page.inner_text("#final-exam-prep #official-vs-original") and "Written and published by ISTQB" in sec)
-    check("TC-CNT-006", "Home: gradual release note", "Chapter 01 becomes public after it has been verified" in page.inner_text("#release-plan"))
+    check("TC-CNT-006", "Home: release note says Chapter 01 is available, 02-06 Coming Soon", "Chapter 01 — Fundamentals of Testing is now available" in page.inner_text("#release-plan") and "Chapters 02–06 are Coming Soon" in page.inner_text("#release-plan"))
     shot(page, "01-home-desktop.png")
 
     # Navigation through every menu item

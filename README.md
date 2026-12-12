@@ -12,7 +12,9 @@ I'm studying for the exam right now. **I have not taken or passed it yet.** I'll
 
 **Website (expected GitHub Pages URL):** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/
 
-> ⏳ **Not live yet.** The website is ready for release, but it is not deployed. This link will work after the first release is approved and GitHub Pages is turned on.
+> ⏳ **Not live yet.** Chapter 01 is released in this repository, but the website is not deployed yet. This link will work as soon as GitHub Pages is turned on.
+>
+> **Start here:** open the link above, then go to **Chapter 01 — Fundamentals of Testing**. To use it now on your own computer, see [Run the Website on Your Computer](#run-the-website-on-your-computer).
 
 What you can do there:
 - 📘 Read **Chapter 01 — Fundamentals of Testing** in simple English, with real QA examples (login, checkout, Jira, Postman)
@@ -77,7 +79,7 @@ After all six chapters, the plan is to practice with the **four official ISTQB C
 Chapter 01 lessons, all 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Details: [content verification report](qa-docs/content-verification-report.md).
 
 ### Release Plan
-The website is released step by step. Chapter 01 becomes public after it has been verified. Chapters 02–06 stay Coming Soon until they are written and reviewed.
+The website is released step by step. **Chapter 01 is available now** (released December 2026). Chapters 02–06 stay Coming Soon until they are written and verified.
 
 ### Weekly Study Updates
 | Week | What I did |

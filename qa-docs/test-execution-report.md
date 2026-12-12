@@ -4,7 +4,38 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 5 — 2026-12-11 (current) — after content verification
+## Run 6 — 2026-12-11 (current) — final release check for v1.0 (Chapter 01)
+Changes tested: homepage release note now says Chapter 01 is available; README "Start here" link. No feature or design changes.
+
+| Suite | Checks | Passed | Failed |
+|---|---|---|---|
+| Release readiness (`node tools/check-release.js`) | 13 checks | 13 OK | **READY**, 0 blockers |
+| Unit (`npm test`) | 14 tests | 14 | 0 |
+| Browser smoke (`tests/e2e_smoke.py`) | 63 checks | 63 | 0 |
+| Browser release (`tests/e2e_release.py`) | 30 checks | 30 | 0 |
+| Manual test cases | 9 | — | 9 Not run |
+
+Confirmed in this run: all 35 verified questions open without Reviewer Mode (TC-REL-006); Chapters 02–06 Coming Soon on their pages and in the menu (TC-CNT-001); Official Sample Exams A–D Coming Soon (TC-CNT-006, TC-CNT-007); homepage says Chapter 01 is available (TC-CNT-006). No product bugs found.
+Release decision: owner approved the content verification report and the merge of Pull Request #1 on 2026-12-11.
+
+## Known manual testing limitations (v1.0)
+
+These were **not** tested. They are not marked Passed anywhere.
+
+| Area | What was not tested | Why | Test case |
+|---|---|---|---|
+| Browsers | Safari, Firefox, Edge | Automated tests ran in Google Chrome (headless) only | — |
+| Real devices | iPhone, Android phone, tablet | Only phone and desktop *sizes* were tested in Chrome (375 × 740 and 1280 × 900) | TC-UI-002, TC-UI-003 |
+| Opening by double-click on a Mac | `docs/index.html` opened from disk in Safari or Chrome on macOS | Tested with `file://` in Chrome on Linux only (TC-GEN-002) | TC-GEN-003 |
+| Screen readers | VoiceOver, NVDA | No screen reader in the test environment. Keyboard-only use was tested (TC-A11Y-001, TC-A11Y-002) | TC-A11Y-003 |
+| External links | istqb.org, glossary.istqb.org, ASTQB, AT*SQA, GitHub issue templates | The test environment could not reach these sites. Links are checked for format and `rel="noopener"` only | TC-LNK-002 |
+| Timer color | Timer turns red in the last minute | Not automated | TC-QZ-011 |
+| Active menu highlight | Current menu item looks highlighted | Checked in code (`aria-current`), not looked at by a person | TC-NAV-003 |
+| Broken question data in the browser | A malformed question file loaded in the page | Validation is unit-tested (TC-QZ-012); the page behavior is not | TC-QZ-013 |
+| Live website | Everything on the real GitHub Pages URL | Not deployed yet. Run the "After deploy" part of the regression checklist once Pages is on | Regression checklist |
+| Official glossary | Glossary terms against glossary.istqb.org | The official glossary was not provided; terms were checked against the syllabus only | — |
+
+## Run 5 — 2026-12-11 — after content verification
 Changes tested: Chapter 01 content verified against the official Syllabus v4.0.1 and Exam Structures & Rules Tables v1.21 (see [content verification report](content-verification-report.md)). 6 LO wordings, 54 lesson edits, 11 question corrections, page numbers added, Chapter 01 released from reviewer preview.
 
 | Suite | Checks | Passed | Failed |
@@ -111,7 +142,4 @@ First pass results before fixes: unit 8/9 passed (BUG-001), browser 39/43 then 4
 - **Retest:** TC-GEN-001 passed. **Status: Fixed and verified.**
 
 ## Not run yet (manual)
-TC-NAV-003, TC-QZ-011, TC-QZ-013, TC-UI-002, TC-UI-003, TC-A11Y-003, TC-LNK-002, TC-GEN-003, and the "After deploy" part of the regression checklist. External links could not be checked because the test environment had no access to those sites.
-
-## Not tested in other browsers
-Only Chrome was used. Safari, Firefox, and Edge are still to do.
+See "Known manual testing limitations (v1.0)" above.

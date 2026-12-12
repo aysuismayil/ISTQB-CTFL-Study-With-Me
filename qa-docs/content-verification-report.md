@@ -3,7 +3,7 @@
 **Date:** 2026-12-11
 **Scope:** everything the first public release shows: Chapter 01 lessons 1.1–1.5, 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, the exam question split, and the glossary.
 **Checked by:** Claude (AI assistant), at the project owner's request, against the official documents below.
-**Owner approval:** ⏳ Pending. Pull Request #1 is not merged until Aysu Ismayilzada approves this report.
+**Owner approval:** ✅ Approved by Aysu Ismayilzada (project owner) on 2026-12-11. Pull Request #1 was approved for merge.
 
 ## 1. Official sources used
 
@@ -239,7 +239,6 @@ Each learning objective now stores its source page (`syllabusPage`) in `docs/dat
 
 ## 10. Still open (not blocking Chapter 01)
 
-- Owner approval of this report.
 - Official ISTQB Glossary comparison (glossary.istqb.org).
 - Manual tests: Safari/Firefox, real phones, screen reader, external links (see the test execution report).
 - After deployment: post-deployment smoke tests on the live GitHub Pages URL.

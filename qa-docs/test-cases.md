@@ -1,7 +1,7 @@
 # Test Cases — Study Website (v0.1)
 
 **Feature under test:** ISTQB CTFL — Study With Me website (`docs/`)
-**Last automated run:** 2026-12-11 (run 5, after content verification)
+**Last automated run:** 2026-12-11 (run 6, final release check for v1.0)
 
 Automation also includes `A-rel` = `tests/e2e_release.py` (release suite).
 **Test basis:** Project requirements in the main README and [test plan](test-plan.md)

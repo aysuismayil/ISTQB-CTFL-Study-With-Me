@@ -258,7 +258,7 @@
       ]),
       h('h2', { text: 'The six syllabus chapters' }),
       chapters,
-      h('p', { class: 'notice', id: 'release-plan', text: 'This website is released step by step. Chapter 01 becomes public after it has been verified. Chapters 02–06 are Coming Soon.' }),
+      h('p', { class: 'notice', id: 'release-plan', text: 'Chapter 01 — Fundamentals of Testing is now available, with 35 verified practice questions. This website is released step by step: Chapters 02–06 are Coming Soon.' }),
       h('section', { id: 'final-exam-prep', 'aria-labelledby': 'final-exam-prep-title' }, [
         h('h2', { id: 'final-exam-prep-title', text: se.title }),
         h('p', { text: se.intro }),
