@@ -4,7 +4,42 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 6 — 2026-12-11 (current) — final release check for v1.0 (Chapter 01)
+## Run 7 — 2026-12-11 (current) — post-deployment smoke test on the live website
+**URL:** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/ (GitHub Pages, `main` / `/docs`, merge commit `9132c3b`)
+**Environment:** Google Chrome 157 on macOS (the owner's own browser). The test was a script run in the live page. The tester's saved study progress was backed up before the run and restored after it (confirmed).
+**Why in the owner's browser:** the automated test environment cannot reach github.io, so the Playwright suites cannot run against the live site.
+
+| # | Check (live site) | Test case | Result |
+|---|---|---|---|
+| 1 | All 13 site files load (HTTP 200) over HTTPS at the project URL | TC-DEP-001 | Passed |
+| 2 | Home: title, subtitle, owner name, GitHub link, CTFL name, Syllabus v4.0.1 | TC-NAV-001 | Passed |
+| 3 | Home: release note says Chapter 01 is available and Chapters 02–06 are Coming Soon | TC-CNT-006 | Passed |
+| 4 | Home: exam split 8/6/4/11/9/2 = 40 with its official source | TC-CNT-002 | Passed |
+| 5 | Home: Official Sample Exams A–D (40 q, 26/40, 34/40), all Coming Soon; 160 questions total | TC-CNT-006 | Passed |
+| 6 | No reviewer labels on Home or Chapter 01 | TC-CNT-005 | Passed |
+| 7 | Menu has 16 items | TC-NAV-002 | Passed |
+| 8 | Internal link crawl: 27 routes (16 menu pages, 5 lessons, 6 quiz links), none broken | TC-LNK-001 | Passed (on re-run, see note) |
+| 9 | External links open in a new tab with `rel="noopener"` | TC-LNK-001 | Passed |
+| 10 | Chapters 02–06 Coming Soon on their pages and in the menu | TC-CNT-001 | Passed |
+| 11 | Practice Exams: 5-step roadmap, 4 official cards Coming Soon | TC-CNT-007 | Passed |
+| 12 | Lessons 1.1–1.5: all parts, printed page (15–16, 16–17, 17–18, 18–21, 21–23), no reviewer text | TC-CNT-003 | Passed |
+| 13 | Lesson quiz buttons open 6 / 6 / 7 / 10 / 6 questions | TC-REL-004 | Passed |
+| 14 | Quizzes page: 35 verified questions, open **without Reviewer Mode** | TC-QZ-006 | Passed |
+| 15 | Public quiz has 35 questions | TC-REL-006 | Passed |
+| 16 | Study Mode, all 35 correct: green, "Correct!", every option explained, section and page shown; score 35 / 35 (100%) | TC-REL-001, TC-QZ-003 | Passed |
+| 17 | Study Mode, all 35 wrong: red on the pick, right answer green; 0 / 35; Review mistakes lists 35 | TC-REL-002, TC-QZ-008 | Passed |
+| 18 | Exam Mode: no answers before submit; 18 / 35; grid 18 green / 17 red | TC-REL-003 | Passed |
+| 19 | Progress: lesson completion, 3 attempts, best 35 / 35; reset Cancel keeps data, Confirm clears it | TC-PR-001, TC-PR-002 | Passed |
+| 20 | Phone width 375 px (in-page frame): menu behind the Menu button; no sideways scroll on 7 views | TC-UI-001 | Passed |
+| 21 | No JavaScript errors during the run | TC-GEN-001 | Passed |
+
+**Result: 21 of 21 checks passed. All 35 verified questions are publicly accessible.** No product bugs found.
+
+Note on check 8: in the first pass the crawl reported `#/home` as broken. The cause was the test script, not the site. To re-open a page that was already showing, the script briefly opened a dummy address, then read that dummy page's "Page not found" heading. The script was fixed and the crawl re-run: 27 of 27 routes loaded with the right heading.
+
+Still not tested on the live site: Safari, Firefox, Edge, real phones and tablets, screen readers, and whether external sites respond (see "Known manual testing limitations" below).
+
+## Run 6 — 2026-12-11 — final release check for v1.0 (Chapter 01)
 Changes tested: homepage release note now says Chapter 01 is available; README "Start here" link. No feature or design changes.
 
 | Suite | Checks | Passed | Failed |
@@ -24,7 +59,7 @@ These were **not** tested. They are not marked Passed anywhere.
 
 | Area | What was not tested | Why | Test case |
 |---|---|---|---|
-| Browsers | Safari, Firefox, Edge | Automated tests ran in Google Chrome (headless) only | — |
+| Browsers | Safari, Firefox, Edge | Automated tests ran in Google Chrome only (headless on Linux; the live check in Chrome on macOS) | — |
 | Real devices | iPhone, Android phone, tablet | Only phone and desktop *sizes* were tested in Chrome (375 × 740 and 1280 × 900) | TC-UI-002, TC-UI-003 |
 | Opening by double-click on a Mac | `docs/index.html` opened from disk in Safari or Chrome on macOS | Tested with `file://` in Chrome on Linux only (TC-GEN-002) | TC-GEN-003 |
 | Screen readers | VoiceOver, NVDA | No screen reader in the test environment. Keyboard-only use was tested (TC-A11Y-001, TC-A11Y-002) | TC-A11Y-003 |
@@ -32,7 +67,7 @@ These were **not** tested. They are not marked Passed anywhere.
 | Timer color | Timer turns red in the last minute | Not automated | TC-QZ-011 |
 | Active menu highlight | Current menu item looks highlighted | Checked in code (`aria-current`), not looked at by a person | TC-NAV-003 |
 | Broken question data in the browser | A malformed question file loaded in the page | Validation is unit-tested (TC-QZ-012); the page behavior is not | TC-QZ-013 |
-| Live website | Everything on the real GitHub Pages URL | Not deployed yet. Run the "After deploy" part of the regression checklist once Pages is on | Regression checklist |
+| Live website | — | ✅ Done in run 7 (Chrome on macOS): 21 of 21 post-deployment checks passed | TC-DEP-001 |
 | Official glossary | Glossary terms against glossary.istqb.org | The official glossary was not provided; terms were checked against the syllabus only | — |
 
 ## Run 5 — 2026-12-11 — after content verification

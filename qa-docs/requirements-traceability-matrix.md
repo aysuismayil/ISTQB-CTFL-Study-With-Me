@@ -42,3 +42,4 @@ Status comes from the [test execution report](test-execution-report.md).
 | REQ-REL-03 | No unverified content published | TC-QZ-006, TC-DATA-004, TC-VER-001, `tools/check-release.js` | Passed (all Chapter 01 content verified; checker READY) |
 | REQ-LNK-02 | Links to repository files work | TC-LNK-003 | Passed |
 | REQ-VER-01 | Learning objectives, K-levels, page numbers, and exam split match the official documents | TC-VER-001, TC-DATA-001, TC-DATA-004, TC-REL-006 | Passed (see content-verification-report.md) |
+| REQ-DEP-01 | Website published on GitHub Pages and working at the public URL | TC-DEP-001 | Passed (run 7, Chrome on macOS) |

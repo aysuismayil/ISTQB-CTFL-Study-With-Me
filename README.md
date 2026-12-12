@@ -10,11 +10,11 @@ I'm studying for the exam right now. **I have not taken or passed it yet.** I'll
 
 ## 🚀 Start Learning — Interactive Website
 
-**Website (expected GitHub Pages URL):** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/
+### 👉 [Open the website: aysuismayil.github.io/ISTQB-CTFL-Study-With-Me](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/)
 
-> ⏳ **Not live yet.** Chapter 01 is released in this repository, but the website is not deployed yet. This link will work as soon as GitHub Pages is turned on.
+> ✅ **Live now** (released December 11, 2026). Free, no sign-up.
 >
-> **Start here:** open the link above, then go to **Chapter 01 — Fundamentals of Testing**. To use it now on your own computer, see [Run the Website on Your Computer](#run-the-website-on-your-computer).
+> **Start here:** open the website, then go to **Chapter 01 — Fundamentals of Testing**.
 
 What you can do there:
 - 📘 Read **Chapter 01 — Fundamentals of Testing** in simple English, with real QA examples (login, checkout, Jira, Postman)
@@ -30,7 +30,7 @@ What you can do there:
 
 An interactive, beginner-friendly study site built from this repo.
 
-**Expected URL (after GitHub Pages is turned on):** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/
+**Website:** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/ (live)
 
 - **Certification:** ISTQB® Certified Tester Foundation Level (CTFL)
 - **Syllabus:** v4.0.1
@@ -260,14 +260,11 @@ npm test                      # unit tests (Node.js 18+)
 python3 tests/e2e_smoke.py    # browser tests (pip install playwright && playwright install chromium; server must be running)
 ```
 
-## Turn On GitHub Pages
+## GitHub Pages Deployment
 
-1. Merge the website branch into `main`.
-2. On GitHub, open the repo → **Settings** → **Pages**.
-3. Under **Build and deployment**, choose **Source: Deploy from a branch**.
-4. Choose **Branch: `main`** and **Folder: `/docs`**, then click **Save**.
-5. Wait 1–2 minutes. The site will be at `https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/`.
-6. Run the "After deploy" part of the [regression checklist](qa-docs/regression-checklist.md).
+The website is published with GitHub Pages from the **`main`** branch, **`/docs`** folder (Settings → Pages → Deploy from a branch). It went live on December 11, 2026.
+
+Every change merged into `main` is published automatically within a few minutes. After each release, run the "After deploy" part of the [regression checklist](qa-docs/regression-checklist.md).
 
 All paths in the site are relative, so it works under the repository name.
 
