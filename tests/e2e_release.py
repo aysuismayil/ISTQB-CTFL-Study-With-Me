@@ -243,6 +243,37 @@ with sync_playwright() as p:
     check("TC-UI-001", "Released, phone 375px: no sideways scroll on 8 views", not bad, ",".join(bad))
     rel.close(); m.close()
 
+    # 8. REAL visitor view with the verified data files (no simulation, no Reviewer Mode)
+    pub = browser.new_context(viewport={"width": 1280, "height": 900})
+    pp = pub.new_page()
+    pp.on("pageerror", lambda e: errors.append(str(e)))
+    REAL_PAGES = {"1.1": "15–16", "1.2": "16–17", "1.3": "17–18", "1.4": "18–21", "1.5": "21–23"}
+    go(pp, BASE + "#/home")
+    check("TC-REL-006", "Public: Home has no reviewer label, split has official source", "Reviewer preview" not in pp.inner_text("main") and pp.locator("#distribution-source").count() == 1)
+    go(pp, BASE + "#/chapter/1")
+    check("TC-REL-006", "Public: Chapter 01 Available, no reviewer notice", "Available" in pp.inner_text("main") and "Reviewer preview" not in pp.inner_text("main"))
+    bad = []
+    for sec, pg in REAL_PAGES.items():
+        go(pp, BASE + "#/chapter/1/" + sec)
+        t = pp.inner_text("main")
+        if ("Printed page " + pg) not in t or "Reviewer preview" in t or "not verified" in t:
+            bad.append(sec)
+    check("TC-REL-006", "Public: every lesson shows its printed page, no 'not verified' text", not bad, ",".join(bad))
+    go(pp, BASE + "#/coverage")
+    cov = pp.inner_text("#coverage-summary")
+    check("TC-REL-006", "Public: coverage shows 14 Chapter 01 LOs fully covered", "Fully covered and reviewed\t14 / 64" in cov, cov.replace("\n", " | "))
+    start(pp, BASE + "#/quiz/ch01-practice")
+    check("TC-REL-006", "Public: quiz opens without Reviewer Mode (35 questions)", "Question 1 of 35" in pp.inner_text(".quiz-top") and pp.locator("#review-banner").count() == 0)
+    bad = []
+    for i, q in enumerate(QS):
+        pick(pp, q, q["correctAnswers"]); pp.click("#btn-submit")
+        if ("page " + str(q["syllabusPage"])) not in pp.inner_text(".feedback"):
+            bad.append(q["id"])
+        if i < len(QS) - 1:
+            pp.click("#btn-next")
+    check("TC-REL-006", "Public: all 35 feedback panels show the verified printed page", not bad, ",".join(bad))
+    pub.close()
+
     check("TC-GEN-001", "No JavaScript errors", not errors, "; ".join(errors[:3]))
     browser.close()
 

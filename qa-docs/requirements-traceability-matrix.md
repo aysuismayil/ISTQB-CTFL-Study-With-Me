@@ -10,7 +10,7 @@ Status comes from the [test execution report](test-execution-report.md).
 | REQ-NAV-03 | All main sections in the menu | TC-NAV-002, TC-NAV-003 | Partly tested (TC-NAV-003 not run) |
 | REQ-CNT-01 | Unfinished chapters say "Coming Soon", published say "Available" | TC-CNT-001 | Passed |
 | REQ-CNT-02 | No chapter marked complete before review | TC-CNT-001, TC-DATA-001 | Passed |
-| REQ-CNT-03 | Exam question split per chapter shown (8/6/4/11/9/2) | TC-CNT-002, TC-DATA-001 | Passed (display). Split itself **not verified** against official tables |
+| REQ-CNT-03 | Exam question split per chapter shown (8/6/4/11/9/2) | TC-CNT-002, TC-DATA-001, TC-VER-001 | Passed. Verified against Exam Structures & Rules Tables v1.21, pp. 4–6 |
 | REQ-CNT-07 | Chapter 01 clearly marked as reviewer preview until verified | TC-CNT-005 | Passed |
 | REQ-CNT-08 | Homepage "Final Exam Preparation" section with 4 official sample exam cards and 160-question total | TC-CNT-006 | Passed |
 | REQ-CNT-09 | Practice Exams page shows the preparation roadmap | TC-CNT-007 | Passed |
@@ -38,6 +38,7 @@ Status comes from the [test execution report](test-execution-report.md).
 | REQ-GEN-02 | Site can be opened locally on a Mac without setup | TC-GEN-002, TC-GEN-003 | Partly tested (real Mac not run) |
 | REQ-GEN-01 | No console errors | TC-GEN-001 | Passed |
 | REQ-REL-01 | Chapter 01 has 35 original questions (6/6/7/10/6) with LO, K-level, and explanation for every option | TC-DATA-004, TC-REL-001, TC-REL-002 | Passed (questions are Draft until verified) |
-| REQ-REL-02 | After verification, Chapter 01 and its quizzes are public without Reviewer Mode and without reviewer warnings | TC-REL-005, TC-REL-006 | Passed in simulation. Real release Blocked (content not verified) |
-| REQ-REL-03 | No unverified content published | TC-QZ-006, TC-DATA-004, `tools/check-release.js` | Passed (checker reports NOT READY) |
+| REQ-REL-02 | After verification, Chapter 01 and its quizzes are public without Reviewer Mode and without reviewer warnings | TC-REL-005, TC-REL-006 | Passed (simulation and real verified data) |
+| REQ-REL-03 | No unverified content published | TC-QZ-006, TC-DATA-004, TC-VER-001, `tools/check-release.js` | Passed (all Chapter 01 content verified; checker READY) |
 | REQ-LNK-02 | Links to repository files work | TC-LNK-003 | Passed |
+| REQ-VER-01 | Learning objectives, K-levels, page numbers, and exam split match the official documents | TC-VER-001, TC-DATA-001, TC-DATA-004, TC-REL-006 | Passed (see content-verification-report.md) |

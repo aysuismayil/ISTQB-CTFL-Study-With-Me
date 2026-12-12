@@ -4,7 +4,21 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 4 — 2026-12-11 (current) — release testing for v1.0
+## Run 5 — 2026-12-11 (current) — after content verification
+Changes tested: Chapter 01 content verified against the official Syllabus v4.0.1 and Exam Structures & Rules Tables v1.21 (see [content verification report](content-verification-report.md)). 6 LO wordings, 54 lesson edits, 11 question corrections, page numbers added, Chapter 01 released from reviewer preview.
+
+| Suite | Checks | Passed | Failed |
+|---|---|---|---|
+| Unit (`npm test`) | 14 tests | 14 | 0 |
+| Browser smoke (`tests/e2e_smoke.py`) | 63 checks | 63 | 0 |
+| Browser release (`tests/e2e_release.py`) | 30 checks | 30 | 0 |
+| Release readiness (`node tools/check-release.js`) | 13 checks | 13 OK | **READY**, 0 blockers |
+| Manual test cases | 9 | — | 9 Not run |
+
+Tests updated for the verified state (they now check the verified behavior instead of the draft behavior): TC-CNT-003 (lesson shows printed page), TC-CNT-005 (no reviewer labels once verified), TC-QZ-001 (feedback shows page 15), TC-QZ-006 and TC-QZ-014 (a test-only Draft question proves Draft content stays hidden). New: TC-VER-001 (unit) and TC-REL-006 (real public view, previously Blocked).
+No product bugs found in run 5.
+
+## Run 4 — 2026-12-11 — release testing for v1.0
 Changes tested: 25 new Chapter 01 questions (35 total), lesson-level release switch, release readiness checker, README "Start Learning" section.
 
 | Suite | Checks | Passed | Failed |

@@ -6,6 +6,7 @@ Run:
 
 Each check prints PASS or FAIL with the test case ID from qa-docs/test-cases.md.
 """
+import json
 import os
 import sys
 from playwright.sync_api import sync_playwright
@@ -18,6 +19,16 @@ results = []
 def check(tc, name, ok, detail=""):
     results.append((tc, name, bool(ok), detail))
     print(("PASS" if ok else "FAIL"), tc, name, detail)
+
+
+def one_draft(route):
+    """Test-only: mark CH01-Q001 as Draft in the browser, to prove Draft questions stay hidden. Files are not changed."""
+    resp = route.fetch()
+    body = resp.json()
+    for q in body["questions"]:
+        if q["id"] == "CH01-Q001":
+            q["reviewStatus"] = "Draft"
+    route.fulfill(response=resp, body=json.dumps(body), headers={**resp.headers, "content-type": "application/json"})
 
 
 def shot(page, name):
@@ -43,6 +54,7 @@ with sync_playwright() as p:
     check("TC-NAV-001", "Home shows syllabus version", "v4.0.1" in page.inner_text("#syllabus-version"))
     dist = page.inner_text("#distribution-table")
     check("TC-CNT-002", "Exam split 8/6/4/11/9/2 = 40 shown", all(s in dist for s in ["8", "6", "4", "11", "9", "2", "40"]))
+    check("TC-CNT-002", "Exam split names its official source", "Exam Structures & Rules Tables v1.21" in page.inner_text("#distribution-source"))
     sec = page.inner_text("#final-exam-prep")
     check("TC-CNT-006", "Home: Final Exam Preparation section after chapters",
           page.evaluate("(() => { const c = document.querySelector('.grid'); const f = document.getElementById('final-exam-prep'); return !!(c && f && (c.compareDocumentPosition(f) & Node.DOCUMENT_POSITION_FOLLOWING)); })()")
@@ -82,13 +94,14 @@ with sync_playwright() as p:
     check("TC-CNT-001", "Unfinished chapter says Coming Soon", "Coming Soon" in page.inner_text("main"))
     page.goto(BASE + "#/chapter/1")
     page.wait_for_selector("text=Lessons")
-    check("TC-CNT-001", "Chapter 01 is Available and not complete", "Available" in page.inner_text("main") and "not marked complete" in page.inner_text("main"))
-    check("TC-CNT-005", "Chapter 01 is labeled as a reviewer preview", "Reviewer preview" in page.inner_text("main") and page.locator("#reviewer-preview-notice").count() == 1)
+    check("TC-CNT-001", "Chapter 01 is Available", "Available" in page.inner_text("main"))
+    check("TC-CNT-005", "Verified Chapter 01 has no reviewer labels or warnings", "Reviewer preview" not in page.inner_text("main") and page.locator("#reviewer-preview-notice").count() == 0)
 
     page.goto(BASE + "#/chapter/1/1.3")
     page.wait_for_selector("#btn-topic-quiz")
     body = page.inner_text("main")
-    check("TC-CNT-003", "Lesson has all 9 parts", all(s in body for s in ["1. Learning objectives", "2. Simple explanation", "3. Practical QA example", "4. Important terms", "5. Common mistakes", "6. Exam tips", "Official syllabus reference", "not verified yet", "Start Practice Quiz"]))
+    check("TC-CNT-003", "Lesson has all 9 parts", all(s in body for s in ["1. Learning objectives", "2. Simple explanation", "3. Practical QA example", "4. Important terms", "5. Common mistakes", "6. Exam tips", "Official syllabus reference", "Printed page 17–18", "Start Practice Quiz"]))
+    check("TC-CNT-005", "Verified lesson has no reviewer warning", page.locator("#lesson-review-notice").count() == 0 and "Reviewer preview" not in body)
     shot(page, "02-lesson-1.3.png")
 
     page.goto(BASE + "#/coverage")
@@ -96,13 +109,19 @@ with sync_playwright() as p:
     rows = page.eval_on_selector_all(".coverage-table tbody tr", "els => els.length")
     check("TC-CNT-004", "Coverage matrix lists all LOs", rows == 64, str(rows))
 
-    # Public quiz: drafts hidden
+    # Public quiz: verified questions open to everyone, Draft questions hidden
     page.goto(BASE + "#/quizzes")
-    page.wait_for_selector("main h1")
-    check("TC-QZ-006", "Public quiz page hides Draft questions", "No verified questions yet" in page.inner_text("main"))
-    page.goto(BASE + "#/quiz/ch01-practice")
-    page.wait_for_selector("#no-questions")
-    check("TC-QZ-006", "Direct quiz URL shows no Draft questions", True)
+    page.wait_for_selector("text=Open quiz")
+    check("TC-QZ-006", "Public quiz page offers the verified quiz without Reviewer Mode", page.locator("#review-banner").count() == 0 and "35 verified question(s)" in page.inner_text("main"))
+    dctx = browser.new_context(viewport={"width": 1280, "height": 900})
+    dctx.route("**/data/questions/*.json", one_draft)
+    dp = dctx.new_page()
+    dp.goto(BASE + "#/quiz/ch01-practice")
+    dp.wait_for_selector("#btn-start")
+    dp.click("#btn-start")
+    dp.wait_for_selector(".quiz-top")
+    check("TC-QZ-006", "A Draft question stays hidden from the public quiz (34 of 35 shown)", "Question 1 of 34" in dp.inner_text(".quiz-top") and dp.locator("#opt-CH01-Q001-a").count() == 0)
+    dctx.close()
 
     # Reviewer preview, Study Mode
     page.goto(BASE + "?review=1#/quizzes")
@@ -116,7 +135,7 @@ with sync_playwright() as p:
     page.click("#btn-submit")
     check("TC-QZ-001", "Correct answer turns green", page.locator(".option.is-correct").count() == 1 and page.locator(".feedback.ok").count() == 1)
     check("TC-QZ-003", "Score 1 / 1 after one correct", "Score: 1 / 1" in page.inner_text("#quiz-score"))
-    check("TC-QZ-001", "Feedback shows section and page status", "section 1.1.1" in page.inner_text(".feedback") and "not verified yet" in page.inner_text(".feedback"))
+    check("TC-QZ-001", "Feedback shows section and page status", "section 1.1.1" in page.inner_text(".feedback") and "page 15" in page.inner_text(".feedback"))
     shot(page, "03-study-correct.png")
     check("TC-QZ-003", "Inputs locked after submit (no double count)", page.is_disabled("#opt-CH01-Q001-a"))
     page.click("#btn-next")
@@ -208,15 +227,25 @@ with sync_playwright() as p:
     # Reviewer build toggle (only when SWM_PREVIEW_BUILD is set, e.g. the private preview)
     rb = browser.new_context(viewport={"width": 1280, "height": 900})
     rb.add_init_script("window.SWM_PREVIEW_BUILD = true;")
+    rb.route("**/data/questions/*.json", one_draft)
     rp = rb.new_page()
     rp.goto(BASE + "#/quizzes")
     rp.wait_for_selector("#btn-review-on")
+    check("TC-QZ-014", "Reviewer build, preview OFF: 34 verified + 1 waiting", "34 verified question(s). 1 more waiting for review." in rp.inner_text("main"))
     rp.click("#btn-review-on")
     rp.wait_for_selector("#review-banner")
-    check("TC-QZ-014", "Reviewer build: toggle shows Draft questions", rp.locator("a.btn", has_text="Open quiz").count() == 1)
+    rp.click("a.btn:has-text('Open quiz')")
+    rp.wait_for_selector("#btn-start")
+    rp.click("#btn-start")
+    rp.wait_for_selector(".quiz-top")
+    check("TC-QZ-014", "Reviewer build, preview ON: Draft question included (35)", "Question 1 of 35" in rp.inner_text(".quiz-top"))
+    rp.goto(BASE + "#/home")
+    rp.wait_for_selector("#cert-name")
+    rp.goto(BASE + "#/quizzes")
+    rp.wait_for_selector("#btn-review-off")
     rp.click("#btn-review-off")
     rp.wait_for_selector("#btn-review-on")
-    check("TC-QZ-014", "Reviewer build: toggle hides them again", "No verified questions yet" in rp.inner_text("main"))
+    check("TC-QZ-014", "Reviewer build: preview OFF again hides the banner", rp.locator("#review-banner").count() == 0)
     rb.close()
     page.goto(BASE + "#/quizzes")
     page.wait_for_selector("main h1")

@@ -12,7 +12,7 @@ I'm studying for the exam right now. **I have not taken or passed it yet.** I'll
 
 **Website (expected GitHub Pages URL):** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/
 
-> ⏳ **Not live yet.** The website is ready for review, but it is not deployed. This link will work after the first release is approved and GitHub Pages is turned on.
+> ⏳ **Not live yet.** The website is ready for release, but it is not deployed. This link will work after the first release is approved and GitHub Pages is turned on.
 
 What you can do there:
 - 📘 Read **Chapter 01 — Fundamentals of Testing** in simple English, with real QA examples (login, checkout, Jira, Postman)
@@ -45,7 +45,7 @@ An interactive, beginner-friendly study site built from this repo.
 ### Available Chapters
 | Chapter | Exam questions* | Status |
 |---|---|---|
-| 01 — Fundamentals of Testing | 8 | **Reviewer preview** — lessons 1.1–1.5 and 35 practice questions written, waiting for verification |
+| 01 — Fundamentals of Testing | 8 | ✅ Available — lessons 1.1–1.5 and 35 practice questions, verified against Syllabus v4.0.1 |
 | 02 — Testing Throughout the SDLC | 6 | Coming Soon |
 | 03 — Static Testing | 4 | Coming Soon |
 | 04 — Test Analysis and Design | 11 | Coming Soon |
@@ -53,7 +53,7 @@ An interactive, beginner-friendly study site built from this repo.
 | 06 — Test Tools | 2 | Coming Soon |
 | **Total** | **40** | |
 
-\* Still needs to be checked against the official ISTQB "Exam Structures and Rules Tables".
+\* Source: ISTQB Exam Structures & Rules Tables v1.21 (CTFL v4.0 table).
 
 A chapter is marked **complete** only after its content has been reviewed. The goal is full syllabus coverage, tracked in the [Learning Objective Coverage Matrix](qa-docs/lo-coverage-matrix.md).
 
@@ -73,13 +73,16 @@ After all six chapters, the plan is to practice with the **four official ISTQB C
 - They are different from this site's **chapter quizzes**, which are original, unofficial, and interactive.
 - Status on the site: Coming Soon. To add an official link, set `officialUrl` for that exam in `docs/data/sample-exams.json`, then run `node tools/build-data-bundle.js`.
 
+### Content Verification
+Chapter 01 lessons, all 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Details: [content verification report](qa-docs/content-verification-report.md).
+
 ### Release Plan
 The website is released step by step. Chapter 01 becomes public after it has been verified. Chapters 02–06 stay Coming Soon until they are written and reviewed.
 
 ### Weekly Study Updates
 | Week | What I did |
 |---|---|
-| Dec 8–14, 2026 | Built the study website. Chapter 01 lessons (reviewer preview) + 35 draft practice questions. Added the official sample exam roadmap. |
+| Dec 8–14, 2026 | Built the study website. Chapter 01 lessons + 35 practice questions, verified against the official syllabus. Added the official sample exam roadmap. |
 
 ---
 

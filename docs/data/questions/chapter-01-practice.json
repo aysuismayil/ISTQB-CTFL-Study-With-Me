@@ -8,7 +8,7 @@
       "section": "1.1.1",
       "learningObjective": "FL-1.1.1",
       "kLevel": "K1",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which of the following is a typical test objective?",
       "options": [
         {
@@ -34,16 +34,16 @@
       "explanation": "Giving stakeholders enough information to make decisions (for example, \"can we release?\") is one of the typical test objectives.",
       "optionExplanations": {
         "a": "Wrong. Testing can show that defects are present, but it can never prove there are none.",
-        "b": "Wrong. Finding the cause and fixing the code is debugging, a development activity.",
+        "b": "Wrong. Finding the cause of a failure and fixing it is debugging, which is a separate, non-testing activity.",
         "c": "Correct. This is a typical test objective.",
         "d": "Wrong. Writing user stories is not a test objective. Testers may review them, but they don't own them."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "15",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.1, p. 15. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q002",
@@ -51,7 +51,7 @@
       "section": "1.1.2",
       "learningObjective": "FL-1.1.2",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A tester reports that the shopping cart total is wrong. A developer reproduces the problem, finds a rounding mistake in the code, and fixes it. What did the developer do?",
       "options": [
         {
@@ -74,19 +74,19 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Reproducing a failure, finding its cause, and fixing it is debugging.",
+      "explanation": "Reproducing a failure, diagnosing it (finding the defect), and fixing the defect is debugging.",
       "optionExplanations": {
-        "a": "Wrong. Confirmation testing happens after the fix, to check the fix works. It's usually done by a tester.",
+        "a": "Wrong. Confirmation testing happens after the fix, to check that it works. It is best done by the same person who ran the first test.",
         "b": "Correct. Reproduce, diagnose, and fix = debugging.",
         "c": "Wrong. Regression testing checks that the change did not break other parts.",
         "d": "Wrong. Test analysis decides what to test, based on the test basis."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "16",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.2, p. 16. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q003",
@@ -94,7 +94,7 @@
       "section": "1.2.3",
       "learningObjective": "FL-1.2.3",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A developer misunderstood a requirement and coded the free-shipping rule as \"orders of $50 or more\" instead of \"orders over $50\". A customer with a $50.00 order gets free shipping. Which is the FAILURE?",
       "options": [
         {
@@ -125,11 +125,11 @@
         "d": "Wrong. Not having time to review is a possible root cause."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "17",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.3, p. 17. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q004",
@@ -137,7 +137,7 @@
       "section": "1.2.2",
       "learningObjective": "FL-1.2.2",
       "kLevel": "K1",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which statement about testing and quality assurance (QA) is correct?",
       "options": [
         {
@@ -160,7 +160,7 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Testing is a form of quality control (product-focused, corrective). QA is process-focused and preventive.",
+      "explanation": "Testing is product-oriented and corrective, and it is a major form of quality control. QA is process-oriented and preventive.",
       "optionExplanations": {
         "a": "Correct.",
         "b": "Wrong. In ISTQB terms they are different. Many companies mix them up, but the exam does not.",
@@ -168,11 +168,11 @@
         "d": "Wrong. That describes QA, not testing."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "17",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.2, p. 17. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q005",
@@ -180,7 +180,7 @@
       "section": "1.3",
       "learningObjective": "FL-1.3.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Your team has run the same login regression suite every sprint for a year. It has not found a new defect in months, but users still report login bugs. Which testing principle does this show?",
       "options": [
         {
@@ -211,11 +211,11 @@
         "d": "Wrong. This principle is about testing as early as possible in the lifecycle."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "18",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q006",
@@ -223,7 +223,7 @@
       "section": "1.3",
       "learningObjective": "FL-1.3.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "After three releases, Jira shows that most production defects came from the payment module, although it is a small part of the app. Which principle is this?",
       "options": [
         {
@@ -254,11 +254,11 @@
         "d": "Wrong. This principle is about testing not being able to prove there are no defects."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "18",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q007",
@@ -266,7 +266,7 @@
       "section": "1.4.1",
       "learningObjective": "FL-1.4.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A QA engineer reads a new registration user story and lists what needs to be tested: valid sign-up, email already used, weak password, and empty required fields. Which test activity is this?",
       "options": [
         {
@@ -297,11 +297,11 @@
         "d": "Wrong. Execution is running the tests."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "19",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.1, p. 19. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q008",
@@ -309,7 +309,7 @@
       "section": "1.4.4",
       "learningObjective": "FL-1.4.4",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which TWO of the following are benefits of keeping traceability between requirements and test cases?",
       "options": [
         {
@@ -341,11 +341,11 @@
         "d": "Wrong. Nothing can guarantee that all defects are found."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "20–21",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.4, p. 20–21. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q009",
@@ -353,7 +353,7 @@
       "section": "1.5.3",
       "learningObjective": "FL-1.5.3",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which is a possible DRAWBACK of independent testing?",
       "options": [
         {
@@ -384,11 +384,11 @@
         "d": "Wrong. This is a benefit."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "23",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.3, p. 23. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q010",
@@ -396,7 +396,7 @@
       "section": "1.5.2",
       "learningObjective": "FL-1.5.2",
       "kLevel": "K1",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "What is an advantage of the whole team approach?",
       "options": [
         {
@@ -427,11 +427,11 @@
         "d": "Wrong. It usually means less independence, which is why it isn't right for every context."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "22",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.2, p. 22. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q011",
@@ -439,7 +439,7 @@
       "section": "1.1.1",
       "learningObjective": "FL-1.1.1",
       "kLevel": "K1",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which of the following is NOT a typical test objective?",
       "options": [
         {
@@ -462,7 +462,7 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "Fixing defects is part of debugging, which developers usually do. It is not a test objective.",
+      "explanation": "Fixing defects is part of debugging, a separate activity from testing. It is not a test objective.",
       "optionExplanations": {
         "a": "Wrong choice for NOT. Evaluating work products is a typical test objective.",
         "b": "Wrong choice for NOT. Triggering failures and finding defects is a typical test objective.",
@@ -470,11 +470,11 @@
         "d": "Correct. Fixing defects is debugging, not a test objective."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "15",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.1, p. 15. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q012",
@@ -482,42 +482,42 @@
       "section": "1.1.1",
       "learningObjective": "FL-1.1.1",
       "kLevel": "K1",
-      "kLevelVerified": false,
-      "question": "A QA engineer reviews a user story for the checkout page and finds that the rule for expired coupons is missing. No code was run. Which statement is correct?",
+      "kLevelVerified": true,
+      "question": "A QA engineer reviews a new checkout user story before any code is written and finds that the rule for expired coupons is missing. Which typical test objective does this review support?",
       "options": [
         {
           "id": "a",
-          "text": "This is static testing, which is part of testing"
+          "text": "Evaluating work products such as requirements and user stories"
         },
         {
           "id": "b",
-          "text": "This is not testing, because the software was not executed"
+          "text": "Verifying that the test object complies with legal requirements"
         },
         {
           "id": "c",
-          "text": "This is debugging, because a defect was found"
+          "text": "Fixing the defects in the code"
         },
         {
           "id": "d",
-          "text": "This is dynamic testing, because the checkout page exists"
+          "text": "Proving that the checkout has no defects"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Reviewing a work product without running the software is static testing. Static testing is part of testing.",
+      "explanation": "Evaluating work products such as requirements, user stories, designs, and code is a typical test objective. A review is static testing, so no code needs to run.",
       "optionExplanations": {
-        "a": "Correct. A review is static testing.",
-        "b": "Wrong. Testing includes static testing, where nothing is executed.",
-        "c": "Wrong. Debugging is finding and fixing the cause of a failure, usually by developers.",
-        "d": "Wrong. Dynamic testing means running the software."
+        "a": "Correct. Reviewing a user story evaluates a work product. This is static testing, and it is still testing.",
+        "b": "Wrong. Nothing in this review is about legal requirements.",
+        "c": "Wrong. Fixing defects is debugging, not a test objective. Also, no code exists yet.",
+        "d": "Wrong. Testing can never prove that there are no defects."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "15",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.1, p. 15. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q013",
@@ -525,7 +525,7 @@
       "section": "1.1.2",
       "learningObjective": "FL-1.1.2",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "During a requirements review, a tester finds a defect in the requirement for password rules. What does debugging involve in this case?",
       "options": [
         {
@@ -556,11 +556,11 @@
         "d": "Correct. The defect is simply removed from the work product."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "16",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.2, p. 16. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q014",
@@ -568,7 +568,7 @@
       "section": "1.1.2",
       "learningObjective": "FL-1.1.2",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A tester finds that the \"Forgot password\" email is never sent. Which sequence is typical after this failure is reported?",
       "options": [
         {
@@ -577,33 +577,33 @@
         },
         {
           "id": "b",
-          "text": "Fix the code, diagnose the cause, reproduce the failure, then regression testing"
+          "text": "Fix the code, find the defect, reproduce the failure, then regression testing"
         },
         {
           "id": "c",
-          "text": "Reproduce the failure, diagnose the root cause, fix it, then the tester does confirmation testing"
+          "text": "Reproduce the failure, diagnose it (find the defect), fix the defect, then confirmation testing"
         },
         {
           "id": "d",
-          "text": "Diagnose the cause, run regression testing, reproduce the failure, then fix it"
+          "text": "Find the defect, run regression testing, reproduce the failure, then fix it"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Debugging after dynamic testing usually means reproduce, diagnose, and fix. Then the tester checks the fix with confirmation testing (and often regression testing).",
+      "explanation": "After dynamic testing triggers a failure, debugging is: reproduce the failure, diagnose it (find the defect), and fix the defect. Then confirmation testing checks the fix, and regression testing can check that nothing else broke.",
       "optionExplanations": {
         "a": "Wrong. Confirmation testing comes after the fix, not first.",
-        "b": "Wrong. You can't fix something before you know the cause.",
+        "b": "Wrong. You can't fix the defect before you find it.",
         "c": "Correct. This is the typical order.",
         "d": "Wrong. Regression testing comes after the fix."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "16",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.2, p. 16. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q015",
@@ -611,7 +611,7 @@
       "section": "1.2.1",
       "learningObjective": "FL-1.2.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which is the BEST example of how testing contributes to project success?",
       "options": [
         {
@@ -642,11 +642,11 @@
         "d": "Wrong. Testing doesn't replace other quality activities."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "16",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.1, p. 16. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q016",
@@ -654,7 +654,7 @@
       "section": "1.2.1",
       "learningObjective": "FL-1.2.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A company that builds medical device software must test it because a government regulation requires it. Which contribution of testing does this show?",
       "options": [
         {
@@ -685,11 +685,11 @@
         "d": "Correct. The regulation makes testing mandatory."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "17",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.1, p. 17. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q017",
@@ -697,7 +697,7 @@
       "section": "1.2.3",
       "learningObjective": "FL-1.2.3",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Analysis shows that many defects in a tax calculation module happened because developers never received training on tax rules. What is the lack of training?",
       "options": [
         {
@@ -728,11 +728,11 @@
         "d": "Wrong. An error is the human mistake itself, like misunderstanding one tax rule."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "17",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.3, p. 17. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q018",
@@ -740,7 +740,7 @@
       "section": "1.2.3",
       "learningObjective": "FL-1.2.3",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which statement about defects and failures is TRUE?",
       "options": [
         {
@@ -771,11 +771,11 @@
         "d": "Wrong. Defects can be in requirements, test cases, designs, and other work products too."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "17",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.2.3, p. 17. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q019",
@@ -783,7 +783,7 @@
       "section": "1.3",
       "learningObjective": "FL-1.3.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A registration form has 10 fields, and each field accepts many different values. The project manager asks the team to test every possible combination. Which principle explains why this is not realistic?",
       "options": [
         {
@@ -806,7 +806,7 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "Testing every combination is not possible (except in very trivial cases). Test techniques, prioritization, and risk help us choose what to test.",
+      "explanation": "Testing everything is not possible, except in trivial cases. Test techniques, test case prioritization, and risk-based testing help focus the effort.",
       "optionExplanations": {
         "a": "Wrong. Early testing is about when we test, not how much.",
         "b": "Wrong. Defect clustering is about most defects being in a few components.",
@@ -814,11 +814,11 @@
         "d": "Correct."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "18",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q020",
@@ -826,7 +826,7 @@
       "section": "1.3",
       "learningObjective": "FL-1.3.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A defect in a requirement is found during a review and fixed in 15 minutes. The same defect found in production would need a hotfix, a new release, and customer support. Which principle does this show?",
       "options": [
         {
@@ -849,7 +849,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Defects removed early cost less to fix and don't cause more defects later in the lifecycle.",
+      "explanation": "Defects removed early don't cause more defects in later work products, and fewer failures happen later, which lowers the cost of quality.",
       "optionExplanations": {
         "a": "Wrong. Context dependence means different products need different testing.",
         "b": "Correct.",
@@ -857,11 +857,11 @@
         "d": "Wrong. This principle is about what testing can prove."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "18",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q021",
@@ -869,7 +869,7 @@
       "section": "1.3",
       "learningObjective": "FL-1.3.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A team writes formal, detailed test cases for an online banking app, but mostly uses exploratory testing for a small marketing website. Which principle does this show?",
       "options": [
         {
@@ -900,11 +900,11 @@
         "d": "Wrong. Nothing here is about repeating the same tests."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "18",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q022",
@@ -912,7 +912,7 @@
       "section": "1.3",
       "learningObjective": "FL-1.3.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "All test cases for a new shopping app passed, and almost no defects are open. After release, customers don't use the app because it doesn't support guest checkout, which they expected. Which principle does this show?",
       "options": [
         {
@@ -935,7 +935,7 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "Finding and fixing many defects doesn't guarantee success. The system must also meet users' needs and business goals.",
+      "explanation": "Testing the requirements and fixing defects (verification) does not guarantee success. The system must also meet users' needs and business goals, so validation is needed too.",
       "optionExplanations": {
         "a": "Wrong. The problem is not when testing started.",
         "b": "Wrong. The problem is not repeated tests.",
@@ -943,11 +943,11 @@
         "d": "Correct."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "18",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 18. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q023",
@@ -955,7 +955,7 @@
       "section": "1.3",
       "learningObjective": "FL-1.3.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A manager says: \"All 500 regression tests passed, so we can guarantee there are no defects in this release.\" Which principle shows that this statement is wrong?",
       "options": [
         {
@@ -986,11 +986,11 @@
         "d": "Close, but not the best answer. This principle is about not testing everything. The statement is about proving zero defects."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "17",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.3, p. 17. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q024",
@@ -998,8 +998,8 @@
       "section": "1.4.1",
       "learningObjective": "FL-1.4.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
-      "question": "A QA engineer turns the test condition \"password is too short\" into test cases with test data of 7 and 8 characters. Which test activity is this?",
+      "kLevelVerified": true,
+      "question": "A QA engineer turns the test condition \"password is too short\" into test cases with inputs of 7 and 8 characters. Which test activity is this?",
       "options": [
         {
           "id": "a",
@@ -1021,7 +1021,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Turning test conditions into test cases and identifying test data is test design (the HOW).",
+      "explanation": "Turning test conditions into test cases (the HOW) is test design. Test design also defines test data requirements. The actual test data is created during test implementation.",
       "optionExplanations": {
         "a": "Wrong. Analysis identifies test conditions (the WHAT).",
         "b": "Correct.",
@@ -1029,11 +1029,11 @@
         "d": "Wrong. Execution is running the tests."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "19",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.1, p. 19. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q025",
@@ -1041,7 +1041,7 @@
       "section": "1.4.1",
       "learningObjective": "FL-1.4.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Before a sprint's test run, a QA engineer groups test cases into test suites in TestRail, puts them in order, and prepares the test environment and test accounts. Which test activity is this?",
       "options": [
         {
@@ -1064,19 +1064,19 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "Creating test procedures and suites, preparing the test environment, and building the execution schedule are part of test implementation.",
+      "explanation": "Creating or getting test data, organizing test cases into test procedures and suites, arranging the test execution schedule, and preparing the test environment are part of test implementation.",
       "optionExplanations": {
         "a": "Wrong. Planning sets objectives and the approach.",
-        "b": "Wrong. Design creates test cases and identifies test data.",
+        "b": "Wrong. Design creates test cases and defines test data requirements.",
         "c": "Wrong. Completion happens at the end, for example after a release.",
         "d": "Correct."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "19",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.1, p. 19. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q026",
@@ -1084,7 +1084,7 @@
       "section": "1.4.1",
       "learningObjective": "FL-1.4.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "After a release, the QA lead archives useful testware, shuts down the test environment, collects lessons learned, and writes a summary report. Which test activity is this?",
       "options": [
         {
@@ -1115,11 +1115,11 @@
         "d": "Wrong. Analysis decides what to test."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "19",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.1, p. 19. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q027",
@@ -1127,7 +1127,7 @@
       "section": "1.4.1",
       "learningObjective": "FL-1.4.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Mid-sprint, the QA lead sees that only 40% of planned tests are done, so she moves a second tester to the checkout feature. Which test activity is this?",
       "options": [
         {
@@ -1158,11 +1158,11 @@
         "d": "Wrong. Design creates test cases."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "19",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.1, p. 19. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q028",
@@ -1170,7 +1170,7 @@
       "section": "1.4.2",
       "learningObjective": "FL-1.4.2",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A startup must release its mobile app in two weeks with only one tester, so the team chooses a lightweight, risk-based test approach. Which context factor influenced the test process the MOST?",
       "options": [
         {
@@ -1201,11 +1201,11 @@
         "d": "Correct."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "19–20",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.2, p. 19–20. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q029",
@@ -1213,7 +1213,7 @@
       "section": "1.4.3",
       "learningObjective": "FL-1.4.3",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which testware is typically produced during test execution?",
       "options": [
         {
@@ -1244,11 +1244,11 @@
         "d": "Wrong. A test completion report comes from test completion."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "20",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.3, p. 20. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q030",
@@ -1256,7 +1256,7 @@
       "section": "1.4.3",
       "learningObjective": "FL-1.4.3",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Test charters for exploratory testing and coverage items are created during which test activity?",
       "options": [
         {
@@ -1287,11 +1287,11 @@
         "d": "Wrong. Execution produces test logs and defect reports."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "20",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.3, p. 20. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q031",
@@ -1299,7 +1299,7 @@
       "section": "1.4.5",
       "learningObjective": "FL-1.4.5",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which task mainly belongs to the testing role, and not to the test management role?",
       "options": [
         {
@@ -1330,11 +1330,11 @@
         "d": "Correct."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "21",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.5, p. 21. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q032",
@@ -1342,7 +1342,7 @@
       "section": "1.5.1",
       "learningObjective": "FL-1.5.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which is the BEST way for a tester to report a defect to a developer?",
       "options": [
         {
@@ -1373,11 +1373,11 @@
         "d": "Wrong. Late reporting makes defects more expensive to fix."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "22",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.1, p. 22. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q033",
@@ -1385,7 +1385,7 @@
       "section": "1.5.1",
       "learningObjective": "FL-1.5.1",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "A tester notices that the cart total changes by one cent after the same coupon is applied and removed twice. Which generic skill helped the MOST?",
       "options": [
         {
@@ -1416,11 +1416,11 @@
         "d": "Wrong. Not a skill that helps find this kind of defect."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "21",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.1, p. 21. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q034",
@@ -1428,7 +1428,7 @@
       "section": "1.5.3",
       "learningObjective": "FL-1.5.3",
       "kLevel": "K2",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "Which is a BENEFIT of independent testing?",
       "options": [
         {
@@ -1459,11 +1459,11 @@
         "d": "Wrong. This is a drawback."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "23",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.3, p. 23. Answer, LO, and K-level checked."
     },
     {
       "id": "CH01-Q035",
@@ -1471,7 +1471,7 @@
       "section": "1.5.2",
       "learningObjective": "FL-1.5.2",
       "kLevel": "K1",
-      "kLevelVerified": false,
+      "kLevelVerified": true,
       "question": "In the whole team approach, who is responsible for quality?",
       "options": [
         {
@@ -1502,11 +1502,11 @@
         "d": "Correct."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": null,
+      "syllabusPage": "22",
       "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Check wording, LO code, K-level and page number against the official syllabus before setting to Verified."
+      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.2, p. 22. Answer, LO, and K-level checked."
     }
   ]
 }

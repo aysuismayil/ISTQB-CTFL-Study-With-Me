@@ -282,7 +282,7 @@
         h('thead', {}, [h('tr', {}, [h('th', { text: 'Chapter' }), h('th', { text: 'Questions' })])]),
         h('tbody', {}, distRows)
       ])]),
-      ex.distributionVerified ? null : h('p', { class: 'notice warn', text: 'Not verified yet: this split must still be checked against the official ISTQB "Exam Structures and Rules Tables". Always check the official document.' }),
+      ex.distributionVerified ? h('p', { id: 'distribution-source', text: 'Source: ISTQB Exam Structures & Rules Tables v1.21, CTFL v4.0 table. Always check the latest official document.' }) : h('p', { class: 'notice warn', text: 'Not verified yet: this split must still be checked against the official ISTQB "Exam Structures and Rules Tables". Always check the official document.' }),
       h('p', {}, ['Official documents: ', ext(OFFICIAL_CTFL, 'ISTQB CTFL v4.0 page')])
     ]);
   }

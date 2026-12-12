@@ -1,7 +1,7 @@
 # Test Cases — Study Website (v0.1)
 
 **Feature under test:** ISTQB CTFL — Study With Me website (`docs/`)
-**Last automated run:** 2026-12-11 (run 4)
+**Last automated run:** 2026-12-11 (run 5, after content verification)
 
 Automation also includes `A-rel` = `tests/e2e_release.py` (release suite).
 **Test basis:** Project requirements in the main README and [test plan](test-plan.md)
@@ -18,7 +18,7 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-CNT-001 | Chapter status labels | Site is running | 1. Open Chapter 01 2. Open Chapter 03 | Ch 01 shows "Available" and a "not marked complete" note. Ch 03 shows "Coming Soon" and the outline only | A-e2e | Passed |
 | TC-CNT-002 | Exam question split | Site is running | 1. Open Home 2. Read "Exam questions per chapter" | 8, 6, 4, 11, 9, 2, total 40, plus a "Not verified yet" note | A-e2e | Passed |
 | TC-CNT-003 | Lesson has all 9 parts | Site is running | 1. Open lesson 1.3 | LOs, explanation, example, terms, mistakes, exam tips, syllabus reference, page status, "Start Practice Quiz" button | A-e2e | Passed |
-| TC-CNT-005 | Chapter 01 shown as reviewer preview | Chapter 01 not verified (`complete: false`) | 1. Open Home 2. Open Chapter 01 3. Open a lesson | "Reviewer preview — not verified" label on Home, chapter page and lesson pages. Notice says it is not a completed public lesson | A-e2e | Passed |
+| TC-CNT-005 | Reviewer labels follow verification status | Run 2–4: Chapter 01 not verified. Run 5: verified | 1. Open Home 2. Open Chapter 01 3. Open a lesson | Not verified: "Reviewer preview — not verified" labels shown (Passed in runs 2–4). Verified: no reviewer labels or warnings (Passed in run 5) | A-e2e | Passed |
 | TC-CNT-006 | Home: Final Exam Preparation section | Site is running | 1. Open Home 2. Scroll past the six chapters | Section "Final Exam Preparation — Official ISTQB Sample Exams" comes after the chapters, with the given intro, 4 cards (A–D) each showing 40 questions, 60 minutes, 26/40 (65%), 34/40 (85%), Status: Coming Soon. Total 160 official practice questions. Official vs. original quizzes explained. Release plan note shown | A-e2e | Passed |
 | TC-CNT-007 | Practice Exams page shows the preparation roadmap | Site is running | 1. Open Practice Exams | 5 steps: learn chapters → chapter quizzes (unofficial) → 4 official sample exams (160 questions) → review mistakes → readiness check. Official vs. original explained | A-e2e | Passed |
 | TC-CNT-008 | No official questions or answer keys stored | — | 1. Run unit tests | Sample exam data holds only name, size, time, scores, status, and link. No questions or answers. Official exams are not quiz sets | A-unit | Passed |
@@ -28,7 +28,7 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-QZ-003 | Score calculation, no double counting | Study Mode started | 1. Submit Q1 (right) and Q2 (wrong) 2. Go back to Q1 3. Try to change the answer | Score stays 1 / 2. Q1 inputs are locked | A-unit, A-e2e | Passed |
 | TC-QZ-004 | Multiple-answer question | Study Mode, Q8 | 1. Pick one option 2. Pick a second 3. Try a third 4. Submit | "Select TWO answers." shown. Submit disabled until exactly 2 picked. A third pick is not allowed. Both correct options turn green | A-unit, A-e2e | Passed |
 | TC-QZ-005 | Study results count only submitted answers | Submit 3 of 10, then Finish | 1. Click Finish quiz | Result is "2 / 3", with a note that only submitted answers count | A-e2e | Passed |
-| TC-QZ-006 | Only verified questions are public | Reviewer preview off | 1. Open Interactive Quizzes 2. Open `#/quiz/ch01-practice` directly | Draft questions are not shown. Message says no verified questions yet | A-unit, A-e2e | Passed |
+| TC-QZ-006 | Only verified questions are public | Reviewer preview off | 1. Open Interactive Quizzes 2. In a test browser, mark one question Draft 3. Open the quiz | Verified quiz is open to visitors. The Draft question is not shown (34 of 35) | A-unit, A-e2e | Passed |
 | TC-QZ-007 | Exam Mode hides answers, mark for review | Exam Mode, section 1.3 | 1. Pick an answer 2. Mark for review | No colors or feedback before submit. "Marked for review" badge shows. Question grid shows the mark | A-unit, A-e2e | Passed |
 | TC-QZ-008 | Review mistakes | Quiz finished with 1 wrong answer | 1. Click "Review mistakes" | Only the wrong question is listed, with explanations | A-e2e | Passed |
 | TC-QZ-009 | Quiz restart | Quiz finished | 1. Click "Restart quiz" | Setup screen shows again. New attempt starts with score 0 | A-e2e | Passed |
@@ -60,4 +60,5 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-REL-003 | Exam Mode scoring with all 35 | Reviewer Mode, no timer | 1. Answer every second question correctly 2. Submit | No answers shown before submit. 18 / 35. Grid 18 green, 17 red. Review mistakes lists 17 | A-rel | Passed |
 | TC-REL-004 | Lesson quiz buttons | Reviewer Mode | 1. On each lesson 1.1–1.5 click "Start Practice Quiz" | Quiz for that section with 6, 6, 7, 10, 6 questions | A-rel | Passed |
 | TC-REL-005 | Release simulation (visitor view after verification) | Test browser marks content as Verified (fake page 999); files unchanged | 1. Open Home, Chapter 01, lessons, quizzes, progress, Chapter 04 2. Phone size | No reviewer labels or warnings. Page numbers shown. Quiz open without Reviewer Mode (35 questions). Progress works. Chapter 04 still Coming Soon. No sideways scroll on phone | A-rel | Passed |
-| TC-REL-006 | Real release with verified data | Coach has verified content | 1. `node tools/check-release.js` 2. Run all suites | Checker says READY. All tests pass | Manual | Blocked (content not verified yet) |
+| TC-REL-006 | Real public view with verified data | Content verified (see verification report) | 1. `node tools/check-release.js` 2. Open Home, Chapter 01, all lessons, coverage, quiz without Reviewer Mode 3. Answer all 35 | Checker says READY. No reviewer labels. Each lesson shows its printed page. Quiz is public with 35 questions. Every feedback panel shows the verified page | A-rel, tool | Passed |
+| TC-VER-001 | Learning objectives match the official syllabus | — | 1. Run unit tests | All 64 LO codes, K-levels, wording and pages match `tests/fixtures/ctfl-v4.0.1-learning-objectives.json` (taken from Syllabus v4.0.1). Totals 14 K1 / 42 K2 / 8 K3 | A-unit | Passed |

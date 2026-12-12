@@ -6,11 +6,11 @@
     "minutes": 60,
     "passScore": 26,
     "readinessTarget": 34,
-    "distributionSource": "Provided by the project owner. Must be checked against the official ISTQB 'Exam Structures and Rules Tables' before it is marked verified.",
-    "distributionVerified": false
+    "distributionSource": "ISTQB Exam Structures & Rules Tables v1.21 (November 9, 2026), CTFL v4.0 table, pp. 5-6. Verified 2026-12-11.",
+    "distributionVerified": true
   },
-  "loListSource": "Learning objective codes, K-levels and wording were entered from the CTFL v4.0 syllabus structure and must be checked against the official Syllabus v4.0.1 PDF.",
-  "loListVerified": false,
+  "loListSource": "ISTQB CTFL Syllabus v4.0.1 (2024-09-15): learning objective lists on pp. 14, 24, 32, 38, 47, 58; K-levels cross-checked with Appendix B, pp. 66-71. Verified 2026-12-11.",
+  "loListVerified": true,
   "chapters": [
     {
       "number": 1,
@@ -18,8 +18,8 @@
       "title": "Fundamentals of Testing",
       "repoFolder": "chapter-01-fundamentals-of-testing",
       "status": "Available",
-      "contentReview": "Pending",
-      "complete": false,
+      "contentReview": "Verified",
+      "complete": true,
       "examQuestions": 8,
       "contentFile": "chapter-01.json",
       "sections": [
@@ -50,168 +50,182 @@
           "section": "1.1.1",
           "kLevel": "K1",
           "text": "Identify typical test objectives",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.1.2",
           "section": "1.1.2",
           "kLevel": "K2",
           "text": "Differentiate testing from debugging",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.2.1",
           "section": "1.2.1",
           "kLevel": "K2",
           "text": "Exemplify why testing is necessary",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.2.2",
           "section": "1.2.2",
           "kLevel": "K1",
           "text": "Recall the relation between testing and quality assurance",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.2.3",
           "section": "1.2.3",
           "kLevel": "K2",
           "text": "Distinguish between root cause, error, defect, and failure",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.3.1",
           "section": "1.3.1",
           "kLevel": "K2",
           "text": "Explain the seven testing principles",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.4.1",
           "section": "1.4.1",
           "kLevel": "K2",
-          "text": "Summarize the different test activities and tasks",
-          "verified": false,
+          "text": "Explain the different test activities and related tasks",
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.4.2",
           "section": "1.4.2",
           "kLevel": "K2",
           "text": "Explain the impact of context on the test process",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.4.3",
           "section": "1.4.3",
           "kLevel": "K2",
           "text": "Differentiate the testware that supports the test activities",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.4.4",
           "section": "1.4.4",
           "kLevel": "K2",
           "text": "Explain the value of maintaining traceability",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.4.5",
           "section": "1.4.5",
           "kLevel": "K2",
           "text": "Compare the different roles in testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.5.1",
           "section": "1.5.1",
           "kLevel": "K2",
           "text": "Give examples of the generic skills required for testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.5.2",
           "section": "1.5.2",
           "kLevel": "K1",
           "text": "Recall the advantages of the whole team approach",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         },
         {
           "code": "FL-1.5.3",
           "section": "1.5.3",
           "kLevel": "K2",
           "text": "Distinguish the benefits and drawbacks of independence of testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
-            "studyNotes": "draft",
-            "practicalExample": "draft",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 14
         }
       ]
     },
@@ -245,120 +259,130 @@
           "section": "2.1.1",
           "kLevel": "K2",
           "text": "Explain the impact of the chosen software development lifecycle on testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 24
         },
         {
           "code": "FL-2.1.2",
           "section": "2.1.2",
           "kLevel": "K1",
           "text": "Recall good testing practices that apply to all software development lifecycles",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 24
         },
         {
           "code": "FL-2.1.3",
           "section": "2.1.3",
           "kLevel": "K1",
           "text": "Recall the examples of test-first approaches to development",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 24
         },
         {
           "code": "FL-2.1.4",
           "section": "2.1.4",
           "kLevel": "K2",
           "text": "Summarize how DevOps might have an impact on testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 24
         },
         {
           "code": "FL-2.1.5",
           "section": "2.1.5",
           "kLevel": "K2",
-          "text": "Explain the shift-left approach",
-          "verified": false,
+          "text": "Explain shift left",
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 24
         },
         {
           "code": "FL-2.1.6",
           "section": "2.1.6",
           "kLevel": "K2",
           "text": "Explain how retrospectives can be used as a mechanism for process improvement",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 24
         },
         {
           "code": "FL-2.2.1",
           "section": "2.2.1",
           "kLevel": "K2",
           "text": "Distinguish the different test levels",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 24
         },
         {
           "code": "FL-2.2.2",
           "section": "2.2.2",
           "kLevel": "K2",
           "text": "Distinguish the different test types",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 24
         },
         {
           "code": "FL-2.2.3",
           "section": "2.2.3",
           "kLevel": "K2",
           "text": "Distinguish confirmation testing from regression testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 24
         },
         {
           "code": "FL-2.3.1",
           "section": "2.3.1",
           "kLevel": "K2",
           "text": "Summarize maintenance testing and its triggers",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 24
         }
       ]
     },
@@ -387,97 +411,105 @@
           "code": "FL-3.1.1",
           "section": "3.1.1",
           "kLevel": "K1",
-          "text": "Recognize types of products that can be examined by the different static test techniques",
-          "verified": false,
+          "text": "Recognize types of work products that can be examined by static testing",
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 32
         },
         {
           "code": "FL-3.1.2",
           "section": "3.1.2",
           "kLevel": "K2",
           "text": "Explain the value of static testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 32
         },
         {
           "code": "FL-3.1.3",
           "section": "3.1.3",
           "kLevel": "K2",
-          "text": "Compare and contrast static and dynamic testing",
-          "verified": false,
+          "text": "Compare and contrast static testing and dynamic testing",
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 32
         },
         {
           "code": "FL-3.2.1",
           "section": "3.2.1",
           "kLevel": "K1",
           "text": "Identify the benefits of early and frequent stakeholder feedback",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 32
         },
         {
           "code": "FL-3.2.2",
           "section": "3.2.2",
           "kLevel": "K2",
           "text": "Summarize the activities of the review process",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 32
         },
         {
           "code": "FL-3.2.3",
           "section": "3.2.3",
           "kLevel": "K1",
           "text": "Recall which responsibilities are assigned to the principal roles when performing reviews",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 32
         },
         {
           "code": "FL-3.2.4",
           "section": "3.2.4",
           "kLevel": "K2",
           "text": "Compare and contrast the different review types",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 32
         },
         {
           "code": "FL-3.2.5",
           "section": "3.2.5",
           "kLevel": "K1",
           "text": "Recall the factors that contribute to a successful review",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 32
         }
       ]
     },
@@ -518,169 +550,183 @@
           "code": "FL-4.1.1",
           "section": "4.1.1",
           "kLevel": "K2",
-          "text": "Distinguish black-box, white-box and experience-based test techniques",
-          "verified": false,
+          "text": "Distinguish black-box test techniques, white-box test techniques and experience-based test techniques",
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.2.1",
           "section": "4.2.1",
           "kLevel": "K3",
           "text": "Use equivalence partitioning to derive test cases",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "repo",
             "exampleLink": "practical-qa-examples/ep-bva-example.md"
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.2.2",
           "section": "4.2.2",
           "kLevel": "K3",
           "text": "Use boundary value analysis to derive test cases",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "repo",
             "exampleLink": "practical-qa-examples/ep-bva-example.md"
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.2.3",
           "section": "4.2.3",
           "kLevel": "K3",
           "text": "Use decision table testing to derive test cases",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "repo",
             "exampleLink": "practical-qa-examples/decision-table-example.md"
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.2.4",
           "section": "4.2.4",
           "kLevel": "K3",
           "text": "Use state transition testing to derive test cases",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "repo",
             "exampleLink": "practical-qa-examples/state-transition-example.md"
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.3.1",
           "section": "4.3.1",
           "kLevel": "K2",
           "text": "Explain statement testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.3.2",
           "section": "4.3.2",
           "kLevel": "K2",
           "text": "Explain branch testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.3.3",
           "section": "4.3.3",
           "kLevel": "K2",
           "text": "Explain the value of white-box testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.4.1",
           "section": "4.4.1",
           "kLevel": "K2",
           "text": "Explain error guessing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.4.2",
           "section": "4.4.2",
           "kLevel": "K2",
           "text": "Explain exploratory testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.4.3",
           "section": "4.4.3",
           "kLevel": "K2",
           "text": "Explain checklist-based testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.5.1",
           "section": "4.5.1",
           "kLevel": "K2",
           "text": "Explain how to write user stories in collaboration with developers and business representatives",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.5.2",
           "section": "4.5.2",
           "kLevel": "K2",
           "text": "Classify the different options for writing acceptance criteria",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 38
         },
         {
           "code": "FL-4.5.3",
           "section": "4.5.3",
           "kLevel": "K3",
           "text": "Use acceptance test-driven development (ATDD) to derive test cases",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 38
         }
       ]
     },
@@ -722,192 +768,208 @@
           "section": "5.1.1",
           "kLevel": "K2",
           "text": "Exemplify the purpose and content of a test plan",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.1.2",
           "section": "5.1.2",
           "kLevel": "K1",
           "text": "Recognize how a tester adds value to iteration and release planning",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.1.3",
           "section": "5.1.3",
           "kLevel": "K2",
           "text": "Compare and contrast entry criteria and exit criteria",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.1.4",
           "section": "5.1.4",
           "kLevel": "K3",
           "text": "Use estimation techniques to calculate the required test effort",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.1.5",
           "section": "5.1.5",
           "kLevel": "K3",
           "text": "Apply test case prioritization",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.1.6",
           "section": "5.1.6",
           "kLevel": "K1",
           "text": "Recall the concepts of the test pyramid",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.1.7",
           "section": "5.1.7",
           "kLevel": "K2",
           "text": "Summarize the testing quadrants and their relationships with test levels and test types",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.2.1",
           "section": "5.2.1",
           "kLevel": "K1",
           "text": "Identify risk level by using risk likelihood and risk impact",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.2.2",
           "section": "5.2.2",
           "kLevel": "K2",
           "text": "Distinguish between project risks and product risks",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.2.3",
           "section": "5.2.3",
           "kLevel": "K2",
-          "text": "Explain how product risk analysis may influence thoroughness and scope of testing",
-          "verified": false,
+          "text": "Explain how product risk analysis may influence thoroughness and test scope",
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.2.4",
           "section": "5.2.4",
           "kLevel": "K2",
           "text": "Explain what measures can be taken in response to analyzed product risks",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.3.1",
           "section": "5.3.1",
           "kLevel": "K1",
           "text": "Recall metrics used for testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.3.2",
           "section": "5.3.2",
           "kLevel": "K2",
           "text": "Summarize the purposes, content, and audiences for test reports",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.3.3",
           "section": "5.3.3",
           "kLevel": "K2",
           "text": "Exemplify how to communicate the status of testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.4.1",
           "section": "5.4.1",
           "kLevel": "K2",
           "text": "Summarize how configuration management supports testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         },
         {
           "code": "FL-5.5.1",
           "section": "5.5.1",
           "kLevel": "K3",
           "text": "Prepare a defect report",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 47
         }
       ]
     },
@@ -937,24 +999,26 @@
           "section": "6.1.1",
           "kLevel": "K2",
           "text": "Explain how different types of test tools support testing",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 58
         },
         {
           "code": "FL-6.2.1",
           "section": "6.2.1",
           "kLevel": "K1",
           "text": "Recall the benefits and risks of test automation",
-          "verified": false,
+          "verified": true,
           "coverage": {
             "studyNotes": "none",
             "practicalExample": "none",
             "exampleLink": null
-          }
+          },
+          "syllabusPage": 58
         }
       ]
     }

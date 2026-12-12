@@ -123,7 +123,8 @@ test('TC-DATA-001 data files: valid questions, LO links, exam split totals 40', 
   assert.strictEqual(loCodes.size, syl.chapters.reduce((a, c) => a + c.learningObjectives.length, 0), 'LO codes unique');
   syl.chapters.forEach((c) => {
     assert.ok(['Available', 'Coming Soon'].includes(c.status));
-    assert.strictEqual(c.complete, false, 'no chapter marked complete before review');
+    if (c.complete) assert.strictEqual(c.contentReview, 'Verified', 'a chapter is complete only after review');
+    if (c.number > 1) { assert.strictEqual(c.status, 'Coming Soon'); assert.strictEqual(c.complete, false); }
   });
   const sets = read('question-sets.json');
   sets.sets.forEach((s) => {
@@ -138,7 +139,12 @@ test('TC-DATA-001 data files: valid questions, LO links, exam split totals 40', 
   });
   const c1 = read('chapter-01.json');
   assert.deepStrictEqual(c1.topics.map((t) => t.id), ['1.1', '1.2', '1.3', '1.4', '1.5']);
-  c1.topics.forEach((t) => assert.strictEqual(t.syllabusPage, null, 'no invented page numbers'));
+  // Printed pages of sections 1.1-1.5 in the official Syllabus v4.0.1 (checked against the PDF page footers)
+  const OFFICIAL_PAGES = { '1.1': '15–16', '1.2': '16–17', '1.3': '17–18', '1.4': '18–21', '1.5': '21–23' };
+  c1.topics.forEach((t) => {
+    assert.strictEqual(t.syllabusPage, OFFICIAL_PAGES[t.id], t.id + ' page');
+    assert.strictEqual(t.reviewStatus, 'Verified');
+  });
 });
 
 test('TC-DATA-002 data bundle (for double-click use) matches the JSON files', () => {
@@ -184,7 +190,13 @@ test('TC-DATA-004 Chapter 01 question bank: 35 questions, 6/6/7/10/6, every LO c
     assert.strictEqual(q.kLevel, k[q.learningObjective], q.id + ' K-level matches its LO');
     q.correctAnswers.forEach((c) => assert.match(q.optionExplanations[c], /^Correct/, q.id + ' correct option explained as correct'));
     q.options.filter((o) => !q.correctAnswers.includes(o.id)).forEach((o) => assert.doesNotMatch(q.optionExplanations[o.id], /^Correct/, q.id + ' wrong option not called correct'));
-    assert.notStrictEqual(q.reviewStatus, 'Verified', 'nothing marked Verified without review');
+    // A Verified question needs a printed page inside its section's page range (Chapter 1 = pp. 15-23)
+    if (q.reviewStatus === 'Verified') {
+      assert.ok(q.kLevelVerified, q.id + ' K-level verified');
+      const pages = String(q.syllabusPage).split('–').map(Number);
+      const RANGE = { '1.1': [15, 16], '1.2': [16, 17], '1.3': [17, 18], '1.4': [18, 21], '1.5': [21, 23] }[q.section.slice(0, 3)];
+      pages.forEach((p) => assert.ok(p >= RANGE[0] && p <= RANGE[1], q.id + ' page ' + q.syllabusPage + ' inside ' + RANGE));
+    }
   });
   const pos = {};
   qs.filter((q) => q.correctAnswers.length === 1).forEach((q) => { pos[q.correctAnswers[0]] = (pos[q.correctAnswers[0]] || 0) + 1; });
@@ -203,4 +215,18 @@ test('TC-LNK-003 links from the site to repository files point to files that exi
   const syl = read('syllabus.json');
   syl.chapters.forEach((c) => assert.ok(fs.existsSync(path.join(repoRoot, c.repoFolder, 'README.md')), c.repoFolder));
   ['bug_report.md', 'content_correction.md', 'feature_request.md'].forEach((t) => assert.ok(fs.existsSync(path.join(repoRoot, '.github', 'ISSUE_TEMPLATE', t)), t));
+});
+
+test('TC-VER-001 learning objectives match the official Syllabus v4.0.1 word for word', () => {
+  const fx = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixtures', 'ctfl-v4.0.1-learning-objectives.json'), 'utf8')).learningObjectives;
+  const syl = read('syllabus.json');
+  const ours = syl.chapters.flatMap((c) => c.learningObjectives.map((l) => ({ chapter: c.number, code: l.code, kLevel: l.kLevel, text: l.text, page: l.syllabusPage })));
+  assert.strictEqual(ours.length, 64);
+  assert.deepStrictEqual(ours, fx.map((l) => ({ chapter: l.chapter, code: l.code, kLevel: l.kLevel, text: l.text, page: l.page })));
+  const k = { K1: 0, K2: 0, K3: 0 };
+  fx.forEach((l) => { k[l.kLevel] += 1; });
+  assert.deepStrictEqual(k, { K1: 14, K2: 42, K3: 8 }, 'totals stated in the syllabus release notes (p. 74)');
+  assert.strictEqual(syl.loListVerified, true);
+  assert.strictEqual(syl.exam.distributionVerified, true);
+  assert.match(syl.exam.distributionSource, /Tables v1\.21/);
 });
