@@ -30,22 +30,26 @@ Avoid wildcard redirect URLs. Use the same hostname throughout a test. The brows
 ## 3. Email and password
 
 1. Under **Authentication → Sign In / Providers**, allow new users, enable Email, require confirmation and set the minimum password length to 8. Leave anonymous sign-in off. Guests stay entirely in their browser.
-2. In **Authentication → Email → Templates**, edit **Confirm signup**. Use this link in the HTML body in place of the default confirmation link.
+2. **Leave both email templates unchanged for initial testing.** Use a project team email. Open the confirmation or reset link in the same browser profile and on the same device where you requested it. Supabase returns a one-time code to the site. The browser needs its locally saved verifier to finish the request. If a mail app opens another browser, request a fresh link and open it in the original browser.
+3. Before public email signup, set up [custom SMTP](https://supabase.com/docs/guides/auth/auth-smtp) with a verified sender. The built-in sender restricts recipients and has low rate limits. Keep credentials in Supabase and disable email link tracking. Google login works independently.
+
+### Optional custom email links after SMTP setup
+
+1. In **Authentication → Email → Templates**, edit **Confirm signup**. Use this link in the HTML body in place of the default confirmation link.
 
 ```html
 <p>Welcome to Study With Me.</p>
 <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=email">Confirm my email</a>
 ```
 
-3. Save. Edit **Reset password** with this link and save.
+2. Save. Edit **Reset password** with this link and save.
 
 ```html
 <p>If you requested a password change, follow this link.</p>
 <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery">Reset my password</a>
 ```
 
-4. The site removes the single-use token from the address bar and waits for a button press before verification. Only confirm a request you initiated. Never share a confirmation or reset URL. While testing localhost, open the email on the computer running the server.
-5. Supabase's built-in sender generally delivers only to project team addresses and has low rate limits. Use your project email for the first test. Before inviting public learners, configure [custom SMTP](https://supabase.com/docs/guides/auth/auth-smtp) with a verified sender domain, disable email link tracking and test delivery. Store SMTP credentials only in Supabase.
+3. The site removes the single-use token from the address bar and waits for a button press before verification. Only confirm a request you initiated. Never share a confirmation or reset URL. While testing localhost, open the email on the computer running the server.
 
 Supabase can mask duplicate sign-ups and unknown emails to protect account privacy. The UI gives a specific duplicate message when the API returns that error, otherwise a neutral message with login and reset options.
 

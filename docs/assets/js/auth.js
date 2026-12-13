@@ -19,6 +19,7 @@
 
   function describe(error) {
     const messages = {
+      pkce_code_verifier_not_found: 'Open the link in the same browser where you requested it, or request a new link.',
       invalid_credentials: 'Incorrect email or password. Try again or reset your password.',
       email_not_confirmed: 'Please confirm your email before logging in.',
       weak_password: 'Use a longer password with a mix of characters.',
@@ -218,7 +219,12 @@
   } else if (token) {
     show(params.get('type') === 'recovery' ? 'recover' : 'verify');
   } else if (code) {
-    run(async auth => { await checked(auth.exchangeCodeForSession(code)); });
+    // Default Supabase emails and Google both return a PKCE code. The SDK
+    // remembers which flow created the verifier in this browser.
+    run(async auth => {
+      const data = await checked(auth.exchangeCodeForSession(code));
+      if (data.redirectType === 'PASSWORD_RECOVERY') show('reset');
+    });
   } else {
     let returning = false;
     try { returning = !!localStorage.getItem(key); } catch (_) { /* Private browsing */ }
