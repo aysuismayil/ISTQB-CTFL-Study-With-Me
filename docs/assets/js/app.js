@@ -115,15 +115,54 @@
     ['#/report', 'Report an Issue']
   ];
 
+  // Decorative line icons. Links retain their own accessible labels.
+  var paths = {
+    home: 'M3 10L12 3l9 7v11h-6v-7H9v7H3Z',
+    'study-plan': 'M3 6h18v15H3zM7 3v6m10-6v6M3 11h18M8 16l2 2 5-5',
+    coverage: 'M9 5H4v16h16V5h-5M9 3h6v5H9zM8 14l3 3 5-6',
+    quizzes: 'M3 3h18v15H9l-6 4zM9 9a3 3 0 1 1 4 3l-1 1m0 2v.1',
+    'practice-exams': 'M5 3h14v18H5zM9 8h6m-6 4h6m-6 4h3',
+    examples: 'M3 7h18v13H3zM8 7V4h8v3M3 12h18m-9 0v3',
+    glossary: 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
+    resources: 'M10 5H4v15h15v-6M13 3h8v8m0-8L10 14',
+    progress: 'M4 20v-6m7 6V9m7 11V4',
+    report: 'M4 22V4q4-2 8 0t8 0v10q-4 2-8 0t-8 0',
+    lock: 'M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3',
+    arrow: 'M4 12h16m-6-6 6 6-6 6',
+    layers: 'M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',
+    tools: 'M3 6h18M3 12h18M3 18h18M7 4v4m10 2v4M9 16v4'
+  };
+
+  function icon(name) {
+    var ns = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('class', 'icon');
+    var path = document.createElementNS(ns, 'path');
+    path.setAttribute('d', paths[name]);
+    svg.appendChild(path);
+    return svg;
+  }
+
   function buildNav(syl) {
     var ul = document.getElementById('nav-list');
     ul.innerHTML = '';
     NAV.forEach(function (n) {
       if (n[0] === 'group') { ul.appendChild(h('li', { class: 'nav-group', text: n[1] })); return; }
-      var a = h('a', { href: n[0] }, [n[1]]);
+      var a = h('a', { href: n[0] });
       if (n[2]) {
         var ch = syl.chapters[n[2] - 1];
-        if (ch && ch.status !== 'Available') a.appendChild(h('span', { class: 'nav-soon', text: '(Coming Soon)' }));
+        a.appendChild(h('span', { class: 'number', text: pad(n[2]) }));
+        a.appendChild(h('span', { text: n[1].split(' — ')[1] }));
+        if (ch && ch.status !== 'Available') {
+          a.appendChild(icon('lock'));
+          a.appendChild(h('span', { class: 'sr-only', text: '(Coming Soon)' }));
+          a.title = 'Coming Soon';
+        }
+      } else {
+        a.appendChild(icon(n[0].slice(2)));
+        a.appendChild(document.createTextNode(n[1]));
       }
       ul.appendChild(h('li', {}, [a]));
     });
@@ -229,9 +268,13 @@
 
   function renderHome(syl, se) {
     var ex = syl.exam;
-    var chapters = h('div', { class: 'grid' }, syl.chapters.map(function (ch) {
+    var chapters = h('div', { class: 'grid chapters' }, syl.chapters.map(function (ch) {
       return h('div', { class: 'card' }, [
-        h('h3', {}, [h('a', { href: '#/chapter/' + ch.number }, ['Chapter ' + pad(ch.number) + ' — ' + ch.title])]),
+        h('div', { class: 'chapter-label' }, [
+          icon(['glossary', 'layers', 'coverage', 'tools', 'examples', 'practice-exams'][ch.number - 1]),
+          'Chapter ' + pad(ch.number)
+        ]),
+        h('h3', {}, [h('a', { href: '#/chapter/' + ch.number }, [ch.title])]),
         h('p', {}, [statusBadge(ch), ' ', ch.status === 'Available' ? reviewBadge(ch) : null]),
         h('p', { text: ch.learningObjectives.length + ' learning objectives · ' + ch.examQuestions + ' exam questions' })
       ]);
@@ -244,20 +287,23 @@
     distRows.push(h('tr', {}, [h('th', { text: 'Total' }), h('th', { text: String(total) })]));
 
     setPage('ISTQB CTFL — Study With Me', [
-      h('p', { class: 'lead', text: 'Learn. Practice. Improve. Prepare together.' }),
-      h('div', { class: 'card', id: 'cert-card' }, [
-        h('p', { style: 'margin:0', text: 'Certification' }),
-        h('p', { class: 'score-big', style: 'font-size:1.4rem', id: 'cert-name', text: syl.certification }),
-        h('p', { style: 'margin:0' }, ['Based on the official ', h('strong', { id: 'syllabus-version', text: 'Syllabus v' + syl.syllabusVersion })])
+      h('section', { class: 'hero' }, [
+        h('div', { id: 'cert-card' }, [
+          h('p', { class: 'version' }, [icon('layers'), 'Based on the official ', h('strong', { id: 'syllabus-version', text: 'Syllabus v' + syl.syllabusVersion })]),
+          h('p', { id: 'cert-name', text: syl.certification })
+        ]),
+        h('p', { class: 'lead', text: 'Learn. Practice. Improve. Prepare together.' }),
+        h('div', { class: 'btn-row' }, [
+          h('a', { class: 'btn', href: '#/chapter/1' }, ['Start Chapter 01', icon('arrow')]),
+          h('a', { class: 'btn secondary', href: '#/progress' }, [icon('progress'), 'My progress'])
+        ])
       ]),
-      h('p', { text: 'Hi, I\'m Aysu Ismayilzada, a QA Engineer. This is my independent study project and learning journal for the CTFL exam. The goal is to cover the full syllabus — every chapter and every learning objective — not just collect practice questions.' }),
-      h('div', { class: 'btn-row' }, [
-        h('a', { class: 'btn', href: '#/chapter/1' }, ['Start Chapter 01']),
-        h('a', { class: 'btn secondary', href: '#/coverage' }, ['See syllabus coverage']),
-        h('a', { class: 'btn secondary', href: '#/progress' }, ['My progress'])
+      h('div', { class: 'section-title' }, [
+        h('h2', { text: 'The six syllabus chapters' }),
+        h('a', { href: '#/coverage' }, ['See syllabus coverage', icon('arrow')])
       ]),
-      h('h2', { text: 'The six syllabus chapters' }),
       chapters,
+      h('p', { text: 'Hi, I\'m Aysu Ismayilzada, a QA Engineer. This is my independent study project and learning journal for the CTFL exam. The goal is to cover the full syllabus — every chapter and every learning objective — not just collect practice questions.' }),
       h('p', { class: 'notice', id: 'release-plan', text: 'Chapter 01 — Fundamentals of Testing is now available, with 35 verified practice questions. This website is released step by step: Chapters 02–06 are Coming Soon.' }),
       h('section', { id: 'final-exam-prep', 'aria-labelledby': 'final-exam-prep-title' }, [
         h('h2', { id: 'final-exam-prep-title', text: se.title }),
@@ -296,7 +342,7 @@
     ];
     setPage('Study Plan', [
       h('p', { class: 'lead', text: 'A simple plan I can actually stick to.' }),
-      h('div', {}, phases.map(function (p) {
+      h('div', { class: 'phases' }, phases.map(function (p) {
         return h('div', { class: 'card' }, [h('h3', { text: p[0] }), h('ul', {}, p[1].map(function (i) { return h('li', { text: i }); }))]);
       })),
       h('h2', { text: 'Weekly routine' }),
