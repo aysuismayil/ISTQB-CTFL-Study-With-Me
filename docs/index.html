@@ -8,6 +8,7 @@
   <link rel="icon" href="data:,">
   <script src="assets/js/theme.js"></script>
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/account.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -36,6 +37,58 @@
     </div>
   </header>
 
+  <aside class="account-strip" aria-label="Study account">
+    <div id="guest-note">You're in guest mode. Progress is saved only on this device. <button id="join">Sign up to sync.</button></div>
+    <button id="login">Log in</button>
+    <div id="member" hidden>
+      <span id="sync-status" role="status"></span>
+      <details>
+        <summary><span id="initial"></span> My account</summary>
+        <div class="user-panel">
+          <strong id="email-label"></strong>
+          <button id="logout">Sign out</button>
+        </div>
+      </details>
+    </div>
+  </aside>
+
+  <dialog id="auth-dialog" aria-labelledby="auth-title" aria-describedby="auth-intro">
+    <button id="close-auth" type="button" aria-label="Close">×</button>
+    <h2 id="auth-title">Log in</h2>
+    <p id="auth-intro">Sign in to save your progress on all your devices.</p>
+    <div id="auth-options">
+      <div class="auth-tabs" role="group" aria-label="Account options">
+        <button id="login-tab" aria-pressed="true">Log in</button>
+        <button id="signup-tab" aria-pressed="false">Sign up</button>
+      </div>
+      <button id="google-login">
+        <svg width="20" height="20" viewBox="0 0 18 18" aria-hidden="true">
+          <path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.49h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.91c1.7-1.57 2.69-3.88 2.69-6.63Z"/>
+          <path fill="#34A853" d="M9 18c2.43 0 4.47-.81 5.96-2.18l-2.91-2.26c-.81.54-1.84.86-3.05.86-2.34 0-4.33-1.58-5.04-3.71H.96v2.33A9 9 0 0 0 9 18Z"/>
+          <path fill="#FBBC05" d="M3.96 10.71a5.4 5.4 0 0 1 0-3.42V4.96H.96a9 9 0 0 0 0 8.08Z"/>
+          <path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58A8.65 8.65 0 0 0 9 0 9 9 0 0 0 .96 4.96l3 2.33A5.32 5.32 0 0 1 9 3.58Z"/>
+        </svg>
+        Continue with Google
+      </button>
+      <div class="divider">or</div>
+    </div>
+    <form id="auth-form">
+      <label>Name (optional)<input id="auth-name" autocomplete="name" maxlength="100"></label>
+      <label>Email<input type="email" id="auth-email" required autocomplete="email"></label>
+      <div id="credentials">
+        <label>Password<input id="auth-pass" type="password" required autocomplete="current-password"></label>
+        <small id="rules">Use at least 8 characters. A long, unique passphrase works well. <span id="strength" role="status"></span></small>
+        <label>Confirm password<input id="auth-confirm" type="password" required autocomplete="new-password"></label>
+        <label class="show-pass"><input type="checkbox" id="show-pass"> Show password</label>
+      </div>
+      <p id="auth-message" role="alert"></p>
+      <button type="submit" id="auth-submit" class="btn">Log in</button>
+    </form>
+    <button id="forgot">Forgot password?</button>
+    <button id="back-login">Back to log in</button>
+    <button id="guest">Continue as guest</button>
+  </dialog>
+
   <div class="layout">
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
       <ul id="nav-list"></ul>
@@ -51,11 +104,15 @@
 
   <footer class="site-footer">
     <p><strong>Disclaimer:</strong> This is an independent educational project created for ISTQB CTFL exam preparation. It is not affiliated with or endorsed by ISTQB. Original practice questions are unofficial and are designed to support learning based on the CTFL Syllabus v4.0.1.</p>
-    <p>ISTQB® is a registered trademark of the International Software Testing Qualifications Board. Progress is saved only in your browser. No tracking, no accounts.</p>
+    <p>ISTQB® is a registered trademark of the International Software Testing Qualifications Board. Guest progress stays in this browser. Signed-in progress syncs through Supabase.</p>
   </footer>
 
   <script src="assets/js/data-bundle.js"></script>
   <script src="assets/js/storage.js"></script>
+  <script src="assets/js/supabase-config.js"></script>
+  <script src="assets/js/merge.js"></script>
+  <script src="assets/js/sync.js"></script>
+  <script src="assets/js/auth.js"></script>
   <script src="assets/js/quiz-engine.js"></script>
   <script src="assets/js/quiz-ui.js"></script>
   <script src="assets/js/app.js"></script>

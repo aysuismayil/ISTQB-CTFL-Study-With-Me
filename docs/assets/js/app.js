@@ -9,6 +9,7 @@
 
   var app = document.getElementById('app');
   var cache = {};
+  var refreshLesson = null;
   var firstRender = true; // don't move focus on first page load, so the skip link stays first
 
   /* Reviewer preview: open the site with ?review=1 to see Draft questions. Never shown to normal visitors. */
@@ -72,6 +73,7 @@
   }
 
   function setPage(title, nodes) {
+    refreshLesson = null;
     QuizUI.stop();
     app.innerHTML = '';
     var h1 = h('h1', { tabindex: '-1', text: title });
@@ -391,8 +393,9 @@
           h('p', {}, [done ? badge('Lesson completed', 'done') : badge('Not completed yet', 'soon'), ' ', topicVerified(t) ? null : badge('Reviewer preview', 'warn')])
         ]);
       }));
+      var finished = content.topics.length && content.topics.every(function (t) { return Progress.isLessonComplete(t.id); });
       setPage(title, [
-        h('p', {}, [statusBadge(ch), ' ', reviewBadge(ch)]),
+        h('p', {}, [statusBadge(ch), ' ', reviewBadge(ch), finished ? badge('Chapter completed', 'done') : null]),
         h('p', { class: 'lead', text: 'Exam questions from this chapter: ' + ch.examQuestions + ' of 40.' }),
         ch.complete ? null : h('div', { class: 'notice warn', id: 'reviewer-preview-notice', text: 'Reviewer preview: this chapter is a first draft, not a completed public lesson. It is not marked complete until its content has been reviewed against the official syllabus. Learning objectives, K-levels and page numbers are not verified yet.' }),
         h('h2', { text: 'Lessons' }),
@@ -408,6 +411,7 @@
     var idx = content.topics.findIndex(function (t) { return t.id === topicId; });
     var t = content.topics[idx];
     if (!t) return pageNotFound();
+    Progress.savePosition('#/chapter/' + ch.number + '/' + t.id);
     var los = ch.learningObjectives.filter(function (lo) { return lo.section.indexOf(t.id + '.') === 0 || lo.section === t.id; });
 
     var doneBtn = h('button', { type: 'button', class: 'btn secondary', id: 'btn-lesson-done', 'aria-pressed': Progress.isLessonComplete(t.id) ? 'true' : 'false' });
@@ -469,6 +473,7 @@
       ])
     ];
     setPage(t.id + ' ' + t.title, nodes);
+    refreshLesson = paintDone;
   }
 
   function coverageCell(v, link) {
@@ -733,7 +738,7 @@
       });
 
       var confirmBox = h('div', { id: 'reset-confirm', hidden: true, class: 'notice warn', role: 'alertdialog', 'aria-label': 'Confirm reset' }, [
-        h('p', { text: 'Delete all saved progress in this browser? This cannot be undone.' }),
+        h('p', { text: Progress.current === Progress.guest ? 'Delete all saved progress in this browser? This cannot be undone.' : 'Reset progress on all your devices? This cannot be undone.' }),
         h('div', { class: 'btn-row' }, [
           h('button', { type: 'button', class: 'btn danger', id: 'btn-reset-yes', onclick: function () { Progress.reset(); route(); } }, ['Yes, reset my progress']),
           h('button', { type: 'button', class: 'btn secondary', id: 'btn-reset-no', onclick: function () { confirmBox.hidden = true; document.getElementById('btn-reset').focus(); } }, ['Cancel'])
@@ -742,9 +747,11 @@
 
       function fmt(e) { return e ? e.correct + ' / ' + e.total + ' (' + e.pct + '%) — ' + e.title + ', ' + e.mode + ' mode' : 'No quiz yet'; }
 
+      var resume = c1.topics.find(function (topic) { return p.position?.path === '#/chapter/1/' + topic.id; });
       setPage('My Progress', [
+        resume ? h('a', { class: 'btn secondary', href: p.position.path, text: 'Resume lesson ' + resume.id + ' — ' + resume.title }) : null,
         h('div', { class: 'notice' }, [
-          'Your progress is saved only in this browser on this device. It does not sync between devices or browsers, and clearing browser data deletes it. No personal information is collected.',
+          Progress.current === Progress.guest ? 'Guest progress is saved in this browser only.' : 'Your account syncs completed lessons and quiz scores across devices.',
           Progress.storageAvailable ? null : h('strong', { text: ' Saving is blocked in this browser, so progress will be lost when you close the page.' })
         ]),
         h('div', { class: 'table-wrap' }, [h('table', { id: 'progress-table' }, [h('tbody', {}, [
@@ -810,5 +817,10 @@
   }
 
   window.addEventListener('hashchange', route);
+  window.addEventListener('progress-refresh', function () {
+    // Never restart an active quiz or move a reader back to the top of a lesson.
+    if (location.hash === '#/progress' || location.hash === '#/chapter/1') route();
+    else if (refreshLesson) refreshLesson();
+  });
   route();
 })();

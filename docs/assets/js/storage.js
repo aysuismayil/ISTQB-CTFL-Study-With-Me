@@ -1,20 +1,20 @@
-/* Study progress, saved only in this browser (LocalStorage).
-   No personal data is collected. If LocalStorage is blocked,
-   progress lives in memory until the page is closed. */
+/* The original v1 key stays guest-only. Account caches are isolated by user id. */
 (function (root) {
   'use strict';
 
-  var KEY = 'istqb-ctfl-swm:progress:v1';
-  var memoryFallback = null;
+  var GUEST_KEY = 'istqb-ctfl-swm:progress:v1';
 
   function emptyProgress() {
     return { version: 1, lessons: {}, quizzes: {}, sections: {} };
   }
 
-  function makeStore(backend) {
+  function makeStore(backend, key, onChange) {
+    var KEY = key || GUEST_KEY;
+    var memoryFallback = null;
+    var writer = root.crypto?.randomUUID?.() || Date.now() + '-' + Math.random();
     function read() {
       try {
-        var raw = backend ? backend.getItem(KEY) : memoryFallback;
+        var raw = memoryFallback || (backend && backend.getItem(KEY));
         if (!raw) return emptyProgress();
         var data = JSON.parse(raw);
         if (!data || data.version !== 1) return emptyProgress();
@@ -27,25 +27,42 @@
       }
     }
 
-    function write(data) {
+    function write(data, silent) {
       var raw = JSON.stringify(data);
       try {
-        if (backend) backend.setItem(KEY, raw); else memoryFallback = raw;
+        if (backend) backend.setItem(KEY, raw);
+        memoryFallback = backend ? null : raw;
         return true;
       } catch (e) {
         memoryFallback = raw;
         return false;
+      } finally {
+        if (!silent && onChange) onChange();
       }
     }
 
     return {
       KEY: KEY,
       get: read,
+      replace: function (data) { return write(data, true); },
+      durable: function () { return !!backend && !memoryFallback; },
+      savePosition: function (path) {
+        var p = read();
+        p.position = { path: path, date: new Date().toISOString() };
+        write(p);
+      },
 
       setLessonComplete: function (topicId, done) {
         var p = read();
         if (done) p.lessons[topicId] = { completed: true, date: new Date().toISOString() };
-        else delete p.lessons[topicId];
+        else {
+          delete p.lessons[topicId];
+          if (key) {
+            p.removed = p.removed || {};
+            p.removed[topicId] = { date: new Date().toISOString() };
+          }
+        }
+        if (done && p.removed) delete p.removed[topicId];
         write(p);
         return p;
       },
@@ -61,6 +78,8 @@
         var pct = result.total ? Math.round((result.correct / result.total) * 100) : 0;
         var entry = { correct: result.correct, total: result.total, pct: pct, mode: result.mode, date: new Date().toISOString() };
         q.title = result.title;
+        if (!q.counts) q.counts = q.latest ? { ['legacy-' + q.latest.date]: q.attempts } : {};
+        q.counts[writer] = (q.counts[writer] || 0) + 1;
         q.attempts += 1;
         q.latest = entry;
         if (!q.best || pct > q.best.pct) q.best = entry;
@@ -84,6 +103,10 @@
       },
 
       reset: function () {
+        if (key) return write({ ...emptyProgress(), resetAt: new Date().toISOString() });
+        this.clear();
+      },
+      clear: function () {
         try { if (backend) backend.removeItem(KEY); } catch (e) { /* ignore */ }
         memoryFallback = null;
       }
@@ -101,7 +124,13 @@
     backend = null;
   }
 
-  var api = makeStore(backend);
+  var guest = makeStore(backend);
+  var api = { guest: guest, KEY: GUEST_KEY, current: guest,
+    account: function (id, changed) { return makeStore(backend, GUEST_KEY + ':' + id, changed); }
+  };
+  ['get', 'setLessonComplete', 'isLessonComplete', 'recordQuiz', 'weakSections', 'reset', 'savePosition'].forEach(function (method) {
+    api[method] = function () { return api.current[method].apply(api.current, arguments); };
+  });
   api.makeStore = makeStore;
   api.storageAvailable = !!backend;
 

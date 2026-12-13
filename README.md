@@ -12,14 +12,14 @@ I'm studying for the exam right now. **I have not taken or passed it yet.** I'll
 
 ### 👉 [Open the website: aysuismayil.github.io/ISTQB-CTFL-Study-With-Me](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/)
 
-> ✅ **Live now** (released December 11, 2026). Free, no sign-up.
+> ✅ **Live now** (released December 11, 2026). Free, no sign-up required.
 >
 > **Start here:** open the website, then go to **Chapter 01 — Fundamentals of Testing**.
 
 What you can do there:
 - 📘 Read **Chapter 01 — Fundamentals of Testing** in simple English, with real QA examples (login, checkout, Jira, Postman)
 - ✅ Practice with **35 original interactive questions** in Study Mode or Exam Mode, with an explanation for every answer
-- 📈 Track your own progress (saved only in your browser)
+- 📈 Track your own progress (local for guests, synced when signed in)
 - 🎯 Follow the roadmap to the four official ISTQB sample exams
 
 **New chapters, practical examples, and quizzes will be added regularly.** Chapters 02–06 are Coming Soon.
@@ -34,7 +34,7 @@ An interactive, beginner-friendly study site built from this repo.
 
 - **Certification:** ISTQB® Certified Tester Foundation Level (CTFL)
 - **Syllabus:** v4.0.1
-- Free, no sign-up, no tracking. Your progress is saved only in your own browser.
+- Free, no sign-up required. Guest progress stays in your browser. Optional accounts use Supabase for login and sync. See the [setup guide](supabase/README.md) and [QA checklist](qa-docs/account-sync.md).
 
 ### How to Start Studying
 1. Open the website and read the **Home** page (exam facts and the six chapters).
