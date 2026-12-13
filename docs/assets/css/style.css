@@ -509,3 +509,24 @@ fieldset { min-inline-size: 0; }
   .option .opt-mark { grid-column: 3; white-space: normal; margin: 0; }
   .btn-row > .btn { flex: auto; }
 }
+
+#theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: var(--surface);
+  color: var(--accent);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  cursor: pointer;
+}
+#theme-toggle:hover { background: var(--accent-soft); }
+:root:not([data-theme="dark"]) .sun, [data-theme="dark"] .moon { display: none; }
+@media (max-width: 380px) {
+  .header-inner { gap: 5px; padding-inline: 8px; }
+  .brand { column-gap: 4px; }
+  .logo { width: 30px; }
+  .header-meta { gap: 4px; }
+  .brand-title { font-size: .88rem; }
+}
