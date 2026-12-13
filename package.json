@@ -7,6 +7,7 @@
     "serve": "python3 -m http.server 8000 --directory docs",
     "test:e2e": "python3 tests/e2e_smoke.py",
     "test:release": "python3 tests/e2e_release.py",
-    "check-release": "node tools/check-release.js"
+    "check-release": "node tools/check-release.js",
+    "test:answers": "python3 tests/e2e_answer_saving.py"
   }
 }

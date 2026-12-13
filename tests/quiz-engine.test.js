@@ -230,3 +230,70 @@ test('TC-VER-001 learning objectives match the official Syllabus v4.0.1 word for
   assert.strictEqual(syl.exam.distributionVerified, true);
   assert.match(syl.exam.distributionSource, /Tables v1\.21/);
 });
+
+/* ---------- Regression: answer saving in Exam Mode (reported 2026-12-13) ----------
+   Report: answers looked selected, but Exam Mode results showed 0/35 unless
+   "Mark for review" was clicked before "Next". These tests lock in that
+   answers are saved on selection, kept on navigation, and counted on submit,
+   with or without Mark for review. */
+
+function realSet() {
+  return E.filterForQuiz(read('questions/chapter-01-practice.json').questions);
+}
+
+test('TC-QZ-015 exam: select -> Next -> Previous keeps the answer', () => {
+  const s = E.createSession([q('q1', ['a']), q('q2', ['b'])], { mode: 'exam' });
+  E.selectOption(s, 'q1', 'c');
+  assert.deepStrictEqual(s.answers.q1, ['c'], 'saved immediately on selection');
+  E.goTo(s, 1);
+  E.goTo(s, 0);
+  assert.deepStrictEqual(s.answers.q1, ['c']);
+  assert.strictEqual(E.answeredCount(s), 1);
+});
+
+test('TC-QZ-016 exam: answers without Mark for review are all counted', () => {
+  const s = E.createSession([q('q1', ['a']), q('q2', ['b']), q('q3', ['c'])], { mode: 'exam' });
+  ['a', 'b', 'd'].forEach((opt, i) => { E.selectOption(s, 'q' + (i + 1), opt); E.goTo(s, i + 1); });
+  assert.deepStrictEqual(s.marked, {}, 'nothing was marked');
+  const res = E.finish(s);
+  assert.strictEqual(res.correct, 2);
+  assert.strictEqual(res.total, 3);
+  assert.deepStrictEqual(res.items.map((it) => it.selected), [['a'], ['b'], ['d']]);
+});
+
+test('TC-QZ-017 exam: answer and review mark both stay after navigation', () => {
+  const s = E.createSession([q('q1', ['a']), q('q2', ['b'])], { mode: 'exam' });
+  E.selectOption(s, 'q1', 'b');
+  E.toggleMark(s, 'q1');
+  E.goTo(s, 1); E.goTo(s, 0);
+  assert.deepStrictEqual(s.answers.q1, ['b']);
+  assert.strictEqual(s.marked.q1, true);
+});
+
+test('TC-QZ-018 exam: mark then unmark never changes the answer', () => {
+  const s = E.createSession([q('q1', ['a'])], { mode: 'exam' });
+  E.selectOption(s, 'q1', 'd');
+  E.toggleMark(s, 'q1');
+  assert.deepStrictEqual(s.answers.q1, ['d']);
+  E.toggleMark(s, 'q1');
+  assert.strictEqual(s.marked.q1, undefined);
+  assert.deepStrictEqual(s.answers.q1, ['d']);
+  // marking an unanswered question does not create an answer either
+  const s2 = E.createSession([q('q1', ['a'])], { mode: 'exam' });
+  E.toggleMark(s2, 'q1');
+  assert.strictEqual(E.answeredCount(s2), 0);
+});
+
+test('TC-QZ-019 exam: all 35 real questions answered with Next only -> not 0/35', () => {
+  const qs = realSet();
+  assert.strictEqual(qs.length, 35);
+  const s = E.createSession(qs, { mode: 'exam' });
+  qs.forEach((x, i) => {
+    x.correctAnswers.forEach((c) => E.selectOption(s, x.id, c)); // pick the right answers
+    E.goTo(s, i + 1);
+  });
+  assert.strictEqual(E.answeredCount(s), 35);
+  const res = E.finish(s);
+  assert.strictEqual(res.total, 35);
+  assert.strictEqual(res.correct, 35, 'every answer counted, none lost');
+});
