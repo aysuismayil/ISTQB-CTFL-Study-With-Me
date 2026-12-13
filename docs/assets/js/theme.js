@@ -7,6 +7,14 @@
     if (localStorage.getItem(key) === 'dark') root.dataset.theme = 'dark';
   } catch (e) { /* Storage is optional. */ }
 
+  if (!location.hash || location.hash === '#/home') {
+    var art = document.createElement('link');
+    art.rel = 'preload';
+    art.as = 'image';
+    art.href = 'assets/images/' + (root.dataset.theme === 'dark' ? 'evening' : 'morning') + '.webp';
+    document.head.appendChild(art);
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     var button = document.getElementById('theme-toggle');
     button.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));

@@ -10,6 +10,7 @@
   var app = document.getElementById('app');
   var cache = {};
   var refreshLesson = null;
+  var refreshRings = null;
   var firstRender = true; // don't move focus on first page load, so the skip link stays first
 
   /* Reviewer preview: open the site with ?review=1 to see Draft questions. Never shown to normal visitors. */
@@ -74,6 +75,7 @@
 
   function setPage(title, nodes) {
     refreshLesson = null;
+    refreshRings = null;
     QuizUI.stop();
     app.innerHTML = '';
     var h1 = h('h1', { tabindex: '-1', text: title });
@@ -268,13 +270,25 @@
     return load('sample-exams.json').then(function (se) { renderHome(syl, se); });
   }
 
+  // Use the same completed lesson IDs as My Progress. No separate stored total.
+  function completionMeter(label, sections) {
+    var done = sections.filter(function (section) { return Progress.isLessonComplete(section.id); }).length;
+    return h('div', { class: 'completion-meter' }, [
+      h('strong', { text: label }),
+      h('span', { text: done + ' / ' + sections.length + ' lessons' }),
+      h('progress', { max: sections.length, value: done, 'aria-label': label })
+    ]);
+  }
+
   function renderHome(syl, se) {
     var ex = syl.exam;
     var chapters = h('div', { class: 'grid chapters' }, syl.chapters.map(function (ch) {
       return h('div', { class: 'card' }, [
         h('div', { class: 'chapter-label' }, [
           icon(['glossary', 'layers', 'coverage', 'tools', 'examples', 'practice-exams'][ch.number - 1]),
-          'Chapter ' + pad(ch.number)
+          'Chapter ' + pad(ch.number),
+          h('span', { class: 'ring', 'data-chapter': ch.number, role: 'img' },
+            ch.status === 'Available' ? [] : [icon('lock')])
         ]),
         h('h3', {}, [h('a', { href: '#/chapter/' + ch.number }, [ch.title])]),
         h('p', {}, [statusBadge(ch), ' ', ch.status === 'Available' ? reviewBadge(ch) : null]),
@@ -290,6 +304,7 @@
 
     setPage('ISTQB CTFL — Study With Me', [
       h('section', { class: 'hero' }, [
+        h('div', { class: 'forest', 'aria-hidden': 'true' }),
         h('div', { id: 'cert-card' }, [
           h('p', { class: 'version' }, [icon('layers'), 'Based on the official ', h('strong', { id: 'syllabus-version', text: 'Syllabus v' + syl.syllabusVersion })]),
           h('p', { id: 'cert-name', text: syl.certification })
@@ -333,6 +348,19 @@
       ex.distributionVerified ? h('p', { id: 'distribution-source', text: 'Source: ISTQB Exam Structures & Rules Tables v1.21, CTFL v4.0 table. Always check the latest official document.' }) : h('p', { class: 'notice warn', text: 'Not verified yet: this split must still be checked against the official ISTQB "Exam Structures and Rules Tables". Always check the official document.' }),
       h('p', {}, ['Official documents: ', ext(OFFICIAL_CTFL, 'ISTQB CTFL v4.0 page')])
     ]);
+    refreshRings = function () {
+      var lessons = Progress.get().lessons;
+      chapters.querySelectorAll('.ring').forEach(function (ring) {
+        var chapter = syl.chapters.find(function (ch) { return ch.number === Number(ring.dataset.chapter); });
+        var done = chapter.sections.filter(function (section) { return lessons[section.id]; }).length;
+        var pct = Math.round(100 * done / chapter.sections.length);
+        var locked = chapter.status !== 'Available';
+        ring.style.setProperty('--complete', pct + '%');
+        ring.setAttribute('aria-label', locked ? 'Coming soon' : done + ' of ' + chapter.sections.length + ' lessons completed');
+        if (!locked) ring.textContent = pct + '%';
+      });
+    };
+    refreshRings();
   }
 
   function pageStudyPlan() {
@@ -398,6 +426,7 @@
         h('p', {}, [statusBadge(ch), ' ', reviewBadge(ch), finished ? badge('Chapter completed', 'done') : null]),
         h('p', { class: 'lead', text: 'Exam questions from this chapter: ' + ch.examQuestions + ' of 40.' }),
         ch.complete ? null : h('div', { class: 'notice warn', id: 'reviewer-preview-notice', text: 'Reviewer preview: this chapter is a first draft, not a completed public lesson. It is not marked complete until its content has been reviewed against the official syllabus. Learning objectives, K-levels and page numbers are not verified yet.' }),
+        completionMeter('Chapter progress', content.topics),
         h('h2', { text: 'Lessons' }),
         topics,
         h('div', { class: 'btn-row' }, [h('a', { class: 'btn', href: '#/quiz/ch01-practice' }, ['Start chapter practice quiz'])]),
@@ -748,7 +777,9 @@
       function fmt(e) { return e ? e.correct + ' / ' + e.total + ' (' + e.pct + '%) — ' + e.title + ', ' + e.mode + ' mode' : 'No quiz yet'; }
 
       var resume = c1.topics.find(function (topic) { return p.position?.path === '#/chapter/1/' + topic.id; });
+      var available = syl.chapters.filter(function (ch) { return ch.status === 'Available'; });
       setPage('My Progress', [
+        completionMeter('Overall progress', available.flatMap(function (ch) { return ch.sections; })),
         resume ? h('a', { class: 'btn secondary', href: p.position.path, text: 'Resume lesson ' + resume.id + ' — ' + resume.title }) : null,
         h('div', { class: 'notice' }, [
           Progress.current === Progress.guest ? 'Guest progress is saved in this browser only.' : 'Your account syncs completed lessons and quiz scores across devices.',
@@ -816,11 +847,22 @@
     }).catch(showError);
   }
 
+  // Only fine pointers need the card edge highlight.
+  if (matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
+    app.addEventListener('pointermove', function (event) {
+      var card = event.target.closest('.card');
+      if (!card) return;
+      var rect = card.getBoundingClientRect();
+      card.style.setProperty('--x', event.clientX - rect.left + 'px');
+      card.style.setProperty('--y', event.clientY - rect.top + 'px');
+    });
+  }
   window.addEventListener('hashchange', route);
   window.addEventListener('progress-refresh', function () {
     // Never restart an active quiz or move a reader back to the top of a lesson.
     if (location.hash === '#/progress' || location.hash === '#/chapter/1') route();
     else if (refreshLesson) refreshLesson();
+    else if (refreshRings) refreshRings();
   });
   route();
 })();
