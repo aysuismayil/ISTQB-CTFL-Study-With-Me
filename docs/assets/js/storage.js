@@ -2,15 +2,14 @@
 (function (root) {
   'use strict';
 
-  var KEY = 'istqb-ctfl-swm:progress:v1';
-
+  var GUEST_KEY = 'istqb-ctfl-swm:progress:v1';
 
   function emptyProgress() {
     return { version: 1, lessons: {}, quizzes: {}, sections: {} };
   }
 
   function makeStore(backend, key, onChange) {
-    var KEY = key || 'istqb-ctfl-swm:progress:v1';
+    var KEY = key || GUEST_KEY;
     var memoryFallback = null;
     var writer = root.crypto?.randomUUID?.() || Date.now() + '-' + Math.random();
     function read() {
@@ -126,8 +125,8 @@
   }
 
   var guest = makeStore(backend);
-  var api = { guest: guest, KEY: KEY, current: guest,
-    account: function (id, changed) { return makeStore(backend, KEY + ':' + id, changed); }
+  var api = { guest: guest, KEY: GUEST_KEY, current: guest,
+    account: function (id, changed) { return makeStore(backend, GUEST_KEY + ':' + id, changed); }
   };
   ['get', 'setLessonComplete', 'isLessonComplete', 'recordQuiz', 'weakSections', 'reset', 'savePosition'].forEach(function (method) {
     api[method] = function () { return api.current[method].apply(api.current, arguments); };
