@@ -6,6 +6,7 @@
   <title>ISTQB CTFL — Study With Me</title>
   <meta name="description" content="An independent, beginner-friendly study platform for the ISTQB CTFL Syllabus v4.0.1. Lessons, practice quizzes, and progress tracking.">
   <link rel="icon" href="data:,">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <script src="assets/js/theme.js"></script>
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/account.css">
@@ -18,20 +19,21 @@
       <div class="brand">
         <svg class="logo" aria-hidden="true" viewBox="0 0 40 40">
           <path fill="none" stroke="var(--bg)" stroke-width="2.3" stroke-linejoin="round" d="M20 15Q14 11 7 12v16q7-1 13 3 6-4 13-3V16M20 15v16"/>
-          <path fill="none" stroke="var(--warm)" stroke-width="3" d="m23 10 3 3 7-7"/>
+          <path fill="none" stroke="var(--glacier)" stroke-width="3" d="m23 10 3 3 7-7"/>
         </svg>
         <a href="#/home" class="brand-title">ISTQB CTFL — Study With Me</a>
         <p class="brand-subtitle">Learn. Practice. Improve. Prepare together.</p>
       </div>
       <div class="header-meta">
         <span class="owner">By Aysu Ismayilzada</span>
-        <a class="gh-link" href="https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me" target="_blank" rel="noopener">GitHub repo <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+        <a class="gh-link" aria-label="GitHub repo" href="https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me" target="_blank" rel="noopener">GitHub repo <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
         <button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
             <path class="moon" d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/>
             <path class="sun" d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
           </svg>
         </button>
+        <button id="login" class="btn">Log in</button>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       </div>
     </div>
@@ -39,7 +41,6 @@
 
   <aside class="account-strip" aria-label="Study account">
     <div id="guest-note">You're in guest mode. Progress is saved only on this device. <button id="join">Sign up to sync.</button></div>
-    <button id="login">Log in</button>
     <div id="member" hidden>
       <span id="sync-status" role="status"></span>
       <details>
@@ -54,6 +55,9 @@
 
   <dialog id="auth-dialog" aria-labelledby="auth-title" aria-describedby="auth-intro">
     <button id="close-auth" type="button" aria-label="Close">×</button>
+    <svg class="icon account-mark" aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3M9 20l3-3 3 3M4 10l4-1-1-4M20 14l-4 1 1 4M4 14l4 1-1 4M20 10l-4-1 1-4"/>
+    </svg>
     <h2 id="auth-title">Log in</h2>
     <p id="auth-intro">Sign in to save your progress on all your devices.</p>
     <div id="auth-options">

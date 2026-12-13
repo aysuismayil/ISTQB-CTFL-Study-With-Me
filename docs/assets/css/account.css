@@ -88,3 +88,53 @@ body:has(#auth-dialog[open]) { overflow: hidden; }
 #auth-message.error { color: var(--incorrect); }
 #auth-submit, #forgot, #guest, #back-login { width: 100%; margin-top: 6px; }
 #auth-dialog button:disabled { cursor: wait; opacity: .7; }
+
+.account-strip {
+  background: color-mix(in srgb,var(--accent-soft) 65%,var(--surface));
+  padding-block: 2px;
+  font-size: .82rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+#member details { z-index: 5; }
+#auth-dialog {
+  background: linear-gradient(155deg,var(--accent-soft),transparent 27%),
+    color-mix(in srgb,var(--surface) 94%,transparent);
+  backdrop-filter: blur(22px);
+  box-shadow: 0 22px 85px #0e243e45, inset 0 1px #ffffff40;
+  border-radius: 24px;
+}
+#auth-dialog::backdrop { background: #10223b70; backdrop-filter: blur(6px); }
+.account-mark {
+  width: 42px;
+  height: 42px;
+  margin-bottom: 14px;
+  padding: 9px;
+  border-radius: 14px;
+  color: var(--button-text);
+  background: var(--accent);
+}
+#auth-dialog h2 { font-size: 1.75rem; }
+#auth-form input:not([type="checkbox"]) { font-family: Inter, system-ui, sans-serif; }
+#auth-submit { min-height: 46px; }
+@media (max-width:680px) {
+  .account-strip { font-size: .76rem; padding: 7px 12px; }
+  #join { padding: 0 2px; min-height: 24px; }
+  #guest-note { text-wrap: balance; }
+  .user-panel { right: 0; }
+  #member { width: 100%; justify-content: space-between; }
+  #sync-status { text-align: left; }
+}
+
+/* Leave room for the submit action on a phone, including sign-up. */
+@media (max-height:920px) {
+  #auth-dialog { padding: 18px 22px; max-height: 96dvh; }
+  #auth-dialog .account-mark { float: left; width: 34px; height: 34px; padding: 7px; margin: 0 10px 4px 0; }
+  #auth-dialog h2 { font-size: 1.4rem; line-height: 34px; }
+  #auth-intro { clear: both; font-size: .87rem; margin-bottom: 10px; }
+  #auth-dialog #google-login { margin: 10px 0 5px; }
+  #auth-form label:not([hidden]) { margin-top: 6px; font-size: .85rem; }
+  #auth-form input:not([type="checkbox"]) { padding: 8px 10px; }
+  #rules { display: inline-block; line-height: 1.4; margin-top: 4px; }
+  #rules[hidden], #auth-message:empty { display: none; }
+}
