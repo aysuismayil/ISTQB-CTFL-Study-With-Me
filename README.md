@@ -1,6 +1,6 @@
 # How to Pass ISTQB CTFL — Study With Me
 
-Hi, I'm Aysu, a Manual QA Engineer. This repository is my study journal for the **ISTQB® Certified Tester Foundation Level (CTFL)** certification, based on **Syllabus v4.0.1**.
+Hi, I'm Aysu, a QA Engineer. This repository is my study journal for the **ISTQB® Certified Tester Foundation Level (CTFL)** certification, based on **Syllabus v4.0.1**.
 
 I'm studying for the exam right now. **I have not taken or passed it yet.** I'll update this repo as I go: notes, practice results, mistakes, and lessons learned. I hope it helps other QA people who are getting ready for the same exam.
 
