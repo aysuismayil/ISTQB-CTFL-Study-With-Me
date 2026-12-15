@@ -198,7 +198,7 @@ More details, including document versions: [resources](resources/)
 ### Video lessons
 
 - [Software Testing Mentor — ISTQB video playlist 1](https://www.youtube.com/watch?v=g_6HGXqTkw0&list=PLL34mf651faPON2szXlzCsTTYl3mh3s-T)
-- [Software Testing Mentor — ISTQB video playlist 2](https://www.youtube.com/watch?v=Kal6nTTm2Vs&list=PLL34mf651faPxnFJqvdrJ7IwzZiYKA-WK)
+- [ISTQB video playlist 2](https://www.youtube.com/watch?v=Kal6nTTm2Vs&list=PLL34mf651faPxnFJqvdrJ7IwzZiYKA-WK)
 - [TM SQUARE — ISTQB Foundation 4.0 tutorials](https://www.youtube.com/watch?v=bIbkdmHJoHs&list=PLj5VKaW115t0LT-7DICjHkGuxdTEqFI91)
 
 Video lessons may follow an older syllabus. For exam terms, question formats, and rules, use the current official documents.
