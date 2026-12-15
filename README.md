@@ -1,6 +1,6 @@
 # How to Pass ISTQB CTFL — Study With Me
 
-Hi, I'm Aysu, a Manual QA Engineer. This repository is my study journal for the **ISTQB® Certified Tester Foundation Level (CTFL)** certification, based on **Syllabus v4.0.1**.
+Hi, I'm Aysu, a QA Engineer. This repository is my study journal for the **ISTQB® Certified Tester Foundation Level (CTFL)** certification, based on **Syllabus v4.0.1**.
 
 I'm studying for the exam right now. **I have not taken or passed it yet.** I'll update this repo as I go: notes, practice results, mistakes, and lessons learned. I hope it helps other QA people who are getting ready for the same exam.
 
@@ -68,12 +68,23 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 
 **For reviewers:** open the site with `?review=1` at the end of the URL (for example `.../ISTQB-CTFL-Study-With-Me/?review=1#/quizzes`) to preview Draft questions. Use `?review=0` to turn it off.
 
-### Final Exam Preparation — Official ISTQB Sample Exams
-After all six chapters, the plan is to practice with the **four official ISTQB CTFL sample exams (A, B, C, D)** — 160 official questions in total. Each one has 40 questions and 60 minutes. Official passing score: 26/40 (65%). Recommended readiness target: 34/40 (85%) — this is the project's recommendation, not an official rule.
+## 🎯 Final Exam Preparation — Official ISTQB Sample Exams
 
-- They are **official ISTQB materials**. The site only links to them. Official questions and answer keys are never copied here.
-- They are different from this site's **chapter quizzes**, which are original, unofficial, and interactive.
-- Status on the site: Coming Soon. To add an official link, set `officialUrl` for that exam in `docs/data/sample-exams.json`, then run `node tools/build-data-bundle.js`.
+> [!IMPORTANT]
+> **After all six chapters:** practice with the four official ISTQB CTFL sample exams. Together, they have **160 questions**.
+
+| Official sample exam | Questions | Time | Website status |
+|---|---:|---:|---|
+| Exam A | 40 | 60 minutes | Coming Soon |
+| Exam B | 40 | 60 minutes | Coming Soon |
+| Exam C | 40 | 60 minutes | Coming Soon |
+| Exam D | 40 | 60 minutes | Coming Soon |
+
+**Official passing score:** 26/40 (65%). **My readiness target:** 34/40 (85%). The readiness target is my own study goal, not an official rule.
+
+- These are [official ISTQB materials](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/). The site will link to them; it will not copy the questions or answer keys.
+- This site's chapter quizzes are original, unofficial practice questions.
+- The sample exam links on the site are Coming Soon. To add an official link, set `officialUrl` in `docs/data/sample-exams.json`, then run `node tools/build-data-bundle.js`.
 
 ### Content Verification
 Chapter 01 lessons, all 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Details: [content verification report](qa-docs/content-verification-report.md).
@@ -176,11 +187,21 @@ More details, including document versions: [resources](resources/)
 
 ## Additional Practice Resources (Third-Party)
 
-⚠️ These sites are **not official ISTQB materials.** I use them only for extra practice. Their questions may not match the real exam or the newest syllabus. When something disagrees with the syllabus, **the syllabus wins.**
+⚠️ These resources are **not official ISTQB materials**. Use them for extra study and check answers and exam rules against the current [official syllabus](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/).
 
-- [Expand Testing — ISTQB practice](https://istqb.expandtesting.com/)
-- [TrustEd Institute — CTFL practice](https://trustedinstitute.com/practice/istqb-ctfl)
-- [Mock Exam Network](https://mockexamnetwork.com/)
+### Practice quizzes and mock exams
+
+- [Expand Testing — ISTQB sample quiz 1](https://istqb.expandtesting.com/istqb-foundation-level/quiz-sample-1/exam?lang=en)
+- [TrustEd Institute — CTFL practice](https://trustedinstitute.com/practice/istqb-ctfl/)
+- [Mock Exam Network — CTFL practice and mock exams](https://mockexamnetwork.com/)
+
+### Video lessons
+
+- [Software Testing Mentor — ISTQB video playlist 1](https://www.youtube.com/watch?v=g_6HGXqTkw0&list=PLL34mf651faPON2szXlzCsTTYl3mh3s-T)
+- [ISTQB video playlist 2](https://www.youtube.com/watch?v=Kal6nTTm2Vs&list=PLL34mf651faPxnFJqvdrJ7IwzZiYKA-WK)
+- [TM SQUARE — ISTQB Foundation 4.0 tutorials](https://www.youtube.com/watch?v=bIbkdmHJoHs&list=PLj5VKaW115t0LT-7DICjHkGuxdTEqFI91)
+
+Video lessons may follow an older syllabus. For exam terms, question formats, and rules, use the current official documents.
 
 ---
 
