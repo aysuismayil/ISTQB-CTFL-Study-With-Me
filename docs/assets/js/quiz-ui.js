@@ -208,7 +208,7 @@
       if (!last) row.appendChild(h('button', { type: 'button', class: 'btn secondary', id: 'btn-next', onclick: function () { E.goTo(s, s.index + 1); render({ focus: 'heading' }); } }, ['Next →']));
       row.appendChild(h('button', { type: 'button', class: last ? 'btn' : 'btn secondary', id: 'btn-finish', onclick: finishQuiz }, ['Finish quiz']));
     } else {
-      row.appendChild(h('button', { type: 'button', class: 'btn secondary', id: 'btn-mark', 'aria-pressed': s.marked[q.id] ? 'true' : 'false', onclick: function () { E.toggleMark(s, q.id); render({ focus: 'btn-mark' }); } }, [s.marked[q.id] ? 'Unmark review' : 'Mark for review']));
+      row.appendChild(h('button', { type: 'button', class: 'btn secondary', id: 'btn-mark', 'aria-pressed': s.marked[q.id] ? 'true' : 'false', onclick: function () { E.toggleMark(s, q.id); render({ focus: 'btn-mark' }); } }, [s.marked[q.id] ? 'Unmark for review' : 'Mark for review']));
       if (!last) row.appendChild(h('button', { type: 'button', class: 'btn secondary', id: 'btn-next', onclick: function () { E.goTo(s, s.index + 1); render({ focus: 'heading' }); } }, ['Next →']));
       row.appendChild(h('button', { type: 'button', class: 'btn', id: 'btn-submit-exam', onclick: function () { ctx.confirmSubmit = true; render({ focus: 'btn-confirm-yes' }); } }, ['Submit exam']));
     }

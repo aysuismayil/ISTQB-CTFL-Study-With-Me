@@ -4,7 +4,27 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 7 — 2026-12-11 (current) — post-deployment smoke test on the live website
+## Run 8 — 2026-12-13 (current) — Exam Mode answer-saving bug investigation
+**Report:** in Exam Mode on desktop Chrome (live site), answers looked selected, but the result showed 0/35. Answers seemed to count only after "Mark for review" was clicked before "Next".
+**Build under test:** `main` at `a5abeed`, branch `fix/exam-answer-saving-regression`.
+**Environment:** Playwright + Google Chrome (headless), 1280 × 900 and 390 × 844 (touch). Plus the owner's own Chrome 157 on macOS against the live site.
+
+| # | Check | Result |
+|---|---|---|
+| 1 | Live site serves the same `quiz-ui.js`, `quiz-engine.js`, `app.js`, `style.css` as `main` (byte length + hash match) | Same |
+| 2 | Quiz engine and quiz UI code unchanged since v1.0 (`fdc2bce`); the redesign only changed `app.js` icons/layout, theme and CSS | Confirmed — no older build or cached file can change answer saving |
+| 3 | Live site, owner's Chrome: Exam Mode, real mouse clicks, answer + Next × 35, no Mark for review, Submit | Not reproduced: Answered 1/35 … 35/35, "Unanswered: 0", every answer scored |
+| 4 | Headless Chrome, desktop + mobile: radio click, card click, text click, tap | Not reproduced |
+| 5 | Randomized stress test: 8 runs × 150 steps (select, Next, Previous, Mark/Unmark, grid jump, arrow keys), screen vs state checked after every step | Not reproduced — 0 mismatches |
+| 6 | New regression suite `tests/e2e_answer_saving.py` (TC-QZ-015…019, desktop + mobile) | 26 / 26 passed |
+| 7 | New unit tests TC-QZ-015…019 | 19 / 19 unit tests passed |
+| 8 | Planted the reported bug (Next drops the answer unless marked) to prove the tests catch it | Unit: 3 failed. Browser: 14 failed ("1 / 35"). Code restored |
+| 9 | Existing suites: `e2e_smoke.py`, `e2e_release.py`, `check-release.js` | 63 / 63, 30 / 30, READY |
+
+**Conclusion:** no defect found in answer saving. Code review: "Mark for review" only toggles `marked[qid]`; nothing in the code reads the screen to save an answer, so marking cannot make an answer count. Root cause of the report is still open — see the pull request for what is needed to reproduce it.
+**Side effect:** check 3 added one exam attempt to the owner's saved progress. The quiz record (attempts, best, latest) was restored. Per-section scores still show that test run until the next quiz is finished.
+
+## Run 7 — 2026-12-11 — post-deployment smoke test on the live website
 **URL:** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/ (GitHub Pages, `main` / `/docs`, merge commit `9132c3b`)
 **Environment:** Google Chrome 157 on macOS (the owner's own browser). The test was a script run in the live page. The tester's saved study progress was backed up before the run and restored after it (confirmed).
 **Why in the owner's browser:** the automated test environment cannot reach github.io, so the Playwright suites cannot run against the live site.

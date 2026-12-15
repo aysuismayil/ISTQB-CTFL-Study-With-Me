@@ -3,7 +3,7 @@
 **Feature under test:** ISTQB CTFL — Study With Me website (`docs/`)
 **Last automated run:** 2026-12-11 (run 7, post-deployment smoke test on the live website)
 
-Automation also includes `A-rel` = `tests/e2e_release.py` (release suite).
+Automation also includes `A-rel` = `tests/e2e_release.py` (release suite) and `A-ans` = `tests/e2e_answer_saving.py` (Exam Mode answer-saving regression, desktop and mobile).
 **Test basis:** Project requirements in the main README and [test plan](test-plan.md)
 **Status values:** Passed · Failed · Not run · Blocked
 **Rule:** A test case is marked Passed only if it was actually executed. See the [test execution report](test-execution-report.md).
@@ -37,6 +37,11 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-QZ-012 | Invalid question data is skipped | Edit a question file: bad correct id, 1 option, unknown status, duplicate id | 1. Validate the set | Invalid questions are rejected with clear errors; valid ones still load | A-unit | Passed (unit level only) |
 | TC-QZ-013 | Invalid question data in the browser | Put a broken question in the JSON | 1. Open the quiz | Broken question is skipped, warning in console, page does not crash | Manual | Not run |
 | TC-QZ-014 | Reviewer preview toggle only in reviewer build | 1) Normal site 2) Build with `SWM_PREVIEW_BUILD = true` | 1. Open Interactive Quizzes on each 2. In the reviewer build, turn preview on, then off | Normal site has no toggle. Reviewer build: ON shows Draft questions with a warning banner, OFF hides them | A-e2e | Passed |
+| TC-QZ-015 | Exam Mode: answer kept after Next and Previous | Exam Mode, no timer | 1. Click an answer 2. Click Next 3. Click Previous | The same answer is still selected. "Answered: 1 / 35". Desktop and mobile | A-unit, A-ans | Passed |
+| TC-QZ-016 | Exam Mode: answers counted without Mark for review | Exam Mode, no timer | 1. Answer Q1–Q3 (radio, card, text) with Next, never Mark 2. Submit exam | Submit box: "Unanswered: 32. Marked for review: 0". Review shows 32 "Not answered". Desktop and mobile | A-unit, A-ans | Passed |
+| TC-QZ-017 | Exam Mode: answer and review mark both kept | Exam Mode | 1. Click an answer 2. Mark for review 3. Next 4. Return with the question grid | Answer still selected, "Marked for review" badge, button says "Unmark for review". Desktop and mobile | A-unit, A-ans | Passed |
+| TC-QZ-018 | Exam Mode: mark then unmark keeps the answer | Exam Mode | 1. Click an answer 2. Mark for review 3. Unmark for review | Answer still selected, "Answered: 1", button back to "Mark for review". Marking an unanswered question does not create an answer. Desktop and mobile | A-unit, A-ans | Passed |
+| TC-QZ-019 | Exam Mode: 35 answers with Next only are all counted | Exam Mode, all 35 questions | 1. Answer every question with answer clicks and Next only 2. Submit exam | "Answered: 35 / 35", "Unanswered: 0", result 35 / 35 (never 0 / 35). Result kept after refresh on the Progress page. Desktop and mobile | A-unit, A-ans | Passed |
 | TC-PR-001 | Progress saving | Fresh browser | 1. Mark lesson 1.1 complete 2. Finish 2 quizzes 3. Open My Progress 4. Reload | Shows 1 / 5 lessons, 2 attempts, latest and best scores, weak topics. Data still there after reload | A-unit, A-e2e | Passed |
 | TC-PR-002 | LocalStorage reset | Progress exists | 1. Click Reset 2. Cancel 3. Click Reset 4. Confirm | Cancel keeps data. Confirm clears it (0 / 5) | A-e2e | Passed |
 | TC-PR-003 | Corrupt saved data | Put invalid JSON in the LocalStorage key | 1. Open My Progress | Page loads with empty progress, no crash | A-unit | Passed (unit level only) |
