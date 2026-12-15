@@ -68,12 +68,23 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 
 **For reviewers:** open the site with `?review=1` at the end of the URL (for example `.../ISTQB-CTFL-Study-With-Me/?review=1#/quizzes`) to preview Draft questions. Use `?review=0` to turn it off.
 
-### Final Exam Preparation — Official ISTQB Sample Exams
-After all six chapters, the plan is to practice with the **four official ISTQB CTFL sample exams (A, B, C, D)** — 160 official questions in total. Each one has 40 questions and 60 minutes. Official passing score: 26/40 (65%). Recommended readiness target: 34/40 (85%) — this is the project's recommendation, not an official rule.
+## 🎯 Final Exam Preparation — Official ISTQB Sample Exams
 
-- They are **official ISTQB materials**. The site only links to them. Official questions and answer keys are never copied here.
-- They are different from this site's **chapter quizzes**, which are original, unofficial, and interactive.
-- Status on the site: Coming Soon. To add an official link, set `officialUrl` for that exam in `docs/data/sample-exams.json`, then run `node tools/build-data-bundle.js`.
+> [!IMPORTANT]
+> **After all six chapters:** practice with the four official ISTQB CTFL sample exams. Together, they have **160 questions**.
+
+| Official sample exam | Questions | Time | Website status |
+|---|---:|---:|---|
+| Exam A | 40 | 60 minutes | Coming Soon |
+| Exam B | 40 | 60 minutes | Coming Soon |
+| Exam C | 40 | 60 minutes | Coming Soon |
+| Exam D | 40 | 60 minutes | Coming Soon |
+
+**Official passing score:** 26/40 (65%). **My readiness target:** 34/40 (85%). The readiness target is my own study goal, not an official rule.
+
+- These are [official ISTQB materials](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/). The site will link to them; it will not copy the questions or answer keys.
+- This site's chapter quizzes are original, unofficial practice questions.
+- The sample exam links on the site are Coming Soon. To add an official link, set `officialUrl` in `docs/data/sample-exams.json`, then run `node tools/build-data-bundle.js`.
 
 ### Content Verification
 Chapter 01 lessons, all 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Details: [content verification report](qa-docs/content-verification-report.md).
