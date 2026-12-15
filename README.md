@@ -174,7 +174,13 @@ More details, including document versions: [resources](resources/)
 
 ---
 
-## Additional Practice Resources (Third-Party)
+## Study resources and interview practice
+
+[Try the QA interview scenario](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/resources) · [Browse three YouTube playlists](resources/README.md#youtube-playlists) · [Take Expand Testing Sample 1 in English](https://istqb.expandtesting.com/istqb-foundation-level/quiz-sample-1/exam?lang=en)
+
+**Chapter 01 challenge:** Can you explain the difference between testing and debugging using a double charge at checkout? Give your answer before opening the explanation.
+
+### Additional practice resources (third-party)
 
 ⚠️ These sites are **not official ISTQB materials.** I use them only for extra practice. Their questions may not match the real exam or the newest syllabus. When something disagrees with the syllabus, **the syllabus wins.**
 

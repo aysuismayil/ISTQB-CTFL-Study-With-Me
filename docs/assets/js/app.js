@@ -114,7 +114,7 @@
     ['#/examples', 'Practical QA Examples'],
     ['#/glossary', 'Glossary'],
     ['group', 'More'],
-    ['#/resources', 'Official Resources'],
+    ['#/resources', 'Study Resources'],
     ['#/progress', 'My Progress'],
     ['#/report', 'Report an Issue']
   ];
@@ -737,15 +737,48 @@
       ['ASTQB — exam information', 'https://astqb.org/istqb-exam/'],
       ['AT*SQA — educational resources', 'https://atsqa.org/educational-resources']
     ];
-    setPage('Official Resources', [
+    var playlists = [
+      'https://www.youtube.com/watch?v=g_6HGXqTkw0&list=PLL34mf651faPON2szXlzCsTTYl3mh3s-T',
+      'https://www.youtube.com/watch?v=Kal6nTTm2Vs&list=PLL34mf651faPxnFJqvdrJ7IwzZiYKA-WK',
+      'https://www.youtube.com/watch?v=bIbkdmHJoHs&list=PLj5VKaW115t0LT-7DICjHkGuxdTEqFI91'
+    ];
+    setPage('Study Resources', [
+      h('h2', { text: 'Official ISTQB and exam board resources' }),
       h('p', { class: 'lead', text: 'Always study from the official documents. This site only links to them. ISTQB PDFs are not uploaded here.' }),
       h('ul', {}, rows.map(function (r) { return h('li', {}, [ext(r[1], r[0])]); })),
-      h('h2', { text: 'Third-party practice (not official)' }),
-      h('p', { text: 'These may not match the real exam or the newest syllabus. If something disagrees with the syllabus, the syllabus wins.' }),
-      h('ul', {}, [
-        h('li', {}, [ext('https://istqb.expandtesting.com/', 'Expand Testing — ISTQB practice')]),
-        h('li', {}, [ext('https://trustedinstitute.com/practice/istqb-ctfl', 'TrustEd Institute — CTFL practice')]),
-        h('li', {}, [ext('https://mockexamnetwork.com/', 'Mock Exam Network')])
+      h('h2', { text: 'Try a QA interview question' }),
+      h('section', { class: 'card interview' }, [
+        badge('Chapter 01 · Original scenario'),
+        h('h3', { text: 'One order, two charges' }),
+        h('p', { text: 'A customer taps Pay twice and gets charged twice. A tester reproduces the problem, a developer finds and fixes the cause, and the tester repeats the steps. Which activities are testing, and which are debugging?' }),
+        h('details', {}, [
+          h('summary', { text: 'Compare your reasoning' }),
+          h('p', { text: 'Reproducing the failure is testing. Finding and fixing its cause is debugging. Repeating the failing steps after the fix is confirmation testing. The activity matters more than the job title.' })
+        ]),
+        h('div', { class: 'btn-row' }, [
+          h('a', { class: 'btn secondary', href: '#/chapter/1/1.1' }, ['Read lesson 1.1']),
+          h('a', { class: 'btn', href: '#/quiz/ch01-practice?section=1.1' }, ['Try 6 questions', icon('arrow')])
+        ])
+      ]),
+      h('h2', { text: 'More ways to study' }),
+      h('p', { text: 'These independent resources may cover different syllabus versions. Check unfamiliar terms and answers against CTFL v4.0.1. External scores stay on the other site.' }),
+      h('div', { class: 'grid extra-study' }, [
+        h('section', { class: 'card' }, [
+          h('h3', { text: 'YouTube playlists' }),
+          h('p', { text: 'Choose a video, pause it and explain one idea using an example from your own work.' }),
+          h('ul', {}, playlists.map(function (url, index) {
+            return h('li', {}, [ext(url, 'YouTube playlist ' + pad(index + 1))]);
+          }))
+        ]),
+        h('section', { class: 'card' }, [
+          h('h3', { text: 'Mock exam practice' }),
+          h('p', { text: 'After each attempt, pick one mistake and look up the related learning objective.' }),
+          h('ul', {}, [
+            h('li', {}, [ext('https://istqb.expandtesting.com/', 'Expand Testing'), ' · ', ext('https://istqb.expandtesting.com/istqb-foundation-level/quiz-sample-1/exam?lang=en', 'Sample 1 (English)')]),
+            h('li', {}, [ext('https://trustedinstitute.com/practice/istqb-ctfl', 'TrustEd Institute · CTFL practice')]),
+            h('li', {}, [ext('https://mockexamnetwork.com/', 'Mock Exam Network')])
+          ])
+        ])
       ]),
       h('p', {}, ['More details: ', ext(REPO_FILE + 'resources/README.md', 'resources on GitHub')])
     ]);
