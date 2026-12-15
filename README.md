@@ -187,11 +187,21 @@ More details, including document versions: [resources](resources/)
 
 ## Additional Practice Resources (Third-Party)
 
-⚠️ These sites are **not official ISTQB materials.** I use them only for extra practice. Their questions may not match the real exam or the newest syllabus. When something disagrees with the syllabus, **the syllabus wins.**
+⚠️ These resources are **not official ISTQB materials**. Use them for extra study and check answers and exam rules against the current [official syllabus](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/).
 
-- [Expand Testing — ISTQB practice](https://istqb.expandtesting.com/)
-- [TrustEd Institute — CTFL practice](https://trustedinstitute.com/practice/istqb-ctfl)
-- [Mock Exam Network](https://mockexamnetwork.com/)
+### Practice quizzes and mock exams
+
+- [Expand Testing — ISTQB sample quiz 1](https://istqb.expandtesting.com/istqb-foundation-level/quiz-sample-1/exam?lang=en)
+- [TrustEd Institute — CTFL practice](https://trustedinstitute.com/practice/istqb-ctfl/)
+- [Mock Exam Network — CTFL practice and mock exams](https://mockexamnetwork.com/)
+
+### Video lessons
+
+- [Software Testing Mentor — ISTQB video playlist 1](https://www.youtube.com/watch?v=g_6HGXqTkw0&list=PLL34mf651faPON2szXlzCsTTYl3mh3s-T)
+- [Software Testing Mentor — ISTQB video playlist 2](https://www.youtube.com/watch?v=Kal6nTTm2Vs&list=PLL34mf651faPxnFJqvdrJ7IwzZiYKA-WK)
+- [TM SQUARE — ISTQB Foundation 4.0 tutorials](https://www.youtube.com/watch?v=bIbkdmHJoHs&list=PLj5VKaW115t0LT-7DICjHkGuxdTEqFI91)
+
+Video lessons may follow an older syllabus. For exam terms, question formats, and rules, use the current official documents.
 
 ---
 
