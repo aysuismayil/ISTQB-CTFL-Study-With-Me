@@ -735,7 +735,11 @@
       ['ISTQB CTFL v4.0 page (syllabus v4.0.1, sample exams, exam structure and rules)', OFFICIAL_CTFL],
       ['ISTQB Glossary', OFFICIAL_GLOSSARY],
       ['ASTQB — exam information', 'https://astqb.org/istqb-exam/'],
-      ['AT*SQA — educational resources', 'https://atsqa.org/educational-resources']
+      ['AT*SQA — educational resources', 'https://atsqa.org/educational-resources'],
+      ['ASTQB — additional Sample Exams 3 and 4 (questions and answers)', 'https://astqb.org/certifications/foundation-level-certification/'],
+      ['AT*SQA — free online sample exams', 'https://play.atsqa.org/'],
+      ['ASTQB — exam preparation roadmap', 'https://astqb.org/istqb-foundation-level-roadmap/'],
+      ['iSQI — ISTQB certification and sample exam information', 'https://isqi.org/istqb-certification']
     ];
     setPage('Official Resources', [
       h('p', { class: 'lead', text: 'Always study from the official documents. This site only links to them. ISTQB PDFs are not uploaded here.' }),
@@ -745,7 +749,8 @@
       h('ul', {}, [
         h('li', {}, [ext('https://istqb.expandtesting.com/', 'Expand Testing — ISTQB practice')]),
         h('li', {}, [ext('https://trustedinstitute.com/practice/istqb-ctfl', 'TrustEd Institute — CTFL practice')]),
-        h('li', {}, [ext('https://mockexamnetwork.com/', 'Mock Exam Network')])
+        h('li', {}, [ext('https://mockexamnetwork.com/', 'Mock Exam Network')]),
+        h('li', {}, [ext('https://www.istqb.guru/practice-exams/ctfl/', 'ISTQB Guru — CTFL v4.0 practice exams')])
       ]),
       h('p', {}, ['More details: ', ext(REPO_FILE + 'resources/README.md', 'resources on GitHub')])
     ]);
