@@ -776,7 +776,7 @@
 
       function fmt(e) { return e ? e.correct + ' / ' + e.total + ' (' + e.pct + '%) — ' + e.title + ', ' + e.mode + ' mode' : 'No quiz yet'; }
 
-      var resume = c1.topics.find(function (topic) { return p.position?.path === '#/chapter/1/' + topic.id; });
+      var resume = contents.flatMap(function (c) { return c.topics; }).find(function (topic) { return p.position?.path === '#/chapter/' + topic.id.split('.')[0] + '/' + topic.id; });
       var available = syl.chapters.filter(function (ch) { return ch.status === 'Available'; });
       setPage('My Progress', [
         completionMeter('Overall progress', available.flatMap(function (ch) { return ch.sections; })),
@@ -786,7 +786,7 @@
           Progress.storageAvailable ? null : h('strong', { text: ' Saving is blocked in this browser, so progress will be lost when you close the page.' })
         ]),
         h('div', { class: 'table-wrap' }, [h('table', { id: 'progress-table' }, [h('tbody', {}, [
-          ['Completed lessons (Chapter 01)', doneLessons.length + ' / ' + lessonIds.length + (doneLessons.length ? ' — ' + doneLessons.join(', ') : '')],
+          ['Completed lessons (available chapters)', doneLessons.length + ' / ' + lessonIds.length + (doneLessons.length ? ' — ' + doneLessons.join(', ') : '')],
           ['Completed quizzes', String(quizIds.length)],
           ['Latest quiz score', fmt(latest)],
           ['Best quiz score', fmt(best)],
