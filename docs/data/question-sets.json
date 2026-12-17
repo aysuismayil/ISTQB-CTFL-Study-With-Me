@@ -2,11 +2,20 @@
   "sets": [
     {
       "id": "ch01-practice",
-      "title": "Chapter 01 \u2014 Fundamentals of Testing: Practice",
+      "title": "Chapter 01 — Fundamentals of Testing: Practice",
       "chapter": 1,
       "type": "chapter-practice",
       "file": "questions/chapter-01-practice.json",
       "defaultMinutes": 15,
+      "label": "Unofficial original practice questions"
+    },
+    {
+      "id": "ch02-practice",
+      "title": "Chapter 02 — Testing Throughout the SDLC: Practice",
+      "chapter": 2,
+      "type": "chapter-practice",
+      "file": "questions/chapter-02-practice.json",
+      "defaultMinutes": 20,
       "label": "Unofficial original practice questions"
     }
   ],

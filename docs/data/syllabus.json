@@ -234,11 +234,11 @@
       "id": "ch02",
       "title": "Testing Throughout the Software Development Lifecycle",
       "repoFolder": "chapter-02-testing-throughout-the-sdlc",
-      "status": "Coming Soon",
-      "contentReview": "Not started",
-      "complete": false,
+      "status": "Available",
+      "contentReview": "Verified",
+      "complete": true,
       "examQuestions": 6,
-      "contentFile": null,
+      "contentFile": "chapter-02.json",
       "sections": [
         {
           "id": "2.1",
@@ -261,8 +261,8 @@
           "text": "Explain the impact of the chosen software development lifecycle on testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
           },
           "syllabusPage": 24
@@ -274,8 +274,8 @@
           "text": "Recall good testing practices that apply to all software development lifecycles",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
           },
           "syllabusPage": 24
@@ -287,8 +287,8 @@
           "text": "Recall the examples of test-first approaches to development",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
           },
           "syllabusPage": 24
@@ -300,8 +300,8 @@
           "text": "Summarize how DevOps might have an impact on testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
           },
           "syllabusPage": 24
@@ -313,8 +313,8 @@
           "text": "Explain shift left",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
           },
           "syllabusPage": 24
@@ -326,8 +326,8 @@
           "text": "Explain how retrospectives can be used as a mechanism for process improvement",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
           },
           "syllabusPage": 24
@@ -339,8 +339,8 @@
           "text": "Distinguish the different test levels",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
           },
           "syllabusPage": 24
@@ -352,8 +352,8 @@
           "text": "Distinguish the different test types",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
           },
           "syllabusPage": 24
@@ -365,8 +365,8 @@
           "text": "Distinguish confirmation testing from regression testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
           },
           "syllabusPage": 24
@@ -378,8 +378,8 @@
           "text": "Summarize maintenance testing and its triggers",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "done",
+            "practicalExample": "done",
             "exampleLink": null
           },
           "syllabusPage": 24

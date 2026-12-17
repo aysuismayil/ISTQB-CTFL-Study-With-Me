@@ -124,7 +124,7 @@ test('TC-DATA-001 data files: valid questions, LO links, exam split totals 40', 
   syl.chapters.forEach((c) => {
     assert.ok(['Available', 'Coming Soon'].includes(c.status));
     if (c.complete) assert.strictEqual(c.contentReview, 'Verified', 'a chapter is complete only after review');
-    if (c.number > 1) { assert.strictEqual(c.status, 'Coming Soon'); assert.strictEqual(c.complete, false); }
+    if (c.number > 2) { assert.strictEqual(c.status, 'Coming Soon'); assert.strictEqual(c.complete, false); }
   });
   const sets = read('question-sets.json');
   sets.sets.forEach((s) => {
@@ -145,6 +145,13 @@ test('TC-DATA-001 data files: valid questions, LO links, exam split totals 40', 
     assert.strictEqual(t.syllabusPage, OFFICIAL_PAGES[t.id], t.id + ' page');
     assert.strictEqual(t.reviewStatus, 'Verified');
   });
+  const c2 = read('chapter-02.json');
+  assert.deepStrictEqual(c2.topics.map((t) => t.id), ['2.1', '2.2', '2.3']);
+  assert.deepStrictEqual(c2.topics.map((t) => t.syllabusPage), ['25–28', '28–30', '31']);
+  assert.ok(c2.topics.every((t) => t.reviewStatus === 'Verified'));
+  const ch2Questions = read('questions/chapter-02-practice.json').questions;
+  assert.strictEqual(ch2Questions.length, 20);
+  assert.deepStrictEqual(new Set(ch2Questions.map((q) => q.learningObjective)), new Set(syl.chapters[1].learningObjectives.map((l) => l.code)));
 });
 
 test('TC-DATA-002 data bundle (for double-click use) matches the JSON files', () => {
@@ -169,7 +176,8 @@ test('TC-DATA-003 official sample exams: 4 cards, 160 questions, links only', ()
   assert.strictEqual(se.exams.reduce((a, e) => a + e.questions, 0), 160);
   const allowed = ['id', 'name', 'questions', 'minutes', 'passScore', 'readinessTarget', 'status', 'officialUrl'];
   se.exams.forEach((e) => {
-    assert.deepStrictEqual([e.questions, e.minutes, e.passScore, e.readinessTarget, e.status], [40, 60, 26, 34, 'Coming Soon']);
+    assert.deepStrictEqual([e.questions, e.minutes, e.passScore, e.readinessTarget, e.status], [40, 60, 26, 34, 'Official link available']);
+    assert.match(e.officialUrl, /^https:\/\/istqb\.org\//);
     assert.deepStrictEqual(Object.keys(e).filter((k) => !allowed.includes(k)), [], 'no question or answer content stored');
   });
   const sets = read('question-sets.json');

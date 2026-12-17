@@ -9,6 +9,7 @@ Each check prints PASS or FAIL with the test case ID from qa-docs/test-cases.md.
 import json
 import os
 import sys
+import shutil
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get("BASE_URL", "http://localhost:8000/")
@@ -38,8 +39,8 @@ def shot(page, name):
 
 with sync_playwright() as p:
     kw = {}
-    if os.path.exists("/usr/bin/google-chrome"):
-        kw["executable_path"] = "/usr/bin/google-chrome"
+    if shutil.which("google-chrome") or shutil.which("chromium"):
+        kw["executable_path"] = shutil.which("google-chrome") or shutil.which("chromium")
     browser = p.chromium.launch(**kw)
     ctx = browser.new_context(viewport={"width": 1280, "height": 900})
     page = ctx.new_page()
@@ -58,15 +59,15 @@ with sync_playwright() as p:
     sec = page.inner_text("#final-exam-prep")
     check("TC-CNT-006", "Home: Final Exam Preparation section after chapters",
           page.evaluate("(() => { const c = document.querySelector('.grid'); const f = document.getElementById('final-exam-prep'); return !!(c && f && (c.compareDocumentPosition(f) & Node.DOCUMENT_POSITION_FOLLOWING)); })()")
-          and "Final Exam Preparation — Official ISTQB Sample Exams" in sec and "After completing all six chapters" in sec)
+          and "Final Exam Preparation — Official ISTQB Sample Exams" in sec and "four official ISTQB sample exams" in sec)
     cards = page.locator("#final-exam-prep .sample-exam")
     texts = [cards.nth(i).inner_text() for i in range(cards.count())]
     check("TC-CNT-006", "Home: 4 sample exam cards A-D", cards.count() == 4 and all(("Official Sample Exam " + x) in t for x, t in zip("ABCD", texts)))
-    check("TC-CNT-006", "Home: each card has 40 q, 60 min, 26/40 (65%), 34/40 (85%), Coming Soon",
-          all(all(k in t for k in ["40 questions", "60 minutes", "Official passing score: 26/40 (65%)", "Recommended readiness target: 34/40 (85%)", "Status: Coming Soon"]) for t in texts))
+    check("TC-CNT-006", "Home: each card links to official questions and answer keys",
+          all(all(k in t for k in ["40 questions", "60 minutes", "Official passing score: 26/40 (65%)", "Recommended readiness target: 34/40 (85%)", "Open official questions", "Answer key on ISTQB"]) for t in texts))
     check("TC-CNT-006", "Home: total 160 official practice questions", "160 official practice questions" in page.inner_text("#sample-exam-total"))
     check("TC-CNT-006", "Home: official vs original quizzes explained", "Unofficial" in page.inner_text("#final-exam-prep #official-vs-original") and "Written and published by ISTQB" in sec)
-    check("TC-CNT-006", "Home: release note says Chapter 01 is available, 02-06 Coming Soon", "Chapter 01 — Fundamentals of Testing is now available" in page.inner_text("#release-plan") and "Chapters 02–06 are Coming Soon" in page.inner_text("#release-plan"))
+    check("TC-CNT-006", "Home: chapters 01 and 02 available", "Chapters 01 and 02 are available" in page.inner_text("#release-plan") and "Chapters 03–06 are Coming Soon" in page.inner_text("#release-plan"))
     shot(page, "01-home-desktop.png")
 
     # Navigation through every menu item
@@ -96,6 +97,15 @@ with sync_playwright() as p:
     page.wait_for_selector("text=Lessons")
     check("TC-CNT-001", "Chapter 01 is Available", "Available" in page.inner_text("main"))
     check("TC-CNT-005", "Verified Chapter 01 has no reviewer labels or warnings", "Reviewer preview" not in page.inner_text("main") and page.locator("#reviewer-preview-notice").count() == 0)
+    page.goto(BASE + "#/chapter/2")
+    page.wait_for_selector("text=Lessons")
+    check("TC-CNT-008", "Chapter 02 available with three lessons", page.locator('a[href^="#/chapter/2/2."]').count() == 3 and "Reviewer preview" not in page.inner_text("main"))
+    page.goto(BASE + "#/chapter/2/2.2")
+    page.wait_for_selector("#btn-topic-quiz")
+    check("TC-CNT-008", "Chapter 02 section quiz link", page.locator('#btn-topic-quiz').get_attribute('href') == '#/quiz/ch02-practice?section=2.2')
+    page.goto(BASE + "#/quiz/ch02-practice?section=2.2")
+    page.wait_for_selector("#quiz-setup")
+    check("TC-CNT-008", "Chapter 02 section practice opens", "No verified questions" not in page.inner_text("main"))
 
     page.goto(BASE + "#/chapter/1/1.3")
     page.wait_for_selector("#btn-topic-quiz")

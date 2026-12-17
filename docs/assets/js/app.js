@@ -234,7 +234,7 @@
           h('li', { text: 'Recommended readiness target: ' + ex.readinessTarget + '/' + ex.questions + ' (' + pct(ex.readinessTarget, ex.questions) + '%)' }),
           h('li', { text: 'Status: ' + ex.status })
         ]),
-        ex.officialUrl ? ext(ex.officialUrl, 'Open on the official ISTQB site') : h('p', { class: 'lead', text: 'Official link: coming soon' })
+        ex.officialUrl ? h('p', {}, [ext(ex.officialUrl, 'Open official questions'), ' · ', ext(OFFICIAL_CTFL, 'Answer key on ISTQB')]) : h('p', { class: 'lead', text: 'Official link: coming soon' })
       ]);
     }));
   }
@@ -321,7 +321,7 @@
       ]),
       chapters,
       h('p', { text: 'Hi, I\'m Aysu Ismayilzada, a QA Engineer. This is my independent study project and learning journal for the CTFL exam. The goal is to cover the full syllabus — every chapter and every learning objective — not just collect practice questions.' }),
-      h('p', { class: 'notice', id: 'release-plan', text: 'Chapter 01 — Fundamentals of Testing is now available, with 35 verified practice questions. This website is released step by step: Chapters 02–06 are Coming Soon.' }),
+      h('p', { class: 'notice', id: 'release-plan', text: 'Chapters 01 and 02 are available, with original practice questions for each chapter. Chapters 03–06 are Coming Soon.' }),
       h('section', { id: 'final-exam-prep', 'aria-labelledby': 'final-exam-prep-title' }, [
         h('h2', { id: 'final-exam-prep-title', text: se.title }),
         h('p', { text: se.intro }),
@@ -429,7 +429,7 @@
         completionMeter('Chapter progress', content.topics),
         h('h2', { text: 'Lessons' }),
         topics,
-        h('div', { class: 'btn-row' }, [h('a', { class: 'btn', href: '#/quiz/ch01-practice' }, ['Start chapter practice quiz'])]),
+        h('div', { class: 'btn-row' }, [h('a', { class: 'btn', href: '#/quiz/ch' + pad(num) + '-practice' }, ['Start chapter practice quiz'])]),
         h('h2', { text: 'Learning objectives' }),
         loTable(ch)
       ]);
@@ -492,7 +492,7 @@
       h('section', { class: 'lesson-section' }, [
         h('h2', { text: '9. Practice' }),
         h('div', { class: 'btn-row' }, [
-          h('a', { class: 'btn', id: 'btn-topic-quiz', href: '#/quiz/ch01-practice?section=' + t.quizSection }, ['Start Practice Quiz']),
+          h('a', { class: 'btn', id: 'btn-topic-quiz', href: '#/quiz/ch' + pad(ch.number) + '-practice?section=' + t.quizSection }, ['Start Practice Quiz']),
           doneBtn
         ])
       ]),
@@ -662,7 +662,7 @@
         h('p', { class: 'lead', text: 'Your preparation roadmap: learn each chapter, practice with our chapter quizzes, then test yourself with the four official ISTQB sample exams.' }),
         h('ol', { id: 'prep-roadmap', style: 'list-style:none;padding:0;margin:0' }, [
           step(1, 'Learn each chapter', badge('This site'), [
-            h('p', { text: 'Read the lessons for all six chapters together with the official syllabus. Chapter 01 is a reviewer preview right now. Chapters 02–06 are Coming Soon.' }),
+            h('p', { text: 'Read the available lessons together with the official syllabus. Chapters 03–06 are Coming Soon.' }),
             h('a', { class: 'btn secondary', href: '#/chapter/1' }, ['Go to Chapter 01'])
           ]),
           step(2, 'Practice with chapter quizzes', badge('Unofficial', 'soon'), [
@@ -709,15 +709,15 @@
   }
 
   function pageGlossary() {
-    return Promise.all([load('glossary.json'), load('chapter-01.json')]).then(function (r) {
+    return Promise.all([load('glossary.json'), load('chapter-01.json'), load('chapter-02.json')]).then(function (r) {
       var terms = r[0].terms.slice();
       var seen = {};
       terms.forEach(function (t) { seen[t.term.toLowerCase()] = true; });
-      r[1].topics.forEach(function (tp) {
+      [1, 2].forEach(function (chapter) { r[chapter].topics.forEach(function (tp) {
         tp.terms.forEach(function (t) {
-          if (!seen[t.term.toLowerCase()]) { seen[t.term.toLowerCase()] = true; terms.push({ term: t.term, meaning: t.meaning, chapter: 1 }); }
+          if (!seen[t.term.toLowerCase()]) { seen[t.term.toLowerCase()] = true; terms.push({ term: t.term, meaning: t.meaning, chapter: chapter }); }
         });
-      });
+      }); });
       terms.sort(function (a, b) { return a.term.localeCompare(b.term); });
       setPage('Glossary', [
         h('p', { class: 'lead', text: 'Key terms in simple words.' }),
@@ -752,9 +752,9 @@
   }
 
   function pageProgress(syl) {
-    return load('chapter-01.json').then(function (c1) {
+    return Promise.all([load('chapter-01.json'), load('chapter-02.json')]).then(function (contents) {
       var p = Progress.get();
-      var lessonIds = c1.topics.map(function (t) { return t.id; });
+      var lessonIds = contents.flatMap(function (c) { return c.topics.map(function (t) { return t.id; }); });
       var doneLessons = lessonIds.filter(function (id) { return p.lessons[id]; });
       var quizIds = Object.keys(p.quizzes);
       var weak = Progress.weakSections();
@@ -776,7 +776,7 @@
 
       function fmt(e) { return e ? e.correct + ' / ' + e.total + ' (' + e.pct + '%) — ' + e.title + ', ' + e.mode + ' mode' : 'No quiz yet'; }
 
-      var resume = c1.topics.find(function (topic) { return p.position?.path === '#/chapter/1/' + topic.id; });
+      var resume = contents.flatMap(function (c) { return c.topics; }).find(function (topic) { return p.position?.path === '#/chapter/' + topic.id.split('.')[0] + '/' + topic.id; });
       var available = syl.chapters.filter(function (ch) { return ch.status === 'Available'; });
       setPage('My Progress', [
         completionMeter('Overall progress', available.flatMap(function (ch) { return ch.sections; })),
@@ -786,7 +786,7 @@
           Progress.storageAvailable ? null : h('strong', { text: ' Saving is blocked in this browser, so progress will be lost when you close the page.' })
         ]),
         h('div', { class: 'table-wrap' }, [h('table', { id: 'progress-table' }, [h('tbody', {}, [
-          ['Completed lessons (Chapter 01)', doneLessons.length + ' / ' + lessonIds.length + (doneLessons.length ? ' — ' + doneLessons.join(', ') : '')],
+          ['Completed lessons (available chapters)', doneLessons.length + ' / ' + lessonIds.length + (doneLessons.length ? ' — ' + doneLessons.join(', ') : '')],
           ['Completed quizzes', String(quizIds.length)],
           ['Latest quiz score', fmt(latest)],
           ['Best quiz score', fmt(best)],
