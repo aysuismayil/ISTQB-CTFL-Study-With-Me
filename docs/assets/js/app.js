@@ -663,7 +663,10 @@
         h('ol', { id: 'prep-roadmap', style: 'list-style:none;padding:0;margin:0' }, [
           step(1, 'Learn each chapter', badge('This site'), [
             h('p', { text: 'Read the available lessons together with the official syllabus. Chapters 03–06 are Coming Soon.' }),
-            h('a', { class: 'btn secondary', href: '#/chapter/1' }, ['Go to Chapter 01'])
+            h('div', { class: 'btn-row' }, [
+              h('a', { class: 'btn secondary', href: '#/chapter/1' }, ['Go to Chapter 01']),
+              h('a', { class: 'btn secondary', href: '#/chapter/2' }, ['Go to Chapter 02'])
+            ])
           ]),
           step(2, 'Practice with chapter quizzes', badge('Unofficial', 'soon'), [
             h('p', { text: 'Short, original quizzes for one chapter or section, with Study Mode and Exam Mode. They help you learn. They are not official exams.' }),
