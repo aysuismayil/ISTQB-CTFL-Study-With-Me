@@ -87,15 +87,16 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 - The sample exam links on the site are Coming Soon. To add an official link, set `officialUrl` in `docs/data/sample-exams.json`, then run `node tools/build-data-bundle.js`.
 
 ### Content Verification
-Chapter 01 lessons, all 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Details: [content verification report](qa-docs/content-verification-report.md).
+Chapter 01 lessons, all 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Chapter 02 adds three lessons and 20 original questions covering its ten learning objectives. Details: [content verification report](qa-docs/content-verification-report.md).
 
 ### Release Plan
-The website is released step by step. **Chapter 01 is available now** (released December 2026). Chapters 02–06 stay Coming Soon until they are written and verified.
+The website is released step by step. **Chapters 01 and 02 are available now**. Chapters 03–06 stay Coming Soon until they are written and verified. [Start Chapter 02](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/2).
 
 ### Weekly Study Updates
 | Week | What I did |
 |---|---|
 | Dec 8–14, 2026 | Built the study website. Chapter 01 lessons + 35 practice questions, verified against the official syllabus. Added the official sample exam roadmap. |
+| Dec 17, 2026 | Added Chapter 02 lessons, original examples and 20 interactive questions for all ten learning objectives. |
 
 ---
 

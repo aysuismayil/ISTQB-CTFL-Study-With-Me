@@ -1,0 +1,866 @@
+{
+  "setId": "ch02-practice",
+  "syllabusVersion": "4.0.1",
+  "questions": [
+    {
+      "id": "CH02-Q001",
+      "chapter": 2,
+      "section": "2.1.1",
+      "learningObjective": "FL-2.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team releases a small working update every two weeks. Which testing need is especially important?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wait until the entire product is complete before testing"
+        },
+        {
+          "id": "b",
+          "text": "Give fast feedback and repeat regression checks each iteration"
+        },
+        {
+          "id": "c",
+          "text": "Avoid checking changes because each increment is small"
+        },
+        {
+          "id": "d",
+          "text": "Use the same documentation and timing as every other lifecycle"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Give fast feedback and repeat regression checks each iteration — see syllabus section 2.1.1.",
+      "optionExplanations": {
+        "a": "Wrong. Waiting misses the quick feedback needed for each increment.",
+        "b": "Correct. Give fast feedback and repeat regression checks each iteration — see syllabus section 2.1.1.",
+        "c": "Wrong. A small change can still break old behavior.",
+        "d": "Wrong. The lifecycle changes the test timing and approach."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "25",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.1, printed p. 25, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q002",
+      "chapter": 2,
+      "section": "2.1.1",
+      "learningObjective": "FL-2.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "In a sequential project, code is not available during early requirements work. What can testers do now?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Execute end-to-end tests"
+        },
+        {
+          "id": "b",
+          "text": "Review requirements and design tests"
+        },
+        {
+          "id": "c",
+          "text": "Run component tests on missing code"
+        },
+        {
+          "id": "d",
+          "text": "Wait without any test activity"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Review requirements and design tests — see syllabus section 2.1.1.",
+      "optionExplanations": {
+        "a": "Wrong. The code does not exist yet.",
+        "b": "Correct. Review requirements and design tests — see syllabus section 2.1.1.",
+        "c": "Wrong. There is no component to execute yet.",
+        "d": "Wrong. Requirements can be reviewed before coding."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "25",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.1, printed p. 25, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q003",
+      "chapter": 2,
+      "section": "2.1.2",
+      "learningObjective": "FL-2.1.2",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which practice applies across software development lifecycles?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test only after every feature has shipped"
+        },
+        {
+          "id": "b",
+          "text": "Give every test level the same objective"
+        },
+        {
+          "id": "c",
+          "text": "Review work products when drafts are available"
+        },
+        {
+          "id": "d",
+          "text": "Skip analysis if automation is planned"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Review work products when drafts are available — see syllabus section 2.1.2.",
+      "optionExplanations": {
+        "a": "Wrong. This delays useful early testing.",
+        "b": "Wrong. Different levels need different objectives.",
+        "c": "Correct. Review work products when drafts are available — see syllabus section 2.1.2.",
+        "d": "Wrong. Automation does not replace test analysis."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "25–26",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.2, printed p. 25–26, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q004",
+      "chapter": 2,
+      "section": "2.1.2",
+      "learningObjective": "FL-2.1.2",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Why should each test level have a specific objective?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To avoid gaps and unnecessary overlap"
+        },
+        {
+          "id": "b",
+          "text": "To make all test cases identical"
+        },
+        {
+          "id": "c",
+          "text": "To replace early reviews"
+        },
+        {
+          "id": "d",
+          "text": "To eliminate acceptance testing"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "To avoid gaps and unnecessary overlap — see syllabus section 2.1.2.",
+      "optionExplanations": {
+        "a": "Correct. To avoid gaps and unnecessary overlap — see syllabus section 2.1.2.",
+        "b": "Wrong. Identical cases do not give each level a useful focus.",
+        "c": "Wrong. Early reviews are still valuable.",
+        "d": "Wrong. Acceptance checks still matter."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "25–26",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.2, printed p. 25–26, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q005",
+      "chapter": 2,
+      "section": "2.1.3",
+      "learningObjective": "FL-2.1.3",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which set names the three test-first approaches in the syllabus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "TDD, ATDD, BDD"
+        },
+        {
+          "id": "b",
+          "text": "CI, CD, UAT"
+        },
+        {
+          "id": "c",
+          "text": "Scrum, Kanban, Waterfall"
+        },
+        {
+          "id": "d",
+          "text": "Smoke, sanity, regression"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "TDD, ATDD, BDD — see syllabus section 2.1.3.",
+      "optionExplanations": {
+        "a": "Correct. TDD, ATDD, BDD — see syllabus section 2.1.3.",
+        "b": "Wrong. These are delivery or test terms, not the three test-first approaches.",
+        "c": "Wrong. These are project approaches, not the named test-first trio.",
+        "d": "Wrong. These are test labels, not the named test-first trio."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "26",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.3, printed p. 26, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q006",
+      "chapter": 2,
+      "section": "2.1.3",
+      "learningObjective": "FL-2.1.3",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "A team agrees on acceptance examples before building a feature. Which approach does this best show?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ATDD"
+        },
+        {
+          "id": "b",
+          "text": "System integration testing"
+        },
+        {
+          "id": "c",
+          "text": "Maintenance testing"
+        },
+        {
+          "id": "d",
+          "text": "Regression testing"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "ATDD — see syllabus section 2.1.3.",
+      "optionExplanations": {
+        "a": "Correct. ATDD — see syllabus section 2.1.3.",
+        "b": "Wrong. This level checks connections with external systems.",
+        "c": "Wrong. Maintenance testing is about a system already in use.",
+        "d": "Wrong. Regression checks for side effects after changes."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "26",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.3, printed p. 26, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q007",
+      "chapter": 2,
+      "section": "2.1.4",
+      "learningObjective": "FL-2.1.4",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A CI pipeline runs component checks and a regression suite after a code change. What is a likely benefit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fast feedback about the change"
+        },
+        {
+          "id": "b",
+          "text": "No need to maintain any tests"
+        },
+        {
+          "id": "c",
+          "text": "No need for user-focused manual checks"
+        },
+        {
+          "id": "d",
+          "text": "Proof that no defects remain"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Fast feedback about the change — see syllabus section 2.1.4.",
+      "optionExplanations": {
+        "a": "Correct. Fast feedback about the change — see syllabus section 2.1.4.",
+        "b": "Wrong. Automated checks still need maintenance.",
+        "c": "Wrong. User-focused testing can still find problems.",
+        "d": "Wrong. Tests cannot prove the absence of all defects."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "26–27",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.4, printed p. 26–27, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q008",
+      "chapter": 2,
+      "section": "2.1.4",
+      "learningObjective": "FL-2.1.4",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "What is a real challenge when adopting DevOps?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All testing must become manual"
+        },
+        {
+          "id": "b",
+          "text": "Automation and pipeline tools need resources and upkeep"
+        },
+        {
+          "id": "c",
+          "text": "Testers must stop talking to operations"
+        },
+        {
+          "id": "d",
+          "text": "Regression checks cannot be automated"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Automation and pipeline tools need resources and upkeep — see syllabus section 2.1.4.",
+      "optionExplanations": {
+        "a": "Wrong. DevOps often increases automated checks.",
+        "b": "Correct. Automation and pipeline tools need resources and upkeep — see syllabus section 2.1.4.",
+        "c": "Wrong. DevOps encourages collaboration.",
+        "d": "Wrong. Regression checks often suit automation."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "26–27",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.4, printed p. 26–27, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q009",
+      "chapter": 2,
+      "section": "2.1.5",
+      "learningObjective": "FL-2.1.5",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which action is a good example of shift left?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Review a draft user story before coding"
+        },
+        {
+          "id": "b",
+          "text": "Run every test only after release"
+        },
+        {
+          "id": "c",
+          "text": "Remove acceptance testing"
+        },
+        {
+          "id": "d",
+          "text": "Delay static analysis until production"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Review a draft user story before coding — see syllabus section 2.1.5.",
+      "optionExplanations": {
+        "a": "Correct. Review a draft user story before coding — see syllabus section 2.1.5.",
+        "b": "Wrong. Testing only after release is late.",
+        "c": "Wrong. Later testing still matters.",
+        "d": "Wrong. Static analysis can give early feedback."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "27",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.5, printed p. 27, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q010",
+      "chapter": 2,
+      "section": "2.1.5",
+      "learningObjective": "FL-2.1.5",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team starts reviewing requirements earlier. What should it still do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stop testing once coding starts"
+        },
+        {
+          "id": "b",
+          "text": "Keep suitable later test activities too"
+        },
+        {
+          "id": "c",
+          "text": "Only run component tests"
+        },
+        {
+          "id": "d",
+          "text": "Avoid checking user needs"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Keep suitable later test activities too — see syllabus section 2.1.5.",
+      "optionExplanations": {
+        "a": "Wrong. Shift left does not stop testing after coding.",
+        "b": "Correct. Keep suitable later test activities too — see syllabus section 2.1.5.",
+        "c": "Wrong. Other levels still matter.",
+        "d": "Wrong. User needs still need checking."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "27",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.5, printed p. 27, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q011",
+      "chapter": 2,
+      "section": "2.1.6",
+      "learningObjective": "FL-2.1.6",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "After a sprint, the team finds that vague acceptance criteria caused rework. What should it do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Record an improvement action and follow up"
+        },
+        {
+          "id": "b",
+          "text": "Blame one person and close the meeting"
+        },
+        {
+          "id": "c",
+          "text": "Repeat the same process without change"
+        },
+        {
+          "id": "d",
+          "text": "Stop reviewing stories"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Record an improvement action and follow up — see syllabus section 2.1.6.",
+      "optionExplanations": {
+        "a": "Correct. Record an improvement action and follow up — see syllabus section 2.1.6.",
+        "b": "Wrong. Blame does not improve the process.",
+        "c": "Wrong. An agreed action must be tried and followed up.",
+        "d": "Wrong. Reviewing stories can prevent the same issue."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "28",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.6, printed p. 28, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q012",
+      "chapter": 2,
+      "section": "2.1.6",
+      "learningObjective": "FL-2.1.6",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "What is a possible result of a useful retrospective?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Better cooperation between developers and testers"
+        },
+        {
+          "id": "b",
+          "text": "A guarantee that every defect is found"
+        },
+        {
+          "id": "c",
+          "text": "Removal of all testing levels"
+        },
+        {
+          "id": "d",
+          "text": "No need for a test basis"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Better cooperation between developers and testers — see syllabus section 2.1.6.",
+      "optionExplanations": {
+        "a": "Correct. Better cooperation between developers and testers — see syllabus section 2.1.6.",
+        "b": "Wrong. No process guarantees finding all defects.",
+        "c": "Wrong. Retrospectives do not remove test levels.",
+        "d": "Wrong. The test basis is still needed."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "28",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.6, printed p. 28, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q013",
+      "chapter": 2,
+      "section": "2.2.1",
+      "learningObjective": "FL-2.2.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester checks how an app exchanges tokens with an external identity provider. Which level fits best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Component testing"
+        },
+        {
+          "id": "b",
+          "text": "Component integration testing"
+        },
+        {
+          "id": "c",
+          "text": "System integration testing"
+        },
+        {
+          "id": "d",
+          "text": "Acceptance testing"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "System integration testing — see syllabus section 2.2.1.",
+      "optionExplanations": {
+        "a": "Wrong. This is not one isolated unit.",
+        "b": "Wrong. This is not only an interface between internal components.",
+        "c": "Correct. System integration testing — see syllabus section 2.2.1.",
+        "d": "Wrong. The goal is an interface check, not user acceptance."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "28–29",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q014",
+      "chapter": 2,
+      "section": "2.2.1",
+      "learningObjective": "FL-2.2.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A developer tests interactions between two modules inside one application. Which level is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Component integration testing"
+        },
+        {
+          "id": "b",
+          "text": "System integration testing"
+        },
+        {
+          "id": "c",
+          "text": "System testing"
+        },
+        {
+          "id": "d",
+          "text": "Acceptance testing"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Component integration testing — see syllabus section 2.2.1.",
+      "optionExplanations": {
+        "a": "Correct. Component integration testing — see syllabus section 2.2.1.",
+        "b": "Wrong. The service is internal, not an external system.",
+        "c": "Wrong. This checks an interface, not the complete system.",
+        "d": "Wrong. This is not a business readiness check."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "28–29",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q015",
+      "chapter": 2,
+      "section": "2.2.2",
+      "learningObjective": "FL-2.2.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester checks that checkout shows the correct tax. Which type is the main focus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non-functional testing"
+        },
+        {
+          "id": "b",
+          "text": "Functional testing"
+        },
+        {
+          "id": "c",
+          "text": "White-box testing"
+        },
+        {
+          "id": "d",
+          "text": "Maintenance testing"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Functional testing — see syllabus section 2.2.2.",
+      "optionExplanations": {
+        "a": "Wrong. This asks what checkout does, not how well it performs.",
+        "b": "Correct. Functional testing — see syllabus section 2.2.2.",
+        "c": "Wrong. No code structure is used to derive the test.",
+        "d": "Wrong. Maintenance is a context, not one of the four types here."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "29–30",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.2, printed p. 29–30, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q016",
+      "chapter": 2,
+      "section": "2.2.2",
+      "learningObjective": "FL-2.2.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester checks whether checkout finishes within two seconds. Which type is the main focus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Component testing"
+        },
+        {
+          "id": "b",
+          "text": "Functional testing"
+        },
+        {
+          "id": "c",
+          "text": "Non-functional testing"
+        },
+        {
+          "id": "d",
+          "text": "Confirmation testing"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Non-functional testing — see syllabus section 2.2.2.",
+      "optionExplanations": {
+        "a": "Wrong. A component is a test level, not a test type.",
+        "b": "Wrong. This checks speed, not the tax or payment result.",
+        "c": "Correct. Non-functional testing — see syllabus section 2.2.2.",
+        "d": "Wrong. The scenario does not retest a fixed defect."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "29–30",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.2, printed p. 29–30, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q017",
+      "chapter": 2,
+      "section": "2.2.3",
+      "learningObjective": "FL-2.2.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A fixed password reset bug is checked with the steps that previously failed. What is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Regression testing"
+        },
+        {
+          "id": "b",
+          "text": "Confirmation testing"
+        },
+        {
+          "id": "c",
+          "text": "Acceptance testing"
+        },
+        {
+          "id": "d",
+          "text": "Static testing"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Confirmation testing — see syllabus section 2.2.3.",
+      "optionExplanations": {
+        "a": "Wrong. Regression looks for side effects in other behavior.",
+        "b": "Correct. Confirmation testing — see syllabus section 2.2.3.",
+        "c": "Wrong. The check is for a fixed defect, not user readiness.",
+        "d": "Wrong. The software is executed, so this is dynamic."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "30–31",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.3, printed p. 30–31, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q018",
+      "chapter": 2,
+      "section": "2.2.3",
+      "learningObjective": "FL-2.2.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "After a password reset fix, a tester checks login and account recovery for side effects. What is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confirmation testing"
+        },
+        {
+          "id": "b",
+          "text": "Component testing"
+        },
+        {
+          "id": "c",
+          "text": "Regression testing"
+        },
+        {
+          "id": "d",
+          "text": "Static testing"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Regression testing — see syllabus section 2.2.3.",
+      "optionExplanations": {
+        "a": "Wrong. Confirmation checks whether the original failure is fixed.",
+        "b": "Wrong. Component is a level, not the purpose of this follow-up.",
+        "c": "Correct. Regression testing — see syllabus section 2.2.3.",
+        "d": "Wrong. The tester runs the application."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "30–31",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.3, printed p. 30–31, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q019",
+      "chapter": 2,
+      "section": "2.3.1",
+      "learningObjective": "FL-2.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A company moves its live app to a new platform. What is a suitable maintenance test?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Check behavior in the new environment and migrated data"
+        },
+        {
+          "id": "b",
+          "text": "Only review brand-new features"
+        },
+        {
+          "id": "c",
+          "text": "Stop testing because no feature was added"
+        },
+        {
+          "id": "d",
+          "text": "Run only tests on retired code"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Check behavior in the new environment and migrated data — see syllabus section 2.3.1.",
+      "optionExplanations": {
+        "a": "Correct. Check behavior in the new environment and migrated data — see syllabus section 2.3.1.",
+        "b": "Wrong. A platform move needs maintenance tests too.",
+        "c": "Wrong. Even without a new feature, the environment can affect behavior.",
+        "d": "Wrong. The live system is moving, not testing retired code."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "31",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.3.1, printed p. 31, 2026-12-17."
+    },
+    {
+      "id": "CH02-Q020",
+      "chapter": 2,
+      "section": "2.3.1",
+      "learningObjective": "FL-2.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A system is retired but its records must remain available. What should testing include?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only a new UI color check"
+        },
+        {
+          "id": "b",
+          "text": "Archiving and retrieval or restore checks"
+        },
+        {
+          "id": "c",
+          "text": "Only component tests for new code"
+        },
+        {
+          "id": "d",
+          "text": "No testing once the system is turned off"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Archiving and retrieval or restore checks — see syllabus section 2.3.1.",
+      "optionExplanations": {
+        "a": "Wrong. A color change does not check retained records.",
+        "b": "Correct. Archiving and retrieval or restore checks — see syllabus section 2.3.1.",
+        "c": "Wrong. No new code is required for this retirement check.",
+        "d": "Wrong. Retirement can still require archive and restore testing."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "31",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 2.3.1, printed p. 31, 2026-12-17."
+    }
+  ]
+}
