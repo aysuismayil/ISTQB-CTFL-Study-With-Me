@@ -95,7 +95,7 @@
       "learningObjective": "FL-2.1.2",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "Which practice applies across software development lifecycles?",
+      "question": "A team is changing from a sequential lifecycle to two-week iterations. The QA lead asks which practice should remain in both ways of working. Which choice is BEST?",
       "options": [
         {
           "id": "a",
@@ -138,7 +138,7 @@
       "learningObjective": "FL-2.1.2",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "Why should each test level have a specific objective?",
+      "question": "A payment team runs unit, integration, system, and acceptance tests, but each group repeats the same UI flow. Which change would BEST improve its test approach?",
       "options": [
         {
           "id": "a",
@@ -181,7 +181,7 @@
       "learningObjective": "FL-2.1.3",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "Which set names the three test-first approaches in the syllabus?",
+      "question": "Before coding a new delivery fee rule, a team writes a failing developer test, agrees on acceptance examples with the product owner, and writes Given/When/Then behavior examples. Which approaches are represented?",
       "options": [
         {
           "id": "a",
@@ -310,7 +310,7 @@
       "learningObjective": "FL-2.1.4",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "What is a real challenge when adopting DevOps?",
+      "question": "A team adds CI/CD and plans to automate many checks. The project manager says this means testing will need no ongoing effort. Which response is MOST accurate?",
       "options": [
         {
           "id": "a",
@@ -353,7 +353,7 @@
       "learningObjective": "FL-2.1.5",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "Which action is a good example of shift left?",
+      "question": "A tester receives a draft story saying “password reset should be fast.” The team has not written code. What should the tester do FIRST to support shift left?",
       "options": [
         {
           "id": "a",
@@ -396,7 +396,7 @@
       "learningObjective": "FL-2.1.5",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A team starts reviewing requirements earlier. What should it still do?",
+      "question": "A team moves its security review and component checks earlier in development. Someone proposes deleting system and acceptance testing. Which response is BEST?",
       "options": [
         {
           "id": "a",
@@ -482,11 +482,11 @@
       "learningObjective": "FL-2.1.6",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "What is a possible result of a useful retrospective?",
+      "question": "A team notices at its retrospective that bug reports often omit the app version. It adds a required version field and checks the effect next sprint. What benefit does this BEST show?",
       "options": [
         {
           "id": "a",
-          "text": "Better cooperation between developers and testers"
+          "text": "Higher quality testware and clearer defect reports"
         },
         {
           "id": "b",
@@ -504,9 +504,9 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Better cooperation between developers and testers — see syllabus section 2.1.6.",
+      "explanation": "The agreed change improves the quality and consistency of defect reports, a form of testware.",
       "optionExplanations": {
-        "a": "Correct. Better cooperation between developers and testers — see syllabus section 2.1.6.",
+        "a": "Correct. A shared report field and follow-up can improve the quality of testware.",
         "b": "Wrong. No process guarantees finding all defects.",
         "c": "Wrong. Retrospectives do not remove test levels.",
         "d": "Wrong. The test basis is still needed."
@@ -611,7 +611,7 @@
       "learningObjective": "FL-2.2.2",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A tester checks that checkout shows the correct tax. Which type is the main focus?",
+      "question": "In a shopping app, the tax shown on the final receipt differs from the documented tax rule. A tester checks the expected calculation without looking at code. Which test type is the MAIN focus?",
       "options": [
         {
           "id": "a",
@@ -654,7 +654,7 @@
       "learningObjective": "FL-2.2.2",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A tester checks whether checkout finishes within two seconds. Which type is the main focus?",
+      "question": "The checkout result is correct, but customers wait 12 seconds even though the agreed target is two seconds. Which test type is the MAIN focus?",
       "options": [
         {
           "id": "a",
@@ -783,7 +783,7 @@
       "learningObjective": "FL-2.3.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A company moves its live app to a new platform. What is a suitable maintenance test?",
+      "question": "A live banking app moves to a new cloud platform and user data is converted. The features are unchanged. Which maintenance test is MOST appropriate?",
       "options": [
         {
           "id": "a",
@@ -826,7 +826,7 @@
       "learningObjective": "FL-2.3.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A system is retired but its records must remain available. What should testing include?",
+      "question": "A clinic retires its old records app but must keep records readable for years. Which testing activity is MOST relevant?",
       "options": [
         {
           "id": "a",

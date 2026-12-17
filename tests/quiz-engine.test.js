@@ -176,7 +176,8 @@ test('TC-DATA-003 official sample exams: 4 cards, 160 questions, links only', ()
   assert.strictEqual(se.exams.reduce((a, e) => a + e.questions, 0), 160);
   const allowed = ['id', 'name', 'questions', 'minutes', 'passScore', 'readinessTarget', 'status', 'officialUrl'];
   se.exams.forEach((e) => {
-    assert.deepStrictEqual([e.questions, e.minutes, e.passScore, e.readinessTarget, e.status], [40, 60, 26, 34, 'Coming Soon']);
+    assert.deepStrictEqual([e.questions, e.minutes, e.passScore, e.readinessTarget, e.status], [40, 60, 26, 34, 'Official link available']);
+    assert.match(e.officialUrl, /^https:\/\/istqb\.org\//);
     assert.deepStrictEqual(Object.keys(e).filter((k) => !allowed.includes(k)), [], 'no question or answer content stored');
   });
   const sets = read('question-sets.json');

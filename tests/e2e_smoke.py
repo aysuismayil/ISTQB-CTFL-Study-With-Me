@@ -59,12 +59,12 @@ with sync_playwright() as p:
     sec = page.inner_text("#final-exam-prep")
     check("TC-CNT-006", "Home: Final Exam Preparation section after chapters",
           page.evaluate("(() => { const c = document.querySelector('.grid'); const f = document.getElementById('final-exam-prep'); return !!(c && f && (c.compareDocumentPosition(f) & Node.DOCUMENT_POSITION_FOLLOWING)); })()")
-          and "Final Exam Preparation — Official ISTQB Sample Exams" in sec and "After completing all six chapters" in sec)
+          and "Final Exam Preparation — Official ISTQB Sample Exams" in sec and "four official ISTQB sample exams" in sec)
     cards = page.locator("#final-exam-prep .sample-exam")
     texts = [cards.nth(i).inner_text() for i in range(cards.count())]
     check("TC-CNT-006", "Home: 4 sample exam cards A-D", cards.count() == 4 and all(("Official Sample Exam " + x) in t for x, t in zip("ABCD", texts)))
-    check("TC-CNT-006", "Home: each card has 40 q, 60 min, 26/40 (65%), 34/40 (85%), Coming Soon",
-          all(all(k in t for k in ["40 questions", "60 minutes", "Official passing score: 26/40 (65%)", "Recommended readiness target: 34/40 (85%)", "Status: Coming Soon"]) for t in texts))
+    check("TC-CNT-006", "Home: each card links to official questions and answer keys",
+          all(all(k in t for k in ["40 questions", "60 minutes", "Official passing score: 26/40 (65%)", "Recommended readiness target: 34/40 (85%)", "Open official questions", "Answer key on ISTQB"]) for t in texts))
     check("TC-CNT-006", "Home: total 160 official practice questions", "160 official practice questions" in page.inner_text("#sample-exam-total"))
     check("TC-CNT-006", "Home: official vs original quizzes explained", "Unofficial" in page.inner_text("#final-exam-prep #official-vs-original") and "Written and published by ISTQB" in sec)
     check("TC-CNT-006", "Home: chapters 01 and 02 available", "Chapters 01 and 02 are available" in page.inner_text("#release-plan") and "Chapters 03–06 are Coming Soon" in page.inner_text("#release-plan"))

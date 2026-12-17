@@ -75,16 +75,16 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 
 | Official sample exam | Questions | Time | Website status |
 |---|---:|---:|---|
-| Exam A | 40 | 60 minutes | Coming Soon |
-| Exam B | 40 | 60 minutes | Coming Soon |
-| Exam C | 40 | 60 minutes | Coming Soon |
-| Exam D | 40 | 60 minutes | Coming Soon |
+| Exam A | 40 | 60 minutes | [Official questions](https://istqb.org/?download_id=3352&sdm_process_download=1) |
+| Exam B | 40 | 60 minutes | [Official questions](https://istqb.org/?download_id=3359&sdm_process_download=1) |
+| Exam C | 40 | 60 minutes | [Official questions](https://istqb.org/?download_id=3369&sdm_process_download=1) |
+| Exam D | 40 | 60 minutes | [Official questions](https://istqb.org/?download_id=3376&sdm_process_download=1) |
 
 **Official passing score:** 26/40 (65%). **My readiness target:** 34/40 (85%). The readiness target is my own study goal, not an official rule.
 
 - These are [official ISTQB materials](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/). The site will link to them; it will not copy the questions or answer keys.
 - This site's chapter quizzes are original, unofficial practice questions.
-- The sample exam links on the site are Coming Soon. To add an official link, set `officialUrl` in `docs/data/sample-exams.json`, then run `node tools/build-data-bundle.js`.
+- The sample exam links and answer keys are available from the [official ISTQB CTFL page](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/).
 
 ### Content Verification
 Chapter 01 lessons, all 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Chapter 02 adds three lessons and 20 original questions covering its ten learning objectives. Details: [content verification report](qa-docs/content-verification-report.md).

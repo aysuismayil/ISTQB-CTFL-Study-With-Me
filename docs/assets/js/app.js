@@ -234,7 +234,7 @@
           h('li', { text: 'Recommended readiness target: ' + ex.readinessTarget + '/' + ex.questions + ' (' + pct(ex.readinessTarget, ex.questions) + '%)' }),
           h('li', { text: 'Status: ' + ex.status })
         ]),
-        ex.officialUrl ? ext(ex.officialUrl, 'Open on the official ISTQB site') : h('p', { class: 'lead', text: 'Official link: coming soon' })
+        ex.officialUrl ? h('p', {}, [ext(ex.officialUrl, 'Open official questions'), ' · ', ext(OFFICIAL_CTFL, 'Answer key on ISTQB')]) : h('p', { class: 'lead', text: 'Official link: coming soon' })
       ]);
     }));
   }
