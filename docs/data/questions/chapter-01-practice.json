@@ -1507,6 +1507,227 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.2, p. 22. Answer, LO, and K-level checked."
+    },
+    {
+      "id": "CH01-Q036",
+      "chapter": 1,
+      "section": "1.1.2",
+      "learningObjective": "FL-1.1.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester runs checkout and sees the total is wrong. A developer locates a rounding error, changes the code, and asks the tester to rerun the case. Which activity is the developer doing when locating and changing the code?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test analysis"
+        },
+        {
+          "id": "b",
+          "text": "Debugging"
+        },
+        {
+          "id": "c",
+          "text": "Confirmation testing"
+        },
+        {
+          "id": "d",
+          "text": "Regression testing"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Finding and removing the code defect is debugging.",
+      "optionExplanations": {
+        "a": "Wrong. Test analysis identifies what to test; it does not fix code.",
+        "b": "Correct. Finding and removing the code defect is debugging.",
+        "c": "Wrong. Confirmation testing checks whether the fix worked afterwards.",
+        "d": "Wrong. Regression checks for unintended side effects afterwards."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "16",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Original scenario checked against ISTQB CTFL Syllabus v4.0.1, section 1.1.2, printed p. 16, 2026-12-17. The first 35 questions are unchanged."
+    },
+    {
+      "id": "CH01-Q037",
+      "chapter": 1,
+      "section": "1.2.3",
+      "learningObjective": "FL-1.2.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A vague requirement leads a developer to implement a discount incorrectly. During execution, a customer receives the wrong total. Which item is the failure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The vague requirement"
+        },
+        {
+          "id": "b",
+          "text": "The developer misunderstanding"
+        },
+        {
+          "id": "c",
+          "text": "The incorrect discount logic in code"
+        },
+        {
+          "id": "d",
+          "text": "The wrong total shown to the customer"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "The visible wrong result during execution is a failure.",
+      "optionExplanations": {
+        "a": "Wrong. The vague requirement can be a root cause.",
+        "b": "Wrong. The misunderstanding is an error by a person.",
+        "c": "Wrong. The incorrect code is a defect.",
+        "d": "Correct. The visible wrong result during execution is a failure."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "17",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Original scenario checked against ISTQB CTFL Syllabus v4.0.1, section 1.2.3, printed p. 17, 2026-12-17. The first 35 questions are unchanged."
+    },
+    {
+      "id": "CH01-Q038",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team has run 200 successful checkout tests. The product owner says the app must therefore have no defects. Which testing principle BEST addresses this claim?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing shows the presence of defects, not their absence"
+        },
+        {
+          "id": "b",
+          "text": "Exhaustive testing is possible with enough testers"
+        },
+        {
+          "id": "c",
+          "text": "Defects cluster equally in every module"
+        },
+        {
+          "id": "d",
+          "text": "A successful test proves all user needs are met"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Successful tests do not prove there are no defects.",
+      "optionExplanations": {
+        "a": "Correct. Successful tests do not prove there are no defects.",
+        "b": "Wrong. Exhaustive testing is impossible for most real systems.",
+        "c": "Wrong. Defects can cluster, but that does not justify the claim.",
+        "d": "Wrong. Passing cases cannot prove every need is met."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "17–18",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Original scenario checked against ISTQB CTFL Syllabus v4.0.1, section 1.3, printed p. 17–18, 2026-12-17. The first 35 questions are unchanged."
+    },
+    {
+      "id": "CH01-Q039",
+      "chapter": 1,
+      "section": "1.4.4",
+      "learningObjective": "FL-1.4.4",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A new requirement changes the maximum transfer amount. The QA engineer needs to find which cases and results are affected. What helps MOST?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A link from the requirement to its test cases and results"
+        },
+        {
+          "id": "b",
+          "text": "A list of test cases with no requirement references"
+        },
+        {
+          "id": "c",
+          "text": "Only the date when the build was deployed"
+        },
+        {
+          "id": "d",
+          "text": "A count of all open bugs across the product"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Traceability shows the related cases and results for impact analysis.",
+      "optionExplanations": {
+        "a": "Correct. Traceability shows the related cases and results for impact analysis.",
+        "b": "Wrong. Without links, affected tests are harder to find.",
+        "c": "Wrong. A build date does not identify coverage of this requirement.",
+        "d": "Wrong. A global bug count does not show which tests cover the changed rule."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "20",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Original scenario checked against ISTQB CTFL Syllabus v4.0.1, section 1.4.4, printed p. 20, 2026-12-17. The first 35 questions are unchanged."
+    },
+    {
+      "id": "CH01-Q040",
+      "chapter": 1,
+      "section": "1.5.3",
+      "learningObjective": "FL-1.5.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team asks an independent tester to review a feature. Which TWO statements describe likely effects of independence? Select TWO options.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A fresh view may find assumptions the author missed"
+        },
+        {
+          "id": "b",
+          "text": "The independent tester can be isolated from developers and lose useful context"
+        },
+        {
+          "id": "c",
+          "text": "Independence proves the system has no defects"
+        },
+        {
+          "id": "d",
+          "text": "Independent testers should never talk to the product owner"
+        },
+        {
+          "id": "e",
+          "text": "Independence removes the need for developer checks"
+        }
+      ],
+      "correctAnswers": [
+        "a",
+        "b"
+      ],
+      "explanation": "A fresh perspective can uncover different defects. Separation can make communication and collaboration harder.",
+      "optionExplanations": {
+        "a": "Correct. A fresh perspective can uncover different defects.",
+        "b": "Correct. Separation can make communication and collaboration harder.",
+        "c": "Wrong. No tester can prove a product is defect-free.",
+        "d": "Wrong. Testers still need to talk with stakeholders.",
+        "e": "Wrong. Developer testing remains useful."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "22–23",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "reviewNotes": "Original scenario checked against ISTQB CTFL Syllabus v4.0.1, section 1.5.3, printed p. 22–23, 2026-12-17. The first 35 questions are unchanged."
     }
   ]
 }

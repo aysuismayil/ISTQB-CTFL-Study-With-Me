@@ -64,7 +64,7 @@ with sync_playwright() as p:
     texts = [cards.nth(i).inner_text() for i in range(cards.count())]
     check("TC-CNT-006", "Home: 4 sample exam cards A-D", cards.count() == 4 and all(("Official Sample Exam " + x) in t for x, t in zip("ABCD", texts)))
     check("TC-CNT-006", "Home: each card links to official questions and answer keys",
-          all(all(k in t for k in ["40 questions", "60 minutes", "Official passing score: 26/40 (65%)", "Recommended readiness target: 34/40 (85%)", "Open official questions", "Answer key on ISTQB"]) for t in texts))
+          all(all(k in t for k in ["40 questions", "60 minutes", "Official passing score: 26/40 (65%)", "Recommended readiness target: 34/40 (85%)", "Questions PDF", "Answers PDF"]) for t in texts))
     check("TC-CNT-006", "Home: total 160 official practice questions", "160 official practice questions" in page.inner_text("#sample-exam-total"))
     check("TC-CNT-006", "Home: official vs original quizzes explained", "Unofficial" in page.inner_text("#final-exam-prep #official-vs-original") and "Written and published by ISTQB" in sec)
     check("TC-CNT-006", "Home: chapters 01 and 02 available", "Chapters 01 and 02 are available" in page.inner_text("#release-plan") and "Chapters 03–06 are Coming Soon" in page.inner_text("#release-plan"))
@@ -122,7 +122,7 @@ with sync_playwright() as p:
     # Public quiz: verified questions open to everyone, Draft questions hidden
     page.goto(BASE + "#/quizzes")
     page.wait_for_selector("text=Open quiz")
-    check("TC-QZ-006", "Public quiz page offers the verified quiz without Reviewer Mode", page.locator("#review-banner").count() == 0 and "35 verified question(s)" in page.inner_text("main"))
+    check("TC-QZ-006", "Public quiz page offers the verified quiz without Reviewer Mode", page.locator("#review-banner").count() == 0 and "40 verified question(s)" in page.inner_text("main"))
     dctx = browser.new_context(viewport={"width": 1280, "height": 900})
     dctx.route("**/data/questions/*.json", one_draft)
     dp = dctx.new_page()
@@ -130,7 +130,7 @@ with sync_playwright() as p:
     dp.wait_for_selector("#btn-start")
     dp.click("#btn-start")
     dp.wait_for_selector(".quiz-top")
-    check("TC-QZ-006", "A Draft question stays hidden from the public quiz (34 of 35 shown)", "Question 1 of 34" in dp.inner_text(".quiz-top") and dp.locator("#opt-CH01-Q001-a").count() == 0)
+    check("TC-QZ-006", "A Draft question stays hidden from the public quiz (39 of 40 shown)", "Question 1 of 39" in dp.inner_text(".quiz-top") and dp.locator("#opt-CH01-Q001-a").count() == 0)
     dctx.close()
 
     # Reviewer preview, Study Mode
@@ -139,7 +139,7 @@ with sync_playwright() as p:
     page.goto(BASE + "?review=1#/quiz/ch01-practice")
     page.click("#btn-start")
     page.wait_for_selector("#q-text")
-    check("TC-QZ-001", "Study Mode shows question 1 of 35", "Question 1 of 35" in page.inner_text(".quiz-top"))
+    check("TC-QZ-001", "Study Mode shows question 1 of 40", "Question 1 of 40" in page.inner_text(".quiz-top"))
     check("TC-QZ-001", "Submit disabled until an answer is selected", page.is_disabled("#btn-submit"))
     page.click("label[for='opt-CH01-Q001-c']")
     page.click("#btn-submit")
@@ -248,7 +248,7 @@ with sync_playwright() as p:
     rp.wait_for_selector("#btn-start")
     rp.click("#btn-start")
     rp.wait_for_selector(".quiz-top")
-    check("TC-QZ-014", "Reviewer build, preview ON: Draft question included (35)", "Question 1 of 35" in rp.inner_text(".quiz-top"))
+    check("TC-QZ-014", "Reviewer build, preview ON: Draft question included (40)", "Question 1 of 40" in rp.inner_text(".quiz-top"))
     rp.goto(BASE + "#/home")
     rp.wait_for_selector("#cert-name")
     rp.goto(BASE + "#/quizzes")

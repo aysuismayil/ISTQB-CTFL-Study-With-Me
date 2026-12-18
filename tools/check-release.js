@@ -6,7 +6,7 @@ const path = require('path');
 const E = require('../docs/assets/js/quiz-engine.js');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'docs', 'data', f), 'utf8'));
 
-const TARGET = { '1.1': 6, '1.2': 6, '1.3': 7, '1.4': 10, '1.5': 6 };
+const TARGET = { '1.1': 7, '1.2': 7, '1.3': 8, '1.4': 11, '1.5': 7 };
 const syl = read('syllabus.json');
 const ch1 = syl.chapters[0];
 const content = read('chapter-01.json');

@@ -22,7 +22,7 @@ What you can do there:
 - 📈 Track your own progress (local for guests, synced when signed in)
 - 🎯 Follow the roadmap to the four official ISTQB sample exams
 
-**New chapters, practical examples, and quizzes will be added regularly.** Chapters 02–06 are Coming Soon.
+**New chapters, practical examples, and quizzes will be added regularly.** Chapters 01–02 are available; Chapters 03–06 are Coming Soon.
 
 ---
 
@@ -47,8 +47,8 @@ An interactive, beginner-friendly study site built from this repo.
 ### Available Chapters
 | Chapter | Exam questions* | Status |
 |---|---|---|
-| 01 — Fundamentals of Testing | 8 | ✅ Available — lessons 1.1–1.5 and 35 practice questions, verified against Syllabus v4.0.1 |
-| 02 — Testing Throughout the SDLC | 6 | Coming Soon |
+| 01 — Fundamentals of Testing | 8 | ✅ Available — lessons 1.1–1.5 and 40 practice questions, verified against Syllabus v4.0.1 |
+| 02 — Testing Throughout the SDLC | 6 | ✅ Available — lessons 2.1–2.3 and 40 practice questions |
 | 03 — Static Testing | 4 | Coming Soon |
 | 04 — Test Analysis and Design | 11 | Coming Soon |
 | 05 — Managing the Test Activities | 9 | Coming Soon |
@@ -63,7 +63,7 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 - **Study Mode:** one question at a time. Submit to see right away if you're correct (green) or not (red), with an explanation for every option and the syllabus section.
 - **Exam Mode:** answers stay hidden until you submit. You can set a timer, mark questions for review, jump between questions, and then review your mistakes.
 - Multiple-answer questions tell you how many answers to pick ("Select TWO answers").
-- Chapter quizzes are **practice**, not full mock exams. Full mock exams (40 questions, 60 minutes, official pass mark 26/40) are Coming Soon. My personal readiness target of 34/40 is shown separately. It is not an official rule.
+- Chapter quizzes are **practice**, not full mock exams. The official A–D sample exams are linked below (40 questions each, 60 minutes, official pass mark 26/40). My personal readiness target of 34/40 is shown separately. It is not an official rule.
 - All questions are **original and unofficial**. Only questions with status **Verified** appear in public quizzes.
 
 **For reviewers:** open the site with `?review=1` at the end of the URL (for example `.../ISTQB-CTFL-Study-With-Me/?review=1#/quizzes`) to preview Draft questions. Use `?review=0` to turn it off.
@@ -73,12 +73,12 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 > [!IMPORTANT]
 > **After all six chapters:** practice with the four official ISTQB CTFL sample exams. Together, they have **160 questions**.
 
-| Official sample exam | Questions | Time | Website status |
-|---|---:|---:|---|
-| Exam A | 40 | 60 minutes | [Official questions](https://istqb.org/?download_id=3352&sdm_process_download=1) |
-| Exam B | 40 | 60 minutes | [Official questions](https://istqb.org/?download_id=3359&sdm_process_download=1) |
-| Exam C | 40 | 60 minutes | [Official questions](https://istqb.org/?download_id=3369&sdm_process_download=1) |
-| Exam D | 40 | 60 minutes | [Official questions](https://istqb.org/?download_id=3376&sdm_process_download=1) |
+| Official sample exam | Questions | Time | Questions PDF | Answers PDF |
+|---|---:|---:|---|---|
+| Exam A | 40 | 60 minutes | [Questions A](https://istqb.org/?download_id=3352&sdm_process_download=1) | [Answers A](https://istqb.org/?download_id=3357&sdm_process_download=1) |
+| Exam B | 40 | 60 minutes | [Questions B](https://istqb.org/?download_id=3359&sdm_process_download=1) | [Answers B](https://istqb.org/?download_id=3365&sdm_process_download=1) |
+| Exam C | 40 | 60 minutes | [Questions C](https://istqb.org/?download_id=3369&sdm_process_download=1) | [Answers C](https://istqb.org/?download_id=3372&sdm_process_download=1) |
+| Exam D | 40 | 60 minutes | [Questions D](https://istqb.org/?download_id=3376&sdm_process_download=1) | [Answers D](https://istqb.org/?download_id=3380&sdm_process_download=1) |
 
 **Official passing score:** 26/40 (65%). **My readiness target:** 34/40 (85%). The readiness target is my own study goal, not an official rule.
 
@@ -87,7 +87,7 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 - The sample exam links and answer keys are available from the [official ISTQB CTFL page](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/).
 
 ### Content Verification
-Chapter 01 lessons, all 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Chapter 02 adds three lessons and 40 original questions covering its ten learning objectives. Details: [content verification report](qa-docs/content-verification-report.md).
+Chapter 01 lessons and the original 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Chapter 01 now has five additional original questions, bringing its quiz to 40. Chapter 02 has three lessons and 40 original questions covering its ten learning objectives. Details: [content verification report](qa-docs/content-verification-report.md).
 
 ### Release Plan
 The website is released step by step. **Chapters 01 and 02 are available now**. Chapters 03–06 stay Coming Soon until they are written and verified. [Start Chapter 02](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/2).
