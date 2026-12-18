@@ -150,8 +150,13 @@ test('TC-DATA-001 data files: valid questions, LO links, exam split totals 40', 
   assert.deepStrictEqual(c2.topics.map((t) => t.syllabusPage), ['25–28', '28–30', '31']);
   assert.ok(c2.topics.every((t) => t.reviewStatus === 'Verified'));
   const ch2Questions = read('questions/chapter-02-practice.json').questions;
-  assert.strictEqual(ch2Questions.length, 20);
+  assert.strictEqual(ch2Questions.length, 40);
   assert.deepStrictEqual(new Set(ch2Questions.map((q) => q.learningObjective)), new Set(syl.chapters[1].learningObjectives.map((l) => l.code)));
+  syl.chapters[1].learningObjectives.forEach((lo) => {
+    assert.strictEqual(ch2Questions.filter((q) => q.learningObjective === lo.code).length, 4, lo.code + ' has four original questions');
+  });
+  assert.deepStrictEqual(c2.topics.map((t) => t.officialSampleRefs.length), [4, 4, 1]);
+  c2.topics.forEach((t) => t.officialSampleRefs.forEach((r) => assert.match(r.url, /^https:\/\/istqb\.org\//)));
 });
 
 test('TC-DATA-002 data bundle (for double-click use) matches the JSON files', () => {

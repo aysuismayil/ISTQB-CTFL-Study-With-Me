@@ -489,6 +489,12 @@
         h('p', { text: t.syllabusPage ? 'Printed page: ' + t.syllabusPage : 'Printed page number: not verified yet. It will be added after checking the official PDF.' }),
         h('p', {}, ['Get the syllabus: ', ext(OFFICIAL_CTFL, 'official ISTQB CTFL page')])
       ]),
+      t.officialSampleRefs && t.officialSampleRefs.length ? h('section', { class: 'lesson-section' }, [
+        h('h2', { text: 'Matching official sample questions' }),
+        h('p', { text: 'These question numbers in the official A–D PDFs match this lesson. Read them on ISTQB, then use the answer keys on the official CTFL page. Their text is not copied here.' }),
+        h('ul', {}, t.officialSampleRefs.map(function (r) { return h('li', {}, [ext(r.url, r.label)]); })),
+        h('p', {}, [ext(OFFICIAL_CTFL, 'Official answer keys A–D')])
+      ]) : null,
       h('section', { class: 'lesson-section' }, [
         h('h2', { text: '9. Practice' }),
         h('div', { class: 'btn-row' }, [
@@ -496,6 +502,11 @@
           doneBtn
         ])
       ]),
+      t.resources && t.resources.length ? h('section', { class: 'lesson-section' }, [
+        h('h2', { text: 'More practice and study links' }),
+        h('p', { text: 'External practice is unofficial unless marked ISTQB. Check answers against the current syllabus.' }),
+        h('ul', {}, t.resources.map(function (r) { return h('li', {}, [ext(r.url, r.label)]); }))
+      ]) : null,
       h('nav', { class: 'topic-nav', 'aria-label': 'Lesson navigation' }, [
         prev ? h('a', { class: 'btn secondary', href: '#/chapter/' + ch.number + '/' + prev.id }, ['← ' + prev.id + ' ' + prev.title]) : h('span'),
         next ? h('a', { class: 'btn secondary', href: '#/chapter/' + ch.number + '/' + next.id }, [next.id + ' ' + next.title + ' →']) : h('span')
@@ -746,9 +757,16 @@
       h('h2', { text: 'Third-party practice (not official)' }),
       h('p', { text: 'These may not match the real exam or the newest syllabus. If something disagrees with the syllabus, the syllabus wins.' }),
       h('ul', {}, [
-        h('li', {}, [ext('https://istqb.expandtesting.com/', 'Expand Testing — ISTQB practice')]),
-        h('li', {}, [ext('https://trustedinstitute.com/practice/istqb-ctfl', 'TrustEd Institute — CTFL practice')]),
-        h('li', {}, [ext('https://mockexamnetwork.com/', 'Mock Exam Network')])
+        h('li', {}, [ext('https://istqb.expandtesting.com/istqb-foundation-level/quiz-sample-1/exam?lang=en', 'Expand Testing — CTFL sample quiz')]),
+        h('li', {}, [ext('https://trustedinstitute.com/topic/istqb-ctfl/testing-throughout-sdlc/', 'TrustEd Institute — Chapter 2 practice')]),
+        h('li', {}, [ext('https://mockexamnetwork.com/exams/istqb-foundation/', 'Mock Exam Network — CTFL v4.0 practice')])
+      ]),
+      h('h2', { text: 'Extra video playlists' }),
+      h('p', { text: 'Shared by Aysu. Check video explanations against the current syllabus; the playlist versions have not been verified.' }),
+      h('ul', {}, [
+        h('li', {}, [ext('https://www.youtube.com/watch?v=g_6HGXqTkw0&list=PLL34mf651faPON2szXlzCsTTYl3mh3s-T', 'Video playlist 1')]),
+        h('li', {}, [ext('https://www.youtube.com/watch?v=Kal6nTTm2Vs&list=PLL34mf651faPxnFJqvdrJ7IwzZiYKA-WK', 'Video playlist 2')]),
+        h('li', {}, [ext('https://www.youtube.com/watch?v=bIbkdmHJoHs&list=PLj5VKaW115t0LT-7DICjHkGuxdTEqFI91', 'Video playlist 3')])
       ]),
       h('p', {}, ['More details: ', ext(REPO_FILE + 'resources/README.md', 'resources on GitHub')])
     ]);

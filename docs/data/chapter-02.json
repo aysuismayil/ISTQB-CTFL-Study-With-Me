@@ -131,7 +131,43 @@
       ],
       "quizSection": "2.1",
       "reviewStatus": "Verified",
-      "verifiedAgainst": "ISTQB CTFL Syllabus v4.0.1, section 2.1, printed pp. 25–28; checked 2026-12-17"
+      "verifiedAgainst": "ISTQB CTFL Syllabus v4.0.1, section 2.1, printed pp. 25–28; checked 2026-12-17",
+      "resources": [
+        {
+          "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 24–31)",
+          "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=24"
+        },
+        {
+          "label": "Official sample exams A–D and answer keys",
+          "url": "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/"
+        },
+        {
+          "label": "TrustEd Institute — Chapter 2 practice (unofficial)",
+          "url": "https://trustedinstitute.com/topic/istqb-ctfl/testing-throughout-sdlc/"
+        },
+        {
+          "label": "Mock Exam Network — CTFL v4.0 Chapter 2 (unofficial)",
+          "url": "https://mockexamnetwork.com/exams/istqb-foundation/"
+        }
+      ],
+      "officialSampleRefs": [
+        {
+          "label": "Official Sample A: questions 9–12",
+          "url": "https://istqb.org/?download_id=3352&sdm_process_download=1"
+        },
+        {
+          "label": "Official Sample B: questions 9–12",
+          "url": "https://istqb.org/?download_id=3359&sdm_process_download=1"
+        },
+        {
+          "label": "Official Sample C: questions 9–12",
+          "url": "https://istqb.org/?download_id=3369&sdm_process_download=1"
+        },
+        {
+          "label": "Official Sample D: questions 9–12",
+          "url": "https://istqb.org/?download_id=3376&sdm_process_download=1"
+        }
+      ]
     },
     {
       "id": "2.2",
@@ -232,7 +268,43 @@
       ],
       "quizSection": "2.2",
       "reviewStatus": "Verified",
-      "verifiedAgainst": "ISTQB CTFL Syllabus v4.0.1, section 2.2, printed pp. 28–30; checked 2026-12-17"
+      "verifiedAgainst": "ISTQB CTFL Syllabus v4.0.1, section 2.2, printed pp. 28–30; checked 2026-12-17",
+      "resources": [
+        {
+          "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 24–31)",
+          "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=24"
+        },
+        {
+          "label": "Official sample exams A–D and answer keys",
+          "url": "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/"
+        },
+        {
+          "label": "Mock Exam Network — CTFL v4.0 Chapter 2 (unofficial)",
+          "url": "https://mockexamnetwork.com/exams/istqb-foundation/"
+        },
+        {
+          "label": "Expand Testing — practice quiz (unofficial)",
+          "url": "https://istqb.expandtesting.com/istqb-foundation-level/quiz-sample-1/exam?lang=en"
+        }
+      ],
+      "officialSampleRefs": [
+        {
+          "label": "Official Sample A: questions 13–14",
+          "url": "https://istqb.org/?download_id=3352&sdm_process_download=1"
+        },
+        {
+          "label": "Official Sample B: questions 13–14",
+          "url": "https://istqb.org/?download_id=3359&sdm_process_download=1"
+        },
+        {
+          "label": "Official Sample C: questions 13–14",
+          "url": "https://istqb.org/?download_id=3369&sdm_process_download=1"
+        },
+        {
+          "label": "Official Sample D: questions 13",
+          "url": "https://istqb.org/?download_id=3376&sdm_process_download=1"
+        }
+      ]
     },
     {
       "id": "2.3",
@@ -291,7 +363,31 @@
       ],
       "quizSection": "2.3",
       "reviewStatus": "Verified",
-      "verifiedAgainst": "ISTQB CTFL Syllabus v4.0.1, section 2.3, printed pp. 31; checked 2026-12-17"
+      "verifiedAgainst": "ISTQB CTFL Syllabus v4.0.1, section 2.3, printed pp. 31; checked 2026-12-17",
+      "resources": [
+        {
+          "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 24–31)",
+          "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=24"
+        },
+        {
+          "label": "Official sample exams A–D and answer keys",
+          "url": "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/"
+        },
+        {
+          "label": "TrustEd Institute — Chapter 2 practice (unofficial)",
+          "url": "https://trustedinstitute.com/topic/istqb-ctfl/testing-throughout-sdlc/"
+        },
+        {
+          "label": "Mock Exam Network — CTFL v4.0 Chapter 2 (unofficial)",
+          "url": "https://mockexamnetwork.com/exams/istqb-foundation/"
+        }
+      ],
+      "officialSampleRefs": [
+        {
+          "label": "Official Sample D: questions 14",
+          "url": "https://istqb.org/?download_id=3376&sdm_process_download=1"
+        }
+      ]
     }
   ],
   "reviewStatus": "Verified"
