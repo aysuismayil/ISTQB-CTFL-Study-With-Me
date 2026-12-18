@@ -179,22 +179,33 @@ test('TC-DATA-003 official sample exams: 4 cards, 160 questions, links only', ()
   const se = read('sample-exams.json');
   assert.deepStrictEqual(se.exams.map((e) => e.name), ['Official Sample Exam A', 'Official Sample Exam B', 'Official Sample Exam C', 'Official Sample Exam D']);
   assert.strictEqual(se.exams.reduce((a, e) => a + e.questions, 0), 160);
-  const allowed = ['id', 'name', 'questions', 'minutes', 'passScore', 'readinessTarget', 'status', 'officialUrl'];
+  const allowed = ['id', 'name', 'questions', 'minutes', 'passScore', 'readinessTarget', 'status', 'officialUrl', 'officialAnswersUrl'];
   se.exams.forEach((e) => {
     assert.deepStrictEqual([e.questions, e.minutes, e.passScore, e.readinessTarget, e.status], [40, 60, 26, 34, 'Official link available']);
     assert.match(e.officialUrl, /^https:\/\/istqb\.org\//);
+    assert.match(e.officialAnswersUrl, /^https:\/\/istqb\.org\//);
+    assert.notStrictEqual(e.officialUrl, e.officialAnswersUrl);
     assert.deepStrictEqual(Object.keys(e).filter((k) => !allowed.includes(k)), [], 'no question or answer content stored');
   });
+  assert.deepStrictEqual(se.exams.map((e) => [e.officialUrl.match(/download_id=(\d+)/)?.[1], e.officialAnswersUrl.match(/download_id=(\d+)/)?.[1]]),
+    [['3352', '3357'], ['3359', '3365'], ['3369', '3372'], ['3376', '3380']], 'official ISTQB question and answer documents stay paired');
   const sets = read('question-sets.json');
   assert.ok(sets.sets.every((x) => !/sample/i.test(x.id)), 'official exams are not quiz sets');
 });
 
-test('TC-DATA-004 Chapter 01 question bank: 35 questions, 6/6/7/10/6, every LO covered', () => {
+test('TC-DATA-004 Chapter 01 question bank: 40 questions, 7/7/8/11/7, every LO covered', () => {
   const qs = read('questions/chapter-01-practice.json').questions;
-  assert.strictEqual(qs.length, 35);
+  assert.strictEqual(qs.length, 40);
   const per = {};
   qs.forEach((q) => { const s = q.section.slice(0, 3); per[s] = (per[s] || 0) + 1; });
-  assert.deepStrictEqual(per, { '1.1': 6, '1.2': 6, '1.3': 7, '1.4': 10, '1.5': 6 });
+  assert.deepStrictEqual(per, { '1.1': 7, '1.2': 7, '1.3': 8, '1.4': 11, '1.5': 7 });
+  const c1 = read('chapter-01.json');
+  assert.deepStrictEqual(c1.topics.map((t) => t.officialSampleRefs.length), [3, 3, 4, 4, 4]);
+  c1.topics.forEach((t) => t.officialSampleRefs.forEach((r) => {
+    assert.match(r.url, /^https:\/\/istqb\.org\//);
+    assert.match(r.answerUrl, /^https:\/\/istqb\.org\//);
+    assert.notStrictEqual(r.url, r.answerUrl);
+  }));
   const syl = read('syllabus.json');
   const ch1 = syl.chapters[0].learningObjectives;
   const k = Object.fromEntries(ch1.map((l) => [l.code, l.kLevel]));

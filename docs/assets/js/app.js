@@ -234,7 +234,7 @@
           h('li', { text: 'Recommended readiness target: ' + ex.readinessTarget + '/' + ex.questions + ' (' + pct(ex.readinessTarget, ex.questions) + '%)' }),
           h('li', { text: 'Status: ' + ex.status })
         ]),
-        ex.officialUrl ? h('p', {}, [ext(ex.officialUrl, 'Open official questions'), ' · ', ext(OFFICIAL_CTFL, 'Answer key on ISTQB')]) : h('p', { class: 'lead', text: 'Official link: coming soon' })
+        ex.officialUrl && ex.officialAnswersUrl ? h('p', {}, [ext(ex.officialUrl, 'Questions PDF'), ' · ', ext(ex.officialAnswersUrl, 'Answers PDF')]) : h('p', { class: 'lead', text: 'Official link: coming soon' })
       ]);
     }));
   }
@@ -492,8 +492,7 @@
       t.officialSampleRefs && t.officialSampleRefs.length ? h('section', { class: 'lesson-section' }, [
         h('h2', { text: 'Matching official sample questions' }),
         h('p', { text: 'These question numbers in the official A–D PDFs match this lesson. Read them on ISTQB, then use the answer keys on the official CTFL page. Their text is not copied here.' }),
-        h('ul', {}, t.officialSampleRefs.map(function (r) { return h('li', {}, [ext(r.url, r.label)]); })),
-        h('p', {}, [ext(OFFICIAL_CTFL, 'Official answer keys A–D')])
+        h('ul', {}, t.officialSampleRefs.map(function (r) { return h('li', {}, [ext(r.url, r.label), ' · ', ext(r.answerUrl, 'Answers PDF')]); }))
       ]) : null,
       h('section', { class: 'lesson-section' }, [
         h('h2', { text: '9. Practice' }),

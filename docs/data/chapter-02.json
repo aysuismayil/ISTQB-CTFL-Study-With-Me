@@ -153,19 +153,23 @@
       "officialSampleRefs": [
         {
           "label": "Official Sample A: questions 9–12",
-          "url": "https://istqb.org/?download_id=3352&sdm_process_download=1"
+          "url": "https://istqb.org/?download_id=3352&sdm_process_download=1",
+          "answerUrl": "https://istqb.org/?download_id=3357&sdm_process_download=1"
         },
         {
           "label": "Official Sample B: questions 9–12",
-          "url": "https://istqb.org/?download_id=3359&sdm_process_download=1"
+          "url": "https://istqb.org/?download_id=3359&sdm_process_download=1",
+          "answerUrl": "https://istqb.org/?download_id=3365&sdm_process_download=1"
         },
         {
           "label": "Official Sample C: questions 9–12",
-          "url": "https://istqb.org/?download_id=3369&sdm_process_download=1"
+          "url": "https://istqb.org/?download_id=3369&sdm_process_download=1",
+          "answerUrl": "https://istqb.org/?download_id=3372&sdm_process_download=1"
         },
         {
           "label": "Official Sample D: questions 9–12",
-          "url": "https://istqb.org/?download_id=3376&sdm_process_download=1"
+          "url": "https://istqb.org/?download_id=3376&sdm_process_download=1",
+          "answerUrl": "https://istqb.org/?download_id=3380&sdm_process_download=1"
         }
       ]
     },
@@ -290,19 +294,23 @@
       "officialSampleRefs": [
         {
           "label": "Official Sample A: questions 13–14",
-          "url": "https://istqb.org/?download_id=3352&sdm_process_download=1"
+          "url": "https://istqb.org/?download_id=3352&sdm_process_download=1",
+          "answerUrl": "https://istqb.org/?download_id=3357&sdm_process_download=1"
         },
         {
           "label": "Official Sample B: questions 13–14",
-          "url": "https://istqb.org/?download_id=3359&sdm_process_download=1"
+          "url": "https://istqb.org/?download_id=3359&sdm_process_download=1",
+          "answerUrl": "https://istqb.org/?download_id=3365&sdm_process_download=1"
         },
         {
           "label": "Official Sample C: questions 13–14",
-          "url": "https://istqb.org/?download_id=3369&sdm_process_download=1"
+          "url": "https://istqb.org/?download_id=3369&sdm_process_download=1",
+          "answerUrl": "https://istqb.org/?download_id=3372&sdm_process_download=1"
         },
         {
           "label": "Official Sample D: questions 13",
-          "url": "https://istqb.org/?download_id=3376&sdm_process_download=1"
+          "url": "https://istqb.org/?download_id=3376&sdm_process_download=1",
+          "answerUrl": "https://istqb.org/?download_id=3380&sdm_process_download=1"
         }
       ]
     },
@@ -385,7 +393,8 @@
       "officialSampleRefs": [
         {
           "label": "Official Sample D: questions 14",
-          "url": "https://istqb.org/?download_id=3376&sdm_process_download=1"
+          "url": "https://istqb.org/?download_id=3376&sdm_process_download=1",
+          "answerUrl": "https://istqb.org/?download_id=3380&sdm_process_download=1"
         }
       ]
     }

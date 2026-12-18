@@ -30,7 +30,7 @@ def data(f):
 
 
 QS = data("questions/chapter-01-practice.json")["questions"]
-SECTIONS = {"1.1": 6, "1.2": 6, "1.3": 7, "1.4": 10, "1.5": 6}
+SECTIONS = {"1.1": 7, "1.2": 7, "1.3": 8, "1.4": 11, "1.5": 7}
 
 
 def go(page, url):
@@ -90,12 +90,12 @@ with sync_playwright() as p:
             bad_fb.append(q["id"] + " no section")
         if i < len(QS) - 1:
             page.click("#btn-next")
-    check("TC-REL-001", "All 35 questions: correct answer gives green + Correct feedback", not bad_fb, ",".join(bad_fb))
-    check("TC-REL-001", "All 35 questions: every option has an explanation", not bad_expl, ",".join(bad_expl))
-    check("TC-REL-001", "Study score 35 / 35 answered", "Score: 35 / 35" in page.inner_text("#quiz-score"))
+    check("TC-REL-001", "All 40 questions: correct answer gives green + Correct feedback", not bad_fb, ",".join(bad_fb))
+    check("TC-REL-001", "All 40 questions: every option has an explanation", not bad_expl, ",".join(bad_expl))
+    check("TC-REL-001", "Study score 40 / 40 answered", "Score: 40 / 40" in page.inner_text("#quiz-score"))
     page.click("#btn-finish")
     page.wait_for_selector("#final-score")
-    check("TC-REL-001", "Study results 35 / 35 (100%)", page.inner_text("#final-score") == "35 / 35 (100%)", page.inner_text("#final-score"))
+    check("TC-REL-001", "Study results 40 / 40 (100%)", page.inner_text("#final-score") == "40 / 40 (100%)", page.inner_text("#final-score"))
 
     # 2. Every question in Study Mode, all wrong
     start(page, BASE + "?review=1#/quiz/ch01-practice")
@@ -107,12 +107,12 @@ with sync_playwright() as p:
             bad.append(q["id"])
         if i < len(QS) - 1:
             page.click("#btn-next")
-    check("TC-REL-002", "All 35 questions: wrong answer gives red + correct shown green", not bad, ",".join(bad))
+    check("TC-REL-002", "All 40 questions: wrong answer gives red + correct shown green", not bad, ",".join(bad))
     page.click("#btn-finish")
     page.wait_for_selector("#final-score")
-    check("TC-REL-002", "Study results 0 / 35", page.inner_text("#final-score").startswith("0 / 35"))
+    check("TC-REL-002", "Study results 0 / 40", page.inner_text("#final-score").startswith("0 / 40"))
     page.click("#btn-review-mistakes")
-    check("TC-REL-002", "Review mistakes lists all 35", page.locator(".quiz-review .card").count() == 35)
+    check("TC-REL-002", "Review mistakes lists all 40", page.locator(".quiz-review .card").count() == 40)
 
     # 3. Exam Mode, every second question correct, no timer
     start(page, BASE + "?review=1#/quiz/ch01-practice", mode="exam", minutes=0)
@@ -129,11 +129,11 @@ with sync_playwright() as p:
     page.click("#btn-submit-exam")
     page.click("#btn-confirm-yes")
     page.wait_for_selector("#final-score")
-    check("TC-REL-003", "Exam Mode score %d / 35" % expected, page.inner_text("#final-score").startswith("%d / 35" % expected), page.inner_text("#final-score"))
-    check("TC-REL-003", "Exam results grid: %d green, %d red" % (expected, 35 - expected),
-          page.locator(".q-grid .r-correct").count() == expected and page.locator(".q-grid .r-incorrect").count() == 35 - expected)
+    check("TC-REL-003", "Exam Mode score %d / 40" % expected, page.inner_text("#final-score").startswith("%d / 40" % expected), page.inner_text("#final-score"))
+    check("TC-REL-003", "Exam results grid: %d green, %d red" % (expected, 40 - expected),
+          page.locator(".q-grid .r-correct").count() == expected and page.locator(".q-grid .r-incorrect").count() == 40 - expected)
     page.click("#btn-review-mistakes")
-    check("TC-REL-003", "Exam review mistakes lists %d" % (35 - expected), page.locator(".quiz-review .card").count() == 35 - expected)
+    check("TC-REL-003", "Exam review mistakes lists %d" % (40 - expected), page.locator(".quiz-review .card").count() == 40 - expected)
 
     # 4. Each lesson's "Start Practice Quiz" opens the right section quiz
     bad = []
@@ -170,12 +170,12 @@ with sync_playwright() as p:
 
     # 6. Unfinished chapters
     bad = []
-    for n in range(2, 7):
+    for n in range(3, 7):
         go(page, BASE + "#/chapter/%d" % n)
         if "Coming Soon" not in page.inner_text("main") or page.locator("#btn-topic-quiz").count():
             bad.append(str(n))
     nav = page.inner_text("#nav-list")
-    check("TC-CNT-001", "Chapters 02-06 are Coming Soon (pages + menu)", not bad and nav.count("(Coming Soon)") == 5, ",".join(bad))
+    check("TC-CNT-001", "Chapters 03-06 are Coming Soon (pages + menu)", not bad and nav.count("(Coming Soon)") == 4, ",".join(bad))
 
     # 7. Release simulation: what visitors see after verification
     rel = browser.new_context(viewport={"width": 1280, "height": 900})
@@ -216,9 +216,9 @@ with sync_playwright() as p:
             bad.append(sec)
     check("TC-REL-005", "Released: lessons show page number, no reviewer warning", not bad, ",".join(bad))
     go(rp, BASE + "#/quizzes")
-    check("TC-REL-005", "Released: quiz open to visitors without Reviewer Mode", rp.locator("a.btn", has_text="Open quiz").count() == 1 and rp.locator("#review-banner").count() == 0)
+    check("TC-REL-005", "Released: quiz open to visitors without Reviewer Mode", rp.locator("a.btn", has_text="Open quiz").count() == 2 and rp.locator("#review-banner").count() == 0)
     start(rp, BASE + "#/quiz/ch01-practice")
-    check("TC-REL-005", "Released: public quiz has 35 questions", "Question 1 of 35" in rp.inner_text(".quiz-top"))
+    check("TC-REL-005", "Released: public quiz has 40 questions", "Question 1 of 40" in rp.inner_text(".quiz-top"))
     q = QS[0]
     pick(rp, q, q["correctAnswers"]); rp.click("#btn-submit")
     check("TC-REL-005", "Released: feedback shows printed page", "page 999" in rp.inner_text(".feedback"))
@@ -226,7 +226,7 @@ with sync_playwright() as p:
     go(rp, BASE + "#/chapter/1/1.1"); rp.wait_for_selector("#btn-lesson-done"); rp.click("#btn-lesson-done")
     go(rp, BASE + "#/progress"); rp.wait_for_selector("#progress-table")
     pt = rp.inner_text("#progress-table")
-    check("TC-REL-005", "Released: progress tracks lesson and quiz", "1 / 5" in pt and "Number of attempts\t1" in pt, pt.replace("\n", " | "))
+    check("TC-REL-005", "Released: progress tracks lesson and quiz", "1 / 8" in pt and "Number of attempts\t1" in pt, pt.replace("\n", " | "))
     go(rp, BASE + "#/chapter/4")
     check("TC-REL-005", "Released: Chapter 04 still Coming Soon", "Coming Soon" in rp.inner_text("main"))
     m = browser.new_context(viewport={"width": 375, "height": 740}, is_mobile=True)
@@ -261,9 +261,9 @@ with sync_playwright() as p:
     check("TC-REL-006", "Public: every lesson shows its printed page, no 'not verified' text", not bad, ",".join(bad))
     go(pp, BASE + "#/coverage")
     cov = pp.inner_text("#coverage-summary")
-    check("TC-REL-006", "Public: coverage shows 14 Chapter 01 LOs fully covered", "Fully covered and reviewed\t14 / 64" in cov, cov.replace("\n", " | "))
+    check("TC-REL-006", "Public: coverage shows 14 Chapter 01 LOs fully covered", "Fully covered and reviewed\t24 / 64" in cov, cov.replace("\n", " | "))
     start(pp, BASE + "#/quiz/ch01-practice")
-    check("TC-REL-006", "Public: quiz opens without Reviewer Mode (35 questions)", "Question 1 of 35" in pp.inner_text(".quiz-top") and pp.locator("#review-banner").count() == 0)
+    check("TC-REL-006", "Public: quiz opens without Reviewer Mode (40 questions)", "Question 1 of 40" in pp.inner_text(".quiz-top") and pp.locator("#review-banner").count() == 0)
     bad = []
     for i, q in enumerate(QS):
         pick(pp, q, q["correctAnswers"]); pp.click("#btn-submit")
@@ -271,7 +271,7 @@ with sync_playwright() as p:
             bad.append(q["id"])
         if i < len(QS) - 1:
             pp.click("#btn-next")
-    check("TC-REL-006", "Public: all 35 feedback panels show the verified printed page", not bad, ",".join(bad))
+    check("TC-REL-006", "Public: all 40 feedback panels show the verified printed page", not bad, ",".join(bad))
     pub.close()
 
     check("TC-GEN-001", "No JavaScript errors", not errors, "; ".join(errors[:3]))

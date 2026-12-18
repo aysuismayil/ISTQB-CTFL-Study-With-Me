@@ -12,7 +12,8 @@
       "passScore": 26,
       "readinessTarget": 34,
       "status": "Official link available",
-      "officialUrl": "https://istqb.org/?download_id=3352&sdm_process_download=1"
+      "officialUrl": "https://istqb.org/?download_id=3352&sdm_process_download=1",
+      "officialAnswersUrl": "https://istqb.org/?download_id=3357&sdm_process_download=1"
     },
     {
       "id": "sample-b",
@@ -22,7 +23,8 @@
       "passScore": 26,
       "readinessTarget": 34,
       "status": "Official link available",
-      "officialUrl": "https://istqb.org/?download_id=3359&sdm_process_download=1"
+      "officialUrl": "https://istqb.org/?download_id=3359&sdm_process_download=1",
+      "officialAnswersUrl": "https://istqb.org/?download_id=3365&sdm_process_download=1"
     },
     {
       "id": "sample-c",
@@ -32,7 +34,8 @@
       "passScore": 26,
       "readinessTarget": 34,
       "status": "Official link available",
-      "officialUrl": "https://istqb.org/?download_id=3369&sdm_process_download=1"
+      "officialUrl": "https://istqb.org/?download_id=3369&sdm_process_download=1",
+      "officialAnswersUrl": "https://istqb.org/?download_id=3372&sdm_process_download=1"
     },
     {
       "id": "sample-d",
@@ -42,7 +45,8 @@
       "passScore": 26,
       "readinessTarget": 34,
       "status": "Official link available",
-      "officialUrl": "https://istqb.org/?download_id=3376&sdm_process_download=1"
+      "officialUrl": "https://istqb.org/?download_id=3376&sdm_process_download=1",
+      "officialAnswersUrl": "https://istqb.org/?download_id=3380&sdm_process_download=1"
     }
   ]
 }
