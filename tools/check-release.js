@@ -39,7 +39,7 @@ const c2 = read('chapter-02.json');
 const q2 = E.validateSet(read('questions/chapter-02-practice.json').questions);
 check(ch2.status === 'Available' && ch2.complete && ch2.contentReview === 'Verified', 'Chapter 02 marked available and reviewed', 'Chapter 02 not ready');
 check(c2.topics.length === 3 && c2.topics.every((t) => t.reviewStatus === 'Verified' && t.syllabusPage), 'Chapter 02 lessons reviewed', 'Chapter 02 lessons incomplete');
-check(!q2.invalid.length && E.filterForQuiz(q2.valid, {}).length === 20, 'Chapter 02: 20 valid public questions', 'Chapter 02 questions incomplete');
+check(!q2.invalid.length && E.filterForQuiz(q2.valid, {}).length === 40, 'Chapter 02: 40 valid public questions', 'Chapter 02 questions incomplete');
 check(ch2.learningObjectives.every((l) => q2.valid.some((q) => q.learningObjective === l.code)), 'Every Chapter 02 LO has practice', 'Chapter 02 LO practice missing');
 const others = syl.chapters.slice(2).filter((c) => c.status !== 'Coming Soon').map((c) => c.number);
 check(!others.length, 'Chapters 03–06 still Coming Soon', 'Chapters marked available too early: ' + others.join(', '));

@@ -45,6 +45,16 @@ The two ASTQB/AT\*SQA sample exams are the "two additional ASTQB practice exams"
 | TrustEd Institute | https://trustedinstitute.com/practice/istqb-ctfl | Some free practice, full bank is paid. The page doesn't show a syllabus version. |
 | Mock Exam Network | https://mockexamnetwork.com/ | Free plan with a CTFL v4.0 question bank. Premium is paid. |
 
+### Extra video playlists shared by Aysu
+
+These are optional study videos. Check each explanation against the current CTFL v4.0.1 syllabus; playlist versions have not been verified.
+
+- [Playlist 1](https://www.youtube.com/watch?v=g_6HGXqTkw0&list=PLL34mf651faPON2szXlzCsTTYl3mh3s-T)
+- [Playlist 2](https://www.youtube.com/watch?v=Kal6nTTm2Vs&list=PLL34mf651faPxnFJqvdrJ7IwzZiYKA-WK)
+- [Playlist 3](https://www.youtube.com/watch?v=bIbkdmHJoHs&list=PLj5VKaW115t0LT-7DICjHkGuxdTEqFI91)
+
+Do not use the linked ITExams CTFL bank as an ISTQB CTFL v4.0 source: its page identifies the exam as **GAQM Certified Software Tester Foundation Level**. It is a different certification.
+
 **How I use third-party questions:**
 1. Only for extra practice, never as my main source
 2. If an answer disagrees with the syllabus, I trust the syllabus
