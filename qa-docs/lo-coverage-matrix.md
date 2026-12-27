@@ -16,51 +16,51 @@ Legend: ✅ Reviewed · 📝 Draft (written, not reviewed) · ⬜ Not yet
 | LO | K | Learning objective | Study notes | Practical example | Verified questions | Draft questions | LO checked vs syllabus |
 |---|---|---|---|---|---|---|---|
 | FL-1.1.1 | K1 | Identify typical test objectives | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |
-| FL-1.1.2 | K2 | Differentiate testing from debugging | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |
+| FL-1.1.2 | K2 | Differentiate testing from debugging | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
 | FL-1.2.1 | K2 | Exemplify why testing is necessary | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
 | FL-1.2.2 | K1 | Recall the relation between testing and quality assurance | ✅ Reviewed | ✅ Reviewed | 1 | 0 | ✅ |
-| FL-1.2.3 | K2 | Distinguish between root cause, error, defect, and failure | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |
-| FL-1.3.1 | K2 | Explain the seven testing principles | ✅ Reviewed | ✅ Reviewed | 7 | 0 | ✅ |
+| FL-1.2.3 | K2 | Distinguish between root cause, error, defect, and failure | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-1.3.1 | K2 | Explain the seven testing principles | ✅ Reviewed | ✅ Reviewed | 8 | 0 | ✅ |
 | FL-1.4.1 | K2 | Explain the different test activities and related tasks | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
 | FL-1.4.2 | K2 | Explain the impact of context on the test process | ✅ Reviewed | ✅ Reviewed | 1 | 0 | ✅ |
 | FL-1.4.3 | K2 | Differentiate the testware that supports the test activities | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
-| FL-1.4.4 | K2 | Explain the value of maintaining traceability | ✅ Reviewed | ✅ Reviewed | 1 | 0 | ✅ |
+| FL-1.4.4 | K2 | Explain the value of maintaining traceability | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
 | FL-1.4.5 | K2 | Compare the different roles in testing | ✅ Reviewed | ✅ Reviewed | 1 | 0 | ✅ |
 | FL-1.5.1 | K2 | Give examples of the generic skills required for testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
 | FL-1.5.2 | K1 | Recall the advantages of the whole team approach | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
-| FL-1.5.3 | K2 | Distinguish the benefits and drawbacks of independence of testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-1.5.3 | K2 | Distinguish the benefits and drawbacks of independence of testing | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |
 
 ## Chapter 2 — Testing Throughout the Software Development Lifecycle
 
-**Status:** Coming Soon · **Content review:** Not started · **Complete:** No · **Exam questions:** 6
+**Status:** Available · **Content review:** Verified · **Complete:** Yes · **Exam questions:** 6
 
 | LO | K | Learning objective | Study notes | Practical example | Verified questions | Draft questions | LO checked vs syllabus |
 |---|---|---|---|---|---|---|---|
-| FL-2.1.1 | K2 | Explain the impact of the chosen software development lifecycle on testing | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-2.1.2 | K1 | Recall good testing practices that apply to all software development lifecycles | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-2.1.3 | K1 | Recall the examples of test-first approaches to development | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-2.1.4 | K2 | Summarize how DevOps might have an impact on testing | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-2.1.5 | K2 | Explain shift left | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-2.1.6 | K2 | Explain how retrospectives can be used as a mechanism for process improvement | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-2.2.1 | K2 | Distinguish the different test levels | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-2.2.2 | K2 | Distinguish the different test types | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-2.2.3 | K2 | Distinguish confirmation testing from regression testing | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-2.3.1 | K2 | Summarize maintenance testing and its triggers | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
+| FL-2.1.1 | K2 | Explain the impact of the chosen software development lifecycle on testing | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-2.1.2 | K1 | Recall good testing practices that apply to all software development lifecycles | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-2.1.3 | K1 | Recall the examples of test-first approaches to development | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-2.1.4 | K2 | Summarize how DevOps might have an impact on testing | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-2.1.5 | K2 | Explain shift left | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-2.1.6 | K2 | Explain how retrospectives can be used as a mechanism for process improvement | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-2.2.1 | K2 | Distinguish the different test levels | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-2.2.2 | K2 | Distinguish the different test types | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-2.2.3 | K2 | Distinguish confirmation testing from regression testing | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-2.3.1 | K2 | Summarize maintenance testing and its triggers | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
 
 ## Chapter 3 — Static Testing
 
-**Status:** Coming Soon · **Content review:** Not started · **Complete:** No · **Exam questions:** 4
+**Status:** Available · **Content review:** Verified · **Complete:** Yes · **Exam questions:** 4
 
 | LO | K | Learning objective | Study notes | Practical example | Verified questions | Draft questions | LO checked vs syllabus |
 |---|---|---|---|---|---|---|---|
-| FL-3.1.1 | K1 | Recognize types of work products that can be examined by static testing | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-3.1.2 | K2 | Explain the value of static testing | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-3.1.3 | K2 | Compare and contrast static testing and dynamic testing | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-3.2.1 | K1 | Identify the benefits of early and frequent stakeholder feedback | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-3.2.2 | K2 | Summarize the activities of the review process | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-3.2.3 | K1 | Recall which responsibilities are assigned to the principal roles when performing reviews | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-3.2.4 | K2 | Compare and contrast the different review types | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-3.2.5 | K1 | Recall the factors that contribute to a successful review | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
+| FL-3.1.1 | K1 | Recognize types of work products that can be examined by static testing | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-3.1.2 | K2 | Explain the value of static testing | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-3.1.3 | K2 | Compare and contrast static testing and dynamic testing | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-3.2.1 | K1 | Identify the benefits of early and frequent stakeholder feedback | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-3.2.2 | K2 | Summarize the activities of the review process | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-3.2.3 | K1 | Recall which responsibilities are assigned to the principal roles when performing reviews | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-3.2.4 | K2 | Compare and contrast the different review types | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-3.2.5 | K1 | Recall the factors that contribute to a successful review | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
 
 ## Chapter 4 — Test Analysis and Design
 

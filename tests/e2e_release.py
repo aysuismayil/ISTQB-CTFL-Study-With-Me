@@ -170,12 +170,12 @@ with sync_playwright() as p:
 
     # 6. Unfinished chapters
     bad = []
-    for n in range(3, 7):
+    for n in range(4, 7):
         go(page, BASE + "#/chapter/%d" % n)
         if "Coming Soon" not in page.inner_text("main") or page.locator("#btn-topic-quiz").count():
             bad.append(str(n))
     nav = page.inner_text("#nav-list")
-    check("TC-CNT-001", "Chapters 03-06 are Coming Soon (pages + menu)", not bad and nav.count("(Coming Soon)") == 4, ",".join(bad))
+    check("TC-CNT-001", "Chapters 04-06 are Coming Soon (pages + menu)", not bad and nav.count("(Coming Soon)") == 3, ",".join(bad))
 
     # 7. Release simulation: what visitors see after verification
     rel = browser.new_context(viewport={"width": 1280, "height": 900})
@@ -216,7 +216,7 @@ with sync_playwright() as p:
             bad.append(sec)
     check("TC-REL-005", "Released: lessons show page number, no reviewer warning", not bad, ",".join(bad))
     go(rp, BASE + "#/quizzes")
-    check("TC-REL-005", "Released: quiz open to visitors without Reviewer Mode", rp.locator("a.btn", has_text="Open quiz").count() == 2 and rp.locator("#review-banner").count() == 0)
+    check("TC-REL-005", "Released: quiz open to visitors without Reviewer Mode", rp.locator("a.btn", has_text="Open quiz").count() == 3 and rp.locator("#review-banner").count() == 0)
     start(rp, BASE + "#/quiz/ch01-practice")
     check("TC-REL-005", "Released: public quiz has 40 questions", "Question 1 of 40" in rp.inner_text(".quiz-top"))
     q = QS[0]
@@ -226,7 +226,7 @@ with sync_playwright() as p:
     go(rp, BASE + "#/chapter/1/1.1"); rp.wait_for_selector("#btn-lesson-done"); rp.click("#btn-lesson-done")
     go(rp, BASE + "#/progress"); rp.wait_for_selector("#progress-table")
     pt = rp.inner_text("#progress-table")
-    check("TC-REL-005", "Released: progress tracks lesson and quiz", "1 / 8" in pt and "Number of attempts\t1" in pt, pt.replace("\n", " | "))
+    check("TC-REL-005", "Released: progress tracks lesson and quiz", "1 / 10" in pt and "Number of attempts\t1" in pt, pt.replace("\n", " | "))
     go(rp, BASE + "#/chapter/4")
     check("TC-REL-005", "Released: Chapter 04 still Coming Soon", "Coming Soon" in rp.inner_text("main"))
     m = browser.new_context(viewport={"width": 375, "height": 740}, is_mobile=True)
@@ -261,7 +261,7 @@ with sync_playwright() as p:
     check("TC-REL-006", "Public: every lesson shows its printed page, no 'not verified' text", not bad, ",".join(bad))
     go(pp, BASE + "#/coverage")
     cov = pp.inner_text("#coverage-summary")
-    check("TC-REL-006", "Public: coverage shows 14 Chapter 01 LOs fully covered", "Fully covered and reviewed\t24 / 64" in cov, cov.replace("\n", " | "))
+    check("TC-REL-006", "Public: coverage shows 32 LOs of Chapters 01-03 fully covered", "Fully covered and reviewed\t32 / 64" in cov, cov.replace("\n", " | "))
     start(pp, BASE + "#/quiz/ch01-practice")
     check("TC-REL-006", "Public: quiz opens without Reviewer Mode (40 questions)", "Question 1 of 40" in pp.inner_text(".quiz-top") and pp.locator("#review-banner").count() == 0)
     bad = []

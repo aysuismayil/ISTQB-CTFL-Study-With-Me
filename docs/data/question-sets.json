@@ -17,6 +17,15 @@
       "file": "questions/chapter-02-practice.json",
       "defaultMinutes": 20,
       "label": "Unofficial original practice questions"
+    },
+    {
+      "id": "ch03-practice",
+      "title": "Chapter 03 — Static Testing: Practice",
+      "chapter": 3,
+      "type": "chapter-practice",
+      "file": "questions/chapter-03-practice.json",
+      "defaultMinutes": 20,
+      "label": "Unofficial original practice questions"
     }
   ],
   "mockExams": []
