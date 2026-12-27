@@ -124,7 +124,7 @@ test('TC-DATA-001 data files: valid questions, LO links, exam split totals 40', 
   syl.chapters.forEach((c) => {
     assert.ok(['Available', 'Coming Soon'].includes(c.status));
     if (c.complete) assert.strictEqual(c.contentReview, 'Verified', 'a chapter is complete only after review');
-    if (c.number > 2) { assert.strictEqual(c.status, 'Coming Soon'); assert.strictEqual(c.complete, false); }
+    if (c.number > 3) { assert.strictEqual(c.status, 'Coming Soon'); assert.strictEqual(c.complete, false); }
   });
   const sets = read('question-sets.json');
   sets.sets.forEach((s) => {
@@ -157,6 +157,21 @@ test('TC-DATA-001 data files: valid questions, LO links, exam split totals 40', 
   });
   assert.deepStrictEqual(c2.topics.map((t) => t.officialSampleRefs.length), [4, 4, 1]);
   c2.topics.forEach((t) => t.officialSampleRefs.forEach((r) => assert.match(r.url, /^https:\/\/istqb\.org\//)));
+  const c3 = read('chapter-03.json');
+  assert.deepStrictEqual(c3.topics.map((t) => t.id), ['3.1', '3.2']);
+  assert.deepStrictEqual(c3.topics.map((t) => t.syllabusPage), ['33–34', '35–37']);
+  assert.ok(c3.topics.every((t) => t.reviewStatus === 'Verified'));
+  const ch3Questions = read('questions/chapter-03-practice.json').questions;
+  assert.strictEqual(ch3Questions.length, 40);
+  syl.chapters[2].learningObjectives.forEach((lo) => {
+    const own = ch3Questions.filter((q) => q.learningObjective === lo.code);
+    assert.strictEqual(own.length, 5, lo.code + ' has five original questions');
+    assert.ok(own.every((q) => q.kLevel === lo.kLevel), lo.code + ' K-level');
+  });
+  ch3Questions.forEach((q) => {
+    assert.strictEqual(q.correctAnswers.length, 1, q.id);
+    q.options.forEach((o) => assert.match(q.optionExplanations[o.id], q.correctAnswers.includes(o.id) ? /^Correct/ : /^Wrong/, q.id));
+  });
 });
 
 test('TC-DATA-002 data bundle (for double-click use) matches the JSON files', () => {

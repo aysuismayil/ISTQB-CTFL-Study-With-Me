@@ -18,11 +18,11 @@ I'm studying for the exam right now. **I have not taken or passed it yet.** I'll
 
 What you can do there:
 - 📘 Read **Chapter 01 — Fundamentals of Testing** in simple English, with real QA examples (login, checkout, Jira, Postman)
-- ✅ Practice with **80 original interactive questions** (40 per chapter) in Study Mode or Exam Mode, with an explanation for every answer
+- ✅ Practice with **120 original interactive questions** (40 per chapter) in Study Mode or Exam Mode, with an explanation for every answer
 - 📈 Track your own progress (local for guests, synced when signed in)
 - 🎯 Follow the roadmap to the four official ISTQB sample exams
 
-**New chapters, practical examples, and quizzes will be added regularly.** Chapters 01–02 are available; Chapters 03–06 are Coming Soon.
+**New chapters, practical examples, and quizzes will be added regularly.** Chapters 01–03 are available; Chapters 04–06 are Coming Soon.
 
 ---
 
@@ -49,7 +49,7 @@ An interactive, beginner-friendly study site built from this repo.
 |---|---|---|
 | 01 — Fundamentals of Testing | 8 | ✅ Available — lessons 1.1–1.5 and 40 practice questions, verified against Syllabus v4.0.1 |
 | 02 — Testing Throughout the SDLC | 6 | ✅ Available — lessons 2.1–2.3 and 40 practice questions |
-| 03 — Static Testing | 4 | Coming Soon |
+| 03 — Static Testing | 4 | ✅ Available — lessons 3.1–3.2 and 40 practice questions |
 | 04 — Test Analysis and Design | 11 | Coming Soon |
 | 05 — Managing the Test Activities | 9 | Coming Soon |
 | 06 — Test Tools | 2 | Coming Soon |
@@ -87,16 +87,17 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 - The sample exam links and answer keys are available from the [official ISTQB CTFL page](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/).
 
 ### Content Verification
-Chapter 01 lessons and the original 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Chapter 01 now has five additional original questions, bringing its quiz to 40. Chapter 02 has three lessons and 40 original questions covering its ten learning objectives. Details: [content verification report](qa-docs/content-verification-report.md).
+Chapter 01 lessons and the original 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Chapter 01 now has five additional original questions, bringing its quiz to 40. Chapter 02 has three lessons and 40 original questions covering its ten learning objectives. Chapter 03 has two lessons and 40 original questions covering its eight learning objectives. Details: [content verification report](qa-docs/content-verification-report.md).
 
 ### Release Plan
-The website is released step by step. **Chapters 01 and 02 are available now**. Chapters 03–06 stay Coming Soon until they are written and verified. [Start Chapter 02](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/2).
+The website is released step by step. **Chapters 01, 02 and 03 are available now**. Chapters 04–06 stay Coming Soon until they are written and verified. [Start Chapter 03](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/3).
 
 ### Weekly Study Updates
 | Week | What I did |
 |---|---|
 | Dec 8–14, 2026 | Built the study website. Chapter 01 lessons + 35 practice questions, verified against the official syllabus. Added the official sample exam roadmap. |
 | Dec 17, 2026 | Added Chapter 02 lessons, original examples and 40 interactive questions for all ten learning objectives. |
+| Dec 26, 2026 | Added Chapter 03 (Static Testing): two lessons and 40 interactive questions for all eight learning objectives. |
 
 ---
 

@@ -41,8 +41,15 @@ check(ch2.status === 'Available' && ch2.complete && ch2.contentReview === 'Verif
 check(c2.topics.length === 3 && c2.topics.every((t) => t.reviewStatus === 'Verified' && t.syllabusPage), 'Chapter 02 lessons reviewed', 'Chapter 02 lessons incomplete');
 check(!q2.invalid.length && E.filterForQuiz(q2.valid, {}).length === 40, 'Chapter 02: 40 valid public questions', 'Chapter 02 questions incomplete');
 check(ch2.learningObjectives.every((l) => q2.valid.some((q) => q.learningObjective === l.code)), 'Every Chapter 02 LO has practice', 'Chapter 02 LO practice missing');
-const others = syl.chapters.slice(2).filter((c) => c.status !== 'Coming Soon').map((c) => c.number);
-check(!others.length, 'Chapters 03–06 still Coming Soon', 'Chapters marked available too early: ' + others.join(', '));
+const ch3 = syl.chapters[2];
+const c3 = read('chapter-03.json');
+const q3 = E.validateSet(read('questions/chapter-03-practice.json').questions);
+check(ch3.status === 'Available' && ch3.complete && ch3.contentReview === 'Verified', 'Chapter 03 marked available and reviewed', 'Chapter 03 not ready');
+check(c3.topics.length === 2 && c3.topics.every((t) => t.reviewStatus === 'Verified' && t.syllabusPage), 'Chapter 03 lessons reviewed', 'Chapter 03 lessons incomplete');
+check(!q3.invalid.length && E.filterForQuiz(q3.valid, {}).length === 40, 'Chapter 03: 40 valid public questions', 'Chapter 03 questions incomplete');
+check(ch3.learningObjectives.every((l) => q3.valid.some((q) => q.learningObjective === l.code)), 'Every Chapter 03 LO has practice', 'Chapter 03 LO practice missing');
+const others = syl.chapters.slice(3).filter((c) => c.status !== 'Coming Soon').map((c) => c.number);
+check(!others.length, 'Chapters 04–06 still Coming Soon', 'Chapters marked available too early: ' + others.join(', '));
 
 console.log('Chapter 01 release readiness\n');
 ok.forEach((m) => console.log('  OK       ' + m));

@@ -321,7 +321,7 @@
       ]),
       chapters,
       h('p', { text: 'Hi, I\'m Aysu Ismayilzada, a QA Engineer. This is my independent study project and learning journal for the CTFL exam. The goal is to cover the full syllabus — every chapter and every learning objective — not just collect practice questions.' }),
-      h('p', { class: 'notice', id: 'release-plan', text: 'Chapters 01 and 02 are available, with original practice questions for each chapter. Chapters 03–06 are Coming Soon.' }),
+      h('p', { class: 'notice', id: 'release-plan', text: 'Chapters 01, 02 and 03 are available, with original practice questions for each chapter. Chapters 04–06 are Coming Soon.' }),
       h('section', { id: 'final-exam-prep', 'aria-labelledby': 'final-exam-prep-title' }, [
         h('h2', { id: 'final-exam-prep-title', text: se.title }),
         h('p', { text: se.intro }),
@@ -672,10 +672,11 @@
         h('p', { class: 'lead', text: 'Your preparation roadmap: learn each chapter, practice with our chapter quizzes, then test yourself with the four official ISTQB sample exams.' }),
         h('ol', { id: 'prep-roadmap', style: 'list-style:none;padding:0;margin:0' }, [
           step(1, 'Learn each chapter', badge('This site'), [
-            h('p', { text: 'Read the available lessons together with the official syllabus. Chapters 03–06 are Coming Soon.' }),
+            h('p', { text: 'Read the available lessons together with the official syllabus. Chapters 04–06 are Coming Soon.' }),
             h('div', { class: 'btn-row' }, [
               h('a', { class: 'btn secondary', href: '#/chapter/1' }, ['Go to Chapter 01']),
-              h('a', { class: 'btn secondary', href: '#/chapter/2' }, ['Go to Chapter 02'])
+              h('a', { class: 'btn secondary', href: '#/chapter/2' }, ['Go to Chapter 02']),
+              h('a', { class: 'btn secondary', href: '#/chapter/3' }, ['Go to Chapter 03'])
             ])
           ]),
           step(2, 'Practice with chapter quizzes', badge('Unofficial', 'soon'), [
@@ -722,11 +723,11 @@
   }
 
   function pageGlossary() {
-    return Promise.all([load('glossary.json'), load('chapter-01.json'), load('chapter-02.json')]).then(function (r) {
+    return Promise.all([load('glossary.json'), load('chapter-01.json'), load('chapter-02.json'), load('chapter-03.json')]).then(function (r) {
       var terms = r[0].terms.slice();
       var seen = {};
       terms.forEach(function (t) { seen[t.term.toLowerCase()] = true; });
-      [1, 2].forEach(function (chapter) { r[chapter].topics.forEach(function (tp) {
+      [1, 2, 3].forEach(function (chapter) { r[chapter].topics.forEach(function (tp) {
         tp.terms.forEach(function (t) {
           if (!seen[t.term.toLowerCase()]) { seen[t.term.toLowerCase()] = true; terms.push({ term: t.term, meaning: t.meaning, chapter: chapter }); }
         });
@@ -772,7 +773,7 @@
   }
 
   function pageProgress(syl) {
-    return Promise.all([load('chapter-01.json'), load('chapter-02.json')]).then(function (contents) {
+    return Promise.all([load('chapter-01.json'), load('chapter-02.json'), load('chapter-03.json')]).then(function (contents) {
       var p = Progress.get();
       var lessonIds = contents.flatMap(function (c) { return c.topics.map(function (t) { return t.id; }); });
       var doneLessons = lessonIds.filter(function (id) { return p.lessons[id]; });
