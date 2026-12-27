@@ -459,6 +459,10 @@ a { text-underline-offset: .19em; }
 .chapters p { margin: 0; }
 .chapters p:last-child { margin-bottom: 16px; font-size: .83rem; color: var(--text-muted); }
 .chapters p:first-of-type { order: 1; margin-top: auto; }
+.chapter-metrics { margin: 0 0 16px; font-size: .83rem; }
+.chapter-metrics div { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-top: 1px solid var(--border); }
+.chapter-metrics dt { color: var(--text-muted); }
+.chapter-metrics dd { margin: 0; font-weight: 700; white-space: nowrap; }
 .chapters + p { color: var(--text-muted); margin: 26px 0; }
 
 /* Learning surfaces and controls */

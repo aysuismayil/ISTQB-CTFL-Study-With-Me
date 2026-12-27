@@ -17,11 +17,11 @@
         },
         {
           "id": "b",
-          "text": "Give fast feedback and repeat regression checks each iteration"
+          "text": "Avoid checking changes because each increment is small"
         },
         {
           "id": "c",
-          "text": "Avoid checking changes because each increment is small"
+          "text": "Give fast feedback and repeat regression checks each iteration"
         },
         {
           "id": "d",
@@ -29,13 +29,13 @@
         }
       ],
       "correctAnswers": [
-        "b"
+        "c"
       ],
       "explanation": "Give fast feedback and repeat regression checks each iteration — see syllabus section 2.1.1.",
       "optionExplanations": {
         "a": "Wrong. Waiting misses the quick feedback needed for each increment.",
-        "b": "Correct. Give fast feedback and repeat regression checks each iteration — see syllabus section 2.1.1.",
-        "c": "Wrong. A small change can still break old behavior.",
+        "b": "Wrong. A small change can still break old behavior.",
+        "c": "Correct. Give fast feedback and repeat regression checks each iteration — see syllabus section 2.1.1.",
         "d": "Wrong. The lifecycle changes the test timing and approach."
       },
       "syllabusVersion": "4.0.1",
@@ -99,7 +99,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Test only after every feature has shipped"
+          "text": "Review work products when drafts are available"
         },
         {
           "id": "b",
@@ -107,7 +107,7 @@
         },
         {
           "id": "c",
-          "text": "Review work products when drafts are available"
+          "text": "Test only after every feature has shipped"
         },
         {
           "id": "d",
@@ -115,13 +115,13 @@
         }
       ],
       "correctAnswers": [
-        "c"
+        "a"
       ],
       "explanation": "Review work products when drafts are available — see syllabus section 2.1.2.",
       "optionExplanations": {
-        "a": "Wrong. This delays useful early testing.",
+        "a": "Correct. Review work products when drafts are available — see syllabus section 2.1.2.",
         "b": "Wrong. Different levels need different objectives.",
-        "c": "Correct. Review work products when drafts are available — see syllabus section 2.1.2.",
+        "c": "Wrong. This delays useful early testing.",
         "d": "Wrong. Automation does not replace test analysis."
       },
       "syllabusVersion": "4.0.1",
@@ -185,11 +185,11 @@
       "options": [
         {
           "id": "a",
-          "text": "TDD, ATDD, BDD"
+          "text": "CI, CD, UAT"
         },
         {
           "id": "b",
-          "text": "CI, CD, UAT"
+          "text": "TDD, ATDD, BDD"
         },
         {
           "id": "c",
@@ -201,12 +201,12 @@
         }
       ],
       "correctAnswers": [
-        "a"
+        "b"
       ],
       "explanation": "TDD, ATDD, BDD — see syllabus section 2.1.3.",
       "optionExplanations": {
-        "a": "Correct. TDD, ATDD, BDD — see syllabus section 2.1.3.",
-        "b": "Wrong. These are delivery or test terms, not the three test-first approaches.",
+        "a": "Wrong. These are delivery or test terms, not the three test-first approaches.",
+        "b": "Correct. TDD, ATDD, BDD — see syllabus section 2.1.3.",
         "c": "Wrong. These are project approaches, not the named test-first trio.",
         "d": "Wrong. These are test labels, not the named test-first trio."
       },
@@ -228,7 +228,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ATDD"
+          "text": "Regression testing"
         },
         {
           "id": "b",
@@ -240,18 +240,18 @@
         },
         {
           "id": "d",
-          "text": "Regression testing"
+          "text": "ATDD"
         }
       ],
       "correctAnswers": [
-        "a"
+        "d"
       ],
       "explanation": "ATDD — see syllabus section 2.1.3.",
       "optionExplanations": {
-        "a": "Correct. ATDD — see syllabus section 2.1.3.",
+        "a": "Wrong. Regression checks for side effects after changes.",
         "b": "Wrong. This level checks connections with external systems.",
         "c": "Wrong. Maintenance testing is about a system already in use.",
-        "d": "Wrong. Regression checks for side effects after changes."
+        "d": "Correct. ATDD — see syllabus section 2.1.3."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "26",
@@ -314,11 +314,11 @@
       "options": [
         {
           "id": "a",
-          "text": "All testing must become manual"
+          "text": "Automation and pipeline tools need resources and upkeep"
         },
         {
           "id": "b",
-          "text": "Automation and pipeline tools need resources and upkeep"
+          "text": "All testing must become manual"
         },
         {
           "id": "c",
@@ -330,12 +330,12 @@
         }
       ],
       "correctAnswers": [
-        "b"
+        "a"
       ],
       "explanation": "Automation and pipeline tools need resources and upkeep — see syllabus section 2.1.4.",
       "optionExplanations": {
-        "a": "Wrong. DevOps often increases automated checks.",
-        "b": "Correct. Automation and pipeline tools need resources and upkeep — see syllabus section 2.1.4.",
+        "a": "Correct. Automation and pipeline tools need resources and upkeep — see syllabus section 2.1.4.",
+        "b": "Wrong. DevOps often increases automated checks.",
         "c": "Wrong. DevOps encourages collaboration.",
         "d": "Wrong. Regression checks often suit automation."
       },
@@ -357,11 +357,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Review a draft user story before coding"
+          "text": "Run every test only after release"
         },
         {
           "id": "b",
-          "text": "Run every test only after release"
+          "text": "Review a draft user story before coding"
         },
         {
           "id": "c",
@@ -373,12 +373,12 @@
         }
       ],
       "correctAnswers": [
-        "a"
+        "b"
       ],
       "explanation": "Review a draft user story before coding — see syllabus section 2.1.5.",
       "optionExplanations": {
-        "a": "Correct. Review a draft user story before coding — see syllabus section 2.1.5.",
-        "b": "Wrong. Testing only after release is late.",
+        "a": "Wrong. Testing only after release is late.",
+        "b": "Correct. Review a draft user story before coding — see syllabus section 2.1.5.",
         "c": "Wrong. Later testing still matters.",
         "d": "Wrong. Static analysis can give early feedback."
       },
@@ -400,11 +400,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Stop testing once coding starts"
+          "text": "Keep suitable later test activities too"
         },
         {
           "id": "b",
-          "text": "Keep suitable later test activities too"
+          "text": "Stop testing once coding starts"
         },
         {
           "id": "c",
@@ -416,12 +416,12 @@
         }
       ],
       "correctAnswers": [
-        "b"
+        "a"
       ],
       "explanation": "Keep suitable later test activities too — see syllabus section 2.1.5.",
       "optionExplanations": {
-        "a": "Wrong. Shift left does not stop testing after coding.",
-        "b": "Correct. Keep suitable later test activities too — see syllabus section 2.1.5.",
+        "a": "Correct. Keep suitable later test activities too — see syllabus section 2.1.5.",
+        "b": "Wrong. Shift left does not stop testing after coding.",
         "c": "Wrong. Other levels still matter.",
         "d": "Wrong. User needs still need checking."
       },
@@ -443,7 +443,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Record an improvement action and follow up"
+          "text": "Stop reviewing stories"
         },
         {
           "id": "b",
@@ -455,18 +455,18 @@
         },
         {
           "id": "d",
-          "text": "Stop reviewing stories"
+          "text": "Record an improvement action and follow up"
         }
       ],
       "correctAnswers": [
-        "a"
+        "d"
       ],
       "explanation": "Record an improvement action and follow up — see syllabus section 2.1.6.",
       "optionExplanations": {
-        "a": "Correct. Record an improvement action and follow up — see syllabus section 2.1.6.",
+        "a": "Wrong. Reviewing stories can prevent the same issue.",
         "b": "Wrong. Blame does not improve the process.",
         "c": "Wrong. An agreed action must be tried and followed up.",
-        "d": "Wrong. Reviewing stories can prevent the same issue."
+        "d": "Correct. Record an improvement action and follow up — see syllabus section 2.1.6."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "28",
@@ -486,7 +486,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Higher quality testware and clearer defect reports"
+          "text": "No need for a test basis"
         },
         {
           "id": "b",
@@ -498,18 +498,18 @@
         },
         {
           "id": "d",
-          "text": "No need for a test basis"
+          "text": "Higher quality testware and clearer defect reports"
         }
       ],
       "correctAnswers": [
-        "a"
+        "d"
       ],
       "explanation": "The agreed change improves the quality and consistency of defect reports, a form of testware.",
       "optionExplanations": {
-        "a": "Correct. A shared report field and follow-up can improve the quality of testware.",
+        "a": "Wrong. The test basis is still needed.",
         "b": "Wrong. No process guarantees finding all defects.",
         "c": "Wrong. Retrospectives do not remove test levels.",
-        "d": "Wrong. The test basis is still needed."
+        "d": "Correct. A shared report field and follow-up can improve the quality of testware."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "28",
@@ -572,7 +572,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Component integration testing"
+          "text": "Acceptance testing"
         },
         {
           "id": "b",
@@ -584,18 +584,18 @@
         },
         {
           "id": "d",
-          "text": "Acceptance testing"
+          "text": "Component integration testing"
         }
       ],
       "correctAnswers": [
-        "a"
+        "d"
       ],
       "explanation": "Component integration testing — see syllabus section 2.2.1.",
       "optionExplanations": {
-        "a": "Correct. Component integration testing — see syllabus section 2.2.1.",
+        "a": "Wrong. This is not a business readiness check.",
         "b": "Wrong. The service is internal, not an external system.",
         "c": "Wrong. This checks an interface, not the complete system.",
-        "d": "Wrong. This is not a business readiness check."
+        "d": "Correct. Component integration testing — see syllabus section 2.2.1."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "28–29",
@@ -619,11 +619,11 @@
         },
         {
           "id": "b",
-          "text": "Functional testing"
+          "text": "White-box testing"
         },
         {
           "id": "c",
-          "text": "White-box testing"
+          "text": "Functional testing"
         },
         {
           "id": "d",
@@ -631,13 +631,13 @@
         }
       ],
       "correctAnswers": [
-        "b"
+        "c"
       ],
       "explanation": "Functional testing — see syllabus section 2.2.2.",
       "optionExplanations": {
         "a": "Wrong. This asks what checkout does, not how well it performs.",
-        "b": "Correct. Functional testing — see syllabus section 2.2.2.",
-        "c": "Wrong. No code structure is used to derive the test.",
+        "b": "Wrong. No code structure is used to derive the test.",
+        "c": "Correct. Functional testing — see syllabus section 2.2.2.",
         "d": "Wrong. Maintenance is a context, not one of the four types here."
       },
       "syllabusVersion": "4.0.1",
@@ -662,11 +662,11 @@
         },
         {
           "id": "b",
-          "text": "Functional testing"
+          "text": "Non-functional testing"
         },
         {
           "id": "c",
-          "text": "Non-functional testing"
+          "text": "Functional testing"
         },
         {
           "id": "d",
@@ -674,13 +674,13 @@
         }
       ],
       "correctAnswers": [
-        "c"
+        "b"
       ],
       "explanation": "Non-functional testing — see syllabus section 2.2.2.",
       "optionExplanations": {
         "a": "Wrong. A component is a test level, not a test type.",
-        "b": "Wrong. This checks speed, not the tax or payment result.",
-        "c": "Correct. Non-functional testing — see syllabus section 2.2.2.",
+        "b": "Correct. Non-functional testing — see syllabus section 2.2.2.",
+        "c": "Wrong. This checks speed, not the tax or payment result.",
         "d": "Wrong. The scenario does not retest a fixed defect."
       },
       "syllabusVersion": "4.0.1",
@@ -705,11 +705,11 @@
         },
         {
           "id": "b",
-          "text": "Confirmation testing"
+          "text": "Acceptance testing"
         },
         {
           "id": "c",
-          "text": "Acceptance testing"
+          "text": "Confirmation testing"
         },
         {
           "id": "d",
@@ -717,13 +717,13 @@
         }
       ],
       "correctAnswers": [
-        "b"
+        "c"
       ],
       "explanation": "Confirmation testing — see syllabus section 2.2.3.",
       "optionExplanations": {
         "a": "Wrong. Regression looks for side effects in other behavior.",
-        "b": "Correct. Confirmation testing — see syllabus section 2.2.3.",
-        "c": "Wrong. The check is for a fixed defect, not user readiness.",
+        "b": "Wrong. The check is for a fixed defect, not user readiness.",
+        "c": "Correct. Confirmation testing — see syllabus section 2.2.3.",
         "d": "Wrong. The software is executed, so this is dynamic."
       },
       "syllabusVersion": "4.0.1",
@@ -744,7 +744,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Confirmation testing"
+          "text": "Regression testing"
         },
         {
           "id": "b",
@@ -752,7 +752,7 @@
         },
         {
           "id": "c",
-          "text": "Regression testing"
+          "text": "Confirmation testing"
         },
         {
           "id": "d",
@@ -760,13 +760,13 @@
         }
       ],
       "correctAnswers": [
-        "c"
+        "a"
       ],
       "explanation": "Regression testing — see syllabus section 2.2.3.",
       "optionExplanations": {
-        "a": "Wrong. Confirmation checks whether the original failure is fixed.",
+        "a": "Correct. Regression testing — see syllabus section 2.2.3.",
         "b": "Wrong. Component is a level, not the purpose of this follow-up.",
-        "c": "Correct. Regression testing — see syllabus section 2.2.3.",
+        "c": "Wrong. Confirmation checks whether the original failure is fixed.",
         "d": "Wrong. The tester runs the application."
       },
       "syllabusVersion": "4.0.1",
@@ -787,7 +787,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Check behavior in the new environment and migrated data"
+          "text": "Stop testing because no feature was added"
         },
         {
           "id": "b",
@@ -795,7 +795,7 @@
         },
         {
           "id": "c",
-          "text": "Stop testing because no feature was added"
+          "text": "Check behavior in the new environment and migrated data"
         },
         {
           "id": "d",
@@ -803,13 +803,13 @@
         }
       ],
       "correctAnswers": [
-        "a"
+        "c"
       ],
       "explanation": "Check behavior in the new environment and migrated data — see syllabus section 2.3.1.",
       "optionExplanations": {
-        "a": "Correct. Check behavior in the new environment and migrated data — see syllabus section 2.3.1.",
+        "a": "Wrong. Even without a new feature, the environment can affect behavior.",
         "b": "Wrong. A platform move needs maintenance tests too.",
-        "c": "Wrong. Even without a new feature, the environment can affect behavior.",
+        "c": "Correct. Check behavior in the new environment and migrated data — see syllabus section 2.3.1.",
         "d": "Wrong. The live system is moving, not testing retired code."
       },
       "syllabusVersion": "4.0.1",
@@ -834,11 +834,11 @@
         },
         {
           "id": "b",
-          "text": "Archiving and retrieval or restore checks"
+          "text": "Only component tests for new code"
         },
         {
           "id": "c",
-          "text": "Only component tests for new code"
+          "text": "Archiving and retrieval or restore checks"
         },
         {
           "id": "d",
@@ -846,13 +846,13 @@
         }
       ],
       "correctAnswers": [
-        "b"
+        "c"
       ],
       "explanation": "Archiving and retrieval or restore checks — see syllabus section 2.3.1.",
       "optionExplanations": {
         "a": "Wrong. A color change does not check retained records.",
-        "b": "Correct. Archiving and retrieval or restore checks — see syllabus section 2.3.1.",
-        "c": "Wrong. No new code is required for this retirement check.",
+        "b": "Wrong. No new code is required for this retirement check.",
+        "c": "Correct. Archiving and retrieval or restore checks — see syllabus section 2.3.1.",
         "d": "Wrong. Retirement can still require archive and restore testing."
       },
       "syllabusVersion": "4.0.1",
@@ -877,7 +877,7 @@
         },
         {
           "id": "b",
-          "text": "Plan testing and regression checks in each increment"
+          "text": "Run acceptance tests only in the first increment"
         },
         {
           "id": "c",
@@ -885,18 +885,18 @@
         },
         {
           "id": "d",
-          "text": "Run acceptance tests only in the first increment"
+          "text": "Plan testing and regression checks in each increment"
         }
       ],
       "correctAnswers": [
-        "b"
+        "d"
       ],
       "explanation": "Every working increment needs timely feedback and regression checks.",
       "optionExplanations": {
         "a": "Wrong. The lifecycle affects timing even if the product stays the same.",
-        "b": "Correct. Every working increment needs timely feedback and regression checks.",
+        "b": "Wrong. Acceptance testing only in the first increment misses later changes.",
         "c": "Wrong. Reviews help but do not replace dynamic checks of each increment.",
-        "d": "Wrong. Acceptance testing only in the first increment misses later changes."
+        "d": "Correct. Every working increment needs timely feedback and regression checks."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "25",
@@ -959,7 +959,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Start test analysis during the matching development activity"
+          "text": "Avoid reviewing draft work products"
         },
         {
           "id": "b",
@@ -971,18 +971,18 @@
         },
         {
           "id": "d",
-          "text": "Avoid reviewing draft work products"
+          "text": "Start test analysis during the matching development activity"
         }
       ],
       "correctAnswers": [
-        "a"
+        "d"
       ],
       "explanation": "Matching test design to development supports early testing.",
       "optionExplanations": {
-        "a": "Correct. Matching test design to development supports early testing.",
+        "a": "Wrong. Drafts can be reviewed early.",
         "b": "Wrong. Waiting would delay feedback.",
         "c": "Wrong. Each level has its own objective.",
-        "d": "Wrong. Drafts can be reviewed early."
+        "d": "Correct. Matching test design to development supports early testing."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "25–26",
@@ -1002,7 +1002,7 @@
       "options": [
         {
           "id": "a",
-          "text": "They have different objects and objectives"
+          "text": "The second level makes component testing unnecessary"
         },
         {
           "id": "b",
@@ -1010,7 +1010,7 @@
         },
         {
           "id": "c",
-          "text": "The second level makes component testing unnecessary"
+          "text": "They have different objects and objectives"
         },
         {
           "id": "d",
@@ -1018,13 +1018,13 @@
         }
       ],
       "correctAnswers": [
-        "a"
+        "c"
       ],
       "explanation": "Each level focuses on a different object and objective.",
       "optionExplanations": {
-        "a": "Correct. Each level focuses on a different object and objective.",
+        "a": "Wrong. Integration checks do not make isolation checks redundant.",
         "b": "Wrong. Repeating identical cases does not ensure useful coverage.",
-        "c": "Wrong. Integration checks do not make isolation checks redundant.",
+        "c": "Correct. Each level focuses on a different object and objective.",
         "d": "Wrong. Defects can be found at different levels."
       },
       "syllabusVersion": "4.0.1",
@@ -1088,11 +1088,11 @@
       "options": [
         {
           "id": "a",
-          "text": "BDD"
+          "text": "White-box testing"
         },
         {
           "id": "b",
-          "text": "White-box testing"
+          "text": "BDD"
         },
         {
           "id": "c",
@@ -1104,12 +1104,12 @@
         }
       ],
       "correctAnswers": [
-        "a"
+        "b"
       ],
       "explanation": "BDD describes behavior in stakeholder-readable examples.",
       "optionExplanations": {
-        "a": "Correct. BDD describes behavior in stakeholder-readable examples.",
-        "b": "Wrong. White-box uses internal structure, not this format as its defining feature.",
+        "a": "Wrong. White-box uses internal structure, not this format as its defining feature.",
+        "b": "Correct. BDD describes behavior in stakeholder-readable examples.",
         "c": "Wrong. A test level is not a test-first approach.",
         "d": "Wrong. Maintenance is a context for testing an operational system."
       },
@@ -1131,7 +1131,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Earlier feedback on quality"
+          "text": "No future maintenance of automation"
         },
         {
           "id": "b",
@@ -1139,7 +1139,7 @@
         },
         {
           "id": "c",
-          "text": "No future maintenance of automation"
+          "text": "Earlier feedback on quality"
         },
         {
           "id": "d",
@@ -1147,13 +1147,13 @@
         }
       ],
       "correctAnswers": [
-        "a"
+        "c"
       ],
       "explanation": "Automated checks give fast feedback on changes.",
       "optionExplanations": {
-        "a": "Correct. Automated checks give fast feedback on changes.",
+        "a": "Wrong. Automated tests need upkeep.",
         "b": "Wrong. User-focused manual testing can still be useful.",
-        "c": "Wrong. Automated tests need upkeep.",
+        "c": "Correct. Automated checks give fast feedback on changes.",
         "d": "Wrong. A pipeline cannot prove no failures will occur."
       },
       "syllabusVersion": "4.0.1",
@@ -1174,7 +1174,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Maintain the pipeline and test environment as part of DevOps work"
+          "text": "Stop collaboration between development and operations"
         },
         {
           "id": "b",
@@ -1186,18 +1186,18 @@
         },
         {
           "id": "d",
-          "text": "Stop collaboration between development and operations"
+          "text": "Maintain the pipeline and test environment as part of DevOps work"
         }
       ],
       "correctAnswers": [
-        "a"
+        "d"
       ],
       "explanation": "Pipelines and stable environments need setup and upkeep.",
       "optionExplanations": {
-        "a": "Correct. Pipelines and stable environments need setup and upkeep.",
+        "a": "Wrong. DevOps depends on collaboration.",
         "b": "Wrong. Failed checks do not justify ignoring user-focused testing.",
         "c": "Wrong. Environment failures and product defects must be distinguished.",
-        "d": "Wrong. DevOps depends on collaboration."
+        "d": "Correct. Pipelines and stable environments need setup and upkeep."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "26–27",
@@ -1217,11 +1217,11 @@
       "options": [
         {
           "id": "a",
-          "text": "An unclear requirement is addressed early"
+          "text": "Only a full system test after release can reveal unclear wording"
         },
         {
           "id": "b",
-          "text": "Only a full system test after release can reveal unclear wording"
+          "text": "An unclear requirement is addressed early"
         },
         {
           "id": "c",
@@ -1233,12 +1233,12 @@
         }
       ],
       "correctAnswers": [
-        "a"
+        "b"
       ],
       "explanation": "The tester finds ambiguity before implementation.",
       "optionExplanations": {
-        "a": "Correct. The tester finds ambiguity before implementation.",
-        "b": "Wrong. A draft requirement can be reviewed before code exists.",
+        "a": "Wrong. A draft requirement can be reviewed before code exists.",
+        "b": "Correct. The tester finds ambiguity before implementation.",
         "c": "Wrong. Early work complements later checks.",
         "d": "Wrong. No executable code is being debugged."
       },
@@ -1260,7 +1260,7 @@
       "options": [
         {
           "id": "a",
-          "text": "They move suitable checks earlier"
+          "text": "They delay feedback until deployment"
         },
         {
           "id": "b",
@@ -1272,18 +1272,18 @@
         },
         {
           "id": "d",
-          "text": "They delay feedback until deployment"
+          "text": "They move suitable checks earlier"
         }
       ],
       "correctAnswers": [
-        "a"
+        "d"
       ],
       "explanation": "Both bring testing activity earlier in development.",
       "optionExplanations": {
-        "a": "Correct. Both bring testing activity earlier in development.",
+        "a": "Wrong. The goal is faster feedback.",
         "b": "Wrong. Later system testing can still be needed.",
         "c": "Wrong. Neither is limited to acceptance testing.",
-        "d": "Wrong. The goal is faster feedback."
+        "d": "Correct. Both bring testing activity earlier in development."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "27",
@@ -1303,7 +1303,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Record the action and follow up to see whether it helped"
+          "text": "Keep the finding private from developers"
         },
         {
           "id": "b",
@@ -1315,18 +1315,18 @@
         },
         {
           "id": "d",
-          "text": "Keep the finding private from developers"
+          "text": "Record the action and follow up to see whether it helped"
         }
       ],
       "correctAnswers": [
-        "a"
+        "d"
       ],
       "explanation": "Improvements should be recorded and followed up.",
       "optionExplanations": {
-        "a": "Correct. Improvements should be recorded and followed up.",
+        "a": "Wrong. The team should collaborate on the improvement.",
         "b": "Wrong. Discussion without follow-up may change nothing.",
         "c": "Wrong. Removing tests does not address late specifications.",
-        "d": "Wrong. The team should collaborate on the improvement."
+        "d": "Correct. Improvements should be recorded and followed up."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "28",
@@ -1346,7 +1346,7 @@
       "options": [
         {
           "id": "a",
-          "text": "They agree on shared entry expectations and check them in the next iteration"
+          "text": "Only the test manager writes a longer report"
         },
         {
           "id": "b",
@@ -1354,7 +1354,7 @@
         },
         {
           "id": "c",
-          "text": "Only the test manager writes a longer report"
+          "text": "They agree on shared entry expectations and check them in the next iteration"
         },
         {
           "id": "d",
@@ -1362,13 +1362,13 @@
         }
       ],
       "correctAnswers": [
-        "a"
+        "c"
       ],
       "explanation": "Shared expectations and follow-up improve cooperation.",
       "optionExplanations": {
-        "a": "Correct. Shared expectations and follow-up improve cooperation.",
+        "a": "Wrong. A report alone does not solve the disagreement.",
         "b": "Wrong. Ignoring the problem does not improve the process.",
-        "c": "Wrong. A report alone does not solve the disagreement.",
+        "c": "Correct. Shared expectations and follow-up improve cooperation.",
         "d": "Wrong. Repeating cases does not solve unclear handoff."
       },
       "syllabusVersion": "4.0.1",
@@ -1393,11 +1393,11 @@
         },
         {
           "id": "b",
-          "text": "Check cart-to-tax module messages"
+          "text": "Check the app-to-payment-provider interface"
         },
         {
           "id": "c",
-          "text": "Check the app-to-payment-provider interface"
+          "text": "Check cart-to-tax module messages"
         },
         {
           "id": "d",
@@ -1405,13 +1405,13 @@
         }
       ],
       "correctAnswers": [
-        "c"
+        "b"
       ],
       "explanation": "An external service interface is system integration.",
       "optionExplanations": {
         "a": "Wrong. An isolated function is component testing.",
-        "b": "Wrong. Internal modules are component integration.",
-        "c": "Correct. An external service interface is system integration.",
+        "b": "Correct. An external service interface is system integration.",
+        "c": "Wrong. Internal modules are component integration.",
         "d": "Wrong. Business readiness is acceptance testing."
       },
       "syllabusVersion": "4.0.1",
@@ -1440,22 +1440,22 @@
         },
         {
           "id": "c",
-          "text": "System"
+          "text": "System integration"
         },
         {
           "id": "d",
-          "text": "System integration"
+          "text": "System"
         }
       ],
       "correctAnswers": [
-        "c"
+        "d"
       ],
       "explanation": "The complete system and its behavior are the focus.",
       "optionExplanations": {
         "a": "Wrong. The object is the complete product, not a component.",
         "b": "Wrong. The focus is more than an internal interface.",
-        "c": "Correct. The complete system and its behavior are the focus.",
-        "d": "Wrong. The external service is simulated, and its interface is not the main focus."
+        "c": "Wrong. The external service is simulated, and its interface is not the main focus.",
+        "d": "Correct. The complete system and its behavior are the focus."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "28–29",
@@ -1561,11 +1561,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Both are only confirmation tests"
+          "text": "The first is confirmation; the second is regression"
         },
         {
           "id": "b",
-          "text": "The first is confirmation; the second is regression"
+          "text": "Both are only confirmation tests"
         },
         {
           "id": "c",
@@ -1577,12 +1577,12 @@
         }
       ],
       "correctAnswers": [
-        "b"
+        "a"
       ],
       "explanation": "The original failure is confirmed fixed, then other behavior is checked.",
       "optionExplanations": {
-        "a": "Wrong. The gift-card check looks for a side effect.",
-        "b": "Correct. The original failure is confirmed fixed, then other behavior is checked.",
+        "a": "Correct. The original failure is confirmed fixed, then other behavior is checked.",
+        "b": "Wrong. The gift-card check looks for a side effect.",
         "c": "Wrong. The order of the two purposes is reversed.",
         "d": "Wrong. Compilation does not prove the behavior works."
       },
@@ -1690,7 +1690,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Consider change risk, system size and change size"
+          "text": "Always retest every feature without impact analysis"
         },
         {
           "id": "b",
@@ -1698,7 +1698,7 @@
         },
         {
           "id": "c",
-          "text": "Always retest every feature without impact analysis"
+          "text": "Consider change risk, system size and change size"
         },
         {
           "id": "d",
@@ -1706,13 +1706,13 @@
         }
       ],
       "correctAnswers": [
-        "a"
+        "c"
       ],
       "explanation": "All three factors influence maintenance scope.",
       "optionExplanations": {
-        "a": "Correct. All three factors influence maintenance scope.",
+        "a": "Wrong. Impact analysis can focus the regression scope.",
         "b": "Wrong. A small edit can affect other behavior.",
-        "c": "Wrong. Impact analysis can focus the regression scope.",
+        "c": "Correct. All three factors influence maintenance scope.",
         "d": "Wrong. Hot fixes can create side effects."
       },
       "syllabusVersion": "4.0.1",

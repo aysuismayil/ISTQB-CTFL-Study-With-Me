@@ -267,7 +267,26 @@
   /* ---------- pages ---------- */
 
   function pageHome(syl) {
-    return load('sample-exams.json').then(function (se) { renderHome(syl, se); });
+    return Promise.all([load('sample-exams.json'), practiceCounts()]).then(function (r) { renderHome(syl, r[0], r[1]); });
+  }
+
+  /* Public practice questions per chapter, counted from the question files. null = files could not be loaded. */
+  function practiceCounts() {
+    return loadAllQuestions().then(function (sets) {
+      return sets.reduce(function (counts, s) {
+        counts[s.set.chapter] = (counts[s.set.chapter] || 0) + QuizEngine.filterForQuiz(s.all, {}).length;
+        return counts;
+      }, {});
+    }).catch(function () { return null; });
+  }
+
+  function chapterMetrics(ch, exam, counts) {
+    var practice = counts ? String(counts[ch.number] || 0) : 'Not loaded';
+    return h('dl', { class: 'chapter-metrics' }, [
+      ['Learning Objectives', String(ch.learningObjectives.length)],
+      ['Official Exam Questions', ch.examQuestions + ' of ' + exam.questions],
+      ['Available Practice Questions', practice]
+    ].map(function (m) { return h('div', {}, [h('dt', { text: m[0] }), h('dd', { text: m[1] })]); }));
   }
 
   // Use the same completed lesson IDs as My Progress. No separate stored total.
@@ -280,7 +299,7 @@
     ]);
   }
 
-  function renderHome(syl, se) {
+  function renderHome(syl, se, counts) {
     var ex = syl.exam;
     var chapters = h('div', { class: 'grid chapters' }, syl.chapters.map(function (ch) {
       return h('div', { class: 'card' }, [
@@ -292,7 +311,7 @@
         ]),
         h('h3', {}, [h('a', { href: '#/chapter/' + ch.number }, [ch.title])]),
         h('p', {}, [statusBadge(ch), ' ', ch.status === 'Available' ? reviewBadge(ch) : null]),
-        h('p', { text: ch.learningObjectives.length + ' learning objectives · ' + ch.examQuestions + ' exam questions' })
+        chapterMetrics(ch, ex, counts)
       ]);
     }));
 
@@ -320,6 +339,7 @@
         h('a', { href: '#/coverage' }, ['See syllabus coverage', icon('arrow')])
       ]),
       chapters,
+      h('p', { id: 'metrics-note', text: 'Official Exam Questions shows how many questions from the chapter are in the real exam. Those questions are not on this site. Available Practice Questions are original and unofficial.' }),
       h('p', { text: 'Hi, I\'m Aysu Ismayilzada, a QA Engineer. This is my independent study project and learning journal for the CTFL exam. The goal is to cover the full syllabus — every chapter and every learning objective — not just collect practice questions.' }),
       h('p', { class: 'notice', id: 'release-plan', text: 'Chapters 01, 02 and 03 are available, with original practice questions for each chapter. Chapters 04–06 are Coming Soon.' }),
       h('section', { id: 'final-exam-prep', 'aria-labelledby': 'final-exam-prep-title' }, [
