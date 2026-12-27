@@ -1,0 +1,82 @@
+# Question review report
+
+Made by `node tools/check-questions.js --report`. Do not edit by hand.
+
+Questions checked: 120. Errors: 0. Flags for a person: 68.
+
+## Errors (block a release)
+
+None.
+
+## Flags (a person decides)
+
+| Item | What to check |
+|---|---|
+| CH01-Q001 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q004 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q008 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q009 | Short K2 question: check that it asks for understanding, not only memory |
+| CH01-Q014 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q015 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q016 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q018 | Short K2 question: check that it asks for understanding, not only memory |
+| CH01-Q018 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q023 | Clue: the right answer is much longer than the others |
+| CH01-Q027 | Clue: the right answer is much longer than the others |
+| CH01-Q028 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q029 | Short K2 question: check that it asks for understanding, not only memory |
+| CH01-Q032 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q033 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q034 | Short K2 question: check that it asks for understanding, not only memory |
+| CH01-Q034 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q035 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q036 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q037 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q038 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q040 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q001 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q002 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q003 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q004 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q005 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q006 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q007 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q008 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q009 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q010 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q011 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q012 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q013 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q014 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q015 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q016 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q017 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q018 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q019 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q020 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q023 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q024 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q025 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q026 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q027 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q028 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q029 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q030 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q031 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q032 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q036 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q038 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q039 | Short K2 question: check that it asks for understanding, not only memory |
+| CH02-Q039 | Human review: Pending: a person must confirm the new wording. |
+| CH02-Q040 | Human review: Pending: a person must confirm the new wording. |
+| CH03-Q004 | Human review: Pending: a person must confirm the new wording. |
+| CH03-Q012 | Short K2 question: check that it asks for understanding, not only memory |
+| CH03-Q023 | Short K2 question: check that it asks for understanding, not only memory |
+| CH03-Q025 | Short K2 question: check that it asks for understanding, not only memory |
+| CH01-Q001 | Very similar to CH01-Q011 |
+| CH01-Q009 | Very similar to CH01-Q034 |
+| CH03-Q011 | Very similar to CH03-Q012 |
+| FL-1.2.2 | Only one public question |
+| FL-1.4.2 | Only one public question |
+| FL-1.4.5 | Only one public question |
+| Chapter 2 | The right answer is the longest in 17 of 40 questions |

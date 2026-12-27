@@ -346,14 +346,9 @@ test('TC-BANK-001 every public question is unique', () => {
   assert.strictEqual(new Set(qs.map(text)).size, qs.length, 'duplicate question text');
 });
 
-test('TC-BANK-002 correct answers are spread over A, B, C and D in every chapter', () => {
-  allSets().forEach((s) => {
-    const single = s.public.filter((x) => x.correctAnswers.length === 1);
-    ['a', 'b', 'c', 'd'].forEach((l) => {
-      const share = single.filter((x) => x.correctAnswers[0] === l).length / single.length;
-      assert.ok(share >= 0.15 && share <= 0.35, 'chapter ' + s.chapter + ' letter ' + l + ': ' + Math.round(share * 100) + '%');
-    });
-  });
+test('TC-BANK-002 the question quality check finds no errors', () => {
+  const Q = require('../tools/check-questions.js');
+  assert.deepStrictEqual(Q.checkBank(...Q.readBank()).errors, []);
 });
 
 test('TC-BANK-003 question numbers in the README match the question bank', () => {

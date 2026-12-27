@@ -3,8 +3,9 @@
   "private": true,
   "description": "Static GitHub Pages study site for ISTQB CTFL v4.0.1. No build step.",
   "scripts": {
-    "test": "node --test tests/quiz-engine.test.js tests/sync.test.js",
+    "test": "node --test tests/quiz-engine.test.js tests/sync.test.js tests/check-questions.test.js",
     "serve": "python3 -m http.server 8000 --directory docs",
+    "check:questions": "node tools/check-questions.js",
     "test:e2e": "python3 tests/e2e_smoke.py",
     "test:release": "python3 tests/e2e_release.py",
     "check-release": "node tools/check-release.js",

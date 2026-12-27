@@ -146,15 +146,15 @@
         },
         {
           "id": "b",
-          "text": "Only requirements, because testers need them"
+          "text": "Requirements, but not test cases"
         },
         {
           "id": "c",
-          "text": "Only source code, because it has syntax"
+          "text": "Source code, but not test scripts"
         },
         {
           "id": "d",
-          "text": "Nothing, because testware is not a product"
+          "text": "User stories, but not test plans"
         }
       ],
       "correctAnswers": [
@@ -162,17 +162,18 @@
       ],
       "explanation": "Testware is a readable work product, so a review works for it. See syllabus section 3.1.1.",
       "optionExplanations": {
-        "a": "Correct. Testware is a readable work product, so a review works for it.",
-        "b": "Wrong. Requirements are one example, not the only one.",
-        "c": "Wrong. Reviews are not limited to code.",
-        "d": "Wrong. Testware can have defects and can be reviewed."
+        "a": "Correct. People can read and understand them, so they can be reviewed.",
+        "b": "Wrong. Both can be reviewed.",
+        "c": "Wrong. Test scripts are code too, so they can be reviewed.",
+        "d": "Wrong. Test plans are documents that people can review."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "33",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26."
+      "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1. Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q005",

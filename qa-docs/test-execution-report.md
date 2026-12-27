@@ -4,7 +4,23 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 8 — 2026-12-26 (current) — question bank audit
+## Run 9 — 2026-12-26 (current) — content review of Chapters 01–03
+
+**Scope:** all 120 questions read one by one. Facts compared with ISTQB CTFL Syllabus v4.0.1, sections 1.1 to 3.2.
+
+| # | Check | Result |
+|---|---|---|
+| 1 | Right answers agree with the syllabus | No wrong answer found |
+| 2 | Explanations teach something | 19 explanations in Chapter 02 only repeated the answer. Rewritten |
+| 3 | No repeated questions | 5 questions were almost the same as another one (CH01-Q036, Q037, Q038, CH02-Q031, Q039). Replaced |
+| 4 | Wrong options are realistic, and the right one gives no clue | 51 questions improved: 16 in Chapter 01, 34 in Chapter 02, 1 in Chapter 03 |
+| 5 | Calculations | Chapters 01–03 have none. The checker is ready for Chapters 04 and 05 |
+| 6 | Quality checker | 0 errors, 68 flags |
+| 7 | Unit 31, smoke 69, release 30, answer saving 26, question bank 43, design, accounts and sync | Passed |
+
+**Still needed:** a person must confirm the 51 changed questions. They are in [question-review-report.md](question-review-report.md).
+
+## Run 8 — 2026-12-26 — question bank audit
 
 **Where:** local server, Chromium (automated). Screens: 1280×900 and 390×844.
 
