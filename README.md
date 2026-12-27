@@ -65,6 +65,7 @@ A chapter is marked **complete** only after its content has been reviewed. The g
 - Multiple-answer questions tell you how many answers to pick ("Select TWO answers").
 - Chapter quizzes are **practice**, not full mock exams. The official A–D sample exams are linked below (40 questions each, 60 minutes, official pass mark 26/40). My personal readiness target of 34/40 is shown separately. It is not an official rule.
 - All questions are **original and unofficial**. Only questions with status **Verified** appear in public quizzes.
+- Questions with new wording are checked against the syllabus and stay on a [review list](qa-docs/question-review-report.md) until a person confirms them. See the [quality standard](qa-docs/question-quality-standard.md).
 
 **For reviewers:** open the site with `?review=1` at the end of the URL (for example `.../ISTQB-CTFL-Study-With-Me/?review=1#/quizzes`) to preview Draft questions. Use `?review=0` to turn it off.
 
@@ -262,7 +263,7 @@ Please never share real exam questions or exam dumps.
 1. Add questions to a JSON file in `docs/data/questions/` (copy the format from `chapter-01-practice.json`).
 2. For a new question set, add one entry to `docs/data/question-sets.json`.
 3. Set `reviewStatus` to `Draft`, `Reviewed`, `Verified`, or `Archived`. A `Verified` question must have a `syllabusPage`.
-4. Run `npm test`. It checks every question file.
+4. Run `npm test` and `npm run check:questions`. They check every question file.
 5. Run `node tools/check-release.js` to see what still blocks a release.
 6. Run `node tools/build-data-bundle.js` (keeps the double-click version up to date) and `node tools/build-coverage-md.js` (updates the coverage matrix).
 
