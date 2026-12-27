@@ -1,8 +1,11 @@
 """Arctic Mist layout and keyboard checks. No accounts or network services required."""
+import json
 import os
 from playwright.sync_api import sync_playwright, expect
 
 BASE = os.environ.get('BASE_URL', 'http://localhost:8000/')
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'data', 'syllabus.json'), encoding='utf-8') as f:
+    LOCKED = sum(ch['status'] != 'Available' for ch in json.load(f)['chapters'])
 WIDTHS = [320, 375, 390, 768, 861, 1024, 1440]
 
 with sync_playwright() as pw:
@@ -31,7 +34,7 @@ with sync_playwright() as pw:
             page.wait_for_selector('main h1', state='attached')
             if route == '#/home':
                 expect(page.locator('.ring').first).to_have_text('20%')
-                expect(page.locator('.ring .icon')).to_have_count(5)
+                expect(page.locator('.ring .icon')).to_have_count(LOCKED)
             elif route == '#/progress':
                 expect(page.locator('progress')).to_have_attribute('value', '1')
             elif route.startswith('#/quiz/'):

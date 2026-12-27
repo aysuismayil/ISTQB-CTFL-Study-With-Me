@@ -1,4 +1,5 @@
 """Use a real supabase-js bundle and local simulated HTTP endpoints. No cloud writes."""
+import json
 import os
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
@@ -7,6 +8,9 @@ from playwright.sync_api import sync_playwright, expect
 
 BASE = os.environ.get('BASE_URL', 'http://localhost:8000/')
 SDK = Path(os.environ['SUPABASE_JS'])
+DATA = Path(__file__).parent.parent / 'docs' / 'data'
+LESSONS = sum(len(json.loads((DATA / ch['contentFile']).read_text(encoding='utf-8'))['topics'])
+              for ch in json.loads((DATA / 'syllabus.json').read_text(encoding='utf-8'))['chapters'] if ch['status'] == 'Available')
 USER = {'id': '11111111-1111-1111-1111-111111111111', 'email': 'student@example.org'}
 row = {}
 offline = False
@@ -88,7 +92,7 @@ with sync_playwright() as pw:
     phone.evaluate("Progress.recordQuiz({setId:'x', title:'Quiz', mode:'study', correct:5, total:10})")
     login(phone)
     phone.goto(BASE + '#/progress')
-    expect(phone.locator('#progress-table')).to_contain_text('1 / 5')
+    expect(phone.locator('#progress-table')).to_contain_text(f'1 / {LESSONS}')
     expect(phone.locator('main')).to_contain_text('Resume lesson 1.1')
     assert row['data']['quizzes']['x']['attempts'] == 2
     assert row['data']['quizzes']['x']['best']['pct'] == 90
@@ -101,13 +105,13 @@ with sync_playwright() as pw:
     laptop.reload()
     expect(laptop.locator('#sync-status')).to_have_text('Synced')
     phone.evaluate("window.dispatchEvent(new Event('focus'))")
-    expect(phone.locator('#progress-table')).to_contain_text('2 / 5')
+    expect(phone.locator('#progress-table')).to_contain_text(f'2 / {LESSONS}')
     phone.click('#member summary')
     phone.click('#logout')
-    expect(phone.locator('#progress-table')).to_contain_text('0 / 5')
+    expect(phone.locator('#progress-table')).to_contain_text(f'0 / {LESSONS}')
     assert not phone.evaluate('Object.keys(localStorage).some(k=>k.includes("11111111"))')
     login(phone)
-    expect(phone.locator('#progress-table')).to_contain_text('2 / 5')
+    expect(phone.locator('#progress-table')).to_contain_text(f'2 / {LESSONS}')
     form = page(390)
     form.click('#join')
     form.fill('#auth-email', USER['email'])

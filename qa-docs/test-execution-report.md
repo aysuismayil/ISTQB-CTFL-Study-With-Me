@@ -4,7 +4,27 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 7 — 2026-12-11 (current) — post-deployment smoke test on the live website
+## Run 8 — 2026-12-26 (current) — question bank audit
+
+**Where:** local server, Chromium (automated). Screens: 1280×900 and 390×844.
+
+| # | Check | Test cases | Result |
+|---|---|---|---|
+| 1 | Bank: 120 public questions, 120 unique IDs, 120 unique texts, no invalid questions | TC-BANK-001 | Passed |
+| 2 | Coverage: every learning objective in Chapters 01–03 (32 of 64) has at least one question. K-levels match the syllabus list | TC-VER-001, bank script | Passed |
+| 3 | Correct answers are spread over A–D in every chapter | TC-BANK-002 | Failed for Chapter 02 (BUG-005), passed after the fix |
+| 4 | README numbers match the question files | TC-BANK-003 | Passed |
+| 5 | Home cards show Learning Objectives, Official Exam Questions and Available Practice Questions | TC-MET-001, 002 | Passed |
+| 6 | All 120 questions open, take an answer and show an explanation for every option | TC-ACC-001, 005 | Passed on both screens |
+| 7 | Study Mode and Exam Mode scores are right, results are saved, older results stay | TC-ACC-002, 003, 004, 007 | Passed |
+| 8 | Regression: unit 24, smoke 69, release 30, answer saving 26, design, accounts and sync | existing suites | Passed |
+
+**Notes**
+- The accounts test uses simulated login and database responses. Real Google sign-in and email were not tested in this run.
+- `e2e_design.py` and `e2e_accounts.py` failed at first because they expected old chapter and lesson counts. They now read the counts from the data.
+- Open improvement: the correct answer is the longest option in 18 of 40 questions in Chapter 01 and 21 of 40 in Chapter 02. This can give a hint. New wording needs a content review, so nothing was changed.
+
+## Run 7 — 2026-12-11 — post-deployment smoke test on the live website
 **URL:** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/ (GitHub Pages, `main` / `/docs`, merge commit `9132c3b`)
 **Environment:** Google Chrome 157 on macOS (the owner's own browser). The test was a script run in the live page. The tester's saved study progress was backed up before the run and restored after it (confirmed).
 **Why in the owner's browser:** the automated test environment cannot reach github.io, so the Playwright suites cannot run against the live site.
@@ -175,6 +195,15 @@ First pass results before fixes: unit 8/9 passed (BUG-001), browser 39/43 then 4
 - **Expected result:** no errors in the console.
 - **Fix:** added an empty favicon link in `index.html`.
 - **Retest:** TC-GEN-001 passed. **Status: Fixed and verified.**
+
+### BUG-005 — Chapter 02 answers were easy to guess by letter
+- **Severity / Priority:** Medium / Medium
+- **Found by:** question bank audit, run 8
+- **Steps:** count the correct letters in the Chapter 02 quiz.
+- **Actual result:** A was correct in 22 of 40 questions and D in none.
+- **Expected result:** correct answers are spread over A, B, C and D.
+- **Fix:** changed the order of the options (10 correct answers per letter). Question text, option text, right answers and explanations are the same. Saved results keep only scores, so they are not affected.
+- **Retest:** TC-BANK-002 and TC-ACC-001 to 007 passed. **Status: Fixed and verified.**
 
 ## Not run yet (manual)
 See "Known manual testing limitations (v1.0)" above.
