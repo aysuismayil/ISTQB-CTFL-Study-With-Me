@@ -1,0 +1,965 @@
+﻿"Question ID","Priority","Chapter","Learning objective","K-level","Syllabus section","Syllabus page","Why review","Question","Options","Correct answer","Explanation","Coach decision (OK / Change / Remove)","Coach comment"
+"CH01-Q001","A","1","FL-1.1.1","K1","1.1.1","15","New or changed wording","Which of the following is a typical test objective?","A) Proving that the software has no defects
+B) Finding the cause of a failure and fixing the code
+C) Giving stakeholders information for their decisions
+D) Approving the release when all the tests have passed","C","Giving stakeholders enough information to make decisions (for example, ""can we release?"") is one of the typical test objectives.
+A) Wrong. Testing can show that defects are present, but it can never prove there are none.
+B) Wrong. Finding the cause and fixing the code is debugging, which is a separate activity.
+C) Correct. This is a typical test objective.
+D) Wrong. Testing gives information about quality. Stakeholders use it to decide on the release.","",""
+"CH01-Q004","A","1","FL-1.2.2","K1","1.2.2","17","New or changed wording","Which statement BEST describes the difference between testing and quality assurance (QA)?","A) Testing is product-oriented, while QA is process-oriented
+B) Testing is preventive, while QA is corrective
+C) Testing is done by testers, while QA is done by managers
+D) Testing and QA are two names for the same activity","A","Testing is product-oriented and corrective, and it is a major form of quality control. QA is process-oriented and preventive.
+A) Correct. Testing looks at the product. QA looks at how the work is done.
+B) Wrong. It is the other way around. Testing is corrective and QA is preventive.
+C) Wrong. QA is the responsibility of everyone on the project.
+D) Wrong. Many companies mix them up, but ISTQB treats them as different.","",""
+"CH01-Q008","A","1","FL-1.4.4","K2","1.4.4","20–21","New or changed wording","Which TWO of the following are benefits of keeping traceability between requirements and test cases? Select TWO options.","A) It helps you see which requirements are covered by tests
+B) It makes test completion reports unnecessary for the team
+C) It helps you find which tests are affected by a requirement change
+D) It guarantees that every defect is found before the release
+E) It shows which developer is responsible for each defect","A, C","Traceability supports coverage evaluation and impact analysis of changes. It also helps audits and makes reports easier to understand.
+A) Correct. Coverage evaluation.
+B) Wrong. Traceability makes reports easier to understand. It does not replace them.
+C) Correct. Impact analysis.
+D) Wrong. Nothing can guarantee that all defects are found.
+E) Wrong. Traceability links testware to the test basis. It is not about blaming people.","",""
+"CH01-Q009","A","1","FL-1.5.3","K2","1.5.3","23","New or changed wording","A company moves all testing to a separate team. After a few months, developers stop checking their own code, because ""QA will find it"". Which effect of independent testing is this?","A) Testers find other kinds of defects
+B) Developers feel less responsible for quality
+C) Testers question the developers' assumptions
+D) Testers lose contact with the developers","B","Independence has benefits and drawbacks. One drawback is that developers may lose their sense of responsibility for quality.
+A) Wrong. This is a benefit, and the scenario does not describe it.
+B) Correct. This is a known drawback of independence.
+C) Wrong. This is a benefit, and the scenario does not describe it.
+D) Wrong. This can happen too, but the scenario is about how developers behave.","",""
+"CH01-Q011","A","1","FL-1.2.2","K1","1.2.2","17","New or changed wording","Which activity is an example of quality assurance (QA) rather than testing?","A) Running the regression suite before a release
+B) Reporting a wrong total in the shopping cart
+C) Comparing the actual and the expected result
+D) Improving the review process to prevent defects","D","QA is process-oriented and preventive. Testing is product-oriented and corrective, and it is a form of quality control.
+A) Wrong. This is testing. It checks the product.
+B) Wrong. This is a result of testing. It is about the product.
+C) Wrong. This is part of test execution.
+D) Correct. QA works on the process, so that problems do not happen.","",""
+"CH01-Q014","A","1","FL-1.1.2","K2","1.1.2","16","New or changed wording","A tester finds that the ""Forgot password"" email is never sent. Which sequence is typical after this failure is reported?","A) Run confirmation testing, reproduce the failure, fix the defect, diagnose it
+B) Fix the defect, reproduce the failure, diagnose it, run confirmation testing
+C) Reproduce the failure, diagnose it, fix the defect, run confirmation testing
+D) Diagnose the failure, run regression testing, reproduce it, fix the defect","C","After dynamic testing triggers a failure, debugging is: reproduce the failure, diagnose it (find the defect), and fix the defect. Then confirmation testing checks the fix, and regression testing can check that nothing else broke.
+A) Wrong. Confirmation testing comes after the fix, not first.
+B) Wrong. You cannot fix the defect before you find it.
+C) Correct. This is the typical order.
+D) Wrong. Regression testing checks for side effects, so it comes after the fix.","",""
+"CH01-Q015","A","1","FL-1.2.1","K2","1.2.1","16","New or changed wording","Which is the BEST example of how testing contributes to project success?","A) Testers sign off the release, so it has no defects
+B) Testers review user stories and find unclear criteria early
+C) Testers decide alone when the product can be released
+D) Testers replace code reviews with system testing","B","Finding defects early, for example in user stories, is a cost-effective way to improve quality.
+A) Wrong. A sign-off cannot guarantee zero defects.
+B) Correct. Early defect detection saves cost and is a key contribution of testing.
+C) Wrong. Testers give information for this decision. They do not make it alone.
+D) Wrong. System testing does not replace reviews. They find different defects.","",""
+"CH01-Q016","A","1","FL-1.2.1","K2","1.2.1","17","New or changed wording","A company that builds medical device software must test it because a government regulation requires it. Which contribution of testing does this show?","A) Testing represents users when they are not available
+B) Testing improves the development process directly
+C) Testing finds defects at a lower cost than users do
+D) Testing may be needed to meet a legal requirement","D","Sometimes testing is required by a contract, a law, or a regulation. This is one of the reasons testing is necessary.
+A) Wrong. Testers can represent users, but the scenario is about a regulation.
+B) Wrong. Improving the process is the focus of quality assurance.
+C) Wrong. This can be true, but cost is not the point of the scenario.
+D) Correct. The regulation makes testing mandatory.","",""
+"CH01-Q018","A","1","FL-1.2.3","K2","1.2.3","17","New or changed wording; Short K2 question: check that it asks for understanding, not only memory","Which statement about defects and failures is TRUE?","A) A defect always leads to a failure when the software runs
+B) A failure is a mistake made by a developer
+C) A failure can be caused by radiation or a magnetic field
+D) A defect can be found only in the source code","C","Not all failures come from defects. Environmental conditions, like radiation or electromagnetic fields, can also cause failures.
+A) Wrong. A defect may never cause a failure, for example if that code is never run.
+B) Wrong. A human mistake is an error, not a failure.
+C) Correct. Environmental conditions can cause failures too.
+D) Wrong. Requirements, designs and test cases can have defects too.","",""
+"CH01-Q028","A","1","FL-1.4.2","K2","1.4.2","19–20","New or changed wording","A startup must release its mobile app in two weeks with only one tester, so the team chooses a lightweight, risk-based test approach. Which context factor influenced the test process the MOST?","A) Stakeholders, such as their needs and expectations
+B) Business domain, such as the criticality of the product
+C) Organizational factors, such as company policies
+D) Project constraints, such as time and resources","D","Project constraints like scope, time, budget, and resources are context factors that change how we test.
+A) Wrong. Stakeholders are a context factor, but the scenario is about time and people.
+B) Wrong. The domain is a context factor, but the scenario does not describe it.
+C) Wrong. These are a context factor, but no policy is mentioned.
+D) Correct. Two weeks and one tester are project constraints.","",""
+"CH01-Q029","A","1","FL-1.4.3","K2","1.4.3","20","New or changed wording","A tester runs a test suite and saves the time and the result of every test. What did the tester create?","A) A test plan
+B) Test logs
+C) Test conditions
+D) A test completion report","B","Test execution produces test logs, and defect reports when something fails.
+A) Wrong. It is written during test planning.
+B) Correct. They record what happened during test execution.
+C) Wrong. They come from test analysis.
+D) Wrong. It summarizes testing at a milestone, during test completion.","",""
+"CH01-Q032","A","1","FL-1.5.1","K2","1.5.1","22","New or changed wording","Which is the BEST way for a tester to report a defect to a developer?","A) Describe the steps, actual result and expected result neutrally
+B) Explain that the developer should have been more careful
+C) Report it to the manager, so the developer is not upset
+D) Collect all the defects and report them at the end of the sprint","A","Good communication is a key tester skill. Defects should be reported in a neutral, fact-based way that focuses on the product, not the person.
+A) Correct. Facts help the developer and keep the discussion about the product.
+B) Wrong. This is about the person, not the product, and it hurts teamwork.
+C) Wrong. The developer needs this information to fix the defect.
+D) Wrong. Late reports make defects more expensive to fix.","",""
+"CH01-Q033","A","1","FL-1.5.1","K2","1.5.1","21","New or changed wording","A tester notices that the cart total changes by one cent after the same coupon is applied and removed twice. Which generic skill helped the MOST?","A) Technical knowledge of test tools
+B) Carefulness and attention to detail
+C) Good communication with the team
+D) Knowledge of test planning methods","B","Being careful, curious, and paying attention to details helps testers find defects that others miss.
+A) Wrong. No tool is needed to see this difference.
+B) Correct. A one-cent change is easy to miss without careful observation.
+C) Wrong. Communication helps to report the defect, not to notice it.
+D) Wrong. Planning does not help to notice a small wrong result.","",""
+"CH01-Q034","A","1","FL-1.5.3","K2","1.5.3","23","New or changed wording; Short K2 question: check that it asks for understanding, not only memory","Which is a BENEFIT of independent testing?","A) They may be isolated from the development team
+B) They may make developers feel less responsible
+C) They can find other kinds of failures than the author
+D) They may be seen as a bottleneck before a release","C","Independent testers bring different backgrounds, perspectives, and biases, so they can find failures the author might miss.
+A) Wrong. This is a drawback.
+B) Wrong. This is a drawback.
+C) Correct. Different backgrounds and biases help to find different failures.
+D) Wrong. This is a drawback.","",""
+"CH01-Q035","A","1","FL-1.5.2","K1","1.5.2","22","New or changed wording","In the whole team approach, who is responsible for quality?","A) The testers in the team
+B) The product owner
+C) The QA manager
+D) Everyone in the team","D","In the whole team approach, everyone on the team shares responsibility for quality.
+A) Wrong. Testers share this responsibility with the others.
+B) Wrong. The product owner shares this responsibility with the others.
+C) Wrong. Quality is not the job of one manager.
+D) Correct. The whole team shares responsibility for quality.","",""
+"CH01-Q036","A","1","FL-1.4.2","K2","1.4.2","19–20","New or changed wording","A team tests a heart monitor. A law requires detailed test documents, so the team writes formal test cases. Which context factor has the MOST influence here?","A) The skills of the team members
+B) The business domain of the product
+C) The test tools that are available
+D) The budget of the project","B","Testing depends on its context. In a regulated domain, legal rules can require more formal testing and more detailed documents.
+A) Wrong. Skills are a context factor, but the scenario does not describe them.
+B) Correct. The domain includes legal rules and how critical the product is.
+C) Wrong. Tools are a context factor, but the scenario does not mention them.
+D) Wrong. Budget is a project constraint, and the scenario does not mention it.","",""
+"CH01-Q037","A","1","FL-1.2.3","K2","1.2.3","17","New or changed wording","A tired developer types > instead of >=. The code is merged, but nobody has run it yet. Which statement is CORRECT?","A) There is a failure, but there is no defect yet
+B) There is an error, but there is no defect yet
+C) There is a defect, and a failure has already happened
+D) There is a defect, but no failure has happened yet","D","A person makes an error, the error creates a defect, and the defect may cause a failure when the software runs. Here the code has not run yet.
+A) Wrong. A failure can only be seen when the software runs.
+B) Wrong. The wrong operator is already in the code, so the defect exists.
+C) Wrong. The code has not run, so no failure has happened.
+D) Correct. The error created a defect. It can cause a failure when the code runs.","",""
+"CH01-Q038","A","1","FL-1.4.5","K2","1.4.5","21","New or changed wording","A small team has one QA engineer. On Monday she plans the test effort for the release. On Tuesday she designs test cases. What does this show about the roles in testing?","A) One person can take on both test roles
+B) Planning is a task of the testing role
+C) Test design is a test management task
+D) Each test role needs a different person","A","There are two main roles: test management and testing. Different people can have these roles, or one person can have both.
+A) Correct. She plans, which is test management, and designs, which is testing.
+B) Wrong. Planning mainly belongs to the test management role.
+C) Wrong. Test design mainly belongs to the testing role.
+D) Wrong. Different people can have the roles, but this is not required.","",""
+"CH01-Q040","A","1","FL-1.5.3","K2","1.5.3","22–23","New or changed wording","A team asks an independent tester to review a feature. Which TWO statements describe likely effects of independence? Select TWO options.","A) A fresh view may find assumptions the author missed
+B) The tester may be isolated and miss useful context
+C) The tester can prove that no defects are left
+D) The tester no longer has to talk to stakeholders
+E) The developers can stop testing their own code","A, B","A fresh perspective can uncover different defects. Separation can make communication and collaboration harder.
+A) Correct. A different perspective can uncover different defects.
+B) Correct. Separation can make communication and collaboration harder.
+C) Wrong. No tester can prove that a product has no defects.
+D) Wrong. Testers still need information from stakeholders.
+E) Wrong. Developer testing is still useful and finds other defects.","",""
+"CH01-Q023","B","1","FL-1.3.1","K2","1.3","17","Clue: the right answer is much longer than the others","A manager says: ""All 500 regression tests passed, so we can guarantee there are no defects in this release."" Which principle shows that this statement is wrong?","A) Testing shows the presence, not the absence of defects
+B) Defects cluster together
+C) Testing is context dependent
+D) Exhaustive testing is impossible","A","Testing can show that defects exist, but it can't prove there are none. Passing tests reduce the risk of undetected defects, but they don't remove it.
+A) Correct.
+B) Wrong. Clustering is about where defects are.
+C) Wrong. Context is about choosing the right testing approach.
+D) Close, but not the best answer. This principle is about not testing everything. The statement is about proving zero defects.","",""
+"CH01-Q027","B","1","FL-1.4.1","K2","1.4.1","19","Clue: the right answer is much longer than the others","Mid-sprint, the QA lead sees that only 40% of planned tests are done, so she moves a second tester to the checkout feature. Which test activity is this?","A) Test monitoring and control
+B) Test planning
+C) Test implementation
+D) Test design","A","Monitoring checks progress against the plan. Control takes action to meet the test objectives, like moving people.
+A) Correct.
+B) Wrong. Planning happens before, when objectives and the approach are set.
+C) Wrong. Implementation prepares testware for running.
+D) Wrong. Design creates test cases.","",""
+"CH01-Q002","C","1","FL-1.1.2","K2","1.1.2","16","Normal check","A tester reports that the shopping cart total is wrong. A developer reproduces the problem, finds a rounding mistake in the code, and fixes it. What did the developer do?","A) Confirmation testing
+B) Debugging
+C) Regression testing
+D) Test analysis","B","Reproducing a failure, diagnosing it (finding the defect), and fixing the defect is debugging.
+A) Wrong. Confirmation testing happens after the fix, to check that it works. It is best done by the same person who ran the first test.
+B) Correct. Reproduce, diagnose, and fix = debugging.
+C) Wrong. Regression testing checks that the change did not break other parts.
+D) Wrong. Test analysis decides what to test, based on the test basis.","",""
+"CH01-Q003","C","1","FL-1.2.3","K2","1.2.3","17","Normal check","A developer misunderstood a requirement and coded the free-shipping rule as ""orders of $50 or more"" instead of ""orders over $50"". A customer with a $50.00 order gets free shipping. Which is the FAILURE?","A) The developer misunderstanding the requirement
+B) The wrong comparison in the code
+C) The customer with a $50.00 order getting free shipping
+D) There was no time to review the requirement","C","A failure is the wrong behavior we can see when the system runs. Here, the $50.00 order gets free shipping.
+A) Wrong. A human misunderstanding is an error (mistake).
+B) Wrong. The wrong code is the defect.
+C) Correct. This is the visible wrong behavior: a failure.
+D) Wrong. Not having time to review is a possible root cause.","",""
+"CH01-Q005","C","1","FL-1.3.1","K2","1.3","18","Normal check","Your team has run the same login regression suite every sprint for a year. It has not found a new defect in months, but users still report login bugs. Which testing principle does this show?","A) Defects cluster together
+B) Tests wear out
+C) Exhaustive testing is impossible
+D) Early testing saves time and money","B","When the same tests are repeated many times, they find fewer new defects. The tests need to be updated or new ones added.
+A) Wrong. Defect clustering is about most defects being in a few modules.
+B) Correct. Repeating the same tests finds fewer new defects over time.
+C) Wrong. This principle is about not being able to test all combinations.
+D) Wrong. This principle is about testing as early as possible in the lifecycle.","",""
+"CH01-Q006","C","1","FL-1.3.1","K2","1.3","18","Normal check","After three releases, Jira shows that most production defects came from the payment module, although it is a small part of the app. Which principle is this?","A) Absence-of-defects fallacy
+B) Testing is context dependent
+C) Defects cluster together
+D) Testing shows the presence, not the absence of defects","C","A small number of components often contains most of the defects. Testers can use this to focus their testing.
+A) Wrong. This fallacy is about thinking few defects means the product is good.
+B) Wrong. This principle says different contexts need different testing.
+C) Correct.
+D) Wrong. This principle is about testing not being able to prove there are no defects.","",""
+"CH01-Q007","C","1","FL-1.4.1","K2","1.4.1","19","Normal check","A QA engineer reads a new registration user story and lists what needs to be tested: valid sign-up, email already used, weak password, and empty required fields. Which test activity is this?","A) Test planning
+B) Test analysis
+C) Test implementation
+D) Test execution","B","Deciding WHAT to test (identifying test conditions from the test basis) is test analysis.
+A) Wrong. Planning sets the objectives and the approach.
+B) Correct. The list is a set of test conditions.
+C) Wrong. Implementation prepares testware for running, like test procedures and suites.
+D) Wrong. Execution is running the tests.","",""
+"CH01-Q010","C","1","FL-1.5.2","K1","1.5.2","22","Normal check","What is an advantage of the whole team approach?","A) Testers no longer need to be involved
+B) Only the test team is responsible for quality
+C) Better communication and collaboration in the team
+D) It always gives the highest level of test independence","C","The whole team approach improves communication and collaboration, uses everyone's skills, and makes quality everyone's job.
+A) Wrong. Testers are still important team members.
+B) Wrong. In this approach everyone is responsible for quality.
+C) Correct.
+D) Wrong. It usually means less independence, which is why it isn't right for every context.","",""
+"CH01-Q012","C","1","FL-1.1.1","K1","1.1.1","15","Normal check","A QA engineer reviews a new checkout user story before any code is written and finds that the rule for expired coupons is missing. Which typical test objective does this review support?","A) Evaluating work products such as requirements and user stories
+B) Verifying that the test object complies with legal requirements
+C) Fixing the defects in the code
+D) Proving that the checkout has no defects","A","Evaluating work products such as requirements, user stories, designs, and code is a typical test objective. A review is static testing, so no code needs to run.
+A) Correct. Reviewing a user story evaluates a work product. This is static testing, and it is still testing.
+B) Wrong. Nothing in this review is about legal requirements.
+C) Wrong. Fixing defects is debugging, not a test objective. Also, no code exists yet.
+D) Wrong. Testing can never prove that there are no defects.","",""
+"CH01-Q013","C","1","FL-1.1.2","K2","1.1.2","16","Normal check","During a requirements review, a tester finds a defect in the requirement for password rules. What does debugging involve in this case?","A) Reproducing the failure in the test environment
+B) Diagnosing the failure by reading the application logs
+C) Running the full regression suite
+D) Removing the defect from the requirement","D","When static testing finds a defect, debugging is about removing it. There is no failure to reproduce or diagnose.
+A) Wrong. There is no failure to reproduce, because nothing was executed.
+B) Wrong. Diagnosis is needed for failures found by dynamic testing, not here.
+C) Wrong. Regression testing is a test activity, not debugging.
+D) Correct. The defect is simply removed from the work product.","",""
+"CH01-Q017","C","1","FL-1.2.3","K2","1.2.3","17","Normal check","Analysis shows that many defects in a tax calculation module happened because developers never received training on tax rules. What is the lack of training?","A) A root cause
+B) A defect
+C) A failure
+D) An error","A","A root cause is the basic reason a problem happened. Fixing it (giving training) helps prevent similar defects in the future.
+A) Correct. The missing training is the underlying root cause.
+B) Wrong. A defect is the wrong code or document that results from the error.
+C) Wrong. A failure is the wrong behavior seen when the system runs.
+D) Wrong. An error is the human mistake itself, like misunderstanding one tax rule.","",""
+"CH01-Q019","C","1","FL-1.3.1","K2","1.3","18","Normal check","A registration form has 10 fields, and each field accepts many different values. The project manager asks the team to test every possible combination. Which principle explains why this is not realistic?","A) Early testing saves time and money
+B) Defects cluster together
+C) Tests wear out
+D) Exhaustive testing is impossible","D","Testing everything is not possible, except in trivial cases. Test techniques, test case prioritization, and risk-based testing help focus the effort.
+A) Wrong. Early testing is about when we test, not how much.
+B) Wrong. Defect clustering is about most defects being in a few components.
+C) Wrong. Tests wear out is about repeating the same tests.
+D) Correct.","",""
+"CH01-Q020","C","1","FL-1.3.1","K2","1.3","18","Normal check","A defect in a requirement is found during a review and fixed in 15 minutes. The same defect found in production would need a hotfix, a new release, and customer support. Which principle does this show?","A) Testing is context dependent
+B) Early testing saves time and money
+C) Absence-of-defects fallacy
+D) Testing shows the presence, not the absence of defects","B","Defects removed early don't cause more defects in later work products, and fewer failures happen later, which lowers the cost of quality.
+A) Wrong. Context dependence means different products need different testing.
+B) Correct.
+C) Wrong. This fallacy is about thinking few defects means a good product.
+D) Wrong. This principle is about what testing can prove.","",""
+"CH01-Q021","C","1","FL-1.3.1","K2","1.3","18","Normal check","A team writes formal, detailed test cases for an online banking app, but mostly uses exploratory testing for a small marketing website. Which principle does this show?","A) Defects cluster together
+B) Exhaustive testing is impossible
+C) Testing is context dependent
+D) Tests wear out","C","There is no single right way to test. The approach depends on the context, like the risks and the type of product.
+A) Wrong. Nothing here is about where defects are found.
+B) Wrong. Nothing here is about testing every combination.
+C) Correct.
+D) Wrong. Nothing here is about repeating the same tests.","",""
+"CH01-Q022","C","1","FL-1.3.1","K2","1.3","18","Normal check","All test cases for a new shopping app passed, and almost no defects are open. After release, customers don't use the app because it doesn't support guest checkout, which they expected. Which principle does this show?","A) Early testing saves time and money
+B) Tests wear out
+C) Defects cluster together
+D) Absence-of-defects fallacy","D","Testing the requirements and fixing defects (verification) does not guarantee success. The system must also meet users' needs and business goals, so validation is needed too.
+A) Wrong. The problem is not when testing started.
+B) Wrong. The problem is not repeated tests.
+C) Wrong. The problem is not where defects are.
+D) Correct.","",""
+"CH01-Q024","C","1","FL-1.4.1","K2","1.4.1","19","Normal check","A QA engineer turns the test condition ""password is too short"" into test cases with inputs of 7 and 8 characters. Which test activity is this?","A) Test analysis
+B) Test design
+C) Test implementation
+D) Test execution","B","Turning test conditions into test cases (the HOW) is test design. Test design also defines test data requirements. The actual test data is created during test implementation.
+A) Wrong. Analysis identifies test conditions (the WHAT).
+B) Correct.
+C) Wrong. Implementation prepares testware to run, like test procedures and suites.
+D) Wrong. Execution is running the tests.","",""
+"CH01-Q025","C","1","FL-1.4.1","K2","1.4.1","19","Normal check","Before a sprint's test run, a QA engineer groups test cases into test suites in TestRail, puts them in order, and prepares the test environment and test accounts. Which test activity is this?","A) Test planning
+B) Test design
+C) Test completion
+D) Test implementation","D","Creating or getting test data, organizing test cases into test procedures and suites, arranging the test execution schedule, and preparing the test environment are part of test implementation.
+A) Wrong. Planning sets objectives and the approach.
+B) Wrong. Design creates test cases and defines test data requirements.
+C) Wrong. Completion happens at the end, for example after a release.
+D) Correct.","",""
+"CH01-Q026","C","1","FL-1.4.1","K2","1.4.1","19","Normal check","After a release, the QA lead archives useful testware, shuts down the test environment, collects lessons learned, and writes a summary report. Which test activity is this?","A) Test execution
+B) Test monitoring and control
+C) Test completion
+D) Test analysis","C","These tasks happen at project milestones, like a release, and are part of test completion.
+A) Wrong. Execution is running tests and logging results.
+B) Wrong. Monitoring and control happen during the project, comparing progress with the plan.
+C) Correct.
+D) Wrong. Analysis decides what to test.","",""
+"CH01-Q030","C","1","FL-1.4.3","K2","1.4.3","20","Normal check","Test charters for exploratory testing and coverage items are created during which test activity?","A) Test analysis
+B) Test implementation
+C) Test design
+D) Test execution","C","Test design produces test cases, test charters, coverage items, and test data and environment requirements.
+A) Wrong. Analysis produces test conditions.
+B) Wrong. Implementation produces test procedures, suites, scripts, and the execution schedule.
+C) Correct.
+D) Wrong. Execution produces test logs and defect reports.","",""
+"CH01-Q031","C","1","FL-1.4.5","K2","1.4.5","21","Normal check","Which task mainly belongs to the testing role, and not to the test management role?","A) Writing the test completion report
+B) Writing the test plan
+C) Monitoring test progress and taking control actions
+D) Designing test cases","D","The testing role focuses on the technical side: test analysis, design, implementation, and execution. The test management role focuses on planning, monitoring and control, and completion.
+A) Wrong. Test completion is mainly a test management task.
+B) Wrong. Planning is mainly a test management task.
+C) Wrong. Monitoring and control are mainly test management tasks.
+D) Correct.","",""
+"CH01-Q039","C","1","FL-1.4.4","K2","1.4.4","20","Normal check","A new requirement changes the maximum transfer amount. The QA engineer needs to find which cases and results are affected. What helps MOST?","A) A link from the requirement to its test cases and results
+B) A list of test cases with no requirement references
+C) Only the date when the build was deployed
+D) A count of all open bugs across the product","A","Traceability shows the related cases and results for impact analysis.
+A) Correct. Traceability shows the related cases and results for impact analysis.
+B) Wrong. Without links, affected tests are harder to find.
+C) Wrong. A build date does not identify coverage of this requirement.
+D) Wrong. A global bug count does not show which tests cover the changed rule.","",""
+"CH02-Q001","A","2","FL-2.1.1","K2","2.1.1","25","New or changed wording","A team delivers a working increment every two weeks. How does this MOST likely affect testing?","A) Dynamic testing starts only after the last increment is ready
+B) Regression testing is needed less often, as increments are small
+C) Regression testing is done often, as each increment adds changes
+D) Test documents must be more detailed than in other lifecycles","C","In iterative and incremental development, each iteration delivers something that can be tested. Frequent changes need fast feedback and regular regression testing.
+A) Wrong. Each increment can be tested. Waiting is more typical of a sequential lifecycle.
+B) Wrong. A small change can still break existing features.
+C) Correct. Frequent increments need fast feedback and frequent regression testing.
+D) Wrong. Frequent changes usually favor lighter documents.","",""
+"CH02-Q002","A","2","FL-2.1.1","K2","2.1.1","25","New or changed wording","In a sequential project, code is not available during early requirements work. What can testers do now?","A) Run system tests for the main user flows
+B) Review the requirements and start test design
+C) Run component tests for the first modules
+D) Run confirmation tests for reported defects","B","In a sequential lifecycle, testers can take part in early reviews, test analysis and test design. Dynamic testing usually has to wait for code.
+A) Wrong. There is no system to run yet.
+B) Correct. Both activities are possible without code.
+C) Wrong. There is no component to run yet.
+D) Wrong. There is no fix to check, because nothing has been built.","",""
+"CH02-Q003","A","2","FL-2.1.2","K1","2.1.2","25–26","New or changed wording","A team is moving from a sequential lifecycle to two-week iterations. Which good testing practice applies in BOTH?","A) Testers review work products as soon as drafts are available
+B) Every test level uses the same objective to compare results
+C) Test analysis for a level starts when that level is ready to run
+D) Testers join the project when the first build is available","A","Some practices do not depend on the lifecycle: a test activity for every development activity, different objectives per level, early test analysis and design, and reviews of early drafts.
+A) Correct. Early reviews help in every lifecycle and support shift left.
+B) Wrong. Each level needs its own objective.
+C) Wrong. It should start earlier, during the matching development phase.
+D) Wrong. Testers can work on requirements before a build exists.","",""
+"CH02-Q004","A","2","FL-2.1.2","K1","2.1.2","25–26","New or changed wording","A payment team runs component, integration, system and acceptance tests, but each level repeats the same UI flow. What would BEST improve the test approach?","A) Give each test level its own specific objective
+B) Run the same flow at one more test level
+C) Automate the repeated flow at every level
+D) Replace the lower levels with acceptance testing","A","Each test level should have a specific and different objective. This keeps testing complete without unnecessary repetition.
+A) Correct. Different objectives make testing broad and avoid repeating work.
+B) Wrong. This adds more repetition.
+C) Wrong. Faster repetition is still repetition.
+D) Wrong. Lower levels find defects earlier and closer to their cause.","",""
+"CH02-Q005","A","2","FL-2.1.3","K1","2.1.3","26","New or changed wording","Before coding a new delivery fee rule, a team writes a failing developer test, agrees on acceptance examples with the product owner, and writes Given/When/Then behavior examples. Which approaches are represented?","A) CI, CD, DevOps
+B) TDD, ATDD, BDD
+C) TDD, CI, UAT
+D) BDD, SDLC, ATDD","B","TDD starts with a failing developer test. ATDD derives tests from acceptance criteria. BDD describes behavior in simple language, often as Given/When/Then.
+A) Wrong. These are about building and delivering software, not writing tests first.
+B) Correct. They match the developer test, the acceptance examples and the Given/When/Then examples.
+C) Wrong. Only TDD is a test-first approach here.
+D) Wrong. SDLC is the lifecycle, not a test-first approach.","",""
+"CH02-Q006","A","2","FL-2.1.3","K1","2.1.3","26","New or changed wording","Before building a feature, a team derives tests from its acceptance criteria. Which approach is this?","A) Test-driven development (TDD)
+B) Behavior-driven development (BDD)
+C) Continuous integration (CI)
+D) Acceptance test-driven development (ATDD)","D","ATDD derives tests from acceptance criteria as part of designing the system. The tests are written before that part of the application is developed.
+A) Wrong. TDD guides the code with tests written by developers.
+B) Wrong. BDD describes the expected behavior, often as Given/When/Then.
+C) Wrong. CI merges and checks code often. It does not define how tests are derived.
+D) Correct. In ATDD, tests come from acceptance criteria before the feature is built.","",""
+"CH02-Q007","A","2","FL-2.1.4","K2","2.1.4","26–27","New or changed wording","A CI pipeline runs component checks and a regression suite after a code change. What is a likely benefit?","A) Fast feedback on whether something broke
+B) Less need to maintain the automated tests
+C) No need for manual testing from the user's view
+D) Proof that the change has no defects","A","Running automated checks for every change gives fast feedback on code quality and shows whether existing code is affected.
+A) Correct. Automated checks run right after the change.
+B) Wrong. Automated tests still need maintenance.
+C) Wrong. Manual testing is still needed, especially from the user's view.
+D) Wrong. Passing tests cannot prove that there are no defects.","",""
+"CH02-Q008","A","2","FL-2.1.4","K2","2.1.4","26–27","New or changed wording","A team adds CI/CD and plans to automate many checks. The project manager says this means testing will need no ongoing effort. Which response is MOST accurate?","A) The pipeline and the automated tests need regular upkeep
+B) The automated tests need effort only when a test fails
+C) Operations will keep the tests up to date for the testers
+D) The pipeline removes the regression risk, so no upkeep is needed","A","DevOps has costs too. The pipeline must be set up, CI/CD tools must be maintained, and test automation needs extra resources.
+A) Correct. Tools and test automation need people and time.
+B) Wrong. They must also be updated when the product changes.
+C) Wrong. DevOps means shared work, not handing it over.
+D) Wrong. It reduces the risk but does not remove it.","",""
+"CH02-Q009","A","2","FL-2.1.5","K2","2.1.5","27","New or changed wording","A tester receives a draft story that says ""password reset should be fast"". There is no code yet. What should the tester do FIRST to support shift left?","A) Prepare a performance test to run after the release
+B) Review the story and ask for a measurable target
+C) Wait for the code and then measure the response time
+D) Report a failure about the slow password reset","B","Reviewing a specification from the tester's view is a shift-left practice. It can find unclear, incomplete or conflicting requirements early.
+A) Wrong. After the release is late. The target is also not clear yet.
+B) Correct. This removes the unclear wording before anyone writes code.
+C) Wrong. Without a target, nobody can say if the result is good.
+D) Wrong. Nothing has run yet, so there is no failure.","",""
+"CH02-Q010","A","2","FL-2.1.5","K2","2.1.5","27","New or changed wording","A team moves its security review and component checks earlier in development. Someone proposes deleting system and acceptance testing. Which response is BEST?","A) Later test levels are still needed after earlier testing
+B) Later test levels can go if the component tests pass
+C) Later test levels are needed only for performance checks
+D) Later test levels can be replaced by static analysis","A","Shift left means testing earlier. It does not mean that testing later in the lifecycle can be skipped.
+A) Correct. Shift left adds early testing. It does not remove later testing.
+B) Wrong. Component tests do not cover the whole system or user needs.
+C) Wrong. They also check functions, interfaces and user needs.
+D) Wrong. Static analysis does not show how the running system behaves.","",""
+"CH02-Q011","A","2","FL-2.1.6","K2","2.1.6","28","New or changed wording","After a sprint, the team finds that vague acceptance criteria caused rework. What should it do?","A) Ask the testers to write all the criteria alone
+B) Report the cause to management and wait
+C) Discuss the problem again after the release
+D) Agree on an improvement and follow it up","D","A retrospective is useful only when the team agrees on improvements and follows them up.
+A) Wrong. This does not use the knowledge of the whole team.
+B) Wrong. Waiting does not improve the next sprint.
+C) Wrong. This delays the improvement.
+D) Correct. Improvements need an action and a check that it works.","",""
+"CH02-Q012","A","2","FL-2.1.6","K2","2.1.6","28","New or changed wording","A team notices at its retrospective that bug reports often omit the app version. It adds a required version field and checks the effect next sprint. What benefit does this BEST show?","A) Better cooperation with the business side
+B) A higher level of test independence
+C) A lower number of test levels
+D) Better quality of the team's testware","D","The agreed change improves the quality and consistency of defect reports, a form of testware.
+A) Wrong. The scenario does not involve the business side.
+B) Wrong. The change does not affect who tests.
+C) Wrong. The change does not affect test levels.
+D) Correct. Defect reports are testware, and they now have the missing detail.","",""
+"CH02-Q013","A","2","FL-2.2.1","K2","2.2.1","28–29","New or changed wording","A tester checks how an app exchanges tokens with an external identity provider. Which level fits best?","A) Component testing
+B) Component integration testing
+C) System integration testing
+D) Acceptance testing","C","System integration testing checks the interfaces between the system and other systems or external services.
+A) Wrong. The test is not about one isolated component.
+B) Wrong. The identity provider is outside the app, so this is not an interface between internal components.
+C) Correct. The interface connects the app with an external service.
+D) Wrong. The aim is to check an interface, not whether users accept the product.","",""
+"CH02-Q014","A","2","FL-2.2.1","K2","2.2.1","28–29","New or changed wording","A developer tests interactions between two modules inside one application. Which level is this?","A) Acceptance testing
+B) System integration testing
+C) System testing
+D) Component integration testing","D","Component integration testing checks the interfaces and interactions between components of the same system.
+A) Wrong. The aim is not to check whether the product is ready for users.
+B) Wrong. Both modules are inside one application, so no external system is involved.
+C) Wrong. The test is about one interface, not the whole system.
+D) Correct. It checks interfaces and interactions between components.","",""
+"CH02-Q015","A","2","FL-2.2.2","K2","2.2.2","29–30","New or changed wording","In a shopping app, the tax shown on the final receipt differs from the documented tax rule. A tester checks the expected calculation without looking at code. Which test type is the MAIN focus?","A) Non-functional testing
+B) White-box testing
+C) Functional testing
+D) Maintenance testing","C","Functional testing checks what the system should do: whether a function is complete, correct and appropriate.
+A) Wrong. It checks how well the system behaves. This test checks what it does.
+B) Wrong. The tester does not use the code structure.
+C) Correct. The test checks whether the function gives the correct tax.
+D) Wrong. The scenario does not describe a change to a live system.","",""
+"CH02-Q016","A","2","FL-2.2.2","K2","2.2.2","29–30","New or changed wording","The checkout result is correct, but customers wait 12 seconds even though the agreed target is two seconds. Which test type is the MAIN focus?","A) Component testing
+B) Non-functional testing
+C) Functional testing
+D) Confirmation testing","B","Non-functional testing checks how well the system behaves. Response time belongs to performance efficiency.
+A) Wrong. This is a test level, not a test type.
+B) Correct. Response time shows how well the system behaves.
+C) Wrong. The function already gives the correct result.
+D) Wrong. There is no fixed defect to check.","",""
+"CH02-Q017","A","2","FL-2.2.3","K2","2.2.3","30–31","New or changed wording","A fixed password reset bug is checked with the steps that previously failed. What is this?","A) Regression testing
+B) Acceptance testing
+C) Confirmation testing
+D) Static testing","C","Confirmation testing checks that a defect was fixed, for example by repeating the steps that caused the failure.
+A) Wrong. It looks for side effects in other parts.
+B) Wrong. The test checks one fix, not whether the product is ready for users.
+C) Correct. The same steps are repeated to check that the defect is fixed.
+D) Wrong. The software is running, so this is dynamic testing.","",""
+"CH02-Q018","A","2","FL-2.2.3","K2","2.2.3","30–31","New or changed wording","After a password reset fix, a tester checks login and account recovery for side effects. What is this?","A) Regression testing
+B) Component testing
+C) Confirmation testing
+D) Static testing","A","Regression testing checks that a change, including a fix, has no bad effect on other parts of the system.
+A) Correct. It checks that a change did not harm other parts.
+B) Wrong. This is a test level. The question is about the purpose of the test.
+C) Wrong. It checks the original defect, not the features around it.
+D) Wrong. The tester runs the software.","",""
+"CH02-Q019","A","2","FL-2.3.1","K2","2.3.1","31","New or changed wording","A live banking app moves to a new cloud platform and user data is converted. The features are unchanged. Which maintenance test is MOST appropriate?","A) Repeat only the tests for the features that changed
+B) Repeat the component tests on the old platform
+C) Test the new platform and the converted data
+D) Check only that the app starts on the new platform","C","Moving to a new platform is a trigger for maintenance testing. The new environment and the converted data both need tests.
+A) Wrong. No feature changed, but the platform and the data did.
+B) Wrong. The risk is on the new platform.
+C) Correct. Both the environment and the data can cause failures.
+D) Wrong. A successful start does not show that the data is correct.","",""
+"CH02-Q020","A","2","FL-2.3.1","K2","2.3.1","31","New or changed wording","A clinic retires its old records app but must keep records readable for years. Which testing activity is MOST relevant?","A) Regression testing of the old app's user interface
+B) Confirmation testing of its last fixed defects
+C) Testing the archiving and retrieval of the records
+D) Acceptance testing of the replacement app's design","C","When a system is retired, long data retention can require tests of archiving, and of restoring and retrieving the archived data.
+A) Wrong. The interface will not be used anymore.
+B) Wrong. The old app is being retired, so its fixes are not the main risk.
+C) Correct. The records must stay available after the app is gone.
+D) Wrong. This does not show that the old records are safe.","",""
+"CH02-Q023","A","2","FL-2.1.2","K1","2.1.2","25–26","New or changed wording","The developers draft an API contract while testers design integration checks. Which good practice does this illustrate?","A) Use the same objective at every test level
+B) Start test design after the component tests pass
+C) Keep test design separate from development work
+D) Start test design during the matching phase","D","Test analysis and design for a level should start during the matching development phase. This supports early testing.
+A) Wrong. Each level should have its own objective.
+B) Wrong. This would delay feedback.
+C) Wrong. The two activities happen together here.
+D) Correct. Testers design the integration checks while the contract is written.","",""
+"CH02-Q024","A","2","FL-2.1.2","K1","2.1.2","25–26","New or changed wording","The team checks a module alone, then checks its interface to another module. Why are both levels useful?","A) The second level repeats the first one with more data
+B) The first level is needed only if the second one fails
+C) Each level has a different test object and objective
+D) Both levels look for the same types of defects","C","Test levels differ in their test object, objectives, test basis, typical defects and responsibilities.
+A) Wrong. It looks at an interface, not at more data.
+B) Wrong. Component testing finds defects earlier and closer to their cause.
+C) Correct. One checks a module, the other checks an interface.
+D) Wrong. Defects inside a module differ from interface defects.","",""
+"CH02-Q025","A","2","FL-2.1.3","K1","2.1.3","26","New or changed wording","A developer writes a failing test for a price function, writes the minimum code to pass, then cleans up the code. What is this?","A) Behavior-driven development (BDD)
+B) Test-driven development (TDD)
+C) Acceptance test-driven development (ATDD)
+D) Component integration testing","B","In TDD, tests guide the coding. The test comes first, then the code that makes it pass, then refactoring.
+A) Wrong. BDD describes behavior in simple language for business and technical people.
+B) Correct. The cycle is: write a test, write the code, then improve the code.
+C) Wrong. ATDD derives tests from acceptance criteria.
+D) Wrong. This is a test level, not a way to drive coding.","",""
+"CH02-Q026","A","2","FL-2.1.3","K1","2.1.3","26","New or changed wording","A team writes plain-language examples in Given/When/Then form so business and technical people can discuss expected behavior. What approach does this BEST describe?","A) Test-driven development (TDD)
+B) Behavior-driven development (BDD)
+C) Exploratory testing
+D) Continuous delivery (CD)","B","BDD describes behavior in stakeholder-readable examples.
+A) Wrong. TDD tests are usually code written by developers.
+B) Correct. BDD uses simple language that stakeholders understand, often Given/When/Then.
+C) Wrong. The tester designs and runs tests while learning. No examples are written first.
+D) Wrong. This is about delivering software, not describing behavior.","",""
+"CH02-Q027","A","2","FL-2.1.4","K2","2.1.4","26–27","New or changed wording","A team moves repeated regression checks from people into its delivery pipeline. What is a likely benefit?","A) The automated checks no longer need upkeep
+B) The users no longer need to try the product
+C) The risk of regressions becomes lower
+D) The production system can no longer fail","C","Automated regression tests in the pipeline reduce repeated manual work and lower the risk of regressions.
+A) Wrong. Automated tests need maintenance when the product changes.
+B) Wrong. Testing from the user's view is still needed.
+C) Correct. Frequent automated regression tests show problems early.
+D) Wrong. No set of checks can guarantee this.","",""
+"CH02-Q028","A","2","FL-2.1.4","K2","2.1.4","26–27","New or changed wording","A team has a CI pipeline, but its checks often fail because the test environment is unstable. What should the team do?","A) Let operations solve it without the development team
+B) Skip the automated checks until the next release
+C) Report every failed check as a defect in the product
+D) Fix and maintain the environment as a team","D","A CI/CD pipeline needs setup and maintenance. Stable test environments are one of the things that it should support.
+A) Wrong. DevOps depends on shared work.
+B) Wrong. This removes the fast feedback.
+C) Wrong. Here the environment causes the failures, not the product.
+D) Correct. A stable environment is part of a useful pipeline.","",""
+"CH02-Q029","A","2","FL-2.1.5","K2","2.1.5","27","New or changed wording","A user story says that search results should appear ""quickly"". Before coding, a tester asks for a measurable target. Why is this an example of shift left?","A) A performance test is run earlier than planned
+B) An unclear requirement is found before coding
+C) Later performance testing is no longer needed
+D) A defect in the code is reported to the developer","B","The tester finds ambiguity before implementation.
+A) Wrong. No test has been run yet.
+B) Correct. A review of the story finds the problem early.
+C) Wrong. The target still has to be tested later.
+D) Wrong. There is no code yet.","",""
+"CH02-Q030","A","2","FL-2.1.5","K2","2.1.5","27","New or changed wording","A team runs static analysis before any dynamic tests and starts feasible performance checks at component level. What do these choices have in common?","A) They replace system testing with cheaper checks
+B) They test the software without running it
+C) They are done by users before the release
+D) They move suitable test activities earlier","D","Static analysis before dynamic testing and early non-functional testing at component level are both shift-left examples.
+A) Wrong. They add early checks. System testing can still be needed.
+B) Wrong. Static analysis does this, but performance checks run the software.
+C) Wrong. These checks are usually done by the team.
+D) Correct. Both give feedback earlier in the lifecycle.","",""
+"CH02-Q031","A","2","FL-2.1.6","K2","2.1.6","28","New or changed wording","What should a team discuss in a retrospective to improve its testing?","A) Who caused the most defects in the release
+B) Which open defects to fix first
+C) How many tests each tester has run
+D) What went well and what to improve","D","In a retrospective, participants discuss what was successful, what was not, and how to improve. The team records the results and follows them up.
+A) Wrong. Blame does not improve the process.
+B) Wrong. This is defect management, not a retrospective.
+C) Wrong. This number alone does not show what to improve.
+D) Correct. These answers lead to improvement actions.","",""
+"CH02-Q032","A","2","FL-2.1.6","K2","2.1.6","28","New or changed wording","A retrospective reveals that QA and developers use different definitions of “ready to test.” Which result would BEST show process improvement?","A) The test manager writes a longer completion report
+B) The QA team decides alone what ""ready"" means
+C) The team agrees on shared criteria and uses them
+D) The team runs each test twice to avoid disagreement","C","Shared expectations and follow-up improve cooperation.
+A) Wrong. A longer report does not solve the disagreement.
+B) Wrong. The developers still would not share the definition.
+C) Correct. A shared definition improves cooperation.
+D) Wrong. Running tests twice does not define ""ready to test"".","",""
+"CH02-Q036","A","2","FL-2.2.2","K2","2.2.2","29–30","New or changed wording","A banking app transfers money correctly, but its screen reader users do not hear the confirmation. Which testing is the MAIN focus for this issue?","A) Functional testing of the transfer
+B) Non-functional testing of usability
+C) White-box testing of the confirmation
+D) Confirmation testing of a fixed defect","B","Accessibility is part of how well a product can be used, so it belongs to non-functional testing.
+A) Wrong. The transfer already gives the correct result.
+B) Correct. The issue is how well people can use the app.
+C) Wrong. The issue is not described from the code structure.
+D) Wrong. No fix has been made yet.","",""
+"CH02-Q038","A","2","FL-2.2.3","K2","2.2.3","30–31","New or changed wording","A minor tax fix might also affect refund calculations in a connected service. What should guide the selection of regression tests?","A) Impact analysis of possibly affected areas
+B) The exact steps that showed the tax defect
+C) The time that the developer spent on the fix
+D) The test level where the defect was found","A","Impact analysis shows which parts of the software a change could affect. This helps to choose regression tests.
+A) Correct. It shows which parts the change could affect.
+B) Wrong. These steps check the fix, but they miss side effects.
+C) Wrong. A quick fix can still have a wide effect.
+D) Wrong. Side effects can appear at other levels.","",""
+"CH02-Q039","A","2","FL-2.3.1","K2","2.3.1","31","New or changed wording; Short K2 question: check that it asks for understanding, not only memory","Which event is a trigger for maintenance testing?","A) An upgrade of the platform that a live system runs on
+B) A first draft of the requirements for a new product
+C) A failed component test during initial development
+D) A review of the test plan for a new product","A","Triggers for maintenance testing are modifications, upgrades or migrations of the environment, and retirement of the system.
+A) Correct. A change in the environment of a live system needs maintenance testing.
+B) Wrong. The product does not exist yet.
+C) Wrong. This is part of normal development testing.
+D) Wrong. This is static testing of a new work product.","",""
+"CH02-Q040","A","2","FL-2.3.1","K2","2.3.1","31","New or changed wording","A production patch changes one payment rule in a very large app. What should decide the scope of maintenance testing?","A) The number of defects found in the last release
+B) The number of changed lines of code and nothing else
+C) The risk and size of the change, and the app size
+D) The time since the last full regression test","C","The scope of maintenance testing usually depends on the risk of the change, the size of the existing system and the size of the change.
+A) Wrong. Past defects are useful to know, but they do not define the scope of this change.
+B) Wrong. A small change can have a high risk.
+C) Correct. All three factors affect the scope.
+D) Wrong. Time alone does not show what the patch could affect.","",""
+"CH02-Q021","C","2","FL-2.1.1","K2","2.1.1","25","Normal check","A team changes from a long sequential release to monthly working increments. A tester proposes the same once-at-the-end test cycle. What is the BEST response?","A) Keep the old cycle because the product is still the same
+B) Run acceptance tests only in the first increment
+C) Replace all dynamic testing with document reviews
+D) Plan testing and regression checks in each increment","D","Every working increment needs timely feedback and regression checks.
+A) Wrong. The lifecycle affects timing even if the product stays the same.
+B) Wrong. Acceptance testing only in the first increment misses later changes.
+C) Wrong. Reviews help but do not replace dynamic checks of each increment.
+D) Correct. Every working increment needs timely feedback and regression checks.","",""
+"CH02-Q022","C","2","FL-2.1.1","K2","2.1.1","25","Normal check","In a sequential project, the team has approved detailed specifications but no executable build yet. Which combination of activities is MOST suitable now?","A) Review specifications and derive test cases
+B) Perform system performance tests and release the app
+C) Run full regression tests against the missing build
+D) Wait for a complete build before doing any QA work","A","Early reviews, analysis and design are possible before code exists.
+A) Correct. Early reviews, analysis and design are possible before code exists.
+B) Wrong. A system build does not exist for these checks.
+C) Wrong. Regression execution needs software to run.
+D) Wrong. Testing work can begin before a build exists.","",""
+"CH02-Q033","C","2","FL-2.2.1","K2","2.2.1","28–29","Normal check","An app combines internal cart and tax modules, then calls an outside payment provider. Which check is at SYSTEM INTEGRATION level?","A) Check the tax function in isolation
+B) Check the app-to-payment-provider interface
+C) Check cart-to-tax module messages
+D) Ask users whether the whole purchase flow meets their needs","B","An external service interface is system integration.
+A) Wrong. An isolated function is component testing.
+B) Correct. An external service interface is system integration.
+C) Wrong. Internal modules are component integration.
+D) Wrong. Business readiness is acceptance testing.","",""
+"CH02-Q034","C","2","FL-2.2.1","K2","2.2.1","28–29","Normal check","A tester checks complete end-to-end ordering in a representative build against the system specification. The external payment service is simulated. What is the main test level?","A) Component
+B) Component integration
+C) System integration
+D) System","D","The complete system and its behavior are the focus.
+A) Wrong. The object is the complete product, not a component.
+B) Wrong. The focus is more than an internal interface.
+C) Wrong. The external service is simulated, and its interface is not the main focus.
+D) Correct. The complete system and its behavior are the focus.","",""
+"CH02-Q035","C","2","FL-2.2.2","K2","2.2.2","29–30","Normal check","A tester derives cases from a payment requirement without inspecting code. Another tester derives cases from code branches. Which pair of test types is represented?","A) Functional and non-functional
+B) Black-box and white-box
+C) System and acceptance
+D) Confirmation and regression","B","Specification-based is black-box; structure-based is white-box.
+A) Wrong. These describe a quality aspect, not the source of test cases.
+B) Correct. Specification-based is black-box; structure-based is white-box.
+C) Wrong. These are levels, not the two test types here.
+D) Wrong. These concern changes, not the basis for deriving cases.","",""
+"CH02-Q037","C","2","FL-2.2.3","K2","2.2.3","30–31","Normal check","A developer fixes a cart discount defect. A tester reruns the failing discount case and then checks totals with gift cards. Which statement is CORRECT?","A) The first is confirmation; the second is regression
+B) Both are only confirmation tests
+C) The first is regression; the second is confirmation
+D) Neither test is needed once the code compiles","A","The original failure is confirmed fixed, then other behavior is checked.
+A) Correct. The original failure is confirmed fixed, then other behavior is checked.
+B) Wrong. The gift-card check looks for a side effect.
+C) Wrong. The order of the two purposes is reversed.
+D) Wrong. Compilation does not prove the behavior works.","",""
+"CH03-Q004","A","3","FL-3.1.1","K1","3.1.1","33","New or changed wording","A tester wants to include testware in a review. Which of these can be reviewed?","A) Test cases and test charters
+B) Requirements, but not test cases
+C) Source code, but not test scripts
+D) User stories, but not test plans","A","Testware is a readable work product, so a review works for it. See syllabus section 3.1.1.
+A) Correct. People can read and understand them, so they can be reviewed.
+B) Wrong. Both can be reviewed.
+C) Wrong. Test scripts are code too, so they can be reviewed.
+D) Wrong. Test plans are documents that people can review.","",""
+"CH03-Q011","B","3","FL-3.1.3","K2","3.1.3","34","Very similar to CH03-Q012","What is a key difference between static and dynamic testing?","A) Static testing is done by tools only; dynamic testing is done by people only
+B) Static testing finds defects directly; dynamic testing shows failures that are then analyzed
+C) Static testing shows failures directly; dynamic testing finds defects in documents
+D) Static testing is done after release; dynamic testing is done before coding","B","In dynamic testing, you see a failure first and then look for the defect behind it. See syllabus section 3.1.3.
+A) Wrong. Both can be done by people and with tools.
+B) Correct. In dynamic testing, you see a failure first and then look for the defect behind it.
+C) Wrong. This mixes up the two approaches.
+D) Wrong. Static testing can start very early, and dynamic testing needs software.","",""
+"CH03-Q012","B","3","FL-3.1.3","K2","3.1.3","34","Short K2 question: check that it asks for understanding, not only memory","What do static and dynamic testing have in common?","A) Both find exactly the same types of defects
+B) Both need the software to be running
+C) Both can be used on a printed requirement document
+D) Both aim to find defects in work products","D","They share this goal and support each other. See syllabus section 3.1.3.
+A) Wrong. Some types are found by only one of them.
+B) Wrong. Static testing does not run the software.
+C) Wrong. A requirement cannot be executed.
+D) Correct. They share this goal and support each other.","",""
+"CH03-Q023","B","3","FL-3.2.2","K2","3.2.2","35–36","Short K2 question: check that it asks for understanding, not only memory","Reviewers logged 12 anomalies. What should happen next?","A) All 12 are reported as defects at once
+B) The author deletes the ones they do not agree with and fixes all of the others alone
+C) The team discusses each one and decides its status, owner, and next action
+D) The document is rejected automatically","C","An anomaly is not always a defect, so it needs analysis first. See syllabus section 3.2.2.
+A) Wrong. Some anomalies may not be defects.
+B) Wrong. Decisions are made together, not by the author alone.
+C) Correct. An anomaly is not always a defect, so it needs analysis first.
+D) Wrong. The team decides after the analysis.","",""
+"CH03-Q025","B","3","FL-3.2.2","K2","3.2.2","35–36","Short K2 question: check that it asks for understanding, not only memory","When can a reviewed work product be accepted?","A) When every reviewer has found at least one defect
+B) When the exit criteria of the review are met
+C) When the author says it is ready
+D) When the review meeting is over","B","The team agreed on these criteria during planning. See syllabus section 3.2.2.
+A) Wrong. The number of findings per person does not matter.
+B) Correct. The team agreed on these criteria during planning.
+C) Wrong. The criteria decide, not only the author.
+D) Wrong. A meeting can end with open problems.","",""
+"CH03-Q001","C","3","FL-3.1.1","K1","3.1.1","33","Normal check","Which item can a team check with a review, without running any software?","A) The memory use of the app during a call
+B) The response time of the login page
+C) A test plan for the next release
+D) The number of users the server can handle","C","People can read and understand a test plan, so they can review it. See syllabus section 3.1.1.
+A) Wrong. Memory use can only be measured during execution.
+B) Wrong. Response time is measured while the software runs.
+C) Correct. People can read and understand a test plan, so they can review it.
+D) Wrong. This needs a load test, which is dynamic.","",""
+"CH03-Q002","C","3","FL-3.1.1","K1","3.1.1","33","Normal check","What does a work product need so that a tool can check it with static analysis?","A) A finished user interface that real users can open and click
+B) A signed approval from the product owner and the test manager
+C) A full set of executed test cases
+D) A structure, such as code, a model, or text with formal syntax","D","The tool needs a structure to compare the work product against. See syllabus section 3.1.1.
+A) Wrong. Static analysis does not use the running interface.
+B) Wrong. Approval is not a technical condition for static analysis.
+C) Wrong. Static analysis does not need test cases.
+D) Correct. The tool needs a structure to compare the work product against.","",""
+"CH03-Q003","C","3","FL-3.1.1","K1","3.1.1","33","Normal check","Which work product is usually NOT suitable for static testing?","A) A test charter for an exploratory session
+B) A user story in the backlog
+C) A contract with a supplier
+D) Third-party executable code","D","It is hard for people to read, and there can be legal reasons not to analyze it with tools. See syllabus section 3.1.1.
+A) Wrong. A charter is short readable text, so it can be reviewed.
+B) Wrong. People can read and discuss a user story.
+C) Wrong. A contract is a readable document and can be reviewed.
+D) Correct. It is hard for people to read, and there can be legal reasons not to analyze it with tools.","",""
+"CH03-Q005","C","3","FL-3.1.1","K1","3.1.1","33","Normal check","Which simple rule helps you decide if a document can be reviewed by people?","A) It was written by a developer on the same team
+B) It is longer than one page
+C) People can read it and understand it
+D) It can be started as a program","C","Almost any work product that people can read and understand can be reviewed. See syllabus section 3.1.1.
+A) Wrong. The author’s job does not decide this.
+B) Wrong. Length does not decide if a review is possible.
+C) Correct. Almost any work product that people can read and understand can be reviewed.
+D) Wrong. Reviews do not need executable items.","",""
+"CH03-Q006","C","3","FL-3.1.2","K2","3.1.2","33–34","Normal check","During a story review, a tester finds that the refund rule is missing. No code exists yet. What value of static testing does this show?","A) The refund feature is now proven correct
+B) Defects can be found early, before they reach the code
+C) Failures can be seen earlier in production
+D) Dynamic testing of the refund feature is no longer needed","B","Fixing the story now is easier than changing finished code later. See syllabus section 3.1.2.
+A) Wrong. A review does not prove that something is correct.
+B) Correct. Fixing the story now is easier than changing finished code later.
+C) Wrong. No software was run, so no failure was seen.
+D) Wrong. Both kinds of testing are still needed.","",""
+"CH03-Q007","C","3","FL-3.1.2","K2","3.1.2","33–34","Normal check","A manager says, “Reviews take time, so they make the project more expensive.” What is the BEST answer?","A) Reviews are free because no test environment is needed
+B) Reviews always make a project cost more, but quality standards usually require them anyway
+C) Reviews cost time, but the total cost is usually lower because less rework is needed later
+D) Reviews only save money when a tool does them","C","Time spent on reviews is often saved later on fixing defects. See syllabus section 3.1.2.
+A) Wrong. Reviews need people’s time, so they are not free.
+B) Wrong. The total project cost is usually lower with reviews.
+C) Correct. Time spent on reviews is often saved later on fixing defects.
+D) Wrong. Reviews by people also bring value.","",""
+"CH03-Q008","C","3","FL-3.1.2","K2","3.1.2","33–34","Normal check","Which defect can static testing find, but dynamic testing cannot?","A) A wrong total shown in the cart
+B) A slow search page under heavy load
+C) Code that can never be reached
+D) A crash after pressing the Pay button twice","C","Unreachable code never runs, so a dynamic test cannot show it. See syllabus section 3.1.2.
+A) Wrong. Running the cart can show a wrong total.
+B) Wrong. You see this only when the software runs.
+C) Correct. Unreachable code never runs, so a dynamic test cannot show it.
+D) Wrong. Dynamic testing can show this failure.","",""
+"CH03-Q009","C","3","FL-3.1.2","K2","3.1.2","33–34","Normal check","A product owner, a developer, and a tester review the same requirement together. Besides finding defects, what is another benefit?","A) They build a shared understanding of what is needed
+B) They no longer need acceptance criteria
+C) They can skip talking to stakeholders
+D) They confirm that the feature will be fast enough","A","Talking about the same document early improves communication. See syllabus section 3.1.2.
+A) Correct. Talking about the same document early improves communication.
+B) Wrong. Clear acceptance criteria are still needed.
+C) Wrong. Reviews work better with more stakeholders, not fewer.
+D) Wrong. Performance is checked by running the software.","",""
+"CH03-Q010","C","3","FL-3.1.2","K2","3.1.2","33–34","Normal check","A team adds a static analysis tool to its pipeline. What is a realistic result?","A) Most usability problems for real users are found by the tool automatically
+B) Developers no longer need to review the code
+C) Some code defects are found with less effort than in dynamic testing
+D) All code defects are found before dynamic testing starts","C","Tools find certain code defects quickly, and no test cases are needed. See syllabus section 3.1.2.
+A) Wrong. Real use needs people and running software.
+B) Wrong. Tools and reviews find different problems.
+C) Correct. Tools find certain code defects quickly, and no test cases are needed.
+D) Wrong. Static analysis finds only some kinds of defects.","",""
+"CH03-Q013","C","3","FL-3.1.3","K2","3.1.3","34","Normal check","A team wants to measure two things: maintainability of the code and response time of a page. Which approach fits?","A) Dynamic testing for maintainability, and static testing for response time
+B) Static testing for maintainability, dynamic testing for response time
+C) Dynamic testing for both
+D) Static testing for both","B","Maintainability does not depend on running the code. Response time does. See syllabus section 3.1.3.
+A) Wrong. This is the wrong way around.
+B) Correct. Maintainability does not depend on running the code. Response time does.
+C) Wrong. Maintainability is checked without running the code.
+D) Wrong. Response time needs running software.","",""
+"CH03-Q014","C","3","FL-3.1.3","K2","3.1.3","34","Normal check","Some error-handling code runs only in a very rare situation. Why can static testing help here?","A) It can check code paths that are hard to reach in dynamic testing
+B) It measures how long the rare path takes
+C) It proves that the rare path never fails
+D) It makes the rare situation happen more often during the test run","A","Reviewers and tools can look at any path without triggering it. See syllabus section 3.1.3.
+A) Correct. Reviewers and tools can look at any path without triggering it.
+B) Wrong. Timing is measured during execution.
+C) Wrong. No testing can prove there are no defects.
+D) Wrong. Static testing does not run the code.","",""
+"CH03-Q015","C","3","FL-3.1.3","K2","3.1.3","34","Normal check","Which defect is usually easier and cheaper to find with static testing?","A) A button that does not react on one specific phone model
+B) Two requirements that contradict each other
+C) A page that freezes with 1,000 users
+D) A payment that fails when the network drops","B","Reading and comparing the requirements shows the contradiction. See syllabus section 3.1.3.
+A) Wrong. You need to run the app on that phone.
+B) Correct. Reading and comparing the requirements shows the contradiction.
+C) Wrong. This needs a dynamic load test.
+D) Wrong. You need running software to see this failure.","",""
+"CH03-Q016","C","3","FL-3.2.1","K1","3.2.1","35","Normal check","What is a main benefit of early and frequent feedback from stakeholders?","A) Possible quality problems are noticed early
+B) Testers can skip regression testing
+C) Stakeholders take over the test design from the testers
+D) The team can stop writing requirements","A","Early feedback gives the team time to react. See syllabus section 3.2.1.
+A) Correct. Early feedback gives the team time to react.
+B) Wrong. Changes still need regression testing.
+C) Wrong. Stakeholders give feedback. Test design stays with the team.
+D) Wrong. Feedback improves requirements. It does not replace them.","",""
+"CH03-Q017","C","3","FL-3.2.1","K1","3.2.1","35","Normal check","Stakeholders see the product for the first time just before release. What is a likely risk?","A) The team will find defects too early, so the release has to move forward
+B) The product cannot be tested dynamically
+C) The product will have too few automated tests
+D) The product may not match what they wanted, so costly rework is needed","D","Little involvement during the work often leads to late surprises. See syllabus section 3.2.1.
+A) Wrong. Late feedback means problems are found late.
+B) Wrong. The software exists, so it can be run.
+C) Wrong. Test automation is a different topic.
+D) Correct. Little involvement during the work often leads to late surprises.","",""
+"CH03-Q018","C","3","FL-3.2.1","K1","3.2.1","35","Normal check","How does frequent feedback help with changing requirements?","A) The team understands changes sooner and can build them sooner
+B) It stops all requirement changes
+C) It means changes do not need testing
+D) It moves all requirement changes to the next planned release","A","Regular contact makes changes clear early. See syllabus section 3.2.1.
+A) Correct. Regular contact makes changes clear early.
+B) Wrong. Changes can still happen.
+C) Wrong. Changed features still need tests.
+D) Wrong. Feedback does not decide the release.","",""
+"CH03-Q019","C","3","FL-3.2.1","K1","3.2.1","35","Normal check","Frequent feedback helps a team decide where to focus. On what should the team focus?","A) Features with the longest descriptions
+B) Features that are the easiest to automate and the fastest to run in the pipeline
+C) Features with the most value for stakeholders and the most important risks
+D) Features that developers like the most","C","Feedback shows what matters most. See syllabus section 3.2.1.
+A) Wrong. The length of the text says nothing about value.
+B) Wrong. Easy automation is not the same as value.
+C) Correct. Feedback shows what matters most.
+D) Wrong. Personal interest is not the goal.","",""
+"CH03-Q020","C","3","FL-3.2.1","K1","3.2.1","35","Normal check","A team shows a small working part to stakeholders every two weeks. What does this mainly help to prevent?","A) All coding defects
+B) Misunderstandings about the requirements
+C) The need for a test environment
+D) The need for a clear Definition of Done","B","Stakeholders can quickly say when something is not what they meant. See syllabus section 3.2.1.
+A) Wrong. Feedback does not remove all defects.
+B) Correct. Stakeholders can quickly say when something is not what they meant.
+C) Wrong. The team still needs an environment.
+D) Wrong. Clear completion criteria are still useful.","",""
+"CH03-Q021","C","3","FL-3.2.2","K2","3.2.2","35–36","Normal check","In which review activity does the team agree on the scope, the purpose, and the exit criteria?","A) Review initiation
+B) Individual review
+C) Fixing and reporting
+D) Planning","D","Planning sets what will be reviewed, why, and when the review is finished. See syllabus section 3.2.2.
+A) Wrong. Here everyone gets access and gets ready to start.
+B) Wrong. Here each reviewer looks for anomalies.
+C) Wrong. Here defects are reported and fixed.
+D) Correct. Planning sets what will be reviewed, why, and when the review is finished.","",""
+"CH03-Q022","C","3","FL-3.2.2","K2","3.2.2","35–36","Normal check","Before a review, the leader checks that everyone can open the document and knows their role. Which activity is this?","A) Individual review
+B) Review initiation
+C) Planning
+D) Communication and analysis","B","Its goal is to make sure that everyone is ready to start. See syllabus section 3.2.2.
+A) Wrong. Here reviewers check the work product.
+B) Correct. Its goal is to make sure that everyone is ready to start.
+C) Wrong. Planning defines scope, criteria, and time.
+D) Wrong. Here the team discusses the anomalies found.","",""
+"CH03-Q024","C","3","FL-3.2.2","K2","3.2.2","35–36","Normal check","A reviewer uses a checklist alone at their desk and writes down questions and possible problems. Which activity is this?","A) Individual review
+B) Planning
+C) Communication and analysis
+D) Review initiation","A","Each reviewer checks the work product and logs findings. See syllabus section 3.2.2.
+A) Correct. Each reviewer checks the work product and logs findings.
+B) Wrong. This happens before anyone checks the document.
+C) Wrong. This is where findings are discussed together.
+D) Wrong. This is about getting everyone ready.","",""
+"CH03-Q026","C","3","FL-3.2.3","K1","3.2.3","36","Normal check","Who decides what will be reviewed and gives people and time for the review?","A) Moderator
+B) Author
+C) Manager
+D) Scribe","C","The manager provides resources, such as staff and time. See syllabus section 3.2.3.
+A) Wrong. The moderator runs the meeting.
+B) Wrong. The author creates and fixes the work product.
+C) Correct. The manager provides resources, such as staff and time.
+D) Wrong. The scribe records information.","",""
+"CH03-Q027","C","3","FL-3.2.3","K1","3.2.3","36","Normal check","Who makes sure that the review meeting runs well and that everyone feels safe to speak?","A) Manager
+B) Scribe
+C) Reviewer
+D) Moderator","D","The moderator, also called the facilitator, guides the discussion and watches the time. See syllabus section 3.2.3.
+A) Wrong. The manager decides what to review and gives resources.
+B) Wrong. The scribe writes down findings and decisions.
+C) Wrong. The reviewer looks for anomalies.
+D) Correct. The moderator, also called the facilitator, guides the discussion and watches the time.","",""
+"CH03-Q028","C","3","FL-3.2.3","K1","3.2.3","36","Normal check","Who collects the anomalies from reviewers and writes down the decisions?","A) Author
+B) Scribe
+C) Manager
+D) Review leader","B","The scribe is also called the recorder. See syllabus section 3.2.3.
+A) Wrong. The author fixes the work product.
+B) Correct. The scribe is also called the recorder.
+C) Wrong. The manager does not record the findings.
+D) Wrong. The leader has overall responsibility for the review.","",""
+"CH03-Q029","C","3","FL-3.2.3","K1","3.2.3","36","Normal check","Who has overall responsibility for the review, such as choosing people and organizing time and place?","A) Author
+B) Review leader
+C) Scribe
+D) Reviewer","B","The review leader organizes the whole review. See syllabus section 3.2.3.
+A) Wrong. The author creates and fixes the work product.
+B) Correct. The review leader organizes the whole review.
+C) Wrong. The scribe records findings and decisions.
+D) Wrong. The reviewer checks the work product.","",""
+"CH03-Q030","C","3","FL-3.2.3","K1","3.2.3","36","Normal check","A security expert from another team checks a design document and logs anomalies. Which role does this person have?","A) Review leader
+B) Moderator
+C) Author
+D) Reviewer","D","A reviewer can be a team member, an expert, or another stakeholder. See syllabus section 3.2.3.
+A) Wrong. The expert is not organizing the review.
+B) Wrong. The expert is not running the meeting.
+C) Wrong. The expert did not create the document.
+D) Correct. A reviewer can be a team member, an expert, or another stakeholder.","",""
+"CH03-Q031","C","3","FL-3.2.4","K2","3.2.4","36–37","Normal check","A developer asks a teammate, “Can you take a quick look at this?” There is no process and no formal report. Which review type is this?","A) Informal review
+B) Technical review
+C) Inspection
+D) Walkthrough","A","It has no defined process and no formal documented result. See syllabus section 3.2.4.
+A) Correct. It has no defined process and no formal documented result.
+B) Wrong. This type has qualified reviewers and a moderator.
+C) Wrong. An inspection is the most formal type.
+D) Wrong. A walkthrough is led by the author and has wider goals.","",""
+"CH03-Q032","C","3","FL-3.2.4","K2","3.2.4","36–37","Normal check","The author leads the meeting and explains the new flow, so the team can learn and give ideas. Which review type is this?","A) Inspection
+B) Informal review
+C) Walkthrough
+D) Technical review","C","The author leads it. Teaching reviewers and getting ideas are typical goals. See syllabus section 3.2.4.
+A) Wrong. In an inspection, the author cannot be the review leader.
+B) Wrong. This is a planned meeting with goals, not just a quick look.
+C) Correct. The author leads it. Teaching reviewers and getting ideas are typical goals.
+D) Wrong. A technical review is led by a moderator.","",""
+"CH03-Q033","C","3","FL-3.2.4","K2","3.2.4","36–37","Normal check","Qualified engineers meet with a moderator to agree on a solution for a technical problem. Which review type fits BEST?","A) Inspection
+B) Informal review
+C) Technical review
+D) Walkthrough","C","Agreement and decisions on a technical problem are typical goals here. See syllabus section 3.2.4.
+A) Wrong. Its main goal is to find as many anomalies as possible.
+B) Wrong. An informal review has no defined process.
+C) Correct. Agreement and decisions on a technical problem are typical goals here.
+D) Wrong. A walkthrough is led by the author.","",""
+"CH03-Q034","C","3","FL-3.2.4","K2","3.2.4","36–37","Normal check","A medical device team wants to find as many anomalies as possible, follow the full process, and collect metrics. Which review type fits BEST?","A) Informal review
+B) Technical review
+C) Walkthrough
+D) Inspection","D","It is the most formal type, and metrics help to improve the process. See syllabus section 3.2.4.
+A) Wrong. It has no full process and no formal metrics.
+B) Wrong. It focuses more on technical decisions and agreement.
+C) Wrong. It is less formal and led by the author.
+D) Correct. It is the most formal type, and metrics help to improve the process.","",""
+"CH03-Q035","C","3","FL-3.2.4","K2","3.2.4","36–37","Normal check","In an inspection, which roles can the author NOT take?","A) Review leader and scribe
+B) None, because all roles are open to the author
+C) Only the manager role
+D) Any role, because the author must not attend","A","This keeps the inspection objective. See syllabus section 3.2.4.
+A) Correct. This keeps the inspection objective.
+B) Wrong. An inspection has a clear limit for the author.
+C) Wrong. The rule is about the review leader and the scribe.
+D) Wrong. The author can take part and fixes the work product.","",""
+"CH03-Q036","C","3","FL-3.2.5","K1","3.2.5","37","Normal check","Which goal should NEVER be part of a review?","A) Judging the performance of the participants
+B) Finding as many anomalies as possible in the document
+C) Building confidence in the work product
+D) Reaching agreement on open points","A","People must feel safe, or they will hide problems. See syllabus section 3.2.5.
+A) Correct. People must feel safe, or they will hide problems.
+B) Wrong. This is a normal goal of a review.
+C) Wrong. This is a normal goal of a review.
+D) Wrong. This can be a goal of a review.","",""
+"CH03-Q037","C","3","FL-3.2.5","K1","3.2.5","37","Normal check","A 90-page specification needs a review. What helps the reviewers stay focused?","A) Give the reviewers less time to prepare
+B) Skip the exit criteria to save time
+C) Review everything in one long meeting with the whole team
+D) Split it into small parts and review them one by one","D","People lose focus when they review too much at once. See syllabus section 3.2.5.
+A) Wrong. Reviewers need enough time to prepare.
+B) Wrong. Clear exit criteria help the review.
+C) Wrong. Focus drops in a very long meeting.
+D) Correct. People lose focus when they review too much at once.","",""
+"CH03-Q038","C","3","FL-3.2.5","K1","3.2.5","37","Normal check","How can management support successful reviews?","A) Keep the review results secret from the author
+B) Give people enough time and training for reviews
+C) Choose the most formal review type for every document
+D) Use the number of defects to rate the author","B","Support from management, time, and training are success factors. See syllabus section 3.2.5.
+A) Wrong. Authors need feedback to improve.
+B) Correct. Support from management, time, and training are success factors.
+C) Wrong. The type should fit the goal and the situation.
+D) Wrong. Rating people harms reviews.","",""
+"CH03-Q039","C","3","FL-3.2.5","K1","3.2.5","37","Normal check","How should a team choose the review type?","A) Always use the same type as in the last project, so people do not get confused
+B) Always start with an inspection
+C) Use the type that finds no anomalies
+D) Based on the goals, the work product, the people, and the project needs","D","There is no single best type for every case. See syllabus section 3.2.5.
+A) Wrong. The last project may have been very different.
+B) Wrong. An inspection is not right for every case.
+C) Wrong. Finding anomalies is a goal of reviews.
+D) Correct. There is no single best type for every case.","",""
+"CH03-Q040","C","3","FL-3.2.5","K1","3.2.5","37","Normal check","What should happen with the feedback from a review?","A) Share it with stakeholders and authors, so they can improve
+B) Delete it after the meeting
+C) Use it to compare team members
+D) Send it only to the scribe, who keeps it in a private folder","A","Feedback helps people improve the product and their work. See syllabus section 3.2.5.
+A) Correct. Feedback helps people improve the product and their work.
+B) Wrong. Then nobody can learn from it.
+C) Wrong. Reviews should not judge people.
+D) Wrong. The scribe records it, but others need it to improve.","",""

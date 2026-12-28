@@ -15,17 +15,17 @@ Legend: ✅ Reviewed · 📝 Draft (written, not reviewed) · ⬜ Not yet
 
 | LO | K | Learning objective | Study notes | Practical example | Verified questions | Draft questions | LO checked vs syllabus |
 |---|---|---|---|---|---|---|---|
-| FL-1.1.1 | K1 | Identify typical test objectives | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |
-| FL-1.1.2 | K2 | Differentiate testing from debugging | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-1.1.1 | K1 | Identify typical test objectives | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-1.1.2 | K2 | Differentiate testing from debugging | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |
 | FL-1.2.1 | K2 | Exemplify why testing is necessary | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
-| FL-1.2.2 | K1 | Recall the relation between testing and quality assurance | ✅ Reviewed | ✅ Reviewed | 1 | 0 | ✅ |
+| FL-1.2.2 | K1 | Recall the relation between testing and quality assurance | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
 | FL-1.2.3 | K2 | Distinguish between root cause, error, defect, and failure | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
-| FL-1.3.1 | K2 | Explain the seven testing principles | ✅ Reviewed | ✅ Reviewed | 8 | 0 | ✅ |
+| FL-1.3.1 | K2 | Explain the seven testing principles | ✅ Reviewed | ✅ Reviewed | 7 | 0 | ✅ |
 | FL-1.4.1 | K2 | Explain the different test activities and related tasks | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
-| FL-1.4.2 | K2 | Explain the impact of context on the test process | ✅ Reviewed | ✅ Reviewed | 1 | 0 | ✅ |
+| FL-1.4.2 | K2 | Explain the impact of context on the test process | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
 | FL-1.4.3 | K2 | Differentiate the testware that supports the test activities | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
 | FL-1.4.4 | K2 | Explain the value of maintaining traceability | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
-| FL-1.4.5 | K2 | Compare the different roles in testing | ✅ Reviewed | ✅ Reviewed | 1 | 0 | ✅ |
+| FL-1.4.5 | K2 | Compare the different roles in testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
 | FL-1.5.1 | K2 | Give examples of the generic skills required for testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
 | FL-1.5.2 | K1 | Recall the advantages of the whole team approach | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
 | FL-1.5.3 | K2 | Distinguish the benefits and drawbacks of independence of testing | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |

@@ -28,6 +28,11 @@
     return 'Syllabus v' + q.syllabusVersion + ', section ' + q.section + ' — ' + page;
   }
 
+  /* Changed questions stay marked until a person confirms them (humanReview in the question file). */
+  function pendingNote(q) {
+    return q.humanReview ? h('p', { class: 'pending-note', text: 'New wording. Coach review pending.' }) : null;
+  }
+
   function stopTimer() {
     if (timerId) { clearInterval(timerId); timerId = null; }
   }
@@ -177,7 +182,8 @@
       nodes.push(h('div', { class: 'feedback ' + (ok ? 'ok' : 'bad'), role: 'status' }, [
         h('strong', { text: ok ? 'Correct!' : 'Not quite.' }),
         h('p', { text: q.explanation }),
-        h('p', { class: 'ref', text: refText(q) + (q.learningObjective ? ' · ' + q.learningObjective : '') })
+        h('p', { class: 'ref', text: refText(q) + (q.learningObjective ? ' · ' + q.learningObjective : '') }),
+        pendingNote(q)
       ]));
     }
     return nodes;

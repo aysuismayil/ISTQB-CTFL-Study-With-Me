@@ -47,7 +47,7 @@ An interactive, beginner-friendly study site built from this repo.
 ### Available Chapters
 | Chapter | Exam questions* | Status |
 |---|---|---|
-| 01 — Fundamentals of Testing | 8 | ✅ Available — lessons 1.1–1.5 and 40 practice questions, verified against Syllabus v4.0.1 |
+| 01 — Fundamentals of Testing | 8 | ✅ Available — lessons 1.1–1.5 and 40 practice questions |
 | 02 — Testing Throughout the SDLC | 6 | ✅ Available — lessons 2.1–2.3 and 40 practice questions |
 | 03 — Static Testing | 4 | ✅ Available — lessons 3.1–3.2 and 40 practice questions |
 | 04 — Test Analysis and Design | 11 | Coming Soon |
@@ -57,15 +57,15 @@ An interactive, beginner-friendly study site built from this repo.
 
 \* Source: ISTQB Exam Structures & Rules Tables v1.21 (CTFL v4.0 table).
 
-A chapter is marked **complete** only after its content has been reviewed. The goal is full syllabus coverage, tracked in the [Learning Objective Coverage Matrix](qa-docs/lo-coverage-matrix.md).
+**Review status:** the content of Chapters 01–03 was compared with the official Syllabus v4.0.1. An independent coach review is still pending, so these questions are **not independently validated yet**. The goal is full syllabus coverage, tracked in the [Learning Objective Coverage Matrix](qa-docs/lo-coverage-matrix.md).
 
 ### Interactive Quiz Instructions
 - **Study Mode:** one question at a time. Submit to see right away if you're correct (green) or not (red), with an explanation for every option and the syllabus section.
 - **Exam Mode:** answers stay hidden until you submit. You can set a timer, mark questions for review, jump between questions, and then review your mistakes.
 - Multiple-answer questions tell you how many answers to pick ("Select TWO answers").
 - Chapter quizzes are **practice**, not full mock exams. The official A–D sample exams are linked below (40 questions each, 60 minutes, official pass mark 26/40). My personal readiness target of 34/40 is shown separately. It is not an official rule.
-- All questions are **original and unofficial**. Only questions with status **Verified** appear in public quizzes.
-- Questions with new wording are checked against the syllabus and stay on a [review list](qa-docs/question-review-report.md) until a person confirms them. See the [quality standard](qa-docs/question-quality-standard.md).
+- All questions are **original and unofficial**. Public quizzes show only questions with status **Verified**. Here this means "checked against the syllabus", not "approved by an independent reviewer".
+- Changed questions are marked in the quiz and stay in the [coach review pack](qa-docs/coach-review/) until a person confirms them. See the [quality standard](qa-docs/question-quality-standard.md).
 
 **For reviewers:** open the site with `?review=1` at the end of the URL (for example `.../ISTQB-CTFL-Study-With-Me/?review=1#/quizzes`) to preview Draft questions. Use `?review=0` to turn it off.
 
@@ -96,7 +96,7 @@ The website is released step by step. **Chapters 01, 02 and 03 are available now
 ### Weekly Study Updates
 | Week | What I did |
 |---|---|
-| Dec 8–14, 2026 | Built the study website. Chapter 01 lessons + 35 practice questions, verified against the official syllabus. Added the official sample exam roadmap. |
+| Dec 8–14, 2026 | Built the study website. Chapter 01 lessons + 35 practice questions, checked against the official syllabus. Added the official sample exam roadmap. |
 | Dec 17, 2026 | Added Chapter 02 lessons, original examples and 40 interactive questions for all ten learning objectives. |
 | Dec 26, 2026 | Added Chapter 03 (Static Testing): two lessons and 40 interactive questions for all eight learning objectives. |
 

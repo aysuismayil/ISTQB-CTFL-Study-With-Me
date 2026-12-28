@@ -131,7 +131,7 @@ with sync_playwright() as p:
     # Public quiz: verified questions open to everyone, Draft questions hidden
     page.goto(BASE + "#/quizzes")
     page.wait_for_selector("text=Open quiz")
-    check("TC-QZ-006", "Public quiz page offers the verified quiz without Reviewer Mode", page.locator("#review-banner").count() == 0 and "40 verified question(s)" in page.inner_text("main"))
+    check("TC-QZ-006", "Public quiz page offers the verified quiz without Reviewer Mode", page.locator("#review-banner").count() == 0 and "40 practice question(s)" in page.inner_text("main"))
     dctx = browser.new_context(viewport={"width": 1280, "height": 900})
     dctx.route("**/data/questions/*.json", one_draft)
     dp = dctx.new_page()
@@ -191,7 +191,7 @@ with sync_playwright() as p:
     page.fill("#timer-minutes", "1")
     page.click("#btn-start")
     page.wait_for_selector("#quiz-timer")
-    check("TC-QZ-007", "Section quiz has 8 questions", "Question 1 of 8" in page.inner_text(".quiz-top"))
+    check("TC-QZ-007", "Section quiz has 7 questions", "Question 1 of 7" in page.inner_text(".quiz-top"))
     page.click("label[for='opt-CH01-Q005-b']")
     check("TC-QZ-007", "Exam Mode gives no feedback before submit", page.locator(".feedback").count() == 0 and page.locator(".is-correct").count() == 0)
     page.click("#btn-mark")
@@ -200,7 +200,7 @@ with sync_playwright() as p:
     page.clock.run_for(61000)
     page.wait_for_selector("#final-score")
     check("TC-QZ-010", "Timer expiry auto-submits", "Time is up" in page.inner_text("main"))
-    check("TC-QZ-010", "Exam score counts all questions (1 / 8)", page.inner_text("#final-score").startswith("1 / 8"), page.inner_text("#final-score"))
+    check("TC-QZ-010", "Exam score counts all questions (1 / 7)", page.inner_text("#final-score").startswith("1 / 7"), page.inner_text("#final-score"))
     shot(page, "05-exam-results.png")
 
     # Progress
@@ -250,7 +250,7 @@ with sync_playwright() as p:
     rp = rb.new_page()
     rp.goto(BASE + "#/quizzes")
     rp.wait_for_selector("#btn-review-on")
-    check("TC-QZ-014", "Reviewer build, preview OFF: 39 verified + 1 waiting", "39 verified question(s). 1 more waiting for review." in rp.inner_text("main"))
+    check("TC-QZ-014", "Reviewer build, preview OFF: 39 verified + 1 waiting", "39 practice question(s), checked against the syllabus. 1 draft(s)." in rp.inner_text("main"))
     rp.click("#btn-review-on")
     rp.wait_for_selector("#review-banner")
     rp.click("a.btn:has-text('Open quiz')")

@@ -29,7 +29,8 @@
 
   /* Labels for a published chapter that has not been verified yet */
   function reviewBadge(ch) {
-    return ch.complete ? badge('Reviewed', 'done') : badge('Reviewer preview — not verified', 'warn');
+    if (ch.complete) return ch.coachReview === 'Confirmed' ? badge('Reviewed', 'done') : badge('Coach review pending', 'warn');
+    return badge('Reviewer preview — not verified', 'warn');
   }
 
   /* A lesson is public-ready only when a reviewer verified it and added the printed page number. */
@@ -536,7 +537,7 @@
   }
 
   function coverageCell(v, link) {
-    if (v === 'done') return badge('Reviewed', 'done');
+    if (v === 'done') return badge('Checked', 'done');
     if (v === 'draft') return badge('Draft', 'warn');
     if (v === 'repo') return h('span', {}, [badge('Draft', 'warn'), ' ', link ? ext(REPO_FILE + link, 'repo example') : null]);
     return badge('Not yet', 'soon');
@@ -561,17 +562,17 @@
 
       var summary = h('div', { class: 'table-wrap' }, [h('table', { id: 'coverage-summary' }, [h('tbody', {}, [
         ['Learning objectives in the syllabus list', all.length],
-        ['With study notes (draft or reviewed)', withNotes + ' / ' + all.length],
-        ['With a practical example (draft or reviewed)', withEx + ' / ' + all.length],
-        ['With at least one verified practice question', withQ + ' / ' + all.length],
-        ['Fully covered and reviewed', fully + ' / ' + all.length]
+        ['With study notes (draft or checked)', withNotes + ' / ' + all.length],
+        ['With a practical example (draft or checked)', withEx + ' / ' + all.length],
+        ['With at least one checked practice question', withQ + ' / ' + all.length],
+        ['Fully covered and checked against the syllabus', fully + ' / ' + all.length]
       ].map(function (r) { return h('tr', {}, [h('th', { text: r[0] }), h('td', { text: String(r[1]) })]); }))])]);
 
       var tables = syl.chapters.map(function (ch) {
         return h('section', {}, [
           h('h2', {}, ['Chapter ' + pad(ch.number) + ' — ' + ch.title + ' ', statusBadge(ch)]),
           h('div', { class: 'table-wrap' }, [h('table', { class: 'coverage-table' }, [
-            h('thead', {}, [h('tr', {}, ['LO', 'K', 'Learning objective', 'Study notes', 'Practical example', 'Verified questions', 'Draft questions', 'LO checked vs syllabus'].map(function (t) { return h('th', { scope: 'col', text: t }); }))]),
+            h('thead', {}, [h('tr', {}, ['LO', 'K', 'Learning objective', 'Study notes', 'Practical example', 'Checked questions', 'Draft questions', 'LO checked vs syllabus'].map(function (t) { return h('th', { scope: 'col', text: t }); }))]),
             h('tbody', {}, ch.learningObjectives.map(function (lo) {
               var c = byLo[lo.code] || { verified: 0, draft: 0 };
               return h('tr', {}, [
@@ -588,8 +589,8 @@
       });
 
       setPage('Learning Objective Coverage Matrix', [
-        h('p', { class: 'lead', text: 'Goal: every official learning objective covered by study notes, a practical example, and verified practice questions.' }),
-        h('p', { text: '"Draft" means written but not reviewed yet. A chapter is only marked complete after its content has been reviewed.' }),
+        h('p', { class: 'lead', text: 'Goal: every official learning objective covered by study notes, a practical example, and practice questions.' }),
+        h('p', { text: '"Draft" means written but not checked yet. "Checked" means compared with the official syllabus. An independent coach review of Chapters 01 to 03 is still pending.' }),
         syl.loListVerified ? null : h('div', { class: 'notice warn', text: 'The learning objective list (codes, K-levels, wording) still needs to be checked against the official Syllabus v' + syl.syllabusVersion + '.' }),
         summary
       ].concat(tables));
@@ -605,7 +606,7 @@
         return h('div', { class: 'card' }, [
           h('h3', { text: s.set.title }),
           h('p', {}, [badge('Chapter practice'), ' ', badge('Unofficial', 'soon')]),
-          h('p', { text: verified + ' verified question(s). ' + (preview - verified) + ' more waiting for review.' }),
+          h('p', { text: verified + ' practice question(s), checked against the syllabus. ' + (preview - verified) + ' draft(s).' }),
           usable ? h('a', { class: 'btn', href: '#/quiz/' + s.set.id }, ['Open quiz']) :
             h('p', { class: 'notice', text: 'No verified questions yet. Questions appear here after they are checked against the official syllabus.' })
         ]);
@@ -624,7 +625,7 @@
           h('li', { text: 'Study Mode: one question at a time, instant feedback, and an explanation for every option.' }),
           h('li', { text: 'Exam Mode: no answers until you submit, optional timer, mark questions for review, then review your mistakes.' })
         ]),
-        h('p', { text: 'All questions here are original and unofficial. Only verified questions are shown in public quizzes.' })
+        h('p', { text: 'All questions here are original and unofficial. They were compared with the official syllabus. An independent coach review is still pending, so tell me if you find a mistake.' })
       ].concat(cards));
     });
   }

@@ -277,7 +277,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fast feedback on whether the change broke something"
+          "text": "Fast feedback on whether something broke"
         },
         {
           "id": "b",
@@ -813,7 +813,7 @@
         },
         {
           "id": "c",
-          "text": "Test the app on the new platform and the converted data"
+          "text": "Test the new platform and the converted data"
         },
         {
           "id": "d",
@@ -991,7 +991,7 @@
         },
         {
           "id": "d",
-          "text": "Start test design during the matching development phase"
+          "text": "Start test design during the matching phase"
         }
       ],
       "correctAnswers": [
@@ -1163,7 +1163,7 @@
         },
         {
           "id": "c",
-          "text": "The regression risk is lower, as checks run often"
+          "text": "The risk of regressions becomes lower"
         },
         {
           "id": "d",
@@ -1211,7 +1211,7 @@
         },
         {
           "id": "d",
-          "text": "Fix and maintain the environment as part of the pipeline"
+          "text": "Fix and maintain the environment as a team"
         }
       ],
       "correctAnswers": [
@@ -1247,7 +1247,7 @@
         },
         {
           "id": "b",
-          "text": "An unclear requirement is found before coding starts"
+          "text": "An unclear requirement is found before coding"
         },
         {
           "id": "c",
@@ -1383,7 +1383,7 @@
         },
         {
           "id": "c",
-          "text": "The team agrees on shared criteria and uses them next time"
+          "text": "The team agrees on shared criteria and uses them"
         },
         {
           "id": "d",
@@ -1731,7 +1731,7 @@
         },
         {
           "id": "c",
-          "text": "The risk and size of the change, and the size of the app"
+          "text": "The risk and size of the change, and the app size"
         },
         {
           "id": "d",

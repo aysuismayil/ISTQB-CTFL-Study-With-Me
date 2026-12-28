@@ -4,7 +4,26 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 9 — 2026-12-26 (current) — content review of Chapters 01–03
+## Run 10 — 2026-12-27 (current) — review flags and coach pack
+
+| # | Check | Result |
+|---|---|---|
+| 1 | 17 flags from Run 9 checked one by one | 8 solved by changing questions. 9 stay, with a reason in the list below |
+| 2 | Learning objectives with only one question (FL-1.2.2, 1.4.2, 1.4.5) | Now two questions each. CH01-Q011, Q036 and Q038 moved to them from topics with many questions |
+| 3 | Right answer is the longest option in Chapter 02 | Was 17 of 40. Eight answers are now shorter |
+| 4 | Terms compared with the ISTQB Glossary | debugging, quality assurance, confirmation testing, regression testing, failure, test log, system integration testing, maintenance testing, impact analysis: they agree |
+| 5 | Structure compared with official Sample Exams A–D | One answer with four options, or two answers with five. Most questions have options of similar length |
+| 6 | Status labels | The site said "Reviewed" and "verified". It now says "Coach review pending" |
+| 7 | Unit 33, smoke 69, release 30, answer saving 26, question bank 43, design, accounts and sync | Passed |
+
+**Flags that stay for the coach**
+- CH01-Q023, Q027: the right answer is the official name of a principle or an activity, so its length cannot change.
+- CH01-Q018, Q034, CH02-Q039, CH03-Q012, Q023, Q025: short questions, but each one needs a choice between similar ideas.
+- CH03-Q011: similar words to Q012. One asks for a difference, the other for something in common.
+
+**Still needed:** an independent review. 54 questions have new wording. See the [coach review pack](coach-review/).
+
+## Run 9 — 2026-12-26 — content review of Chapters 01–03
 
 **Scope:** all 120 questions read one by one. Facts compared with ISTQB CTFL Syllabus v4.0.1, sections 1.1 to 3.2.
 

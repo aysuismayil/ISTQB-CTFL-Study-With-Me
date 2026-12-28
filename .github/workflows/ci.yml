@@ -28,6 +28,7 @@ jobs:
         run: |
           node tools/build-data-bundle.js
           node tools/check-questions.js --report > /dev/null
+          node tools/build-review-pack.js > /dev/null
           git diff --exit-code
 
   browser:

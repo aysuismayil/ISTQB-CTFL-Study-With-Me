@@ -208,12 +208,12 @@ test('TC-DATA-003 official sample exams: 4 cards, 160 questions, links only', ()
   assert.ok(sets.sets.every((x) => !/sample/i.test(x.id)), 'official exams are not quiz sets');
 });
 
-test('TC-DATA-004 Chapter 01 question bank: 40 questions, 7/7/8/11/7, every LO covered', () => {
+test('TC-DATA-004 Chapter 01 question bank: 40 questions, 5/8/7/13/7, every LO covered', () => {
   const qs = read('questions/chapter-01-practice.json').questions;
   assert.strictEqual(qs.length, 40);
   const per = {};
   qs.forEach((q) => { const s = q.section.slice(0, 3); per[s] = (per[s] || 0) + 1; });
-  assert.deepStrictEqual(per, { '1.1': 7, '1.2': 7, '1.3': 8, '1.4': 11, '1.5': 7 });
+  assert.deepStrictEqual(per, { '1.1': 5, '1.2': 8, '1.3': 7, '1.4': 13, '1.5': 7 });
   const c1 = read('chapter-01.json');
   assert.deepStrictEqual(c1.topics.map((t) => t.officialSampleRefs.length), [3, 3, 4, 4, 4]);
   c1.topics.forEach((t) => t.officialSampleRefs.forEach((r) => {
