@@ -2,7 +2,7 @@
 
 Made by `node tools/check-questions.js --report`. Do not edit by hand.
 
-Questions checked: 120. Errors: 0. Flags for a person: 68.
+Questions checked: 120. Errors: 0. Flags for a person: 63.
 
 ## Errors (block a release)
 
@@ -15,7 +15,8 @@ None.
 | CH01-Q001 | Human review: Pending: a person must confirm the new wording. |
 | CH01-Q004 | Human review: Pending: a person must confirm the new wording. |
 | CH01-Q008 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q009 | Short K2 question: check that it asks for understanding, not only memory |
+| CH01-Q009 | Human review: Pending: a person must confirm the new wording. |
+| CH01-Q011 | Human review: Pending: a person must confirm the new wording. |
 | CH01-Q014 | Human review: Pending: a person must confirm the new wording. |
 | CH01-Q015 | Human review: Pending: a person must confirm the new wording. |
 | CH01-Q016 | Human review: Pending: a person must confirm the new wording. |
@@ -24,7 +25,7 @@ None.
 | CH01-Q023 | Clue: the right answer is much longer than the others |
 | CH01-Q027 | Clue: the right answer is much longer than the others |
 | CH01-Q028 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q029 | Short K2 question: check that it asks for understanding, not only memory |
+| CH01-Q029 | Human review: Pending: a person must confirm the new wording. |
 | CH01-Q032 | Human review: Pending: a person must confirm the new wording. |
 | CH01-Q033 | Human review: Pending: a person must confirm the new wording. |
 | CH01-Q034 | Short K2 question: check that it asks for understanding, not only memory |
@@ -73,10 +74,4 @@ None.
 | CH03-Q012 | Short K2 question: check that it asks for understanding, not only memory |
 | CH03-Q023 | Short K2 question: check that it asks for understanding, not only memory |
 | CH03-Q025 | Short K2 question: check that it asks for understanding, not only memory |
-| CH01-Q001 | Very similar to CH01-Q011 |
-| CH01-Q009 | Very similar to CH01-Q034 |
 | CH03-Q011 | Very similar to CH03-Q012 |
-| FL-1.2.2 | Only one public question |
-| FL-1.4.2 | Only one public question |
-| FL-1.4.5 | Only one public question |
-| Chapter 2 | The right answer is the longest in 17 of 40 questions |

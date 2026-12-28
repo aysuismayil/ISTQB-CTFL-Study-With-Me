@@ -54,3 +54,16 @@ test('TC-QUAL-007 an available chapter needs a question for every learning objec
   const syllabus = { chapters: [{ number: 1, status: 'Available', learningObjectives: [{ code: 'FL-1.1.2', section: '1.1.2', kLevel: 'K2' }, { code: 'FL-1.1.1', section: '1.1.1', kLevel: 'K1' }] }] };
   assert.deepStrictEqual(checkBank(syllabus, [{ questions: [good()] }]).errors.map((e) => e.id), ['FL-1.1.1']);
 });
+
+test('TC-QUAL-008 every example in the Chapter 04-06 plan is calculated correctly', () => {
+  const plan = require('node:fs').readFileSync(require('node:path').join(__dirname, '..', 'qa-docs', 'chapters-04-06-plan.md'), 'utf8');
+  const rows = [...plan.matchAll(/\| `([^`]+)` \| (\d+) \|/g)];
+  assert.strictEqual(rows.length, 11);
+  rows.forEach((r) => assert.ok(Math.abs(calculate(r[1]) - Number(r[2])) < 0.005, r[1] + ' is not ' + r[2]));
+});
+
+test('TC-QUAL-009 question numbers in the plan add up', () => {
+  const plan = require('node:fs').readFileSync(require('node:path').join(__dirname, '..', 'qa-docs', 'chapters-04-06-plan.md'), 'utf8');
+  const sum = (chapter) => [...plan.matchAll(new RegExp('\\| FL-' + chapter + '\\.[^|]*\\| K\\d \\| (\\d+) \\|', 'g'))].reduce((n, r) => n + Number(r[1]), 0);
+  assert.deepStrictEqual([sum(4), sum(5), sum(6)], [40, 40, 10]);
+});

@@ -362,41 +362,42 @@
       "learningObjective": "FL-1.5.3",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "Which is a possible DRAWBACK of independent testing?",
+      "question": "A company moves all testing to a separate team. After a few months, developers stop checking their own code, because \"QA will find it\". Which effect of independent testing is this?",
       "options": [
         {
           "id": "a",
-          "text": "Testers bring a different point of view than the author"
+          "text": "Testers find other kinds of defects"
         },
         {
           "id": "b",
-          "text": "Developers may feel less responsible for quality"
+          "text": "Developers feel less responsible for quality"
         },
         {
           "id": "c",
-          "text": "Testers can question assumptions made during development"
+          "text": "Testers question the developers' assumptions"
         },
         {
           "id": "d",
-          "text": "Independent testers may find different types of failures"
+          "text": "Testers lose contact with the developers"
         }
       ],
       "correctAnswers": [
         "b"
       ],
-      "explanation": "One drawback of independence is that developers may lose their sense of responsibility for quality, because someone else is testing.",
+      "explanation": "Independence has benefits and drawbacks. One drawback is that developers may lose their sense of responsibility for quality.",
       "optionExplanations": {
-        "a": "Wrong. This is a benefit.",
-        "b": "Correct. This is a drawback.",
-        "c": "Wrong. This is a benefit.",
-        "d": "Wrong. This is a benefit."
+        "a": "Wrong. This is a benefit, and the scenario does not describe it.",
+        "b": "Correct. This is a known drawback of independence.",
+        "c": "Wrong. This is a benefit, and the scenario does not describe it.",
+        "d": "Wrong. This can happen too, but the scenario is about how developers behave."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "23",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.5.3, p. 23. Answer, LO, and K-level checked."
+      "reviewNotes": "Rewritten 2026-12-27. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 1.5.3.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH01-Q010",
@@ -444,45 +445,46 @@
     {
       "id": "CH01-Q011",
       "chapter": 1,
-      "section": "1.1.1",
-      "learningObjective": "FL-1.1.1",
+      "section": "1.2.2",
+      "learningObjective": "FL-1.2.2",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "Which of the following is NOT a typical test objective?",
+      "question": "Which activity is an example of quality assurance (QA) rather than testing?",
       "options": [
         {
           "id": "a",
-          "text": "Evaluating work products such as requirements and user stories"
+          "text": "Running the regression suite before a release"
         },
         {
           "id": "b",
-          "text": "Triggering failures and finding defects"
+          "text": "Reporting a wrong total in the shopping cart"
         },
         {
           "id": "c",
-          "text": "Building confidence in the quality of the test object"
+          "text": "Comparing the actual and the expected result"
         },
         {
           "id": "d",
-          "text": "Fixing the defects that were found in the code"
+          "text": "Improving the review process to prevent defects"
         }
       ],
       "correctAnswers": [
         "d"
       ],
-      "explanation": "Fixing defects is part of debugging, a separate activity from testing. It is not a test objective.",
+      "explanation": "QA is process-oriented and preventive. Testing is product-oriented and corrective, and it is a form of quality control.",
       "optionExplanations": {
-        "a": "Wrong choice for NOT. Evaluating work products is a typical test objective.",
-        "b": "Wrong choice for NOT. Triggering failures and finding defects is a typical test objective.",
-        "c": "Wrong choice for NOT. Building confidence in quality is a typical test objective.",
-        "d": "Correct. Fixing defects is debugging, not a test objective."
+        "a": "Wrong. This is testing. It checks the product.",
+        "b": "Wrong. This is a result of testing. It is about the product.",
+        "c": "Wrong. This is part of test execution.",
+        "d": "Correct. QA works on the process, so that problems do not happen."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": "15",
+      "syllabusPage": "17",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.1.1, p. 15. Answer, LO, and K-level checked."
+      "reviewNotes": "Rewritten 2026-12-27. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 1.2.2.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH01-Q012",
@@ -1227,11 +1229,11 @@
       "learningObjective": "FL-1.4.3",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "Which testware is typically produced during test execution?",
+      "question": "A tester runs a test suite and saves the time and the result of every test. What did the tester create?",
       "options": [
         {
           "id": "a",
-          "text": "Test plan"
+          "text": "A test plan"
         },
         {
           "id": "b",
@@ -1243,25 +1245,26 @@
         },
         {
           "id": "d",
-          "text": "Test completion report"
+          "text": "A test completion report"
         }
       ],
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Test execution produces test logs, and defect reports for any failures.",
+      "explanation": "Test execution produces test logs, and defect reports when something fails.",
       "optionExplanations": {
-        "a": "Wrong. A test plan comes from test planning.",
-        "b": "Correct.",
-        "c": "Wrong. Test conditions come from test analysis.",
-        "d": "Wrong. A test completion report comes from test completion."
+        "a": "Wrong. It is written during test planning.",
+        "b": "Correct. They record what happened during test execution.",
+        "c": "Wrong. They come from test analysis.",
+        "d": "Wrong. It summarizes testing at a milestone, during test completion."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "20",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Verified 2026-12-11 against ISTQB CTFL Syllabus v4.0.1, section 1.4.3, p. 20. Answer, LO, and K-level checked."
+      "reviewNotes": "Rewritten 2026-12-27. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 1.4.3.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH01-Q030",
@@ -1528,45 +1531,45 @@
     {
       "id": "CH01-Q036",
       "chapter": 1,
-      "section": "1.1.2",
-      "learningObjective": "FL-1.1.2",
+      "section": "1.4.2",
+      "learningObjective": "FL-1.4.2",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "Which activity is part of debugging and NOT part of testing?",
+      "question": "A team tests a heart monitor. A law requires detailed test documents, so the team writes formal test cases. Which context factor has the MOST influence here?",
       "options": [
         {
           "id": "a",
-          "text": "Comparing the actual result with the expected result"
+          "text": "The skills of the team members"
         },
         {
           "id": "b",
-          "text": "Finding the lines of code that caused the failure"
+          "text": "The business domain of the product"
         },
         {
           "id": "c",
-          "text": "Running the failed test again after the fix"
+          "text": "The test tools that are available"
         },
         {
           "id": "d",
-          "text": "Checking that a fix did not break other features"
+          "text": "The budget of the project"
         }
       ],
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Debugging means reproducing a failure, diagnosing it and fixing the defect. Running tests and comparing results is testing, also after a fix.",
+      "explanation": "Testing depends on its context. In a regulated domain, legal rules can require more formal testing and more detailed documents.",
       "optionExplanations": {
-        "a": "Wrong. This is part of test execution.",
-        "b": "Correct. Diagnosing the failure is part of debugging.",
-        "c": "Wrong. This is confirmation testing.",
-        "d": "Wrong. This is regression testing."
+        "a": "Wrong. Skills are a context factor, but the scenario does not describe them.",
+        "b": "Correct. The domain includes legal rules and how critical the product is.",
+        "c": "Wrong. Tools are a context factor, but the scenario does not mention them.",
+        "d": "Wrong. Budget is a project constraint, and the scenario does not mention it."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": "16",
+      "syllabusPage": "19–20",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 1.1.2. Original scenario checked against ISTQB CTFL Syllabus v4.0.1, section 1.1.2, printed p. 16, 2026-12-17. The first 35 questions are unchanged.",
+      "reviewNotes": "Rewritten 2026-12-27. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 1.4.2.",
       "humanReview": "Pending: a person must confirm the new wording."
     },
     {
@@ -1616,45 +1619,45 @@
     {
       "id": "CH01-Q038",
       "chapter": 1,
-      "section": "1.3",
-      "learningObjective": "FL-1.3.1",
+      "section": "1.4.5",
+      "learningObjective": "FL-1.4.5",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "The principle \"tests wear out\" says that repeated tests find fewer new defects. When can repeating the same tests still be useful?",
+      "question": "A small team has one QA engineer. On Monday she plans the test effort for the release. On Tuesday she designs test cases. What does this show about the roles in testing?",
       "options": [
         {
           "id": "a",
-          "text": "In automated regression testing after each change"
+          "text": "One person can take on both test roles"
         },
         {
           "id": "b",
-          "text": "In exploratory testing of a new feature"
+          "text": "Planning is a task of the testing role"
         },
         {
           "id": "c",
-          "text": "In a review of a new requirement"
+          "text": "Test design is a test management task"
         },
         {
           "id": "d",
-          "text": "In the planning of tests for the next release"
+          "text": "Each test role needs a different person"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Repeated tests are less useful for finding new defects. In some cases, such as automated regression testing, repeating them can still be a benefit.",
+      "explanation": "There are two main roles: test management and testing. Different people can have these roles, or one person can have both.",
       "optionExplanations": {
-        "a": "Correct. Repeated regression tests can show that a change broke something.",
-        "b": "Wrong. Exploratory testing uses new ideas while the tester learns about the feature.",
-        "c": "Wrong. A review does not repeat test runs.",
-        "d": "Wrong. Planning does not run tests."
+        "a": "Correct. She plans, which is test management, and designs, which is testing.",
+        "b": "Wrong. Planning mainly belongs to the test management role.",
+        "c": "Wrong. Test design mainly belongs to the testing role.",
+        "d": "Wrong. Different people can have the roles, but this is not required."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": "18",
+      "syllabusPage": "21",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 1.3. Original scenario checked against ISTQB CTFL Syllabus v4.0.1, section 1.3, printed p. 17–18, 2026-12-17. The first 35 questions are unchanged.",
+      "reviewNotes": "Rewritten 2026-12-27. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 1.4.5.",
       "humanReview": "Pending: a person must confirm the new wording."
     },
     {

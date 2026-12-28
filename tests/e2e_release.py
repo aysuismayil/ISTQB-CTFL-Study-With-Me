@@ -30,7 +30,7 @@ def data(f):
 
 
 QS = data("questions/chapter-01-practice.json")["questions"]
-SECTIONS = {"1.1": 7, "1.2": 7, "1.3": 8, "1.4": 11, "1.5": 7}
+SECTIONS = {"1.1": 5, "1.2": 8, "1.3": 7, "1.4": 13, "1.5": 7}
 
 
 def go(page, url):
@@ -146,7 +146,7 @@ with sync_playwright() as p:
         page.wait_for_selector(".quiz-top")
         if ("Question 1 of %d" % n) not in page.inner_text(".quiz-top"):
             bad.append("%s: %s" % (sec, page.inner_text(".quiz-top")))
-    check("TC-REL-004", "Lesson quizzes: 6/6/7/10/6 questions per section", not bad, "; ".join(bad))
+    check("TC-REL-004", "Lesson quizzes: 5/8/7/13/7 questions per section", not bad, "; ".join(bad))
 
     # 5. Internal link crawl
     seen, queue, broken = set(), ["#/home"], []
@@ -261,7 +261,7 @@ with sync_playwright() as p:
     check("TC-REL-006", "Public: every lesson shows its printed page, no 'not verified' text", not bad, ",".join(bad))
     go(pp, BASE + "#/coverage")
     cov = pp.inner_text("#coverage-summary")
-    check("TC-REL-006", "Public: coverage shows 32 LOs of Chapters 01-03 fully covered", "Fully covered and reviewed\t32 / 64" in cov, cov.replace("\n", " | "))
+    check("TC-REL-006", "Public: coverage shows 32 LOs of Chapters 01-03 fully covered", "Fully covered and checked against the syllabus\t32 / 64" in cov, cov.replace("\n", " | "))
     start(pp, BASE + "#/quiz/ch01-practice")
     check("TC-REL-006", "Public: quiz opens without Reviewer Mode (40 questions)", "Question 1 of 40" in pp.inner_text(".quiz-top") and pp.locator("#review-banner").count() == 0)
     bad = []

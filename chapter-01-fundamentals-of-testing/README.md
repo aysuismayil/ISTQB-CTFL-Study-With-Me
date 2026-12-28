@@ -2,7 +2,7 @@
 
 > My personal notes, in my own words. For the official text, always use the [ISTQB Syllabus v4.0.1](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/).
 
-**Status:** ✅ Five website lessons and 40 original practice questions. The initial 35 were verified against the official Syllabus v4.0.1 (Dec 11, 2026); five additional scenarios were added Dec 17, 2026. See the [verification report](../qa-docs/content-verification-report.md).
+**Status:** ✅ Five website lessons and 40 original practice questions. The content was compared with the official Syllabus v4.0.1. An independent coach review is pending. See the [verification report](../qa-docs/content-verification-report.md).
 
 **Website lessons:** https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/1
 
