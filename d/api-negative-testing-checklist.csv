@@ -1,4 +1,4 @@
-﻿ID,Area,Check,What to look for,Priority,Result,Bug ID,Notes
+ID,Area,Check,What to look for,Priority,Result,Bug ID,Notes
 REQ-01,Required data and types,"Leave out each required field, one at a time","4xx status, the message names the field",High,,,
 REQ-02,Required data and types,Send null or an empty string in a required field,"Refused, not saved as empty data",High,,,
 REQ-03,Required data and types,Send the wrong type: text in a number field,"4xx, never 500",High,,,

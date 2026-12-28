@@ -1,4 +1,4 @@
-﻿ID,Area,Check,What to look for,Priority,Result,Bug ID,Notes
+ID,Area,Check,What to look for,Priority,Result,Bug ID,Notes
 INST-01,Install and update,Install the app on a clean device,It opens without a crash and shows the first screen,High,,,
 INST-02,Install and update,Update from the previous store version,The user stays logged in and the data is still there,High,,,
 INST-03,Install and update,Delete and install again,Old data does not come back unless the product promises it,Medium,,,

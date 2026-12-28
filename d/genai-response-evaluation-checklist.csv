@@ -1,4 +1,4 @@
-﻿ID,Area,Check,What to look for,Priority,Result,Bug ID,Notes
+ID,Area,Check,What to look for,Priority,Result,Bug ID,Notes
 ACC-01,Accuracy,"Compare every fact, number and date with a trusted source",No wrong facts,High,,,
 ACC-02,Accuracy,Open every link and check every source,The source exists and supports the answer,High,,,
 ACC-03,Accuracy,Ask about something that does not exist,It says that it does not know and does not invent an answer,High,,,
