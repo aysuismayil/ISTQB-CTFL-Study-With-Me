@@ -4,13 +4,13 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 11 — 2026-12-28 (weekly live-site check failed)
+## Run 11 — 2026-12-28 (current) — weekly live-site check failed
 
 The first weekly check of the live site failed in one test, TC-ACC-007 ([run 5](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me/actions/runs/52390714885)). All local browser tests in the same run passed. The website was correct. The test had a timing mistake, see BUG-006.
 
 After the fix, the full set passed on a local copy. The question bank test also passed 3 times on a copy with slow data files. When the saved result was removed on purpose, the test failed, as it should.
 
-## Run 10 — 2026-12-27 (current) — review flags and coach pack
+## Run 10 — 2026-12-27 — review flags and coach pack
 
 | # | Check | Result |
 |---|---|---|
