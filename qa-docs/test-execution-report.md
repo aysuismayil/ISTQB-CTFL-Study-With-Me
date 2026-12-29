@@ -4,6 +4,12 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
+## Run 11 — 2026-12-28 (weekly live-site check failed)
+
+The first weekly check of the live site failed in one test, TC-ACC-007 ([run 5](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me/actions/runs/52390714885)). All local browser tests in the same run passed. The website was correct. The test had a timing mistake, see BUG-006.
+
+After the fix, the full set passed on a local copy. The question bank test also passed 3 times on a copy with slow data files. When the saved result was removed on purpose, the test failed, as it should.
+
 ## Run 10 — 2026-12-27 (current) — review flags and coach pack
 
 | # | Check | Result |
@@ -239,6 +245,15 @@ First pass results before fixes: unit 8/9 passed (BUG-001), browser 39/43 then 4
 - **Expected result:** correct answers are spread over A, B, C and D.
 - **Fix:** changed the order of the options (10 correct answers per letter). Question text, option text, right answers and explanations are the same. Saved results keep only scores, so they are not affected.
 - **Retest:** TC-BANK-002 and TC-ACC-001 to 007 passed. **Status: Fixed and verified.**
+
+### BUG-006 — TC-ACC-007 checked the page too early (test bug)
+- **Severity / Priority:** Low for users, High for the weekly check
+- **Found by:** weekly live-site check, run 11
+- **Steps:** save a quiz result, open My Progress on a slow connection, and check the page at once.
+- **Actual result:** the test waited for any `h2`. Home already has one, so the test could read Home before My Progress opened. On a slow copy it failed 3 times out of 3. The saved result was on the page a moment later every time.
+- **Expected result:** the test waits for My Progress and then checks the saved result.
+- **Fix:** the test waits for `#progress-table`. It now looks for the full result in both the latest and best score rows, not only for "31". No website code or user data was changed.
+- **Retest:** passed on a normal and a slow local copy. **Status: Fixed. The live check runs after the merge.**
 
 ## Not run yet (manual)
 See "Known manual testing limitations (v1.0)" above.

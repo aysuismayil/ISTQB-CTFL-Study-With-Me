@@ -105,8 +105,10 @@ with sync_playwright() as p:
     page.reload()
     page.wait_for_selector(".chapter-metrics")
     page.goto(BASE + "#/progress")
-    page.wait_for_selector("#app h2")
-    check("TC-ACC-007", "older saved result is still shown", "31" in page.locator("#app").inner_text())
+    # Home has an "h2" too, so wait for the table that exists only on My Progress.
+    page.wait_for_selector("#progress-table")
+    scores = [r for r in page.locator("#progress-table tr").all_inner_texts() if "31 / 40" in r and "Old result" in r]
+    check("TC-ACC-007", "older saved result is still shown", len(scores) == 2, str(scores))
     browser.close()
 
 print("\n%s" % ("ALL PASSED" if not failed else "FAILED: " + ", ".join(failed)))
