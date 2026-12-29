@@ -4,7 +4,18 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 11 — 2026-12-28 (current) — weekly live-site check failed
+## Run 12 — 2026-12-28 (current) — tables, diagrams and draft questions
+
+| # | Check | Result |
+|---|---|---|
+| 1 | Unit 37, smoke 69, release 30, answer saving 26, question bank 43, figures 85, design, accounts and sync | Passed |
+| 2 | Question checker, 136 questions (120 public, 16 drafts) | 0 errors |
+| 3 | Ten public pages compared with the published version, desktop and phone | Nine are the same. The coverage page now shows the draft numbers |
+| 4 | Problem found on the phone: the diagram and the names of the rules were cut off | Fixed. The diagram fits the screen, and the first column stays in view |
+
+**Still needed:** a coach review of all 16 drafts.
+
+## Run 11 — 2026-12-28 — weekly live-site check failed
 
 The first weekly check of the live site failed in one test, TC-ACC-007 ([run 5](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me/actions/runs/52390714885)). All local browser tests in the same run passed. The website was correct. The test had a timing mistake, see BUG-006.
 

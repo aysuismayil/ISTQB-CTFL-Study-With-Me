@@ -1,6 +1,6 @@
 # Development plan: Chapters 04, 05 and 06
 
-**Status:** plan only. Nothing here is published on the site yet. Numbers of exam questions and K-levels come from the ISTQB Exam Structures & Rules Tables (CTFL v4.0).
+**Status:** in progress. Tables, diagrams and calculations work. Chapter 06 (2 lessons, 10 questions) and 6 questions for Chapter 04 are drafts. Visitors cannot open them, and no coach has approved them yet. Numbers of exam questions and K-levels come from the ISTQB Exam Structures & Rules Tables (CTFL v4.0).
 
 ## Size
 
@@ -14,7 +14,9 @@ Chapter 06 has only two learning objectives. Forty questions would repeat the sa
 
 All 8 K3 questions of the exam come from Chapters 04 and 05. K3 means that the student has to use a technique, not only recognize it.
 
-## Before writing: what the site needs
+## What the site needs (ready)
+
+The format is described at the top of `docs/assets/js/figures.js`. Reviewers can see the drafts with `?review=1`.
 
 1. **Tables in questions.** Decision tables, state tables, test schedules and defect reports need a real table that works on a phone and with a screen reader.
 2. **Simple diagrams.** State diagrams need a picture and a text version with the same information.

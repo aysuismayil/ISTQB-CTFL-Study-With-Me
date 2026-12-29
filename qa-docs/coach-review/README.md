@@ -1,12 +1,14 @@
 # Coach review pack
 
-**Status: waiting for an independent review.** The questions were compared with the syllabus, but no independent reviewer has approved them yet.
+**Status: waiting for an independent review.** Drafts are not on the public site. The questions were compared with the syllabus, but no independent reviewer has approved them yet.
 
 | Chapter | A: new or changed | B: flagged by the checker | C: other | All |
 |---|---|---|---|---|
 | [Chapter 01](chapter-01.md) | 19 | 2 | 19 | 40 |
 | [Chapter 02](chapter-02.md) | 34 | 0 | 6 | 40 |
 | [Chapter 03](chapter-03.md) | 1 | 4 | 35 | 40 |
+| [Chapter 04](chapter-04.md) (draft, not published) | 6 | 0 | 0 | 6 |
+| [Chapter 06](chapter-06.md) (draft, not published) | 10 | 0 | 0 | 10 |
 
 ## How to review
 
@@ -18,6 +20,7 @@
 
 ## After the review
 
+- OK for a draft: set `reviewStatus` to `Verified` too.
 - OK: delete `humanReview` from the question and add the reviewer and date to `reviewNotes`.
 - Change or Remove: fix it, or set `reviewStatus` to `Draft`.
 - When a whole chapter is OK, set `coachReview` to `Confirmed` in `docs/data/syllabus.json`.

@@ -522,7 +522,7 @@
       "title": "Test Analysis and Design",
       "repoFolder": "chapter-04-test-analysis-and-design",
       "status": "Coming Soon",
-      "contentReview": "Not started",
+      "contentReview": "In progress",
       "complete": false,
       "examQuestions": 11,
       "contentFile": null,
@@ -982,10 +982,10 @@
       "title": "Test Tools",
       "repoFolder": "chapter-06-test-tools",
       "status": "Coming Soon",
-      "contentReview": "Not started",
+      "contentReview": "Draft",
       "complete": false,
       "examQuestions": 2,
-      "contentFile": null,
+      "contentFile": "chapter-06.json",
       "sections": [
         {
           "id": "6.1",
@@ -1004,8 +1004,8 @@
           "text": "Explain how different types of test tools support testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 58
@@ -1017,8 +1017,8 @@
           "text": "Recall the benefits and risks of test automation",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 58

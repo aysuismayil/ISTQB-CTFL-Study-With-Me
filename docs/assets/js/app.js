@@ -418,7 +418,7 @@
     if (!ch) return pageNotFound();
     var title = 'Chapter ' + pad(ch.number) + ' — ' + ch.title;
 
-    if (ch.status !== 'Available' || !ch.contentFile) {
+    if (!ch.contentFile || (ch.status !== 'Available' && !reviewMode)) {
       return setPage(title, [
         h('p', {}, [statusBadge(ch)]),
         h('div', { class: 'notice', text: 'Coming Soon. Lessons for this chapter are not published yet. Below is the chapter outline so you can see what it will cover.' }),
@@ -490,7 +490,7 @@
       ]),
       h('section', { class: 'lesson-section' }, [h('h2', { text: '2. Simple explanation' })].concat(
         t.explanation.map(function (blk) {
-          return h('div', {}, [h('h3', { text: blk.heading })].concat(blk.paragraphs.map(function (p) { return h('p', { text: p }); })));
+          return h('div', {}, [h('h3', { text: blk.heading })].concat(blk.paragraphs.map(function (p) { return h('p', { text: p }); }), blk.figure ? Figures.render(blk.figure) : []));
         })
       )),
       h('section', { class: 'lesson-section card' }, [
@@ -599,7 +599,10 @@
 
   function pageQuizzes() {
     return loadAllQuestions().then(function (sets) {
-      var cards = sets.map(function (s) {
+      var cards = sets.filter(function (s) {
+        // Draft chapters stay hidden from visitors.
+        return reviewMode || QuizEngine.filterForQuiz(s.all, {}).length;
+      }).map(function (s) {
         var verified = QuizEngine.filterForQuiz(s.all, {}).length;
         var preview = QuizEngine.filterForQuiz(s.all, { includeDrafts: true }).length;
         var usable = reviewMode ? preview : verified;

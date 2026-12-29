@@ -23,6 +23,7 @@ def read(name):
 
 SYL = read("syllabus.json")
 SETS = [(s, [q for q in read(s["file"])["questions"] if q["reviewStatus"] == "Verified"]) for s in read("question-sets.json")["sets"]]
+SETS = [(s, qs) for s, qs in SETS if qs]  # draft chapters: see e2e_figures.py
 failed = []
 
 

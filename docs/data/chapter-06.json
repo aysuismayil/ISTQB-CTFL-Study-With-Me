@@ -1,0 +1,233 @@
+{
+  "chapter": 6,
+  "title": "Test Tools",
+  "syllabusVersion": "4.0.1",
+  "verification": {
+    "learningObjectives": "verified",
+    "pageNumbers": "verified",
+    "source": "ISTQB CTFL Syllabus v4.0.1 (2024-09-15)",
+    "note": "Draft lessons. A coach must approve them before they are published."
+  },
+  "topics": [
+    {
+      "id": "6.1",
+      "title": "Tool Support for Testing",
+      "syllabusSection": "6.1",
+      "syllabusPage": "59",
+      "subsections": [],
+      "explanation": [
+        {
+          "heading": "Why do testers use tools?",
+          "paragraphs": [
+            "A test tool is any tool that helps with testing. It can run tests, but it can also help to plan, design, check or talk about them.",
+            "For the exam, learn which type of tool helps with which activity."
+          ]
+        },
+        {
+          "heading": "Types of tools",
+          "paragraphs": [
+            "Read each row as: “I have this problem, so I need this type of tool.”"
+          ],
+          "figure": {
+            "type": "table",
+            "caption": "Types of test tools",
+            "columns": [
+              "Type",
+              "How it helps",
+              "Simple example"
+            ],
+            "rows": [
+              [
+                "Test management",
+                "Manages requirements, tests, defects and versions",
+                "Link a defect to a failed test"
+              ],
+              [
+                "Static testing",
+                "Supports reviews and static analysis",
+                "Find a broken naming rule in the code"
+              ],
+              [
+                "Test design and implementation",
+                "Helps to create test cases, test data and test procedures",
+                "Create 100 test users"
+              ],
+              [
+                "Test execution and coverage",
+                "Runs tests and measures coverage",
+                "Run the regression tests every night"
+              ],
+              [
+                "Non-functional testing",
+                "Does tests that are hard or impossible by hand",
+                "Create a load of 5,000 users"
+              ],
+              [
+                "DevOps",
+                "Supports automated builds and the CI/CD pipeline",
+                "Build and test every code change"
+              ],
+              [
+                "Collaboration",
+                "Helps people to communicate",
+                "Discuss a story in a team chat"
+              ],
+              [
+                "Scalability and standard deployment",
+                "Gives the same environment again and again",
+                "Start a virtual machine or a container"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Other tools",
+          "paragraphs": [
+            "The list is not complete. Even a spreadsheet is a test tool when a tester uses it for testing."
+          ]
+        }
+      ],
+      "example": {
+        "title": "Tools for a login page",
+        "steps": [
+          "I write the test cases in a test management tool and link them to the story.",
+          "A static analysis tool checks the new code before we run it.",
+          "The CI/CD pipeline builds the app and starts the automated login tests.",
+          "One test fails. I report the defect and link it to the test.",
+          "A load testing tool checks the login with many users."
+        ]
+      },
+      "terms": [
+        {
+          "term": "Test management tool",
+          "meaning": "A tool to manage requirements, tests, defects and versions."
+        },
+        {
+          "term": "Static analysis",
+          "meaning": "A tool checks code or a model without running it."
+        },
+        {
+          "term": "CI/CD",
+          "meaning": "A pipeline that builds, tests and delivers changes automatically."
+        }
+      ],
+      "mistakes": [
+        "Thinking that a test tool must run tests.",
+        "Mixing up static testing tools and test execution tools.",
+        "Thinking that an office tool can never be a test tool."
+      ],
+      "examTips": [
+        "Look for the activity in the question: manage, check, design, run, measure or talk.",
+        "“Without running the code” points to a static testing tool.",
+        "“Impossible by hand” points to a non-functional testing tool."
+      ],
+      "quizSection": "6.1",
+      "reviewStatus": "Draft",
+      "resources": [
+        {
+          "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 58–60)",
+          "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=58"
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "title": "Benefits and Risks of Test Automation",
+      "syllabusSection": "6.2",
+      "syllabusPage": "59–60",
+      "subsections": [],
+      "explanation": [
+        {
+          "heading": "A tool alone is not enough",
+          "paragraphs": [
+            "Buying a tool does not bring success by itself. The team needs time to introduce it, learn it and maintain it."
+          ]
+        },
+        {
+          "heading": "Benefits and risks",
+          "paragraphs": [
+            "The exam can give you a short situation. Decide first: does it help the team, or can it hurt the team?"
+          ],
+          "figure": {
+            "type": "table",
+            "caption": "Test automation: benefits and risks",
+            "columns": [
+              "Topic",
+              "Benefit",
+              "Risk"
+            ],
+            "rows": [
+              [
+                "Time",
+                "Less repeated manual work and shorter test runs",
+                "Time, cost and maintenance are estimated too low"
+              ],
+              [
+                "People",
+                "More time to design new and deeper tests",
+                "Too much trust in the tool, too little thinking"
+              ],
+              [
+                "Results",
+                "Fewer simple mistakes, because the steps are always the same",
+                "A tool is used where manual testing fits better"
+              ],
+              [
+                "Information",
+                "Objective data, such as coverage and failure rates",
+                "Unrealistic hopes about what the tool can do"
+              ],
+              [
+                "The tool itself",
+                "Earlier feedback about defects",
+                "The vendor closes, an open-source project stops, or the tool does not fit the platform or the safety rules"
+              ]
+            ]
+          }
+        }
+      ],
+      "example": {
+        "title": "Is it worth automating?",
+        "steps": [
+          "Our regression tests take two days by hand before every release.",
+          "We automate the stable tests that we repeat most often.",
+          "We plan time every sprint to update the scripts.",
+          "A person still checks the look of new pages.",
+          "The automated tests now give feedback every night, and testers have more time to explore."
+        ]
+      },
+      "terms": [
+        {
+          "term": "Test automation",
+          "meaning": "Using software to run or support tests."
+        },
+        {
+          "term": "Regression testing",
+          "meaning": "Testing to check that a change did not break something else."
+        },
+        {
+          "term": "Vendor",
+          "meaning": "The company that sells or supports the tool."
+        }
+      ],
+      "mistakes": [
+        "Thinking that automation replaces testers.",
+        "Forgetting the cost of maintenance.",
+        "Trying to automate everything."
+      ],
+      "examTips": [
+        "These questions are K1: you need to recall the lists.",
+        "Read if the question asks for a benefit or a risk.",
+        "“The tool solves everything” is always a wrong idea."
+      ],
+      "quizSection": "6.2",
+      "reviewStatus": "Draft",
+      "resources": [
+        {
+          "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 58–60)",
+          "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=58"
+        }
+      ]
+    }
+  ]
+}

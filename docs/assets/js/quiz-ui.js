@@ -169,11 +169,18 @@
     return fs;
   }
 
+  function figure(q) {
+    if (!q.figure) return null;
+    ctx.figures = ctx.figures || {};
+    return root.Figures.render(q.figure, ctx.figures[q.id] = ctx.figures[q.id] || {});
+  }
+
   function renderQuestionBody(q, reveal, interactive) {
     var multi = E.isMultiple(q);
     var need = E.requiredCount(q);
     var nodes = [
       h('p', { class: 'question-text', id: 'q-text', tabindex: '-1', 'data-focus': '' , text: q.question }),
+      figure(q),
       h('p', { class: 'select-hint', text: multi ? 'Select ' + (NUM_WORDS[need] || need).toUpperCase() + ' answers.' : 'Select ONE answer.' }),
       renderOptions(q, reveal, interactive)
     ];
@@ -182,11 +189,12 @@
       nodes.push(h('div', { class: 'feedback ' + (ok ? 'ok' : 'bad'), role: 'status' }, [
         h('strong', { text: ok ? 'Correct!' : 'Not quite.' }),
         h('p', { text: q.explanation }),
+        q.calculation ? h('p', { class: 'calculation', text: root.Figures.calculationText(q.calculation) }) : null,
         h('p', { class: 'ref', text: refText(q) + (q.learningObjective ? ' · ' + q.learningObjective : '') }),
         pendingNote(q)
       ]));
     }
-    return nodes;
+    return nodes.filter(Boolean);
   }
 
   function renderQuestionScreen() {

@@ -26,6 +26,24 @@
       "file": "questions/chapter-03-practice.json",
       "defaultMinutes": 20,
       "label": "Unofficial original practice questions"
+    },
+    {
+      "id": "ch04-practice",
+      "title": "Chapter 04 — Test Analysis and Design: Practice",
+      "chapter": 4,
+      "type": "chapter-practice",
+      "file": "questions/chapter-04-practice.json",
+      "defaultMinutes": 15,
+      "label": "Unofficial original practice questions"
+    },
+    {
+      "id": "ch06-practice",
+      "title": "Chapter 06 — Test Tools: Practice",
+      "chapter": 6,
+      "type": "chapter-practice",
+      "file": "questions/chapter-06-practice.json",
+      "defaultMinutes": 10,
+      "label": "Unofficial original practice questions"
     }
   ],
   "mockExams": []

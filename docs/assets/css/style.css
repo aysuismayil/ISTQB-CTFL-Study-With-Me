@@ -775,3 +775,20 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 12px; }
   .hero .btn .icon { display: none; }
 }
 .pending-note { color: var(--text-muted); font-size: .85rem; }
+/* Tables and diagrams in questions and lessons (figures.js) */
+.figure { margin: 10px 0 14px; }
+.figure-caption { font-weight: 600; margin: 0 0 6px; }
+.figure .table-wrap { margin-block: 6px 10px; }
+.figure-table th[scope="row"], .figure-table thead td { position: sticky; left: 0; }
+.figure-table thead td { background: var(--surface); }
+.figure-svg { display: block; margin: 0 auto; max-width: 100%; height: auto; font-family: inherit; }
+.figure-line { fill: none; stroke: var(--accent); stroke-width: 2; }
+.figure-arrow { fill: var(--accent); }
+.figure-state { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.figure-name { fill: var(--text); font-size: 15px; font-weight: 600; }
+.figure-label { fill: var(--text); font-size: 14px; }
+.figure-label-bg { fill: var(--surface); }
+.figure-text summary { cursor: pointer; padding: 8px 0; color: var(--accent); }
+@media (max-width: 600px) {
+  .figure-table th, .figure-table td { padding: 8px 7px; }
+}

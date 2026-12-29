@@ -2,7 +2,7 @@
 
 Made by `node tools/check-questions.js --report`. Do not edit by hand.
 
-Questions checked: 120. Errors: 0. Flags for a person: 63.
+Questions checked: 136. Errors: 0. Flags for a person: 84.
 
 ## Errors (block a release)
 
@@ -74,4 +74,25 @@ None.
 | CH03-Q012 | Short K2 question: check that it asks for understanding, not only memory |
 | CH03-Q023 | Short K2 question: check that it asks for understanding, not only memory |
 | CH03-Q025 | Short K2 question: check that it asks for understanding, not only memory |
+| CH04-Q001 | Human review: Draft: a coach must approve this question before it is published. |
+| CH04-Q002 | K3 question with numbers and no "calculation" field: check the numbers by hand |
+| CH04-Q002 | Human review: Draft: a coach must approve this question before it is published. |
+| CH04-Q003 | Human review: Draft: a coach must approve this question before it is published. |
+| CH04-Q004 | Human review: Draft: a coach must approve this question before it is published. |
+| CH04-Q005 | K3 question with numbers and no "calculation" field: check the numbers by hand |
+| CH04-Q005 | Human review: Draft: a coach must approve this question before it is published. |
+| CH04-Q006 | Human review: Draft: a coach must approve this question before it is published. |
+| CH06-Q001 | Human review: Draft: a coach must approve this question before it is published. |
+| CH06-Q002 | Human review: Draft: a coach must approve this question before it is published. |
+| CH06-Q003 | Human review: Draft: a coach must approve this question before it is published. |
+| CH06-Q004 | Human review: Draft: a coach must approve this question before it is published. |
+| CH06-Q005 | Human review: Draft: a coach must approve this question before it is published. |
+| CH06-Q006 | Human review: Draft: a coach must approve this question before it is published. |
+| CH06-Q007 | Human review: Draft: a coach must approve this question before it is published. |
+| CH06-Q008 | Human review: Draft: a coach must approve this question before it is published. |
+| CH06-Q009 | Human review: Draft: a coach must approve this question before it is published. |
+| CH06-Q010 | Human review: Draft: a coach must approve this question before it is published. |
 | CH03-Q011 | Very similar to CH03-Q012 |
+| CH06-Q006 | Very similar to CH06-Q007 |
+| CH06-Q006 | Very similar to CH06-Q008 |
+| CH06-Q007 | Very similar to CH06-Q008 |

@@ -963,3 +963,172 @@ A) Correct. Feedback helps people improve the product and their work.
 B) Wrong. Then nobody can learn from it.
 C) Wrong. Reviews should not judge people.
 D) Wrong. The scribe records it, but others need it to improve.","",""
+"CH04-Q001","A","4","FL-4.2.2","K3","4.2.2","40","New draft, not published","A shop accepts a quantity from 1 to 99. Only whole numbers are possible. The table shows the tests so far. What is the 2-value boundary value coverage?
+
+Tests for the quantity field
+Test | Quantity | Expected result
+T1 | 0 | Error
+T2 | 1 | Accepted
+T3 | 50 | Accepted
+T4 | 99 | Accepted","A) 25%
+B) 50%
+C) 75%
+D) 100%","C","The coverage items are 0, 1, 99 and 100. The tests use three of these four values.
+Calculation: 3 ÷ 4 × 100 = 75
+A) Wrong. The tests use more than one boundary value.
+B) Wrong. Count 0, 1 and 99. The value 50 is not a boundary.
+C) Correct. The tests use 0, 1 and 99. Only 100 is missing.
+D) Wrong. The value 100 is not tested yet.","",""
+"CH04-Q002","A","4","FL-4.2.2","K3","4.2.2","40","New draft, not published; K3 question with numbers and no ""calculation"" field: check the numbers by hand","A form accepts an age from 18 to 65. Only whole numbers are possible. A tester already used the ages 17, 18, 65 and 66. Which ages are still missing for full 3-value boundary value coverage?","A) 16, 19, 64 and 67
+B) Only 16 and 67
+C) Only 19 and 64
+D) 15, 20, 63 and 68","A","The boundary values are 17, 18, 65 and 66. With their neighbors, the full list is 16, 17, 18, 19, 64, 65, 66 and 67.
+A) Correct. Each boundary value also needs both of its neighbors.
+B) Wrong. The neighbors inside the range, 19 and 64, are missing too.
+C) Wrong. 17 and 66 are boundary values too, so their neighbors 16 and 67 are needed.
+D) Wrong. These values are not next to a boundary value.","",""
+"CH04-Q003","A","4","FL-4.2.3","K3","4.2.3","41","New draft, not published","A shop uses the rules in the table. A customer who is not a member places an order for $80. What should happen?
+
+Decision table: delivery and discount (T = true, F = false, X = the action happens)
+ | R1 | R2 | R3 | R4
+Member | T | T | F | F
+Order of $50 or more | T | F | T | F
+Free delivery | X |  | X | 
+5% discount | X | X |  | ","A) Free delivery and a 5% discount
+B) A 5% discount, but no free delivery
+C) No discount and no free delivery
+D) Free delivery, but no discount","D","Find the column where Member is F and Order of $50 or more is T. That is R3.
+A) Wrong. This is rule R1, for members.
+B) Wrong. This is rule R2, for a member with a small order.
+C) Wrong. This is rule R4, for an order under $50.
+D) Correct. This is rule R3: not a member, order of $50 or more.","",""
+"CH04-Q004","A","4","FL-4.2.3","K3","4.2.3","41","New draft, not published","The decision table has eight rules. A person without an account cannot be logged in, so two rules are not possible (N/A). The tests cover R1, R2 and R7. What is the decision table coverage?
+
+Decision table: checkout (T = true, F = false, X = the action happens, N/A = not possible)
+ | R1 | R2 | R3 | R4 | R5 | R6 | R7 | R8
+Has an account | T | T | T | T | F | F | F | F
+Is logged in | T | T | F | F | T | T | F | F
+Cart has items | T | F | T | F | T | F | T | F
+Checkout is open | X |  |  |  | N/A | N/A |  | 
+Login page is shown |  |  | X | X | N/A | N/A | X | X","A) 37.5%
+B) 50%
+C) 60%
+D) 75%","B","Coverage counts only the rules that are possible. Eight rules minus two gives six. Three of them are tested.
+Calculation: 3 ÷ (8 - 2) × 100 = 50
+A) Wrong. This counts all eight rules, also the two that are not possible.
+B) Correct. Three of the six possible rules are tested.
+C) Wrong. There are six possible rules, not five.
+D) Wrong. The tests cover three rules, not six of eight.","",""
+"CH04-Q005","A","4","FL-4.2.4","K3","4.2.4","41","New draft, not published; K3 question with numbers and no ""calculation"" field: check the numbers by hand","Every test case starts in the state New and ends in Shipped or Cancelled. What is the smallest number of test cases for full valid transitions coverage?
+
+State transition diagram of an order. Start: New
+From | Event | To
+New | pay | Paid
+Paid | ship | Shipped
+New | cancel | Cancelled
+Paid | cancel | Cancelled","A) 2
+B) 3
+C) 4
+D) 8","B","There are three ways to an end state: pay then ship, pay then cancel, and cancel at once. Each one has a transition that the others do not have.
+A) Wrong. Two test cases leave one valid transition out.
+B) Correct. For example: pay and ship, then pay and cancel, then cancel.
+C) Wrong. There are four transitions, but one test case can cover two of them.
+D) Wrong. This is the number of invalid transitions.","",""
+"CH04-Q006","A","4","FL-4.2.4","K3","4.2.4","41","New draft, not published","The order can receive three events: pay, ship and cancel. How many invalid transitions must the tests try for full all transitions coverage?
+
+State transition diagram of an online order. Start: New
+From | Event | To
+New | pay | Paid
+Paid | ship | Shipped
+New | cancel | Cancelled
+Paid | cancel | Cancelled","A) 4
+B) 6
+C) 8
+D) 12","C","Four states and three events give 12 cells in the state table. Four cells are valid transitions, so eight are invalid.
+Calculation: 4 × 3 - 4 = 8
+A) Wrong. This is the number of valid transitions.
+B) Wrong. Count every state with every event, also for Shipped and Cancelled.
+C) Correct. The state table has 12 cells, and four of them are valid.
+D) Wrong. This is the number of all cells, with the valid ones.","",""
+"CH06-Q001","A","6","FL-6.1.1","K2","6.1.1","59","New draft, not published","A team keeps requirements, tests and defects in separate files. Nobody can see which defects belong to which test. Which type of tool helps MOST?","A) Test management tool
+B) Static testing tool
+C) Test execution tool
+D) Collaboration tool","A","Test management tools help to manage requirements, tests, defects and configuration in one place.
+A) Correct. It keeps requirements, tests and defects together and links them.
+B) Wrong. It helps with reviews and static analysis.
+C) Wrong. It runs tests, but the team has a problem with information.
+D) Wrong. It helps people talk, but it does not link tests with defects.","",""
+"CH06-Q002","A","6","FL-6.1.1","K2","6.1.1","59","New draft, not published","A tester wants a tool to find broken naming rules in the code before anyone runs it. Which type of tool fits BEST?","A) Non-functional testing tool
+B) Static testing tool
+C) Test execution tool
+D) Test management tool","B","Finding broken naming rules without running the code is static analysis. Static testing tools support this.
+A) Wrong. It measures things like speed while the software runs.
+B) Correct. It checks the code without running it.
+C) Wrong. It needs software that can run.
+D) Wrong. It organizes the work, but it does not check code.","",""
+"CH06-Q003","A","6","FL-6.1.1","K2","6.1.1","59","New draft, not published","A tester must check how a ticket site behaves with 5,000 users at the same moment. Why is a non-functional testing tool useful here?","A) It writes the test cases from the requirements
+B) It checks the code of the site without running it
+C) It makes a test possible that people cannot do by hand
+D) It shows which defects are still open for the site","C","Some non-functional tests, such as load tests, are very hard or impossible to do by hand. The tool creates the load.
+A) Wrong. That is the job of a test design tool.
+B) Wrong. That is static analysis.
+C) Correct. Nobody can bring 5,000 people to click at the same moment.
+D) Wrong. That is the job of a test management tool.","",""
+"CH06-Q004","A","6","FL-6.1.1","K2","6.1.1","59","New draft, not published","After every code change, the software must be built, tested and deployed without manual steps. Which type of tool supports this MOST directly?","A) Test design tool
+B) Static testing tool
+C) Collaboration tool
+D) DevOps tool","D","DevOps tools support the delivery pipeline: automated builds, tests and deployment.
+A) Wrong. It helps to create test cases and test data.
+B) Wrong. It can be one step in the pipeline, but it does not build or deploy.
+C) Wrong. It helps people to communicate.
+D) Correct. It supports automated builds and the CI/CD pipeline.","",""
+"CH06-Q005","A","6","FL-6.1.1","K2","6.1.1","59","New draft, not published","A tester uses a spreadsheet to compare the test results of two builds. Which statement about the spreadsheet is correct?","A) It is a test tool here, because it helps with testing
+B) It is not a test tool, because it was made for office work
+C) It becomes a test tool after it is linked to a defect tracker
+D) It would be a test tool if it could run the tests by itself","A","The name of the product does not matter. A spreadsheet is a test tool when it supports testing.
+A) Correct. Any tool that helps with testing can be a test tool.
+B) Wrong. What matters is how the team uses it.
+C) Wrong. No link is needed.
+D) Wrong. Many test tools do not run tests.","",""
+"CH06-Q006","A","6","FL-6.2.1","K1","6.2.1","59–60","New draft, not published; Very similar to CH06-Q007; Very similar to CH06-Q008","Which of these is a potential BENEFIT of test automation?","A) The tool needs no maintenance after setup
+B) People no longer need to think about results
+C) Regression tests need less manual work
+D) The vendor decides the test strategy","C","Automation saves time on work that repeats, such as regression tests.
+A) Wrong. Scripts and tools need maintenance.
+B) Wrong. Too much trust in the tool is a risk.
+C) Correct. The tool repeats the same tests, so people save time.
+D) Wrong. The team decides the strategy. Depending on a vendor is a risk.","",""
+"CH06-Q007","A","6","FL-6.2.1","K1","6.2.1","59–60","New draft, not published; Very similar to CH06-Q008","Which of these is a potential RISK of test automation?","A) Faster feedback about a new build
+B) Script maintenance is underestimated
+C) Tests run in the same order each time
+D) Coverage is easier to measure","B","Wrong estimates of time, cost and maintenance effort are a typical risk.
+A) Wrong. This is a benefit.
+B) Correct. Teams often plan too little time for maintenance.
+C) Wrong. This is a benefit, because the results are easy to repeat.
+D) Wrong. This is a benefit.","",""
+"CH06-Q008","A","6","FL-6.2.1","K1","6.2.1","59–60","New draft, not published","Which TWO of these are potential benefits of test automation?","A) The team depends on one vendor
+B) There are fewer simple human errors
+C) The tool may not fit the platform
+D) Testers get more time to design new tests
+E) People trust the tool too much","B, D","Consistent execution prevents simple mistakes, and testers get time for deeper tests.
+A) Wrong. This is a risk.
+B) Correct. A tool repeats the steps in the same way each time.
+C) Wrong. This is a risk.
+D) Correct. The tool does the repeated work.
+E) Wrong. This is a risk.","",""
+"CH06-Q009","A","6","FL-6.2.1","K1","6.2.1","60","New draft, not published","A team automates a check of how nice the new design looks. A person could judge it better and faster. Which risk of test automation is this?","A) The tool does not follow safety rules
+B) The tool vendor stops giving support
+C) An open-source tool is no longer updated
+D) A tool is used where manual testing fits better","D","Some tests need human judgment. Automating them is a known risk.
+A) Wrong. The example has no safety rules.
+B) Wrong. The vendor is not the problem here.
+C) Wrong. The example says nothing about updates.
+D) Correct. Not every test should be automated.","",""
+"CH06-Q010","A","6","FL-6.2.1","K1","6.2.1","60","New draft, not published","The company that sells a test tool closes. Nobody can fix or update the tool now. Which risk of test automation is this?","A) Dependence on the tool vendor
+B) Unrealistic hopes about the tool
+C) Too much trust in the test results
+D) Wrong estimates of the tool cost","A","A vendor can close, sell the tool or give poor support. That is a risk of depending on it.
+A) Correct. The team needs a company that no longer exists.
+B) Wrong. The team did not expect too much.
+C) Wrong. The results are not the problem.
+D) Wrong. The problem is support, not cost.","",""

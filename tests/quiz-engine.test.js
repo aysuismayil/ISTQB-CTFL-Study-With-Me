@@ -356,7 +356,7 @@ test('TC-BANK-003 question numbers in the README match the question bank', () =>
   const sets = allSets();
   const total = sets.reduce((n, s) => n + s.public.length, 0);
   assert.ok(readme.includes(total + ' original interactive questions'), 'total should be ' + total);
-  sets.forEach((s) => {
+  sets.filter((s) => s.public.length).forEach((s) => { // draft chapters have no public questions
     const row = readme.split('\n').find((l) => l.startsWith('| 0' + s.chapter + ' '));
     assert.ok(row && row.includes(s.public.length + ' practice questions'), 'chapter ' + s.chapter);
   });

@@ -1,0 +1,442 @@
+{
+  "setId": "ch06-practice",
+  "syllabusVersion": "4.0.1",
+  "questions": [
+    {
+      "id": "CH06-Q001",
+      "chapter": 6,
+      "section": "6.1.1",
+      "learningObjective": "FL-6.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team keeps requirements, tests and defects in separate files. Nobody can see which defects belong to which test. Which type of tool helps MOST?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test management tool"
+        },
+        {
+          "id": "b",
+          "text": "Static testing tool"
+        },
+        {
+          "id": "c",
+          "text": "Test execution tool"
+        },
+        {
+          "id": "d",
+          "text": "Collaboration tool"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Test management tools help to manage requirements, tests, defects and configuration in one place.",
+      "optionExplanations": {
+        "a": "Correct. It keeps requirements, tests and defects together and links them.",
+        "b": "Wrong. It helps with reviews and static analysis.",
+        "c": "Wrong. It runs tests, but the team has a problem with information.",
+        "d": "Wrong. It helps people talk, but it does not link tests with defects."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "59",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH06-Q002",
+      "chapter": 6,
+      "section": "6.1.1",
+      "learningObjective": "FL-6.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester wants a tool to find broken naming rules in the code before anyone runs it. Which type of tool fits BEST?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non-functional testing tool"
+        },
+        {
+          "id": "b",
+          "text": "Static testing tool"
+        },
+        {
+          "id": "c",
+          "text": "Test execution tool"
+        },
+        {
+          "id": "d",
+          "text": "Test management tool"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Finding broken naming rules without running the code is static analysis. Static testing tools support this.",
+      "optionExplanations": {
+        "a": "Wrong. It measures things like speed while the software runs.",
+        "b": "Correct. It checks the code without running it.",
+        "c": "Wrong. It needs software that can run.",
+        "d": "Wrong. It organizes the work, but it does not check code."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "59",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH06-Q003",
+      "chapter": 6,
+      "section": "6.1.1",
+      "learningObjective": "FL-6.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester must check how a ticket site behaves with 5,000 users at the same moment. Why is a non-functional testing tool useful here?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It writes the test cases from the requirements"
+        },
+        {
+          "id": "b",
+          "text": "It checks the code of the site without running it"
+        },
+        {
+          "id": "c",
+          "text": "It makes a test possible that people cannot do by hand"
+        },
+        {
+          "id": "d",
+          "text": "It shows which defects are still open for the site"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Some non-functional tests, such as load tests, are very hard or impossible to do by hand. The tool creates the load.",
+      "optionExplanations": {
+        "a": "Wrong. That is the job of a test design tool.",
+        "b": "Wrong. That is static analysis.",
+        "c": "Correct. Nobody can bring 5,000 people to click at the same moment.",
+        "d": "Wrong. That is the job of a test management tool."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "59",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH06-Q004",
+      "chapter": 6,
+      "section": "6.1.1",
+      "learningObjective": "FL-6.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "After every code change, the software must be built, tested and deployed without manual steps. Which type of tool supports this MOST directly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test design tool"
+        },
+        {
+          "id": "b",
+          "text": "Static testing tool"
+        },
+        {
+          "id": "c",
+          "text": "Collaboration tool"
+        },
+        {
+          "id": "d",
+          "text": "DevOps tool"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "DevOps tools support the delivery pipeline: automated builds, tests and deployment.",
+      "optionExplanations": {
+        "a": "Wrong. It helps to create test cases and test data.",
+        "b": "Wrong. It can be one step in the pipeline, but it does not build or deploy.",
+        "c": "Wrong. It helps people to communicate.",
+        "d": "Correct. It supports automated builds and the CI/CD pipeline."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "59",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH06-Q005",
+      "chapter": 6,
+      "section": "6.1.1",
+      "learningObjective": "FL-6.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester uses a spreadsheet to compare the test results of two builds. Which statement about the spreadsheet is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is a test tool here, because it helps with testing"
+        },
+        {
+          "id": "b",
+          "text": "It is not a test tool, because it was made for office work"
+        },
+        {
+          "id": "c",
+          "text": "It becomes a test tool after it is linked to a defect tracker"
+        },
+        {
+          "id": "d",
+          "text": "It would be a test tool if it could run the tests by itself"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "The name of the product does not matter. A spreadsheet is a test tool when it supports testing.",
+      "optionExplanations": {
+        "a": "Correct. Any tool that helps with testing can be a test tool.",
+        "b": "Wrong. What matters is how the team uses it.",
+        "c": "Wrong. No link is needed.",
+        "d": "Wrong. Many test tools do not run tests."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "59",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH06-Q006",
+      "chapter": 6,
+      "section": "6.2.1",
+      "learningObjective": "FL-6.2.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which of these is a potential BENEFIT of test automation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The tool needs no maintenance after setup"
+        },
+        {
+          "id": "b",
+          "text": "People no longer need to think about results"
+        },
+        {
+          "id": "c",
+          "text": "Regression tests need less manual work"
+        },
+        {
+          "id": "d",
+          "text": "The vendor decides the test strategy"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Automation saves time on work that repeats, such as regression tests.",
+      "optionExplanations": {
+        "a": "Wrong. Scripts and tools need maintenance.",
+        "b": "Wrong. Too much trust in the tool is a risk.",
+        "c": "Correct. The tool repeats the same tests, so people save time.",
+        "d": "Wrong. The team decides the strategy. Depending on a vendor is a risk."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "59–60",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH06-Q007",
+      "chapter": 6,
+      "section": "6.2.1",
+      "learningObjective": "FL-6.2.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which of these is a potential RISK of test automation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faster feedback about a new build"
+        },
+        {
+          "id": "b",
+          "text": "Script maintenance is underestimated"
+        },
+        {
+          "id": "c",
+          "text": "Tests run in the same order each time"
+        },
+        {
+          "id": "d",
+          "text": "Coverage is easier to measure"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Wrong estimates of time, cost and maintenance effort are a typical risk.",
+      "optionExplanations": {
+        "a": "Wrong. This is a benefit.",
+        "b": "Correct. Teams often plan too little time for maintenance.",
+        "c": "Wrong. This is a benefit, because the results are easy to repeat.",
+        "d": "Wrong. This is a benefit."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "59–60",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH06-Q008",
+      "chapter": 6,
+      "section": "6.2.1",
+      "learningObjective": "FL-6.2.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which TWO of these are potential benefits of test automation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The team depends on one vendor"
+        },
+        {
+          "id": "b",
+          "text": "There are fewer simple human errors"
+        },
+        {
+          "id": "c",
+          "text": "The tool may not fit the platform"
+        },
+        {
+          "id": "d",
+          "text": "Testers get more time to design new tests"
+        },
+        {
+          "id": "e",
+          "text": "People trust the tool too much"
+        }
+      ],
+      "correctAnswers": [
+        "b",
+        "d"
+      ],
+      "explanation": "Consistent execution prevents simple mistakes, and testers get time for deeper tests.",
+      "optionExplanations": {
+        "a": "Wrong. This is a risk.",
+        "b": "Correct. A tool repeats the steps in the same way each time.",
+        "c": "Wrong. This is a risk.",
+        "d": "Correct. The tool does the repeated work.",
+        "e": "Wrong. This is a risk."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "59–60",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH06-Q009",
+      "chapter": 6,
+      "section": "6.2.1",
+      "learningObjective": "FL-6.2.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "A team automates a check of how nice the new design looks. A person could judge it better and faster. Which risk of test automation is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The tool does not follow safety rules"
+        },
+        {
+          "id": "b",
+          "text": "The tool vendor stops giving support"
+        },
+        {
+          "id": "c",
+          "text": "An open-source tool is no longer updated"
+        },
+        {
+          "id": "d",
+          "text": "A tool is used where manual testing fits better"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Some tests need human judgment. Automating them is a known risk.",
+      "optionExplanations": {
+        "a": "Wrong. The example has no safety rules.",
+        "b": "Wrong. The vendor is not the problem here.",
+        "c": "Wrong. The example says nothing about updates.",
+        "d": "Correct. Not every test should be automated."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "60",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH06-Q010",
+      "chapter": 6,
+      "section": "6.2.1",
+      "learningObjective": "FL-6.2.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "The company that sells a test tool closes. Nobody can fix or update the tool now. Which risk of test automation is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dependence on the tool vendor"
+        },
+        {
+          "id": "b",
+          "text": "Unrealistic hopes about the tool"
+        },
+        {
+          "id": "c",
+          "text": "Too much trust in the test results"
+        },
+        {
+          "id": "d",
+          "text": "Wrong estimates of the tool cost"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "A vendor can close, sell the tool or give poor support. That is a risk of depending on it.",
+      "optionExplanations": {
+        "a": "Correct. The team needs a company that no longer exists.",
+        "b": "Wrong. The team did not expect too much.",
+        "c": "Wrong. The results are not the problem.",
+        "d": "Wrong. The problem is support, not cost."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "60",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    }
+  ]
+}

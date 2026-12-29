@@ -5,6 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 const E = require('../docs/assets/js/quiz-engine.js');
+const F = require('../docs/assets/js/figures.js');
 
 const NUMBERS = { TWO: 2, THREE: 3 };
 const ABSOLUTE = /\b(always|never|every|all|none|only|guarantees?|proves?|impossible|nothing)\b/i;
@@ -26,6 +27,7 @@ function calculate(expression) {
 function checkQuestion(q, objectives) {
   const errors = E.validateQuestion(q).slice(), flags = [];
   if (errors.length) return { errors, flags };
+  if (q.figure) errors.push(...F.validate(q.figure));
   const lo = objectives[q.learningObjective];
   if (!lo) errors.push('Learning objective ' + q.learningObjective + ' is not in the syllabus list');
   else {

@@ -64,15 +64,15 @@ Legend: ✅ Reviewed · 📝 Draft (written, not reviewed) · ⬜ Not yet
 
 ## Chapter 4 — Test Analysis and Design
 
-**Status:** Coming Soon · **Content review:** Not started · **Complete:** No · **Exam questions:** 11
+**Status:** Coming Soon · **Content review:** In progress · **Complete:** No · **Exam questions:** 11
 
 | LO | K | Learning objective | Study notes | Practical example | Verified questions | Draft questions | LO checked vs syllabus |
 |---|---|---|---|---|---|---|---|
 | FL-4.1.1 | K2 | Distinguish black-box test techniques, white-box test techniques and experience-based test techniques | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
 | FL-4.2.1 | K3 | Use equivalence partitioning to derive test cases | ⬜ Not yet | 📝 Draft (repo example) | 0 | 0 | ✅ |
-| FL-4.2.2 | K3 | Use boundary value analysis to derive test cases | ⬜ Not yet | 📝 Draft (repo example) | 0 | 0 | ✅ |
-| FL-4.2.3 | K3 | Use decision table testing to derive test cases | ⬜ Not yet | 📝 Draft (repo example) | 0 | 0 | ✅ |
-| FL-4.2.4 | K3 | Use state transition testing to derive test cases | ⬜ Not yet | 📝 Draft (repo example) | 0 | 0 | ✅ |
+| FL-4.2.2 | K3 | Use boundary value analysis to derive test cases | ⬜ Not yet | 📝 Draft (repo example) | 0 | 2 | ✅ |
+| FL-4.2.3 | K3 | Use decision table testing to derive test cases | ⬜ Not yet | 📝 Draft (repo example) | 0 | 2 | ✅ |
+| FL-4.2.4 | K3 | Use state transition testing to derive test cases | ⬜ Not yet | 📝 Draft (repo example) | 0 | 2 | ✅ |
 | FL-4.3.1 | K2 | Explain statement testing | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
 | FL-4.3.2 | K2 | Explain branch testing | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
 | FL-4.3.3 | K2 | Explain the value of white-box testing | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
@@ -108,10 +108,10 @@ Legend: ✅ Reviewed · 📝 Draft (written, not reviewed) · ⬜ Not yet
 
 ## Chapter 6 — Test Tools
 
-**Status:** Coming Soon · **Content review:** Not started · **Complete:** No · **Exam questions:** 2
+**Status:** Coming Soon · **Content review:** Draft · **Complete:** No · **Exam questions:** 2
 
 | LO | K | Learning objective | Study notes | Practical example | Verified questions | Draft questions | LO checked vs syllabus |
 |---|---|---|---|---|---|---|---|
-| FL-6.1.1 | K2 | Explain how different types of test tools support testing | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
-| FL-6.2.1 | K1 | Recall the benefits and risks of test automation | ⬜ Not yet | ⬜ Not yet | 0 | 0 | ✅ |
+| FL-6.1.1 | K2 | Explain how different types of test tools support testing | 📝 Draft | 📝 Draft | 0 | 5 | ✅ |
+| FL-6.2.1 | K1 | Recall the benefits and risks of test automation | 📝 Draft | 📝 Draft | 0 | 5 | ✅ |
 
