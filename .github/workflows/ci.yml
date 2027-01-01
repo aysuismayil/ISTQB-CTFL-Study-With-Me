@@ -73,6 +73,21 @@ jobs:
       - name: Run the browser tests
         run: bash tests/run-browser-tests.sh
 
+  tmp-diagnose:
+    name: Temporary WebKit diagnosis ${{ matrix.n }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && playwright install --with-deps webkit
+      - run: BROWSER=webkit python3 tests/tmp_diagnose.py
+
   rehearsal:
     name: Release rehearsal (test copy, nothing is published)
     runs-on: ubuntu-latest
