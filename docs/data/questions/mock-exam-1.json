@@ -21,22 +21,22 @@
         },
         {
           "id": "c",
-          "text": "Checking that legal requirements are met"
+          "text": "Finding the person who made a mistake"
         },
         {
           "id": "d",
-          "text": "Finding the person who made a mistake"
+          "text": "Checking that legal requirements are met"
         }
       ],
       "correctAnswers": [
-        "d"
+        "c"
       ],
       "explanation": "Typical objectives are, for example: evaluate work products, find defects, reach the required coverage, reduce risk, give information, and build confidence.",
       "optionExplanations": {
         "a": "Wrong. This is a typical test objective.",
         "b": "Wrong. This is a typical test objective.",
-        "c": "Wrong. This is a typical test objective.",
-        "d": "Correct. Testing looks at the product, not at the blame of a person."
+        "c": "Correct. Testing looks at the product, not at the blame of a person.",
+        "d": "Wrong. This is a typical test objective."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "15",
@@ -64,7 +64,7 @@
         },
         {
           "id": "b",
-          "text": "Confirmation testing fixes the cause, and then debugging checks the fix"
+          "text": "Debugging repeats the failed test, and then confirmation testing finds its cause"
         },
         {
           "id": "c",
@@ -72,7 +72,7 @@
         },
         {
           "id": "d",
-          "text": "Debugging repeats the failed test, and then confirmation testing finds its cause"
+          "text": "Confirmation testing fixes the cause, and then debugging checks the fix"
         }
       ],
       "correctAnswers": [
@@ -81,9 +81,9 @@
       "explanation": "Typical debugging steps are: reproduce the failure, find the cause (diagnosis) and fix it. After that, confirmation testing checks the fix, and regression testing looks for side effects.",
       "optionExplanations": {
         "a": "Correct. Testing triggers the failure, debugging removes the cause, and testing checks the result.",
-        "b": "Wrong. The two activities are mixed up.",
+        "b": "Wrong. Finding the cause is part of debugging.",
         "c": "Wrong. Regression testing looks for side effects after a change.",
-        "d": "Wrong. Finding the cause is part of debugging."
+        "d": "Wrong. The two activities are mixed up."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "16",
@@ -107,7 +107,7 @@
       "options": [
         {
           "id": "a",
-          "text": "It moves the legal responsibility from the company to the testers"
+          "text": "It helps the company to meet a legal requirement"
         },
         {
           "id": "b",
@@ -115,22 +115,22 @@
         },
         {
           "id": "c",
-          "text": "It helps the company to meet a legal requirement"
+          "text": "It proves that patients can never be harmed by the app"
         },
         {
           "id": "d",
-          "text": "It proves that patients can never be harmed by the app"
+          "text": "It moves the legal responsibility from the company to the testers"
         }
       ],
       "correctAnswers": [
-        "c"
+        "a"
       ],
       "explanation": "Testing may be required to meet contractual or legal requirements, or to follow regulatory standards.",
       "optionExplanations": {
-        "a": "Wrong. The company stays responsible.",
+        "a": "Correct. Testing can be needed for contracts, laws or standards.",
         "b": "Wrong. Testing does not replace other checks that a law asks for.",
-        "c": "Correct. Testing can be needed for contracts, laws or standards.",
-        "d": "Wrong. Testing lowers the risk. It cannot prove that no harm is possible."
+        "c": "Wrong. Testing lowers the risk. It cannot prove that no harm is possible.",
+        "d": "Wrong. The company stays responsible."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "17",
@@ -154,7 +154,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Testing and QA are two names for the same group of activities"
+          "text": "Testing prevents defects, and QA corrects them in the product"
         },
         {
           "id": "b",
@@ -166,7 +166,7 @@
         },
         {
           "id": "d",
-          "text": "Testing prevents defects, and QA corrects them in the product"
+          "text": "Testing and QA are two names for the same group of activities"
         }
       ],
       "correctAnswers": [
@@ -174,10 +174,10 @@
       ],
       "explanation": "Quality control, for example testing, is product-oriented and corrective. Quality assurance is process-oriented and preventive.",
       "optionExplanations": {
-        "a": "Wrong. They are different, although both help quality.",
+        "a": "Wrong. Correcting the product is not the task of QA.",
         "b": "Wrong. QA is a responsibility of everyone in a project.",
         "c": "Correct. Testing is a form of quality control. QA improves and checks how people work.",
-        "d": "Wrong. Correcting the product is not the task of QA."
+        "d": "Wrong. They are different, although both help quality."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "17",
@@ -201,11 +201,11 @@
       "options": [
         {
           "id": "a",
-          "text": "1D, 2B, 3C, 4A"
+          "text": "1B, 2D, 3C, 4A"
         },
         {
           "id": "b",
-          "text": "1A, 2D, 3C, 4B"
+          "text": "1D, 2B, 3C, 4A"
         },
         {
           "id": "c",
@@ -213,18 +213,18 @@
         },
         {
           "id": "d",
-          "text": "1B, 2D, 3C, 4A"
+          "text": "1A, 2D, 3C, 4B"
         }
       ],
       "correctAnswers": [
-        "d"
+        "a"
       ],
       "explanation": "Error (mistake of a person) → defect (in a work product) → failure (wrong behavior). The root cause is the basic reason, for example stress.",
       "optionExplanations": {
-        "a": "Wrong. The mistake of a person is the error (1). The wrong text is the defect (2).",
-        "b": "Wrong. The long hours are the deeper reason (4). The mistake itself is the error (1).",
+        "a": "Correct. A person makes an error, it puts a defect into a work product, and the user sees a failure. The long hours are the root cause.",
+        "b": "Wrong. The mistake of a person is the error (1). The wrong text is the defect (2).",
         "c": "Wrong. The wrong text is a defect (2). What the user sees is a failure (3).",
-        "d": "Correct. A person makes an error, it puts a defect into a work product, and the user sees a failure. The long hours are the root cause."
+        "d": "Wrong. The long hours are the deeper reason (4). The mistake itself is the error (1)."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "17",
@@ -295,30 +295,30 @@
       "options": [
         {
           "id": "a",
-          "text": "Comparing the actual results with the expected results"
-        },
-        {
-          "id": "b",
           "text": "Installing the test environment and checking it"
         },
         {
+          "id": "b",
+          "text": "Comparing the actual results with the expected results"
+        },
+        {
           "id": "c",
-          "text": "Deciding which test data the test cases will need"
+          "text": "Giving each test condition a priority"
         },
         {
           "id": "d",
-          "text": "Giving each test condition a priority"
+          "text": "Deciding which test data the test cases will need"
         }
       ],
       "correctAnswers": [
-        "a"
+        "b"
       ],
       "explanation": "Test execution means running the tests by the schedule, comparing the results, logging them, analyzing anomalies and reporting them.",
       "optionExplanations": {
-        "a": "Correct. This happens while the tests run, and differences are reported.",
-        "b": "Wrong. This belongs to test implementation.",
-        "c": "Wrong. This belongs to test design.",
-        "d": "Wrong. This belongs to test analysis."
+        "a": "Wrong. This belongs to test implementation.",
+        "b": "Correct. This happens while the tests run, and differences are reported.",
+        "c": "Wrong. This belongs to test analysis.",
+        "d": "Wrong. This belongs to test design."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "19",
@@ -346,32 +346,32 @@
         },
         {
           "id": "b",
-          "text": "Reports about defects in the test basis"
-        },
-        {
-          "id": "c",
           "text": "Test data and test scripts"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "The test completion report"
         },
         {
-          "id": "e",
+          "id": "d",
           "text": "The test execution schedule"
+        },
+        {
+          "id": "e",
+          "text": "Reports about defects in the test basis"
         }
       ],
       "correctAnswers": [
         "a",
-        "b"
+        "e"
       ],
       "explanation": "Test analysis produces test conditions, for example acceptance criteria, and defect reports about the test basis, if the defects are not fixed directly.",
       "optionExplanations": {
         "a": "Correct. Test analysis defines and prioritizes what to test.",
-        "b": "Correct. Problems in the requirements are found during analysis and reported.",
-        "c": "Wrong. They come from test implementation.",
-        "d": "Wrong. It comes from test completion.",
-        "e": "Wrong. It comes from test implementation."
+        "b": "Wrong. They come from test implementation.",
+        "c": "Wrong. It comes from test completion.",
+        "d": "Wrong. It comes from test implementation.",
+        "e": "Correct. Problems in the requirements are found during analysis and reported."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "20",
@@ -395,15 +395,15 @@
       "options": [
         {
           "id": "a",
-          "text": "In a sequential model, testers take part only after the code is ready"
+          "text": "In a sequential model, dynamic testing usually starts later than static testing"
         },
         {
           "id": "b",
-          "text": "In an iterative model, static testing is not needed anymore"
+          "text": "In a sequential model, testers take part only after the code is ready"
         },
         {
           "id": "c",
-          "text": "In a sequential model, dynamic testing usually starts later than static testing"
+          "text": "In an iterative model, static testing is not needed anymore"
         },
         {
           "id": "d",
@@ -411,13 +411,13 @@
         }
       ],
       "correctAnswers": [
-        "c"
+        "a"
       ],
       "explanation": "The lifecycle has an effect on the scope and timing of tests, the level of detail of documents, the techniques, the automation and the role of a tester.",
       "optionExplanations": {
-        "a": "Wrong. Testers can review requirements and design tests in the early phases.",
-        "b": "Wrong. Static and dynamic testing can both be done in each iteration.",
-        "c": "Correct. Code is usually created in the later phases, so dynamic tests cannot run early.",
+        "a": "Correct. Code is usually created in the later phases, so dynamic tests cannot run early.",
+        "b": "Wrong. Testers can review requirements and design tests in the early phases.",
+        "c": "Wrong. Static and dynamic testing can both be done in each iteration.",
         "d": "Wrong. Frequent changes need fast feedback and frequent regression testing."
       },
       "syllabusVersion": "4.0.1",
@@ -442,7 +442,7 @@
       "options": [
         {
           "id": "a",
-          "text": "For each test level, the same test objectives are used"
+          "text": "For each work product, testers wait for the final version"
         },
         {
           "id": "b",
@@ -450,7 +450,7 @@
         },
         {
           "id": "c",
-          "text": "For each work product, testers wait for the final version"
+          "text": "For each test level, the same test objectives are used"
         },
         {
           "id": "d",
@@ -462,9 +462,9 @@
       ],
       "explanation": "Good practices: a test activity for each development activity, specific objectives for each level, early test analysis and design, and early reviews of drafts.",
       "optionExplanations": {
-        "a": "Wrong. Each level should have specific and different objectives.",
+        "a": "Wrong. Testers should review drafts as soon as they are available.",
         "b": "Wrong. Test analysis and design begin in the matching development phase.",
-        "c": "Wrong. Testers should review drafts as soon as they are available.",
+        "c": "Wrong. Each level should have specific and different objectives.",
         "d": "Correct. Every development activity is then checked for quality."
       },
       "syllabusVersion": "4.0.1",
@@ -489,15 +489,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Regression testing"
+          "text": "TDD"
         },
         {
           "id": "b",
-          "text": "Exploratory testing"
+          "text": "Regression testing"
         },
         {
           "id": "c",
-          "text": "TDD"
+          "text": "Exploratory testing"
         },
         {
           "id": "d",
@@ -509,9 +509,9 @@
       ],
       "explanation": "TDD, ATDD and BDD are test-first approaches. ATDD derives the tests from acceptance criteria. BDD describes behavior with simple language, often Given/When/Then.",
       "optionExplanations": {
-        "a": "Wrong. This checks existing functions after a change.",
-        "b": "Wrong. Tests are designed while they are run.",
-        "c": "Wrong. TDD writes tests that direct the coding, usually at component level.",
+        "a": "Wrong. TDD writes tests that direct the coding, usually at component level.",
+        "b": "Wrong. This checks existing functions after a change.",
+        "c": "Wrong. Tests are designed while they are run.",
         "d": "Correct. The tests come from the acceptance criteria and are written before that part is built."
       },
       "syllabusVersion": "4.0.1",
@@ -540,11 +540,11 @@
         },
         {
           "id": "b",
-          "text": "This is right, as soon as the pipeline runs regression tests"
+          "text": "Manual tests are needed, because a pipeline can run component tests only"
         },
         {
           "id": "c",
-          "text": "Manual tests are needed, because a pipeline can run component tests only"
+          "text": "This is right, as soon as the pipeline runs regression tests"
         },
         {
           "id": "d",
@@ -557,8 +557,8 @@
       "explanation": "DevOps brings fast feedback and less repetitive manual work. Manual testing, especially from the user's perspective, can still be needed.",
       "optionExplanations": {
         "a": "Correct. Automation is part of DevOps, but it does not cover each need.",
-        "b": "Wrong. Regression tests do not answer all questions about the product.",
-        "c": "Wrong. A pipeline can also run API tests, UI tests and non-functional tests.",
+        "b": "Wrong. A pipeline can also run API tests, UI tests and non-functional tests.",
+        "c": "Wrong. Regression tests do not answer all questions about the product.",
         "d": "Wrong. The author of the tests does not change this."
       },
       "syllabusVersion": "4.0.1",
@@ -583,30 +583,30 @@
       "options": [
         {
           "id": "a",
-          "text": "Acceptance testing"
-        },
-        {
-          "id": "b",
-          "text": "System integration testing"
-        },
-        {
-          "id": "c",
           "text": "Component integration testing"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "System testing"
+        },
+        {
+          "id": "c",
+          "text": "System integration testing"
+        },
+        {
+          "id": "d",
+          "text": "Acceptance testing"
         }
       ],
       "correctAnswers": [
-        "b"
+        "c"
       ],
       "explanation": "Look at the test object. Here it is the interface to an external system.",
       "optionExplanations": {
-        "a": "Wrong. It checks if the system is ready and meets the business needs of the users.",
-        "b": "Correct. It tests the interfaces between the system under test and other systems or services.",
-        "c": "Wrong. It tests interfaces between components inside one system.",
-        "d": "Wrong. It looks at the behavior of the whole system, not mainly at the connection to others."
+        "a": "Wrong. It tests interfaces between components inside one system.",
+        "b": "Wrong. It looks at the behavior of the whole system, not mainly at the connection to others.",
+        "c": "Correct. It tests the interfaces between the system under test and other systems or services.",
+        "d": "Wrong. It checks if the system is ready and meets the business needs of the users."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "28–29",
@@ -630,7 +630,7 @@
       "options": [
         {
           "id": "a",
-          "text": "To check if users accept the new login page"
+          "text": "To check that the login defect is solved"
         },
         {
           "id": "b",
@@ -638,22 +638,22 @@
         },
         {
           "id": "c",
-          "text": "To check that the fix had no bad effect on other parts"
+          "text": "To check if users accept the new login page"
         },
         {
           "id": "d",
-          "text": "To check that the login defect is solved"
+          "text": "To check that the fix had no bad effect on other parts"
         }
       ],
       "correctAnswers": [
-        "c"
+        "d"
       ],
       "explanation": "Regression testing confirms that a change did not harm other parts. Confirmation testing checks the fix itself.",
       "optionExplanations": {
-        "a": "Wrong. This would be part of acceptance testing.",
+        "a": "Wrong. This would be confirmation testing with the failing login case.",
         "b": "Wrong. This is the diagnosis step of debugging.",
-        "c": "Correct. This is regression testing.",
-        "d": "Wrong. This would be confirmation testing with the failing login case."
+        "c": "Wrong. This would be part of acceptance testing.",
+        "d": "Correct. This is regression testing."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "30–31",
@@ -677,7 +677,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Source code and running programs"
+          "text": "Final documents, but not drafts"
         },
         {
           "id": "b",
@@ -685,22 +685,22 @@
         },
         {
           "id": "c",
-          "text": "Requirements, test cases and source code"
+          "text": "Source code and running programs"
         },
         {
           "id": "d",
-          "text": "Final documents, but not drafts"
+          "text": "Requirements, test cases and source code"
         }
       ],
       "correctAnswers": [
-        "c"
+        "d"
       ],
       "explanation": "Almost any work product can be examined with static testing. Exceptions are products that are hard for people to interpret and should not be analyzed by tools.",
       "optionExplanations": {
-        "a": "Wrong. Static testing does not run the program.",
+        "a": "Wrong. Early drafts are a good moment for static testing.",
         "b": "Wrong. Test plans, test cases and test charters can be examined too.",
-        "c": "Correct. Almost any work product that people can read and understand can be examined.",
-        "d": "Wrong. Early drafts are a good moment for static testing."
+        "c": "Wrong. Static testing does not run the program.",
+        "d": "Correct. Almost any work product that people can read and understand can be examined."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "33",
@@ -724,7 +724,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Both problems could be measured better in a review"
+          "text": "Both problems are failures"
         },
         {
           "id": "b",
@@ -736,7 +736,7 @@
         },
         {
           "id": "d",
-          "text": "Both problems are failures"
+          "text": "Both problems could be measured better in a review"
         }
       ],
       "correctAnswers": [
@@ -744,10 +744,10 @@
       ],
       "explanation": "Static and dynamic testing complement each other. Static testing finds defects directly. Dynamic testing causes failures, and the defects are found after that.",
       "optionExplanations": {
-        "a": "Wrong. Speed under load needs a dynamic test.",
+        "a": "Wrong. The unused code is a defect in the code. Nobody can see a failure from it.",
         "b": "Correct. Code that never runs is visible in static testing. Speed can be measured only when the software runs.",
         "c": "Wrong. A dynamic test cannot reach code that never runs.",
-        "d": "Wrong. The unused code is a defect in the code. Nobody can see a failure from it."
+        "d": "Wrong. Speed under load needs a dynamic test."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "34",
@@ -771,30 +771,30 @@
       "options": [
         {
           "id": "a",
-          "text": "Review initiation"
+          "text": "Fixing and reporting"
         },
         {
           "id": "b",
-          "text": "Individual review"
-        },
-        {
-          "id": "c",
           "text": "Planning"
         },
         {
+          "id": "c",
+          "text": "Review initiation"
+        },
+        {
           "id": "d",
-          "text": "Fixing and reporting"
+          "text": "Individual review"
         }
       ],
       "correctAnswers": [
-        "d"
+        "a"
       ],
       "explanation": "The five activities are: planning, review initiation, individual review, communication and analysis, and fixing and reporting.",
       "optionExplanations": {
-        "a": "Wrong. This is at the beginning: everyone gets access and knows the role.",
-        "b": "Wrong. Here each reviewer examines the work product alone.",
-        "c": "Wrong. Here the exit criteria are defined, not checked.",
-        "d": "Correct. It is the last activity. The work product can be accepted when the exit criteria are met."
+        "a": "Correct. It is the last activity. The work product can be accepted when the exit criteria are met.",
+        "b": "Wrong. Here the exit criteria are defined, not checked.",
+        "c": "Wrong. This is at the beginning: everyone gets access and knows the role.",
+        "d": "Wrong. Here each reviewer examines the work product alone."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "35–36",
@@ -818,11 +818,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Scribe"
+          "text": "Manager"
         },
         {
           "id": "b",
-          "text": "Manager"
+          "text": "Moderator"
         },
         {
           "id": "c",
@@ -830,18 +830,18 @@
         },
         {
           "id": "d",
-          "text": "Moderator"
+          "text": "Scribe"
         }
       ],
       "correctAnswers": [
-        "d"
+        "b"
       ],
       "explanation": "The moderator (facilitator) ensures the effective running of review meetings, including mediation and time management.",
       "optionExplanations": {
-        "a": "Wrong. This role records the anomalies and decisions.",
-        "b": "Wrong. This role decides what is reviewed and provides the resources.",
+        "a": "Wrong. This role decides what is reviewed and provides the resources.",
+        "b": "Correct. This role leads the discussion, watches the time and makes it safe to speak.",
         "c": "Wrong. This role answers questions and fixes the work product.",
-        "d": "Correct. This role leads the discussion, watches the time and makes it safe to speak."
+        "d": "Wrong. This role records the anomalies and decisions."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "36",
@@ -869,11 +869,11 @@
         },
         {
           "id": "b",
-          "text": "The test cases depend on how the software is designed or coded"
+          "text": "The test cases are based mainly on the experience of the tester"
         },
         {
           "id": "c",
-          "text": "The test cases are based mainly on the experience of the tester"
+          "text": "The test cases depend on how the software is designed or coded"
         },
         {
           "id": "d",
@@ -881,13 +881,13 @@
         }
       ],
       "correctAnswers": [
-        "b"
+        "c"
       ],
       "explanation": "White-box techniques analyze the internal structure and processing. So the test cases can be created only after the design or the implementation of the test object.",
       "optionExplanations": {
         "a": "Wrong. This is a property of black-box tests.",
-        "b": "Correct. They are based on the internal structure.",
-        "c": "Wrong. This describes experience-based techniques.",
+        "b": "Wrong. This describes experience-based techniques.",
+        "c": "Correct. They are based on the internal structure.",
         "d": "Wrong. They need the design or the implementation."
       },
       "syllabusVersion": "4.0.1",
@@ -938,15 +938,15 @@
       "options": [
         {
           "id": "a",
-          "text": "30, 31, 121, 600, 601"
-        },
-        {
-          "id": "b",
           "text": "15, 60, 300, 700"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "15, 60, 300"
+        },
+        {
+          "id": "c",
+          "text": "30, 31, 121, 600, 601"
         },
         {
           "id": "d",
@@ -954,7 +954,7 @@
         }
       ],
       "correctAnswers": [
-        "b"
+        "a"
       ],
       "explanation": "One value per partition is enough for 100% coverage. More values from the same partition add no coverage.",
       "steps": [
@@ -964,9 +964,9 @@
         "Of the remaining sets, take the one with four values."
       ],
       "optionExplanations": {
-        "a": "Wrong. All partitions are covered, but 121 and 600 are in the same one. Four tests are enough.",
-        "b": "Correct. One value from each of the four partitions.",
-        "c": "Wrong. The partition \"601 or more\" is missing.",
+        "a": "Correct. One value from each of the four partitions.",
+        "b": "Wrong. The partition \"601 or more\" is missing.",
+        "c": "Wrong. All partitions are covered, but 121 and 600 are in the same one. Four tests are enough.",
         "d": "Wrong. 1 and 30 are in the same partition, and \"601 or more\" is missing."
       },
       "recalculated": "TC-CALC-001",
@@ -992,23 +992,23 @@
       "options": [
         {
           "id": "a",
-          "text": "0 and 26"
+          "text": "2 and 24"
         },
         {
           "id": "b",
-          "text": "2 and 26"
-        },
-        {
-          "id": "c",
           "text": "0 and 24"
         },
         {
+          "id": "c",
+          "text": "0 and 26"
+        },
+        {
           "id": "d",
-          "text": "2 and 24"
+          "text": "2 and 26"
         }
       ],
       "correctAnswers": [
-        "a"
+        "c"
       ],
       "explanation": "2-value BVA needs each boundary value and its closest neighbor in the next partition.",
       "steps": [
@@ -1017,10 +1017,10 @@
         "The closest value in the partition above is 26."
       ],
       "optionExplanations": {
-        "a": "Correct. They are the closest neighbors in the invalid partitions.",
-        "b": "Wrong. 2 is in the same partition as 1. The value 0 is missing.",
-        "c": "Wrong. 24 is in the same partition as 25. The value 26 is missing.",
-        "d": "Wrong. These neighbors are needed for 3-value BVA, but not for 2-value BVA."
+        "a": "Wrong. These neighbors are needed for 3-value BVA, but not for 2-value BVA.",
+        "b": "Wrong. 24 is in the same partition as 25. The value 26 is missing.",
+        "c": "Correct. They are the closest neighbors in the invalid partitions.",
+        "d": "Wrong. 2 is in the same partition as 1. The value 0 is missing."
       },
       "recalculated": "TC-CALC-001",
       "syllabusVersion": "4.0.1",
@@ -1081,23 +1081,23 @@
       "options": [
         {
           "id": "a",
-          "text": "No receipt, returned after 10 days"
+          "text": "No receipt, returned after 45 days"
         },
         {
           "id": "b",
-          "text": "Receipt, returned after 10 days"
-        },
-        {
-          "id": "c",
           "text": "Receipt, returned after 45 days"
         },
         {
+          "id": "c",
+          "text": "Receipt, returned after 10 days"
+        },
+        {
           "id": "d",
-          "text": "No receipt, returned after 45 days"
+          "text": "No receipt, returned after 10 days"
         }
       ],
       "correctAnswers": [
-        "d"
+        "a"
       ],
       "explanation": "Decision tables help to find gaps. With two yes/no conditions there are four combinations, but the table has only three rules.",
       "steps": [
@@ -1106,10 +1106,10 @@
         "FF is missing: no receipt, and more than 30 days."
       ],
       "optionExplanations": {
-        "a": "Wrong. R3 covers this customer.",
-        "b": "Wrong. R1 covers this customer.",
-        "c": "Wrong. R2 covers this customer.",
-        "d": "Correct. No column has F in both condition rows. The team must ask what should happen."
+        "a": "Correct. No column has F in both condition rows. The team must ask what should happen.",
+        "b": "Wrong. R2 covers this customer.",
+        "c": "Wrong. R1 covers this customer.",
+        "d": "Wrong. R3 covers this customer."
       },
       "recalculated": "TC-CALC-001",
       "syllabusVersion": "4.0.1",
@@ -1244,22 +1244,22 @@
         },
         {
           "id": "c",
-          "text": "Some code has never been executed by these tests"
+          "text": "One quarter of the tests have failed in this run"
         },
         {
           "id": "d",
-          "text": "One quarter of the tests have failed in this run"
+          "text": "Some code has never been executed by these tests"
         }
       ],
       "correctAnswers": [
-        "c"
+        "d"
       ],
       "explanation": "Statement coverage is executed statements ÷ all executable statements. Here it is 75%. Defects in the other 25% cannot be found by these tests.",
       "optionExplanations": {
         "a": "Wrong. Statement coverage does not look at requirements.",
         "b": "Wrong. The number is about statements, not about wrong results.",
-        "c": "Correct. 30 of 40 is 75%, so 10 statements were not run.",
-        "d": "Wrong. Coverage says nothing about passed or failed tests."
+        "c": "Wrong. Coverage says nothing about passed or failed tests.",
+        "d": "Correct. 30 of 40 is 75%, so 10 statements were not run."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "42",
@@ -1283,30 +1283,30 @@
       "options": [
         {
           "id": "a",
-          "text": "A way to test without comparing the results with expected results"
-        },
-        {
-          "id": "b",
-          "text": "A guarantee that all failures in production are prevented"
-        },
-        {
-          "id": "c",
           "text": "A list of the requirements that users have forgotten to mention"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A measure of how much of the code the tests have executed"
+        },
+        {
+          "id": "c",
+          "text": "A guarantee that all failures in production are prevented"
+        },
+        {
+          "id": "d",
+          "text": "A way to test without comparing the results with expected results"
         }
       ],
       "correctAnswers": [
-        "d"
+        "b"
       ],
       "explanation": "Black-box testing alone gives no measure of the actual code coverage. White-box coverage gives an objective measure.",
       "optionExplanations": {
-        "a": "Wrong. Each test needs an expected result.",
-        "b": "Wrong. No technique can guarantee this.",
-        "c": "Wrong. White-box tests do not know the needs of the users.",
-        "d": "Correct. This measure helps to design more tests and raises the trust in the code."
+        "a": "Wrong. White-box tests do not know the needs of the users.",
+        "b": "Correct. This measure helps to design more tests and raises the trust in the code.",
+        "c": "Wrong. No technique can guarantee this.",
+        "d": "Wrong. Each test needs an expected result."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "43",
@@ -1330,7 +1330,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Error guessing"
+          "text": "Each Choice testing"
         },
         {
           "id": "b",
@@ -1338,22 +1338,22 @@
         },
         {
           "id": "c",
-          "text": "Decision table testing"
+          "text": "Error guessing"
         },
         {
           "id": "d",
-          "text": "Each Choice testing"
+          "text": "Decision table testing"
         }
       ],
       "correctAnswers": [
-        "a"
+        "c"
       ],
       "explanation": "Error guessing is based on the knowledge of the tester: how the application worked before, which errors are typical, and which failures happened in similar applications.",
       "optionExplanations": {
-        "a": "Correct. She uses her knowledge of earlier failures to choose the tests.",
+        "a": "Wrong. She does not use each partition of several fields.",
         "b": "Wrong. She does not look at states and events.",
-        "c": "Wrong. She does not combine conditions and actions.",
-        "d": "Wrong. She does not use each partition of several fields."
+        "c": "Correct. She uses her knowledge of earlier failures to choose the tests.",
+        "d": "Wrong. She does not combine conditions and actions."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "43–44",
@@ -1377,36 +1377,36 @@
       "options": [
         {
           "id": "a",
-          "text": "High-level checklists can lead to different tests by different testers"
-        },
-        {
-          "id": "b",
-          "text": "Checklists should stay the same, to make results comparable"
-        },
-        {
-          "id": "c",
           "text": "Checklists can support functional and non-functional testing"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Checklists should contain the exit criteria of the test level"
         },
         {
-          "id": "e",
+          "id": "c",
           "text": "Checklists should list everything that a tool can check"
+        },
+        {
+          "id": "d",
+          "text": "Checklists should stay the same, to make results comparable"
+        },
+        {
+          "id": "e",
+          "text": "High-level checklists can lead to different tests by different testers"
         }
       ],
       "correctAnswers": [
         "a",
-        "c"
+        "e"
       ],
       "explanation": "Checklist items are test conditions, often written as questions. They should be easy to check, and the list should be kept up to date and not too long.",
       "optionExplanations": {
-        "a": "Correct. This can raise the coverage, but it lowers the repeatability.",
-        "b": "Wrong. They should be updated, based on defect analysis.",
-        "c": "Correct. For example, a list for usability checks.",
-        "d": "Wrong. Entry and exit criteria belong in the test plan.",
-        "e": "Wrong. Such checks should be automated instead."
+        "a": "Correct. For example, a list for usability checks.",
+        "b": "Wrong. Entry and exit criteria belong in the test plan.",
+        "c": "Wrong. Such checks should be automated instead.",
+        "d": "Wrong. They should be updated, based on defect analysis.",
+        "e": "Correct. This can raise the coverage, but it lowers the repeatability."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "44–45",
@@ -1430,11 +1430,11 @@
       "options": [
         {
           "id": "a",
-          "text": "It is a test charter for an exploratory session"
+          "text": "It is the \"card\" part of a user story"
         },
         {
           "id": "b",
-          "text": "It is a scenario-oriented acceptance criterion"
+          "text": "It is a test charter for an exploratory session"
         },
         {
           "id": "c",
@@ -1442,18 +1442,18 @@
         },
         {
           "id": "d",
-          "text": "It is the \"card\" part of a user story"
+          "text": "It is a scenario-oriented acceptance criterion"
         }
       ],
       "correctAnswers": [
-        "b"
+        "d"
       ],
       "explanation": "The two common formats are scenario-oriented (Given/When/Then) and rule-oriented (checklist or input/output table).",
       "optionExplanations": {
-        "a": "Wrong. A charter gives the objectives of a session.",
-        "b": "Correct. Given/When/Then is the typical form of this format.",
+        "a": "Wrong. The card describes who wants what and why.",
+        "b": "Wrong. A charter gives the objectives of a session.",
         "c": "Wrong. Rules are written as a list, or as a table of inputs and outputs.",
-        "d": "Wrong. The card describes who wants what and why."
+        "d": "Correct. Given/When/Then is the typical form of this format."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "45–46",
@@ -1503,19 +1503,19 @@
         },
         {
           "id": "b",
-          "text": "Use the pet filter: the page shows 12 hotels"
+          "text": "Use the pet filter and then clear it: the page shows 12 hotels"
         },
         {
           "id": "c",
-          "text": "Use a filter without results: the page shows an empty list and no message"
+          "text": "Use the pet filter: the page shows 12 hotels"
         },
         {
           "id": "d",
-          "text": "Use the pet filter and then clear it: the page shows 12 hotels"
+          "text": "Use a filter without results: the page shows an empty list and no message"
         }
       ],
       "correctAnswers": [
-        "d"
+        "b"
       ],
       "explanation": "Acceptance tests are examples. Each expected result must follow from the criteria and the data.",
       "steps": [
@@ -1526,9 +1526,9 @@
       ],
       "optionExplanations": {
         "a": "Wrong. After clearing, AC3 says that the full list is shown.",
-        "b": "Wrong. AC1 says that only the 5 hotels that allow pets are shown.",
-        "c": "Wrong. AC2 asks for a message.",
-        "d": "Correct. This is AC3 after AC1."
+        "b": "Correct. This is AC3 after AC1.",
+        "c": "Wrong. AC1 says that only the 5 hotels that allow pets are shown.",
+        "d": "Wrong. AC2 asks for a message."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "46",
@@ -1556,26 +1556,26 @@
         },
         {
           "id": "b",
-          "text": "In the test plan"
+          "text": "In the defect reports"
         },
         {
           "id": "c",
-          "text": "In the test log"
+          "text": "In the test plan"
         },
         {
           "id": "d",
-          "text": "In the defect reports"
+          "text": "In the test log"
         }
       ],
       "correctAnswers": [
-        "b"
+        "c"
       ],
       "explanation": "A test plan shows how the testing will follow the test strategy, or explains why it will deviate from it.",
       "optionExplanations": {
         "a": "Wrong. They contain inputs, steps and expected results.",
-        "b": "Correct. The test approach in the plan contains this information.",
-        "c": "Wrong. It records what happened during test execution.",
-        "d": "Wrong. They describe single problems."
+        "b": "Wrong. They describe single problems.",
+        "c": "Correct. The test approach in the plan contains this information.",
+        "d": "Wrong. It records what happened during test execution."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "48",
@@ -1759,30 +1759,30 @@
       "options": [
         {
           "id": "a",
-          "text": "Q2"
+          "text": "Q1"
         },
         {
           "id": "b",
-          "text": "Q3"
+          "text": "Q2"
         },
         {
           "id": "c",
-          "text": "Q4"
+          "text": "Q3"
         },
         {
           "id": "d",
-          "text": "Q1"
+          "text": "Q4"
         }
       ],
       "correctAnswers": [
-        "a"
+        "b"
       ],
       "explanation": "Q2 contains functional tests, examples, user story tests, UX prototypes, API tests and simulations. They check the acceptance criteria.",
       "optionExplanations": {
-        "a": "Correct. Business facing, and it supports the team.",
-        "b": "Wrong. Business facing, but it critiques the product, for example exploratory testing.",
-        "c": "Wrong. Technology facing and critiques the product, for example performance tests.",
-        "d": "Wrong. Technology facing and supports the team, for example component tests."
+        "a": "Wrong. Technology facing and supports the team, for example component tests.",
+        "b": "Correct. Business facing, and it supports the team.",
+        "c": "Wrong. Business facing, but it critiques the product, for example exploratory testing.",
+        "d": "Wrong. Technology facing and critiques the product, for example performance tests."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "51",
@@ -1810,26 +1810,26 @@
         },
         {
           "id": "b",
-          "text": "Likelihood is how probable the event is, and impact is the harm it causes"
-        },
-        {
-          "id": "c",
           "text": "Likelihood is the number of open defects, and impact is their priority"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Likelihood is the harm of the event, and impact is how often it is tested"
+        },
+        {
+          "id": "d",
+          "text": "Likelihood is how probable the event is, and impact is the harm it causes"
         }
       ],
       "correctAnswers": [
-        "b"
+        "d"
       ],
       "explanation": "Risk likelihood is a probability greater than 0 and less than 1. Risk impact describes the consequences.",
       "optionExplanations": {
         "a": "Wrong. Both factors are used for both types of risks.",
-        "b": "Correct. Together they give the risk level.",
-        "c": "Wrong. Defects already exist. A risk is about a possible future event.",
-        "d": "Wrong. Harm is the impact. Testing frequency is not part of it."
+        "b": "Wrong. Defects already exist. A risk is about a possible future event.",
+        "c": "Wrong. Harm is the impact. Testing frequency is not part of it.",
+        "d": "Correct. Together they give the risk level."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "52",
@@ -1853,15 +1853,15 @@
       "options": [
         {
           "id": "a",
-          "text": "\"The map supplier may stop its service\" is a product risk, because users need the map"
+          "text": "\"The app may crash at night\" is a project risk, because the team has to fix it"
         },
         {
           "id": "b",
-          "text": "\"The budget may be cut in March\" is a product risk, because fewer features are built"
+          "text": "\"The map supplier may stop its service\" is a product risk, because users need the map"
         },
         {
           "id": "c",
-          "text": "\"The app may crash at night\" is a project risk, because the team has to fix it"
+          "text": "\"The budget may be cut in March\" is a product risk, because fewer features are built"
         },
         {
           "id": "d",
@@ -1873,9 +1873,9 @@
       ],
       "explanation": "Ask what the risk is about: the quality of the product, or the management and control of the project.",
       "optionExplanations": {
-        "a": "Wrong. A supplier problem is a project risk.",
-        "b": "Wrong. Budget cuts are an organizational issue, so this is a project risk.",
-        "c": "Wrong. A crash is about product quality.",
+        "a": "Wrong. A crash is about product quality.",
+        "b": "Wrong. A supplier problem is a project risk.",
+        "c": "Wrong. Budget cuts are an organizational issue, so this is a project risk.",
         "d": "Correct. Wrong calculations are a typical product risk."
       },
       "syllabusVersion": "4.0.1",
@@ -1904,26 +1904,26 @@
         },
         {
           "id": "b",
-          "text": "It gives the detailed steps and data for the next tests"
-        },
-        {
-          "id": "c",
           "text": "It gives information for changes of the schedule, the people or the plan"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "It gives the final evaluation of the product when a project is over"
+        },
+        {
+          "id": "d",
+          "text": "It gives the detailed steps and data for the next tests"
         }
       ],
       "correctAnswers": [
-        "c"
+        "b"
       ],
       "explanation": "Test progress reports are written regularly. They must contain enough information to change the plan when this is needed.",
       "optionExplanations": {
         "a": "Wrong. This is the purpose of defect reports.",
-        "b": "Wrong. This is in the test cases and test procedures.",
-        "c": "Correct. Progress reports support the ongoing control of testing.",
-        "d": "Wrong. This is a purpose of the test completion report."
+        "b": "Correct. Progress reports support the ongoing control of testing.",
+        "c": "Wrong. This is a purpose of the test completion report.",
+        "d": "Wrong. This is in the test cases and test procedures."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "54–55",
@@ -1955,11 +1955,11 @@
         },
         {
           "id": "c",
-          "text": "iii and iv"
+          "text": "ii and iv"
         },
         {
           "id": "d",
-          "text": "ii and iv"
+          "text": "iii and iv"
         }
       ],
       "correctAnswers": [
@@ -1969,8 +1969,8 @@
       "optionExplanations": {
         "a": "Wrong. Statement ii is not CM. Stakeholders set the priority of defects.",
         "b": "Correct. They describe identification, change control and the scope of CM.",
-        "c": "Wrong. Statement i is correct too.",
-        "d": "Wrong. Statement ii is not CM, and i and iii are missing."
+        "c": "Wrong. Statement ii is not CM, and i and iii are missing.",
+        "d": "Wrong. Statement i is correct too."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "56",
@@ -2028,23 +2028,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Title"
-        },
-        {
-          "id": "b",
-          "text": "Steps to reproduce"
-        },
-        {
-          "id": "c",
           "text": "Environment"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Expected result"
+        },
+        {
+          "id": "c",
+          "text": "Steps to reproduce"
+        },
+        {
+          "id": "d",
+          "text": "Title"
         }
       ],
       "correctAnswers": [
-        "b"
+        "c"
       ],
       "explanation": "A defect report must help the reader to reproduce and solve the problem. Exact steps and test data are needed for this.",
       "steps": [
@@ -2053,10 +2053,10 @@
         "The other fields give enough information."
       ],
       "optionExplanations": {
-        "a": "Wrong. It names the problem and the place.",
-        "b": "Correct. \"Do some searches\" is not exact. The developer needs the search words and the order of the steps.",
-        "c": "Wrong. The device, the system version and the app version are there.",
-        "d": "Wrong. It is clear: the list of results appears."
+        "a": "Wrong. The device, the system version and the app version are there.",
+        "b": "Wrong. It is clear: the list of results appears.",
+        "c": "Correct. \"Do some searches\" is not exact. The developer needs the search words and the order of the steps.",
+        "d": "Wrong. It names the problem and the place."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "56–57",
@@ -2084,26 +2084,26 @@
         },
         {
           "id": "b",
-          "text": "Test design tool"
+          "text": "Static analysis tool"
         },
         {
           "id": "c",
-          "text": "Test management tool"
+          "text": "Test design tool"
         },
         {
           "id": "d",
-          "text": "Static analysis tool"
+          "text": "Test management tool"
         }
       ],
       "correctAnswers": [
-        "c"
+        "d"
       ],
       "explanation": "Test management tools increase the efficiency of the test process, because they manage requirements, tests, defects and configuration.",
       "optionExplanations": {
         "a": "Wrong. It shows which code the tests have executed.",
-        "b": "Wrong. It helps to create test cases and test data.",
-        "c": "Correct. It supports the management of requirements, tests and defects, and their links.",
-        "d": "Wrong. It checks code without running it."
+        "b": "Wrong. It checks code without running it.",
+        "c": "Wrong. It helps to create test cases and test data.",
+        "d": "Correct. It supports the management of requirements, tests and defects, and their links."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "59",
@@ -2127,30 +2127,30 @@
       "options": [
         {
           "id": "a",
-          "text": "Relying too much on the tool and not thinking critically"
+          "text": "Choosing a tool that does not work with the platform"
         },
         {
           "id": "b",
-          "text": "Needing more time than planned to write the test scripts"
-        },
-        {
-          "id": "c",
           "text": "Using an open-source tool that nobody updates anymore"
         },
         {
+          "id": "c",
+          "text": "Needing more time than planned to write the test scripts"
+        },
+        {
           "id": "d",
-          "text": "Choosing a tool that does not work with the platform"
+          "text": "Relying too much on the tool and not thinking critically"
         }
       ],
       "correctAnswers": [
-        "a"
+        "d"
       ],
       "explanation": "A typical risk of test automation is to rely on a tool too much, for example to ignore the need for human critical thinking.",
       "optionExplanations": {
-        "a": "Correct. Automated checks see only what they were written for. People still have to think and look.",
-        "b": "Wrong. The scripts are finished, and they all run.",
-        "c": "Wrong. The story does not say anything about updates of the tool.",
-        "d": "Wrong. The checks run without problems on this platform."
+        "a": "Wrong. The checks run without problems on this platform.",
+        "b": "Wrong. The story does not say anything about updates of the tool.",
+        "c": "Wrong. The scripts are finished, and they all run.",
+        "d": "Correct. Automated checks see only what they were written for. People still have to think and look."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "60",

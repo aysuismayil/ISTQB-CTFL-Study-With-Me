@@ -14,8 +14,8 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 |---|---|---|
 | A | Reducing the risk that the software has poor quality | Wrong. This is a typical test objective. |
 | B | Making sure that the required coverage is reached | Wrong. This is a typical test objective. |
-| C | Checking that legal requirements are met | Wrong. This is a typical test objective. |
-| ✅ D | Finding the person who made a mistake | Correct. Testing looks at the product, not at the blame of a person. |
+| ✅ C | Finding the person who made a mistake | Correct. Testing looks at the product, not at the blame of a person. |
+| D | Checking that legal requirements are met | Wrong. This is a typical test objective. |
 
 **Main explanation:** Typical objectives are, for example: evaluate work products, find defects, reach the required coverage, reduce risk, give information, and build confidence.
 
@@ -34,9 +34,9 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 | | Option | Explanation |
 |---|---|---|
 | ✅ A | Debugging finds and fixes the cause, and then confirmation testing checks the fix | Correct. Testing triggers the failure, debugging removes the cause, and testing checks the result. |
-| B | Confirmation testing fixes the cause, and then debugging checks the fix | Wrong. The two activities are mixed up. |
+| B | Debugging repeats the failed test, and then confirmation testing finds its cause | Wrong. Finding the cause is part of debugging. |
 | C | Regression testing finds the cause in the code, and then debugging checks the other features | Wrong. Regression testing looks for side effects after a change. |
-| D | Debugging repeats the failed test, and then confirmation testing finds its cause | Wrong. Finding the cause is part of debugging. |
+| D | Confirmation testing fixes the cause, and then debugging checks the fix | Wrong. The two activities are mixed up. |
 
 **Main explanation:** Typical debugging steps are: reproduce the failure, find the cause (diagnosis) and fix it. After that, confirmation testing checks the fix, and regression testing looks for side effects.
 
@@ -54,10 +54,10 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 | | Option | Explanation |
 |---|---|---|
-| A | It moves the legal responsibility from the company to the testers | Wrong. The company stays responsible. |
+| ✅ A | It helps the company to meet a legal requirement | Correct. Testing can be needed for contracts, laws or standards. |
 | B | It makes an independent review of the app unnecessary | Wrong. Testing does not replace other checks that a law asks for. |
-| ✅ C | It helps the company to meet a legal requirement | Correct. Testing can be needed for contracts, laws or standards. |
-| D | It proves that patients can never be harmed by the app | Wrong. Testing lowers the risk. It cannot prove that no harm is possible. |
+| C | It proves that patients can never be harmed by the app | Wrong. Testing lowers the risk. It cannot prove that no harm is possible. |
+| D | It moves the legal responsibility from the company to the testers | Wrong. The company stays responsible. |
 
 **Main explanation:** Testing may be required to meet contractual or legal requirements, or to follow regulatory standards.
 
@@ -75,10 +75,10 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 | | Option | Explanation |
 |---|---|---|
-| A | Testing and QA are two names for the same group of activities | Wrong. They are different, although both help quality. |
+| A | Testing prevents defects, and QA corrects them in the product | Wrong. Correcting the product is not the task of QA. |
 | B | Testing is done by testers, and QA is done by developers only | Wrong. QA is a responsibility of everyone in a project. |
 | ✅ C | Testing looks at the product, and QA looks at the processes behind it | Correct. Testing is a form of quality control. QA improves and checks how people work. |
-| D | Testing prevents defects, and QA corrects them in the product | Wrong. Correcting the product is not the task of QA. |
+| D | Testing and QA are two names for the same group of activities | Wrong. They are different, although both help quality. |
 
 **Main explanation:** Quality control, for example testing, is product-oriented and corrective. Quality assurance is process-oriented and preventive.
 
@@ -104,10 +104,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | 1D, 2B, 3C, 4A | Wrong. The mistake of a person is the error (1). The wrong text is the defect (2). |
-| B | 1A, 2D, 3C, 4B | Wrong. The long hours are the deeper reason (4). The mistake itself is the error (1). |
+| ✅ A | 1B, 2D, 3C, 4A | Correct. A person makes an error, it puts a defect into a work product, and the user sees a failure. The long hours are the root cause. |
+| B | 1D, 2B, 3C, 4A | Wrong. The mistake of a person is the error (1). The wrong text is the defect (2). |
 | C | 1B, 2C, 3D, 4A | Wrong. The wrong text is a defect (2). What the user sees is a failure (3). |
-| ✅ D | 1B, 2D, 3C, 4A | Correct. A person makes an error, it puts a defect into a work product, and the user sees a failure. The long hours are the root cause. |
+| D | 1A, 2D, 3C, 4B | Wrong. The long hours are the deeper reason (4). The mistake itself is the error (1). |
 
 **Main explanation:** Error (mistake of a person) → defect (in a work product) → failure (wrong behavior). The root cause is the basic reason, for example stress.
 
@@ -146,10 +146,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Comparing the actual results with the expected results | Correct. This happens while the tests run, and differences are reported. |
-| B | Installing the test environment and checking it | Wrong. This belongs to test implementation. |
-| C | Deciding which test data the test cases will need | Wrong. This belongs to test design. |
-| D | Giving each test condition a priority | Wrong. This belongs to test analysis. |
+| A | Installing the test environment and checking it | Wrong. This belongs to test implementation. |
+| ✅ B | Comparing the actual results with the expected results | Correct. This happens while the tests run, and differences are reported. |
+| C | Giving each test condition a priority | Wrong. This belongs to test analysis. |
+| D | Deciding which test data the test cases will need | Wrong. This belongs to test design. |
 
 **Main explanation:** Test execution means running the tests by the schedule, comparing the results, logging them, analyzing anomalies and reporting them.
 
@@ -168,10 +168,10 @@ D. Defect
 | | Option | Explanation |
 |---|---|---|
 | ✅ A | Prioritized test conditions | Correct. Test analysis defines and prioritizes what to test. |
-| ✅ B | Reports about defects in the test basis | Correct. Problems in the requirements are found during analysis and reported. |
-| C | Test data and test scripts | Wrong. They come from test implementation. |
-| D | The test completion report | Wrong. It comes from test completion. |
-| E | The test execution schedule | Wrong. It comes from test implementation. |
+| B | Test data and test scripts | Wrong. They come from test implementation. |
+| C | The test completion report | Wrong. It comes from test completion. |
+| D | The test execution schedule | Wrong. It comes from test implementation. |
+| ✅ E | Reports about defects in the test basis | Correct. Problems in the requirements are found during analysis and reported. |
 
 **Main explanation:** Test analysis produces test conditions, for example acceptance criteria, and defect reports about the test basis, if the defects are not fixed directly.
 
@@ -189,9 +189,9 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | In a sequential model, testers take part only after the code is ready | Wrong. Testers can review requirements and design tests in the early phases. |
-| B | In an iterative model, static testing is not needed anymore | Wrong. Static and dynamic testing can both be done in each iteration. |
-| ✅ C | In a sequential model, dynamic testing usually starts later than static testing | Correct. Code is usually created in the later phases, so dynamic tests cannot run early. |
+| ✅ A | In a sequential model, dynamic testing usually starts later than static testing | Correct. Code is usually created in the later phases, so dynamic tests cannot run early. |
+| B | In a sequential model, testers take part only after the code is ready | Wrong. Testers can review requirements and design tests in the early phases. |
+| C | In an iterative model, static testing is not needed anymore | Wrong. Static and dynamic testing can both be done in each iteration. |
 | D | In an iterative model, regression testing is done once at the end | Wrong. Frequent changes need fast feedback and frequent regression testing. |
 
 **Main explanation:** The lifecycle has an effect on the scope and timing of tests, the level of detail of documents, the techniques, the automation and the role of a tester.
@@ -210,9 +210,9 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | For each test level, the same test objectives are used | Wrong. Each level should have specific and different objectives. |
+| A | For each work product, testers wait for the final version | Wrong. Testers should review drafts as soon as they are available. |
 | B | For each test level, analysis begins when the code is ready | Wrong. Test analysis and design begin in the matching development phase. |
-| C | For each work product, testers wait for the final version | Wrong. Testers should review drafts as soon as they are available. |
+| C | For each test level, the same test objectives are used | Wrong. Each level should have specific and different objectives. |
 | ✅ D | For each development activity, there is a matching test activity | Correct. Every development activity is then checked for quality. |
 
 **Main explanation:** Good practices: a test activity for each development activity, specific objectives for each level, early test analysis and design, and early reviews of drafts.
@@ -231,9 +231,9 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | Regression testing | Wrong. This checks existing functions after a change. |
-| B | Exploratory testing | Wrong. Tests are designed while they are run. |
-| C | TDD | Wrong. TDD writes tests that direct the coding, usually at component level. |
+| A | TDD | Wrong. TDD writes tests that direct the coding, usually at component level. |
+| B | Regression testing | Wrong. This checks existing functions after a change. |
+| C | Exploratory testing | Wrong. Tests are designed while they are run. |
 | ✅ D | ATDD | Correct. The tests come from the acceptance criteria and are written before that part is built. |
 
 **Main explanation:** TDD, ATDD and BDD are test-first approaches. ATDD derives the tests from acceptance criteria. BDD describes behavior with simple language, often Given/When/Then.
@@ -253,8 +253,8 @@ D. Defect
 | | Option | Explanation |
 |---|---|---|
 | ✅ A | Manual tests can still be needed, especially from the user's point of view | Correct. Automation is part of DevOps, but it does not cover each need. |
-| B | This is right, as soon as the pipeline runs regression tests | Wrong. Regression tests do not answer all questions about the product. |
-| C | Manual tests are needed, because a pipeline can run component tests only | Wrong. A pipeline can also run API tests, UI tests and non-functional tests. |
+| B | Manual tests are needed, because a pipeline can run component tests only | Wrong. A pipeline can also run API tests, UI tests and non-functional tests. |
+| C | This is right, as soon as the pipeline runs regression tests | Wrong. Regression tests do not answer all questions about the product. |
 | D | This is right, if the developers write the automated tests | Wrong. The author of the tests does not change this. |
 
 **Main explanation:** DevOps brings fast feedback and less repetitive manual work. Manual testing, especially from the user's perspective, can still be needed.
@@ -273,10 +273,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | Acceptance testing | Wrong. It checks if the system is ready and meets the business needs of the users. |
-| ✅ B | System integration testing | Correct. It tests the interfaces between the system under test and other systems or services. |
-| C | Component integration testing | Wrong. It tests interfaces between components inside one system. |
-| D | System testing | Wrong. It looks at the behavior of the whole system, not mainly at the connection to others. |
+| A | Component integration testing | Wrong. It tests interfaces between components inside one system. |
+| B | System testing | Wrong. It looks at the behavior of the whole system, not mainly at the connection to others. |
+| ✅ C | System integration testing | Correct. It tests the interfaces between the system under test and other systems or services. |
+| D | Acceptance testing | Wrong. It checks if the system is ready and meets the business needs of the users. |
 
 **Main explanation:** Look at the test object. Here it is the interface to an external system.
 
@@ -294,10 +294,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | To check if users accept the new login page | Wrong. This would be part of acceptance testing. |
+| A | To check that the login defect is solved | Wrong. This would be confirmation testing with the failing login case. |
 | B | To find out why the login failed before the fix | Wrong. This is the diagnosis step of debugging. |
-| ✅ C | To check that the fix had no bad effect on other parts | Correct. This is regression testing. |
-| D | To check that the login defect is solved | Wrong. This would be confirmation testing with the failing login case. |
+| C | To check if users accept the new login page | Wrong. This would be part of acceptance testing. |
+| ✅ D | To check that the fix had no bad effect on other parts | Correct. This is regression testing. |
 
 **Main explanation:** Regression testing confirms that a change did not harm other parts. Confirmation testing checks the fix itself.
 
@@ -315,10 +315,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | Source code and running programs | Wrong. Static testing does not run the program. |
+| A | Final documents, but not drafts | Wrong. Early drafts are a good moment for static testing. |
 | B | Requirements and designs, but not testware | Wrong. Test plans, test cases and test charters can be examined too. |
-| ✅ C | Requirements, test cases and source code | Correct. Almost any work product that people can read and understand can be examined. |
-| D | Final documents, but not drafts | Wrong. Early drafts are a good moment for static testing. |
+| C | Source code and running programs | Wrong. Static testing does not run the program. |
+| ✅ D | Requirements, test cases and source code | Correct. Almost any work product that people can read and understand can be examined. |
 
 **Main explanation:** Almost any work product can be examined with static testing. Exceptions are products that are hard for people to interpret and should not be analyzed by tools.
 
@@ -336,10 +336,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | Both problems could be measured better in a review | Wrong. Speed under load needs a dynamic test. |
+| A | Both problems are failures | Wrong. The unused code is a defect in the code. Nobody can see a failure from it. |
 | ✅ B | Each problem was found with a suitable method | Correct. Code that never runs is visible in static testing. Speed can be measured only when the software runs. |
 | C | Both problems could be found only by running the software | Wrong. A dynamic test cannot reach code that never runs. |
-| D | Both problems are failures | Wrong. The unused code is a defect in the code. Nobody can see a failure from it. |
+| D | Both problems could be measured better in a review | Wrong. Speed under load needs a dynamic test. |
 
 **Main explanation:** Static and dynamic testing complement each other. Static testing finds defects directly. Dynamic testing causes failures, and the defects are found after that.
 
@@ -357,10 +357,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | Review initiation | Wrong. This is at the beginning: everyone gets access and knows the role. |
-| B | Individual review | Wrong. Here each reviewer examines the work product alone. |
-| C | Planning | Wrong. Here the exit criteria are defined, not checked. |
-| ✅ D | Fixing and reporting | Correct. It is the last activity. The work product can be accepted when the exit criteria are met. |
+| ✅ A | Fixing and reporting | Correct. It is the last activity. The work product can be accepted when the exit criteria are met. |
+| B | Planning | Wrong. Here the exit criteria are defined, not checked. |
+| C | Review initiation | Wrong. This is at the beginning: everyone gets access and knows the role. |
+| D | Individual review | Wrong. Here each reviewer examines the work product alone. |
 
 **Main explanation:** The five activities are: planning, review initiation, individual review, communication and analysis, and fixing and reporting.
 
@@ -378,10 +378,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | Scribe | Wrong. This role records the anomalies and decisions. |
-| B | Manager | Wrong. This role decides what is reviewed and provides the resources. |
+| A | Manager | Wrong. This role decides what is reviewed and provides the resources. |
+| ✅ B | Moderator | Correct. This role leads the discussion, watches the time and makes it safe to speak. |
 | C | Author | Wrong. This role answers questions and fixes the work product. |
-| ✅ D | Moderator | Correct. This role leads the discussion, watches the time and makes it safe to speak. |
+| D | Scribe | Wrong. This role records the anomalies and decisions. |
 
 **Main explanation:** The moderator (facilitator) ensures the effective running of review meetings, including mediation and time management.
 
@@ -400,8 +400,8 @@ D. Defect
 | | Option | Explanation |
 |---|---|---|
 | A | The test cases stay the same when the code is written again | Wrong. This is a property of black-box tests. |
-| ✅ B | The test cases depend on how the software is designed or coded | Correct. They are based on the internal structure. |
-| C | The test cases are based mainly on the experience of the tester | Wrong. This describes experience-based techniques. |
+| B | The test cases are based mainly on the experience of the tester | Wrong. This describes experience-based techniques. |
+| ✅ C | The test cases depend on how the software is designed or coded | Correct. They are based on the internal structure. |
 | D | The test cases can be finished before the design exists | Wrong. They need the design or the implementation. |
 
 **Main explanation:** White-box techniques analyze the internal structure and processing. So the test cases can be created only after the design or the implementation of the test object.
@@ -429,9 +429,9 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | 30, 31, 121, 600, 601 | Wrong. All partitions are covered, but 121 and 600 are in the same one. Four tests are enough. |
-| ✅ B | 15, 60, 300, 700 | Correct. One value from each of the four partitions. |
-| C | 15, 60, 300 | Wrong. The partition "601 or more" is missing. |
+| ✅ A | 15, 60, 300, 700 | Correct. One value from each of the four partitions. |
+| B | 15, 60, 300 | Wrong. The partition "601 or more" is missing. |
+| C | 30, 31, 121, 600, 601 | Wrong. All partitions are covered, but 121 and 600 are in the same one. Four tests are enough. |
 | D | 1, 30, 120, 600 | Wrong. 1 and 30 are in the same partition, and "601 or more" is missing. |
 
 **Main explanation:** One value per partition is enough for 100% coverage. More values from the same partition add no coverage.
@@ -457,10 +457,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | 0 and 26 | Correct. They are the closest neighbors in the invalid partitions. |
-| B | 2 and 26 | Wrong. 2 is in the same partition as 1. The value 0 is missing. |
-| C | 0 and 24 | Wrong. 24 is in the same partition as 25. The value 26 is missing. |
-| D | 2 and 24 | Wrong. These neighbors are needed for 3-value BVA, but not for 2-value BVA. |
+| A | 2 and 24 | Wrong. These neighbors are needed for 3-value BVA, but not for 2-value BVA. |
+| B | 0 and 24 | Wrong. 24 is in the same partition as 25. The value 26 is missing. |
+| ✅ C | 0 and 26 | Correct. They are the closest neighbors in the invalid partitions. |
+| D | 2 and 26 | Wrong. 2 is in the same partition as 1. The value 0 is missing. |
 
 **Main explanation:** 2-value BVA needs each boundary value and its closest neighbor in the next partition.
 
@@ -493,10 +493,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | No receipt, returned after 10 days | Wrong. R3 covers this customer. |
-| B | Receipt, returned after 10 days | Wrong. R1 covers this customer. |
-| C | Receipt, returned after 45 days | Wrong. R2 covers this customer. |
-| ✅ D | No receipt, returned after 45 days | Correct. No column has F in both condition rows. The team must ask what should happen. |
+| ✅ A | No receipt, returned after 45 days | Correct. No column has F in both condition rows. The team must ask what should happen. |
+| B | Receipt, returned after 45 days | Wrong. R2 covers this customer. |
+| C | Receipt, returned after 10 days | Wrong. R1 covers this customer. |
+| D | No receipt, returned after 10 days | Wrong. R3 covers this customer. |
 
 **Main explanation:** Decision tables help to find gaps. With two yes/no conditions there are four combinations, but the table has only three rules.
 
@@ -558,8 +558,8 @@ D. Defect
 |---|---|---|
 | A | Some requirements have never been built in the code | Wrong. Statement coverage does not look at requirements. |
 | B | One quarter of the decisions gave a wrong result | Wrong. The number is about statements, not about wrong results. |
-| ✅ C | Some code has never been executed by these tests | Correct. 30 of 40 is 75%, so 10 statements were not run. |
-| D | One quarter of the tests have failed in this run | Wrong. Coverage says nothing about passed or failed tests. |
+| C | One quarter of the tests have failed in this run | Wrong. Coverage says nothing about passed or failed tests. |
+| ✅ D | Some code has never been executed by these tests | Correct. 30 of 40 is 75%, so 10 statements were not run. |
 
 **Main explanation:** Statement coverage is executed statements ÷ all executable statements. Here it is 75%. Defects in the other 25% cannot be found by these tests.
 
@@ -577,10 +577,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | A way to test without comparing the results with expected results | Wrong. Each test needs an expected result. |
-| B | A guarantee that all failures in production are prevented | Wrong. No technique can guarantee this. |
-| C | A list of the requirements that users have forgotten to mention | Wrong. White-box tests do not know the needs of the users. |
-| ✅ D | A measure of how much of the code the tests have executed | Correct. This measure helps to design more tests and raises the trust in the code. |
+| A | A list of the requirements that users have forgotten to mention | Wrong. White-box tests do not know the needs of the users. |
+| ✅ B | A measure of how much of the code the tests have executed | Correct. This measure helps to design more tests and raises the trust in the code. |
+| C | A guarantee that all failures in production are prevented | Wrong. No technique can guarantee this. |
+| D | A way to test without comparing the results with expected results | Wrong. Each test needs an expected result. |
 
 **Main explanation:** Black-box testing alone gives no measure of the actual code coverage. White-box coverage gives an objective measure.
 
@@ -598,10 +598,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Error guessing | Correct. She uses her knowledge of earlier failures to choose the tests. |
+| A | Each Choice testing | Wrong. She does not use each partition of several fields. |
 | B | State transition testing | Wrong. She does not look at states and events. |
-| C | Decision table testing | Wrong. She does not combine conditions and actions. |
-| D | Each Choice testing | Wrong. She does not use each partition of several fields. |
+| ✅ C | Error guessing | Correct. She uses her knowledge of earlier failures to choose the tests. |
+| D | Decision table testing | Wrong. She does not combine conditions and actions. |
 
 **Main explanation:** Error guessing is based on the knowledge of the tester: how the application worked before, which errors are typical, and which failures happened in similar applications.
 
@@ -619,11 +619,11 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | High-level checklists can lead to different tests by different testers | Correct. This can raise the coverage, but it lowers the repeatability. |
-| B | Checklists should stay the same, to make results comparable | Wrong. They should be updated, based on defect analysis. |
-| ✅ C | Checklists can support functional and non-functional testing | Correct. For example, a list for usability checks. |
-| D | Checklists should contain the exit criteria of the test level | Wrong. Entry and exit criteria belong in the test plan. |
-| E | Checklists should list everything that a tool can check | Wrong. Such checks should be automated instead. |
+| ✅ A | Checklists can support functional and non-functional testing | Correct. For example, a list for usability checks. |
+| B | Checklists should contain the exit criteria of the test level | Wrong. Entry and exit criteria belong in the test plan. |
+| C | Checklists should list everything that a tool can check | Wrong. Such checks should be automated instead. |
+| D | Checklists should stay the same, to make results comparable | Wrong. They should be updated, based on defect analysis. |
+| ✅ E | High-level checklists can lead to different tests by different testers | Correct. This can raise the coverage, but it lowers the repeatability. |
 
 **Main explanation:** Checklist items are test conditions, often written as questions. They should be easy to check, and the list should be kept up to date and not too long.
 
@@ -641,10 +641,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | It is a test charter for an exploratory session | Wrong. A charter gives the objectives of a session. |
-| ✅ B | It is a scenario-oriented acceptance criterion | Correct. Given/When/Then is the typical form of this format. |
+| A | It is the "card" part of a user story | Wrong. The card describes who wants what and why. |
+| B | It is a test charter for an exploratory session | Wrong. A charter gives the objectives of a session. |
 | C | It is a rule-oriented acceptance criterion | Wrong. Rules are written as a list, or as a table of inputs and outputs. |
-| D | It is the "card" part of a user story | Wrong. The card describes who wants what and why. |
+| ✅ D | It is a scenario-oriented acceptance criterion | Correct. Given/When/Then is the typical form of this format. |
 
 **Main explanation:** The two common formats are scenario-oriented (Given/When/Then) and rule-oriented (checklist or input/output table).
 
@@ -671,9 +671,9 @@ D. Defect
 | | Option | Explanation |
 |---|---|---|
 | A | Use the pet filter and then clear it: the page shows 5 hotels | Wrong. After clearing, AC3 says that the full list is shown. |
-| B | Use the pet filter: the page shows 12 hotels | Wrong. AC1 says that only the 5 hotels that allow pets are shown. |
-| C | Use a filter without results: the page shows an empty list and no message | Wrong. AC2 asks for a message. |
-| ✅ D | Use the pet filter and then clear it: the page shows 12 hotels | Correct. This is AC3 after AC1. |
+| ✅ B | Use the pet filter and then clear it: the page shows 12 hotels | Correct. This is AC3 after AC1. |
+| C | Use the pet filter: the page shows 12 hotels | Wrong. AC1 says that only the 5 hotels that allow pets are shown. |
+| D | Use a filter without results: the page shows an empty list and no message | Wrong. AC2 asks for a message. |
 
 **Main explanation:** Acceptance tests are examples. Each expected result must follow from the criteria and the data.
 
@@ -699,9 +699,9 @@ D. Defect
 | | Option | Explanation |
 |---|---|---|
 | A | In the test cases | Wrong. They contain inputs, steps and expected results. |
-| ✅ B | In the test plan | Correct. The test approach in the plan contains this information. |
-| C | In the test log | Wrong. It records what happened during test execution. |
-| D | In the defect reports | Wrong. They describe single problems. |
+| B | In the defect reports | Wrong. They describe single problems. |
+| ✅ C | In the test plan | Correct. The test approach in the plan contains this information. |
+| D | In the test log | Wrong. It records what happened during test execution. |
 
 **Main explanation:** A test plan shows how the testing will follow the test strategy, or explains why it will deviate from it.
 
@@ -788,10 +788,10 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Q2 | Correct. Business facing, and it supports the team. |
-| B | Q3 | Wrong. Business facing, but it critiques the product, for example exploratory testing. |
-| C | Q4 | Wrong. Technology facing and critiques the product, for example performance tests. |
-| D | Q1 | Wrong. Technology facing and supports the team, for example component tests. |
+| A | Q1 | Wrong. Technology facing and supports the team, for example component tests. |
+| ✅ B | Q2 | Correct. Business facing, and it supports the team. |
+| C | Q3 | Wrong. Business facing, but it critiques the product, for example exploratory testing. |
+| D | Q4 | Wrong. Technology facing and critiques the product, for example performance tests. |
 
 **Main explanation:** Q2 contains functional tests, examples, user story tests, UX prototypes, API tests and simulations. They check the acceptance criteria.
 
@@ -810,9 +810,9 @@ D. Defect
 | | Option | Explanation |
 |---|---|---|
 | A | Likelihood is for product risks, and impact is for project risks | Wrong. Both factors are used for both types of risks. |
-| ✅ B | Likelihood is how probable the event is, and impact is the harm it causes | Correct. Together they give the risk level. |
-| C | Likelihood is the number of open defects, and impact is their priority | Wrong. Defects already exist. A risk is about a possible future event. |
-| D | Likelihood is the harm of the event, and impact is how often it is tested | Wrong. Harm is the impact. Testing frequency is not part of it. |
+| B | Likelihood is the number of open defects, and impact is their priority | Wrong. Defects already exist. A risk is about a possible future event. |
+| C | Likelihood is the harm of the event, and impact is how often it is tested | Wrong. Harm is the impact. Testing frequency is not part of it. |
+| ✅ D | Likelihood is how probable the event is, and impact is the harm it causes | Correct. Together they give the risk level. |
 
 **Main explanation:** Risk likelihood is a probability greater than 0 and less than 1. Risk impact describes the consequences.
 
@@ -830,9 +830,9 @@ D. Defect
 
 | | Option | Explanation |
 |---|---|---|
-| A | "The map supplier may stop its service" is a product risk, because users need the map | Wrong. A supplier problem is a project risk. |
-| B | "The budget may be cut in March" is a product risk, because fewer features are built | Wrong. Budget cuts are an organizational issue, so this is a project risk. |
-| C | "The app may crash at night" is a project risk, because the team has to fix it | Wrong. A crash is about product quality. |
+| A | "The app may crash at night" is a project risk, because the team has to fix it | Wrong. A crash is about product quality. |
+| B | "The map supplier may stop its service" is a product risk, because users need the map | Wrong. A supplier problem is a project risk. |
+| C | "The budget may be cut in March" is a product risk, because fewer features are built | Wrong. Budget cuts are an organizational issue, so this is a project risk. |
 | ✅ D | "The app may show a wrong price" is a product risk, because it is about the quality of the app | Correct. Wrong calculations are a typical product risk. |
 
 **Main explanation:** Ask what the risk is about: the quality of the product, or the management and control of the project.
@@ -852,9 +852,9 @@ D. Defect
 | | Option | Explanation |
 |---|---|---|
 | A | It gives developers the steps to reproduce each open defect | Wrong. This is the purpose of defect reports. |
-| B | It gives the detailed steps and data for the next tests | Wrong. This is in the test cases and test procedures. |
-| ✅ C | It gives information for changes of the schedule, the people or the plan | Correct. Progress reports support the ongoing control of testing. |
-| D | It gives the final evaluation of the product when a project is over | Wrong. This is a purpose of the test completion report. |
+| ✅ B | It gives information for changes of the schedule, the people or the plan | Correct. Progress reports support the ongoing control of testing. |
+| C | It gives the final evaluation of the product when a project is over | Wrong. This is a purpose of the test completion report. |
+| D | It gives the detailed steps and data for the next tests | Wrong. This is in the test cases and test procedures. |
 
 **Main explanation:** Test progress reports are written regularly. They must contain enough information to change the plan when this is needed.
 
@@ -879,8 +879,8 @@ Which statements are correct?
 |---|---|---|
 | A | i, ii and iii | Wrong. Statement ii is not CM. Stakeholders set the priority of defects. |
 | ✅ B | i, iii and iv | Correct. They describe identification, change control and the scope of CM. |
-| C | iii and iv | Wrong. Statement i is correct too. |
-| D | ii and iv | Wrong. Statement ii is not CM, and i and iii are missing. |
+| C | ii and iv | Wrong. Statement ii is not CM, and i and iii are missing. |
+| D | iii and iv | Wrong. Statement i is correct too. |
 
 **Main explanation:** CM identifies, controls and tracks work products such as test plans, test cases, scripts, results and environments. It supports traceability and the reproduction of earlier results.
 
@@ -909,10 +909,10 @@ Which statements are correct?
 
 | | Option | Explanation |
 |---|---|---|
-| A | Title | Wrong. It names the problem and the place. |
-| ✅ B | Steps to reproduce | Correct. "Do some searches" is not exact. The developer needs the search words and the order of the steps. |
-| C | Environment | Wrong. The device, the system version and the app version are there. |
-| D | Expected result | Wrong. It is clear: the list of results appears. |
+| A | Environment | Wrong. The device, the system version and the app version are there. |
+| B | Expected result | Wrong. It is clear: the list of results appears. |
+| ✅ C | Steps to reproduce | Correct. "Do some searches" is not exact. The developer needs the search words and the order of the steps. |
+| D | Title | Wrong. It names the problem and the place. |
 
 **Main explanation:** A defect report must help the reader to reproduce and solve the problem. Exact steps and test data are needed for this.
 
@@ -937,9 +937,9 @@ Which statements are correct?
 | | Option | Explanation |
 |---|---|---|
 | A | Coverage tool | Wrong. It shows which code the tests have executed. |
-| B | Test design tool | Wrong. It helps to create test cases and test data. |
-| ✅ C | Test management tool | Correct. It supports the management of requirements, tests and defects, and their links. |
-| D | Static analysis tool | Wrong. It checks code without running it. |
+| B | Static analysis tool | Wrong. It checks code without running it. |
+| C | Test design tool | Wrong. It helps to create test cases and test data. |
+| ✅ D | Test management tool | Correct. It supports the management of requirements, tests and defects, and their links. |
 
 **Main explanation:** Test management tools increase the efficiency of the test process, because they manage requirements, tests, defects and configuration.
 
@@ -957,10 +957,10 @@ Which statements are correct?
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Relying too much on the tool and not thinking critically | Correct. Automated checks see only what they were written for. People still have to think and look. |
-| B | Needing more time than planned to write the test scripts | Wrong. The scripts are finished, and they all run. |
-| C | Using an open-source tool that nobody updates anymore | Wrong. The story does not say anything about updates of the tool. |
-| D | Choosing a tool that does not work with the platform | Wrong. The checks run without problems on this platform. |
+| A | Choosing a tool that does not work with the platform | Wrong. The checks run without problems on this platform. |
+| B | Using an open-source tool that nobody updates anymore | Wrong. The story does not say anything about updates of the tool. |
+| C | Needing more time than planned to write the test scripts | Wrong. The scripts are finished, and they all run. |
+| ✅ D | Relying too much on the tool and not thinking critically | Correct. Automated checks see only what they were written for. People still have to think and look. |
 
 **Main explanation:** A typical risk of test automation is to rely on a tool too much, for example to ignore the need for human critical thinking.
 
