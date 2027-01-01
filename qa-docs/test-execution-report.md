@@ -292,12 +292,11 @@ First pass results before fixes: unit 8/9 passed (BUG-001), browser 39/43 then 4
 
 ### BUG-007 — A slow page replaced the page that the user opened next
 - **Severity / Priority:** Medium / Medium
-- **Found by:** TC-NAV-001, run 13. Also on the published site
 - **Steps:** use a slow connection. Open My Progress. Before it has loaded, open Official Resources.
 - **Actual result:** the address shows Official Resources, but a moment later the page shows My Progress. The same could close a quiz that was just opened.
 - **Expected result:** the last page that the user opened stays open.
 - **Fix:** each page visit has a number. Data for an old visit is ignored (`app.js`, `load`).
-- **Retest:** TC-NAV-001 passed. **Status: Fixed on the draft branch, not published yet.**
+- **Retest:** `tests/e2e_navigation.py` fails without the fix and passes with it. **Status: Fixed.**
 
 ## Not run yet (manual)
 See "Known manual testing limitations (v1.0)" above.

@@ -1,4 +1,4 @@
-"""Mock exam preview for reviewers, and pages that are slow to load.
+"""Mock exams.
 
   python3 -m http.server 8000 --directory docs &
   python3 tests/e2e_mock.py
@@ -7,7 +7,6 @@ import json
 import os
 import re
 import sys
-import time
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get("BASE_URL", "http://localhost:8000/")
@@ -102,25 +101,6 @@ with sync_playwright() as p:
     check("TC-MOCK-013", "after 60 minutes the exam is submitted", "Time is up" in page.locator("#quiz-area").inner_text())
     page.close()
 
-    # Slow connection: the visitor opens My Progress and then goes to Resources before it has loaded.
-    page = browser.new_page()
-
-    def slow(route):
-        if "chapter-0" in route.request.url and "questions" not in route.request.url:
-            time.sleep(1)
-        route.continue_()
-
-    page.route("**/data/*.json", slow)
-    page.goto(BASE + "#/resources")
-    page.wait_for_selector("h1:has-text('Official Resources')")
-    page.evaluate("location.hash = '#/progress'")
-    page.wait_for_timeout(100)
-    page.evaluate("location.hash = '#/resources'")
-    page.wait_for_timeout(4500)
-    check("TC-NAV-001", "an old page that loads late does not replace the new page", page.locator("h1").inner_text() == "Official Resources", page.locator("h1").inner_text())
-    page.evaluate("location.hash = '#/progress'")
-    page.wait_for_selector("#progress-table", timeout=8000)
-    check("TC-NAV-001", "the slow page still opens when the visitor goes back", True)
     browser.close()
 
 print("\n%s" % ("ALL PASSED" if not failed else "FAILED: " + ", ".join(failed)))
