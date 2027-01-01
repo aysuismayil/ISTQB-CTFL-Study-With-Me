@@ -17,12 +17,12 @@ I'm studying for the exam right now. **I have not taken or passed it yet.** I'll
 > **Start here:** open the website, then go to **Chapter 01 — Fundamentals of Testing**.
 
 What you can do there:
-- 📘 Read **Chapter 01 — Fundamentals of Testing** in simple English, with real QA examples (login, checkout, Jira, Postman)
-- ✅ Practice with **120 original interactive questions** (40 per chapter) in Study Mode or Exam Mode, with an explanation for every answer
+<!-- status:features -->
+- 📘 Read **Chapters 01–03** in simple English, with real QA examples
+- ✅ Practice with **120 original interactive questions** in Study Mode or Exam Mode, with an explanation for every answer
 - 📈 Track your own progress (local for guests, synced when signed in)
 - 🎯 Follow the roadmap to the four official ISTQB sample exams
-
-**New chapters, practical examples, and quizzes will be added regularly.** Chapters 01–03 are available; Chapters 04–06 are Coming Soon.
+<!-- /status -->
 
 ---
 
@@ -45,19 +45,27 @@ An interactive, beginner-friendly study site built from this repo.
 6. Always read the official syllabus too. The site helps you learn. It does not replace the syllabus.
 
 ### Available Chapters
+<!-- status:chapters -->
 | Chapter | Exam questions* | Status |
 |---|---|---|
 | 01 — Fundamentals of Testing | 8 | ✅ Available — lessons 1.1–1.5 and 40 practice questions |
-| 02 — Testing Throughout the SDLC | 6 | ✅ Available — lessons 2.1–2.3 and 40 practice questions |
+| 02 — Testing Throughout the Software Development Lifecycle | 6 | ✅ Available — lessons 2.1–2.3 and 40 practice questions |
 | 03 — Static Testing | 4 | ✅ Available — lessons 3.1–3.2 and 40 practice questions |
 | 04 — Test Analysis and Design | 11 | Coming Soon |
 | 05 — Managing the Test Activities | 9 | Coming Soon |
 | 06 — Test Tools | 2 | Coming Soon |
 | **Total** | **40** | |
+<!-- /status -->
 
 \* Source: ISTQB Exam Structures & Rules Tables v1.21 (CTFL v4.0 table).
 
-**Review status:** the content of Chapters 01–03 was compared with the official Syllabus v4.0.1. An independent coach review is still pending, so these questions are **not independently validated yet**. The goal is full syllabus coverage, tracked in the [Learning Objective Coverage Matrix](qa-docs/lo-coverage-matrix.md).
+**Review status**
+
+<!-- status:review -->
+All questions and lessons were checked against the official Syllabus v4.0.1 with AI support. An independent coach has **not approved Chapters 01–03 yet**. The website shows the review status after each question.
+<!-- /status -->
+
+The goal is full syllabus coverage, tracked in the [Learning Objective Coverage Matrix](qa-docs/lo-coverage-matrix.md).
 
 ### Interactive Quiz Instructions
 - **Study Mode:** one question at a time. Submit to see right away if you're correct (green) or not (red), with an explanation for every option and the syllabus section.
@@ -65,7 +73,7 @@ An interactive, beginner-friendly study site built from this repo.
 - Multiple-answer questions tell you how many answers to pick ("Select TWO answers").
 - Chapter quizzes are **practice**, not full mock exams. The official A–D sample exams are linked below (40 questions each, 60 minutes, official pass mark 26/40). My personal readiness target of 34/40 is shown separately. It is not an official rule.
 - All questions are **original and unofficial**. Public quizzes show only questions with status **Verified**. Here this means "checked against the syllabus", not "approved by an independent reviewer".
-- Changed questions are marked in the quiz and stay in the [coach review pack](qa-docs/coach-review/) until a person confirms them. See the [quality standard](qa-docs/question-quality-standard.md).
+- After each answer, the site says if an independent reviewer has approved the question. Open items are in the [coach review pack](qa-docs/coach-review/). See the [quality standard](qa-docs/question-quality-standard.md).
 
 **For reviewers:** open the site with `?review=1` at the end of the URL (for example `.../ISTQB-CTFL-Study-With-Me/?review=1#/quizzes`) to preview Draft questions. Use `?review=0` to turn it off.
 
@@ -88,10 +96,12 @@ An interactive, beginner-friendly study site built from this repo.
 - The sample exam links and answer keys are available from the [official ISTQB CTFL page](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/).
 
 ### Content Verification
-Chapter 01 lessons and the original 35 practice questions, all 64 learning objectives and K-levels, printed page numbers, and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Chapter 01 now has five additional original questions, bringing its quiz to 40. Chapter 02 has three lessons and 40 original questions covering its ten learning objectives. Chapter 03 has two lessons and 40 original questions covering its eight learning objectives. Details: [content verification report](qa-docs/content-verification-report.md).
+All 64 learning objectives and K-levels, the printed page numbers and the exam question split were checked against the official **Syllabus v4.0.1** and **Exam Structures & Rules Tables v1.21**. Details: [content verification report](qa-docs/content-verification-report.md). There are two different reviews: a check with AI support, and the approval of an independent coach. The [coach review pack](qa-docs/coach-review/) shows what is approved and what is still open.
 
 ### Release Plan
-The website is released step by step. **Chapters 01, 02 and 03 are available now**. Chapters 04–06 stay Coming Soon until they are written and verified. [Start Chapter 03](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/3).
+<!-- status:plan -->
+The website is released step by step. **Chapters 01–03 are available now.** Chapters 04–06 stay Coming Soon until an independent coach has approved them.
+<!-- /status -->
 
 ### Weekly Study Updates
 | Week | What I did |
@@ -229,7 +239,7 @@ Video lessons may follow an older syllabus. For exam terms, question formats, an
 | [docs/](docs/) | The study website (HTML, CSS, JavaScript, JSON data) for GitHub Pages |
 | [qa-docs/](qa-docs/) | My QA work for the website: test plan, test cases, RTM, bug template, execution report, LO coverage matrix |
 | [tests/](tests/) | Automated tests (unit tests and browser smoke tests) |
-| [tools/](tools/) | Small helper scripts (builds the LO coverage matrix) |
+| [tools/](tools/) | Helper scripts: question checks, review pack, release tool |
 | [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/) | Templates for bug reports, content corrections, and feature requests |
 
 ---
@@ -281,14 +291,16 @@ python3 -m http.server 8000 --directory docs
 Run the tests:
 ```bash
 npm test                      # unit tests (Node.js 18+)
-python3 tests/e2e_smoke.py    # browser tests (pip install playwright && playwright install chromium; server must be running)
+bash tests/run-browser-tests.sh   # all browser tests (pip install playwright && playwright install chromium)
 ```
 
 ## GitHub Pages Deployment
 
-The website is published with GitHub Pages from the **`main`** branch, **`/docs`** folder (Settings → Pages → Deploy from a branch). It went live on December 11, 2026.
+The website is published with GitHub Pages by the workflow [ci.yml](.github/workflows/ci.yml). It went live on December 11, 2026.
 
-Every change merged into `main` is published automatically within a few minutes. After each release, run the "After deploy" part of the [regression checklist](qa-docs/regression-checklist.md).
+Every pull request runs the unit tests and the browser tests in Chromium, Firefox and WebKit. A change is published only after it is merged into `main` and all tests have passed. Every Monday, the same workflow checks the live website.
+
+For a content release, follow the [release guide](qa-docs/release-guide.md).
 
 All paths in the site are relative, so it works under the repository name.
 

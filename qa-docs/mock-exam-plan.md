@@ -1,6 +1,6 @@
-# Plan: original mixed mock exams
+# Three original mock exams
 
-**Status:** plan and working preview. Visitors cannot open it. Reviewers can use `?review=1#/mock`.
+**Status:** Mock Exams 1, 2 and 3 are written (120 questions) and checked with AI support. An independent coach has not approved them yet, so visitors cannot open them. Reviewers can use `?review=1#/mock/mock-1` (also `mock-2` and `mock-3`).
 
 These exams are **unofficial**. The questions are original. The official ISTQB Sample Exams A–D stay separate: the site only links to them and never copies their questions or answers.
 
@@ -22,23 +22,22 @@ These exams are **unofficial**. The questions are original. The official ISTQB S
 - One learning objective is used only once in an exam.
 - Question types like in the official samples: mostly one answer of four, one to three questions with two answers of five, a few matching questions, tables and diagrams.
 
+- Each exam has a fixed set of 40 questions, so that results can be compared.
+- No question is a copy of a practice question. A script compares all 330 questions.
+- Each exam has two questions with two answers, and six questions with a table or a diagram.
+
 ## Report after the exam
 
-Ready in the preview: score, pass or not, time used, open questions, result per chapter and per K-level, learning objectives to study again, and a review of each question with explanations.
+Score, pass or not, time used, open questions, result per chapter and per K-level, learning objectives to study again, and a review of each question with explanations.
 
-## What the preview does now
+## Learning objectives
 
-It picks 40 questions from the 210 practice questions. This is good for testing the feature. It is not a real exam for someone who already knows the practice questions.
+The three exams use 63 of the 64 learning objectives. FL-5.1.2 is missing: the real structure has only one K1 question for Chapter 05 in each exam, but there are four K1 objectives. The practice quiz of Chapter 05 covers FL-5.1.2.
 
-## Next steps
+## Saving results
 
-| Step | Work | Needs |
-|---|---|---|
-| 1 | Coach review of Chapters 01–06 | Coach |
-| 2 | Write 40 **new** questions for Mock Exam 1, not used in the practice quizzes | Step 1 |
-| 3 | Automatic checks and a second calculation of every K3 answer | Step 2 |
-| 4 | Coach takes the exam with a timer and reviews it | Coach |
-| 5 | Decide if results are saved in My Progress. Account sync needs its own tests | Aysu |
-| 6 | Publish Mock Exam 1, then repeat for 2 and 3 | Aysu |
+A published mock exam saves its result in My Progress and syncs it like a quiz. A draft never saves anything.
 
-Three exams need 120 new questions. Each exam gets a fixed set, so that results can be compared.
+## Release
+
+See the [release guide](release-guide.md). A coach should also take each exam once with the timer, because a script cannot judge the real difficulty.

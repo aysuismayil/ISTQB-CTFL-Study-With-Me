@@ -2,7 +2,7 @@
 
 Made by `node tools/check-questions.js --report`. Do not edit by hand.
 
-Questions checked: 210. Errors: 0. Flags for a person: 204.
+Questions checked: 330. Errors: 0. Flags for a person: 330.
 
 ## Errors (block a release)
 
@@ -12,207 +12,333 @@ None.
 
 | Item | What to check |
 |---|---|
-| CH01-Q001 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q004 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q006 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q008 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q009 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q010 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q011 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q012 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q014 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q015 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q016 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q018 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q019 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q020 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q021 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q022 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q023 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q024 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q025 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q026 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q027 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q028 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q029 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q030 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q031 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q032 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q033 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q034 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q035 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q036 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q037 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q038 | Human review: Pending: a person must confirm the new wording. |
-| CH01-Q039 | Human review: Pending: a person must confirm the new explanation. |
-| CH01-Q040 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q001 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q002 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q003 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q004 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q005 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q006 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q007 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q008 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q009 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q010 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q011 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q012 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q013 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q014 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q015 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q016 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q017 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q018 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q019 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q020 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q021 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q022 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q023 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q024 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q025 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q026 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q027 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q028 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q029 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q030 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q031 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q032 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q033 | Human review: Pending: a person must confirm the new explanation. |
-| CH02-Q034 | Human review: Pending: a person must confirm the new explanation. |
-| CH02-Q035 | Human review: Pending: a person must confirm the new explanation. |
-| CH02-Q036 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q037 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q038 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q039 | Human review: Pending: a person must confirm the new wording. |
-| CH02-Q040 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q001 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q002 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q003 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q004 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q005 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q006 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q007 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q008 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q009 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q010 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q011 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q012 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q013 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q014 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q015 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q016 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q017 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q018 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q019 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q020 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q021 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q022 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q023 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q024 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q025 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q026 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q027 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q028 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q029 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q030 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q031 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q032 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q033 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q034 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q035 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q036 | Human review: Pending: a person must confirm the new explanation. |
-| CH03-Q037 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q038 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q039 | Human review: Pending: a person must confirm the new wording. |
-| CH03-Q040 | Human review: Pending: a person must confirm the new wording. |
-| CH04-Q001 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q002 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q003 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q004 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q005 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q006 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q007 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q008 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q009 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q010 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q011 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q012 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q013 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q014 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q015 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q016 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q017 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q018 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q019 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q020 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q021 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q022 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q023 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q024 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q025 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q026 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q027 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q028 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q029 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q030 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q031 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q032 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q033 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q034 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q035 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q036 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q037 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q038 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q039 | Human review: Draft: a coach must approve this question before it is published. |
-| CH04-Q040 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q001 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q002 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q003 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q004 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q005 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q006 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q007 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q008 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q009 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q010 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q011 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q012 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q013 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q014 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q015 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q016 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q017 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q018 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q019 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q020 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q021 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q022 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q023 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q024 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q025 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q026 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q027 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q028 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q029 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q030 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q031 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q032 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q033 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q034 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q035 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q036 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q037 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q038 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q039 | Human review: Draft: a coach must approve this question before it is published. |
-| CH05-Q040 | Human review: Draft: a coach must approve this question before it is published. |
-| CH06-Q001 | Human review: Draft: a coach must approve this question before it is published. |
-| CH06-Q002 | Human review: Draft: a coach must approve this question before it is published. |
-| CH06-Q003 | Human review: Draft: a coach must approve this question before it is published. |
-| CH06-Q004 | Human review: Draft: a coach must approve this question before it is published. |
-| CH06-Q005 | Human review: Draft: a coach must approve this question before it is published. |
-| CH06-Q006 | Human review: Draft: a coach must approve this question before it is published. |
-| CH06-Q007 | Human review: Draft: a coach must approve this question before it is published. |
-| CH06-Q008 | Human review: Draft: a coach must approve this question before it is published. |
-| CH06-Q009 | Human review: Draft: a coach must approve this question before it is published. |
-| CH06-Q010 | Human review: Draft: a coach must approve this question before it is published. |
+| CH01-Q001 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q002 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q003 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q004 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q005 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q006 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q007 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q008 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q009 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q010 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q011 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q012 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q013 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q014 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q015 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q016 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q017 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q018 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q019 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q020 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q021 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q022 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q023 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q024 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q025 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q026 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q027 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q028 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q029 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q030 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q031 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q032 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q033 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q034 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q035 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q036 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q037 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q038 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q039 | Human review: an independent coach has not approved this question yet. |
+| CH01-Q040 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q001 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q002 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q003 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q004 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q005 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q006 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q007 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q008 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q009 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q010 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q011 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q012 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q013 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q014 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q015 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q016 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q017 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q018 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q019 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q020 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q021 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q022 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q023 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q024 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q025 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q026 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q027 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q028 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q029 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q030 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q031 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q032 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q033 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q034 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q035 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q036 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q037 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q038 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q039 | Human review: an independent coach has not approved this question yet. |
+| CH02-Q040 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q001 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q002 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q003 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q004 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q005 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q006 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q007 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q008 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q009 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q010 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q011 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q012 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q013 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q014 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q015 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q016 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q017 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q018 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q019 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q020 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q021 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q022 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q023 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q024 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q025 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q026 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q027 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q028 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q029 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q030 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q031 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q032 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q033 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q034 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q035 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q036 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q037 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q038 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q039 | Human review: an independent coach has not approved this question yet. |
+| CH03-Q040 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q001 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q002 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q003 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q004 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q005 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q006 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q007 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q008 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q009 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q010 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q011 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q012 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q013 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q014 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q015 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q016 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q017 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q018 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q019 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q020 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q021 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q022 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q023 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q024 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q025 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q026 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q027 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q028 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q029 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q030 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q031 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q032 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q033 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q034 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q035 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q036 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q037 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q038 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q039 | Human review: an independent coach has not approved this question yet. |
+| CH04-Q040 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q001 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q002 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q003 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q004 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q005 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q006 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q007 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q008 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q009 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q010 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q011 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q012 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q013 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q014 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q015 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q016 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q017 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q018 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q019 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q020 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q021 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q022 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q023 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q024 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q025 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q026 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q027 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q028 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q029 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q030 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q031 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q032 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q033 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q034 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q035 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q036 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q037 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q038 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q039 | Human review: an independent coach has not approved this question yet. |
+| CH05-Q040 | Human review: an independent coach has not approved this question yet. |
+| CH06-Q001 | Human review: an independent coach has not approved this question yet. |
+| CH06-Q002 | Human review: an independent coach has not approved this question yet. |
+| CH06-Q003 | Human review: an independent coach has not approved this question yet. |
+| CH06-Q004 | Human review: an independent coach has not approved this question yet. |
+| CH06-Q005 | Human review: an independent coach has not approved this question yet. |
+| CH06-Q006 | Human review: an independent coach has not approved this question yet. |
+| CH06-Q007 | Human review: an independent coach has not approved this question yet. |
+| CH06-Q008 | Human review: an independent coach has not approved this question yet. |
+| CH06-Q009 | Human review: an independent coach has not approved this question yet. |
+| CH06-Q010 | Human review: an independent coach has not approved this question yet. |
+| M1-Q01 | Human review: an independent coach has not approved this question yet. |
+| M1-Q02 | Human review: an independent coach has not approved this question yet. |
+| M1-Q03 | Human review: an independent coach has not approved this question yet. |
+| M1-Q04 | Human review: an independent coach has not approved this question yet. |
+| M1-Q05 | Human review: an independent coach has not approved this question yet. |
+| M1-Q06 | Human review: an independent coach has not approved this question yet. |
+| M1-Q07 | Human review: an independent coach has not approved this question yet. |
+| M1-Q08 | Human review: an independent coach has not approved this question yet. |
+| M1-Q09 | Human review: an independent coach has not approved this question yet. |
+| M1-Q10 | Human review: an independent coach has not approved this question yet. |
+| M1-Q11 | Human review: an independent coach has not approved this question yet. |
+| M1-Q12 | Human review: an independent coach has not approved this question yet. |
+| M1-Q13 | Human review: an independent coach has not approved this question yet. |
+| M1-Q14 | Human review: an independent coach has not approved this question yet. |
+| M1-Q15 | Human review: an independent coach has not approved this question yet. |
+| M1-Q16 | Human review: an independent coach has not approved this question yet. |
+| M1-Q17 | Human review: an independent coach has not approved this question yet. |
+| M1-Q18 | Human review: an independent coach has not approved this question yet. |
+| M1-Q19 | Human review: an independent coach has not approved this question yet. |
+| M1-Q20 | Human review: an independent coach has not approved this question yet. |
+| M1-Q21 | Human review: an independent coach has not approved this question yet. |
+| M1-Q22 | Human review: an independent coach has not approved this question yet. |
+| M1-Q23 | Human review: an independent coach has not approved this question yet. |
+| M1-Q24 | Human review: an independent coach has not approved this question yet. |
+| M1-Q25 | Human review: an independent coach has not approved this question yet. |
+| M1-Q26 | Human review: an independent coach has not approved this question yet. |
+| M1-Q27 | Human review: an independent coach has not approved this question yet. |
+| M1-Q28 | Human review: an independent coach has not approved this question yet. |
+| M1-Q29 | Human review: an independent coach has not approved this question yet. |
+| M1-Q30 | Human review: an independent coach has not approved this question yet. |
+| M1-Q31 | Human review: an independent coach has not approved this question yet. |
+| M1-Q32 | Human review: an independent coach has not approved this question yet. |
+| M1-Q33 | Human review: an independent coach has not approved this question yet. |
+| M1-Q34 | Human review: an independent coach has not approved this question yet. |
+| M1-Q35 | Human review: an independent coach has not approved this question yet. |
+| M1-Q36 | Human review: an independent coach has not approved this question yet. |
+| M1-Q37 | Human review: an independent coach has not approved this question yet. |
+| M1-Q38 | Human review: an independent coach has not approved this question yet. |
+| M1-Q39 | Human review: an independent coach has not approved this question yet. |
+| M1-Q40 | Human review: an independent coach has not approved this question yet. |
+| M2-Q01 | Human review: an independent coach has not approved this question yet. |
+| M2-Q02 | Human review: an independent coach has not approved this question yet. |
+| M2-Q03 | Human review: an independent coach has not approved this question yet. |
+| M2-Q04 | Human review: an independent coach has not approved this question yet. |
+| M2-Q05 | Human review: an independent coach has not approved this question yet. |
+| M2-Q06 | Human review: an independent coach has not approved this question yet. |
+| M2-Q07 | Human review: an independent coach has not approved this question yet. |
+| M2-Q08 | Human review: an independent coach has not approved this question yet. |
+| M2-Q09 | Human review: an independent coach has not approved this question yet. |
+| M2-Q10 | Human review: an independent coach has not approved this question yet. |
+| M2-Q11 | Human review: an independent coach has not approved this question yet. |
+| M2-Q12 | Human review: an independent coach has not approved this question yet. |
+| M2-Q13 | Human review: an independent coach has not approved this question yet. |
+| M2-Q14 | Human review: an independent coach has not approved this question yet. |
+| M2-Q15 | Human review: an independent coach has not approved this question yet. |
+| M2-Q16 | Human review: an independent coach has not approved this question yet. |
+| M2-Q17 | Human review: an independent coach has not approved this question yet. |
+| M2-Q18 | Human review: an independent coach has not approved this question yet. |
+| M2-Q19 | Human review: an independent coach has not approved this question yet. |
+| M2-Q20 | Human review: an independent coach has not approved this question yet. |
+| M2-Q21 | Human review: an independent coach has not approved this question yet. |
+| M2-Q22 | Human review: an independent coach has not approved this question yet. |
+| M2-Q23 | Human review: an independent coach has not approved this question yet. |
+| M2-Q24 | Human review: an independent coach has not approved this question yet. |
+| M2-Q25 | Human review: an independent coach has not approved this question yet. |
+| M2-Q26 | Human review: an independent coach has not approved this question yet. |
+| M2-Q27 | Human review: an independent coach has not approved this question yet. |
+| M2-Q28 | Human review: an independent coach has not approved this question yet. |
+| M2-Q29 | Human review: an independent coach has not approved this question yet. |
+| M2-Q30 | Human review: an independent coach has not approved this question yet. |
+| M2-Q31 | Human review: an independent coach has not approved this question yet. |
+| M2-Q32 | Human review: an independent coach has not approved this question yet. |
+| M2-Q33 | Human review: an independent coach has not approved this question yet. |
+| M2-Q34 | Human review: an independent coach has not approved this question yet. |
+| M2-Q35 | Human review: an independent coach has not approved this question yet. |
+| M2-Q36 | Human review: an independent coach has not approved this question yet. |
+| M2-Q37 | Human review: an independent coach has not approved this question yet. |
+| M2-Q38 | Human review: an independent coach has not approved this question yet. |
+| M2-Q39 | Human review: an independent coach has not approved this question yet. |
+| M2-Q40 | Human review: an independent coach has not approved this question yet. |
+| M3-Q01 | Human review: an independent coach has not approved this question yet. |
+| M3-Q02 | Human review: an independent coach has not approved this question yet. |
+| M3-Q03 | Human review: an independent coach has not approved this question yet. |
+| M3-Q04 | Human review: an independent coach has not approved this question yet. |
+| M3-Q05 | Human review: an independent coach has not approved this question yet. |
+| M3-Q06 | Human review: an independent coach has not approved this question yet. |
+| M3-Q07 | Human review: an independent coach has not approved this question yet. |
+| M3-Q08 | Human review: an independent coach has not approved this question yet. |
+| M3-Q09 | Human review: an independent coach has not approved this question yet. |
+| M3-Q10 | Human review: an independent coach has not approved this question yet. |
+| M3-Q11 | Human review: an independent coach has not approved this question yet. |
+| M3-Q12 | Human review: an independent coach has not approved this question yet. |
+| M3-Q13 | Human review: an independent coach has not approved this question yet. |
+| M3-Q14 | Human review: an independent coach has not approved this question yet. |
+| M3-Q15 | Human review: an independent coach has not approved this question yet. |
+| M3-Q16 | Human review: an independent coach has not approved this question yet. |
+| M3-Q17 | Human review: an independent coach has not approved this question yet. |
+| M3-Q18 | Human review: an independent coach has not approved this question yet. |
+| M3-Q19 | Human review: an independent coach has not approved this question yet. |
+| M3-Q20 | Human review: an independent coach has not approved this question yet. |
+| M3-Q21 | Human review: an independent coach has not approved this question yet. |
+| M3-Q22 | Human review: an independent coach has not approved this question yet. |
+| M3-Q23 | Human review: an independent coach has not approved this question yet. |
+| M3-Q24 | Human review: an independent coach has not approved this question yet. |
+| M3-Q25 | Human review: an independent coach has not approved this question yet. |
+| M3-Q26 | Human review: an independent coach has not approved this question yet. |
+| M3-Q27 | Human review: an independent coach has not approved this question yet. |
+| M3-Q28 | Human review: an independent coach has not approved this question yet. |
+| M3-Q29 | Human review: an independent coach has not approved this question yet. |
+| M3-Q30 | Human review: an independent coach has not approved this question yet. |
+| M3-Q31 | Human review: an independent coach has not approved this question yet. |
+| M3-Q32 | Human review: an independent coach has not approved this question yet. |
+| M3-Q33 | Human review: an independent coach has not approved this question yet. |
+| M3-Q34 | Human review: an independent coach has not approved this question yet. |
+| M3-Q35 | Human review: an independent coach has not approved this question yet. |
+| M3-Q36 | Human review: an independent coach has not approved this question yet. |
+| M3-Q37 | Human review: an independent coach has not approved this question yet. |
+| M3-Q38 | Human review: an independent coach has not approved this question yet. |
+| M3-Q39 | Human review: an independent coach has not approved this question yet. |
+| M3-Q40 | Human review: an independent coach has not approved this question yet. |

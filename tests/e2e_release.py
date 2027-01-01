@@ -13,6 +13,7 @@ import json
 import os
 import sys
 from playwright.sync_api import sync_playwright
+from site_data import CHAPTERS, CLOSED, OPEN, launch, phone
 
 BASE = os.environ.get("BASE_URL", "http://localhost:8000/")
 ROOT = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
@@ -63,8 +64,7 @@ def wrong_ids(q):
 
 
 with sync_playwright() as p:
-    kw = {"executable_path": "/usr/bin/google-chrome"} if os.path.exists("/usr/bin/google-chrome") else {}
-    browser = p.chromium.launch(**kw)
+    browser = launch(p)
     ctx = browser.new_context(viewport={"width": 1280, "height": 900})
     page = ctx.new_page()
     errors = []
@@ -170,12 +170,12 @@ with sync_playwright() as p:
 
     # 6. Unfinished chapters
     bad = []
-    for n in range(4, 7):
+    for n in CLOSED:
         go(page, BASE + "#/chapter/%d" % n)
         if "Coming Soon" not in page.inner_text("main") or page.locator("#btn-topic-quiz").count():
             bad.append(str(n))
     nav = page.inner_text("#nav-list")
-    check("TC-CNT-001", "Chapters 04-06 are Coming Soon (pages + menu)", not bad and nav.count("(Coming Soon)") == 3, ",".join(bad))
+    check("TC-CNT-001", "Closed chapters are Coming Soon (pages + menu): %s" % CLOSED, not bad and nav.count("(Coming Soon)") == len(CLOSED), ",".join(bad))
 
     # 7. Release simulation: what visitors see after verification
     rel = browser.new_context(viewport={"width": 1280, "height": 900})
@@ -216,7 +216,7 @@ with sync_playwright() as p:
             bad.append(sec)
     check("TC-REL-005", "Released: lessons show page number, no reviewer warning", not bad, ",".join(bad))
     go(rp, BASE + "#/quizzes")
-    check("TC-REL-005", "Released: quiz open to visitors without Reviewer Mode", rp.locator("a.btn", has_text="Open quiz").count() == 3 and rp.locator("#review-banner").count() == 0)
+    check("TC-REL-005", "Released: quiz open to visitors without Reviewer Mode", rp.locator("a.btn", has_text="Open quiz").count() == len(OPEN) and rp.locator("#review-banner").count() == 0)
     start(rp, BASE + "#/quiz/ch01-practice")
     check("TC-REL-005", "Released: public quiz has 40 questions", "Question 1 of 40" in rp.inner_text(".quiz-top"))
     q = QS[0]
@@ -226,10 +226,8 @@ with sync_playwright() as p:
     go(rp, BASE + "#/chapter/1/1.1"); rp.wait_for_selector("#btn-lesson-done"); rp.click("#btn-lesson-done")
     go(rp, BASE + "#/progress"); rp.wait_for_selector("#progress-table")
     pt = rp.inner_text("#progress-table")
-    check("TC-REL-005", "Released: progress tracks lesson and quiz", "1 / 10" in pt and "Number of attempts\t1" in pt, pt.replace("\n", " | "))
-    go(rp, BASE + "#/chapter/4")
-    check("TC-REL-005", "Released: Chapter 04 still Coming Soon", "Coming Soon" in rp.inner_text("main"))
-    m = browser.new_context(viewport={"width": 375, "height": 740}, is_mobile=True)
+    check("TC-REL-005", "Released: progress tracks lesson and quiz", "1 / %d" % sum(len(c["sections"]) for c in CHAPTERS if c["number"] in OPEN) in pt and "Number of attempts\t1" in pt, pt.replace("\n", " | "))
+    m = browser.new_context(**phone())
     m.route("**/data/*.json", fake_verified); m.route("**/data/questions/*.json", fake_verified)
     mp = m.new_page()
     bad = []
@@ -261,7 +259,7 @@ with sync_playwright() as p:
     check("TC-REL-006", "Public: every lesson shows its printed page, no 'not verified' text", not bad, ",".join(bad))
     go(pp, BASE + "#/coverage")
     cov = pp.inner_text("#coverage-summary")
-    check("TC-REL-006", "Public: coverage shows 32 LOs of Chapters 01-03 fully covered", "Fully covered and checked against the syllabus\t32 / 64" in cov, cov.replace("\n", " | "))
+    check("TC-REL-006", "Public: coverage counts the learning objectives of the open chapters", "Fully covered and checked against the syllabus\t%d / 64" % sum(len(c["learningObjectives"]) for c in CHAPTERS if c["number"] in OPEN) in cov, cov.replace("\n", " | "))
     start(pp, BASE + "#/quiz/ch01-practice")
     check("TC-REL-006", "Public: quiz opens without Reviewer Mode (40 questions)", "Question 1 of 40" in pp.inner_text(".quiz-top") and pp.locator("#review-banner").count() == 0)
     bad = []

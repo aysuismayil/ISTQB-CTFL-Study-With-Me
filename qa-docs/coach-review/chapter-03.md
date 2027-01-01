@@ -1,6 +1,6 @@
-# Coach review: Chapter 03
+# Coach review: Chapter 03 questions
 
-Made by `node tools/build-review-pack.js`. Not independently validated yet.
+Made by `node tools/build-review-pack.js`. This content was checked with AI support. An independent coach has to approve it.
 
 ### CH03-Q001 · priority A
 
@@ -449,14 +449,14 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 3.2.2, page 35–36  
 **Why review:** New or changed wording
 
-**Question:** Before a review, the leader checks that everyone can open the document and knows their role. Which activity is this?
+**Question:** Two reviewers open the review meeting with: "We never received the document." Which activity of the review process was not done well?
 
 | | Option | Explanation |
 |---|---|---|
-| A | Individual review | Wrong. Here reviewers check the work product. |
-| ✅ B | Review initiation | Correct. Its goal is to make sure that everyone is ready to start. |
-| C | Planning | Wrong. Planning defines scope, criteria, and time. |
-| D | Communication and analysis | Wrong. Here the team discusses the anomalies found. |
+| A | Individual review | Wrong. The reviewers could not start it, because they had no document. |
+| ✅ B | Review initiation | Correct. This activity makes sure that everyone has access and knows the role. |
+| C | Fixing and reporting | Wrong. This comes at the end of the process. |
+| D | Communication and analysis | Wrong. This is the discussion of the anomalies. |
 
 **Main explanation:** During review initiation, the team makes sure that each participant has access to the work product, understands the role and has everything that is needed.
 
@@ -491,16 +491,16 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 3.2.2, page 35–36  
 **Why review:** New or changed wording
 
-**Question:** A reviewer uses a checklist alone at their desk and writes down questions and possible problems. Which activity is this?
+**Question:** Which sentence is typical for the activity INDIVIDUAL REVIEW?
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Individual review | Correct. Each reviewer checks the work product and logs findings. |
-| B | Planning | Wrong. This happens before anyone checks the document. |
-| C | Communication and analysis | Wrong. This is where findings are discussed together. |
-| D | Review initiation | Wrong. This is about getting everyone ready. |
+| ✅ A | "I read the document alone and write down my questions." | Correct. Each reviewer examines the work product and logs anomalies, recommendations and questions. |
+| B | "We agree on the scope and the exit criteria of the review." | Wrong. This is planning. |
+| C | "We go through the list and decide who handles each point." | Wrong. This is communication and analysis. |
+| D | "I send the document to all participants and explain the roles." | Wrong. This is review initiation. |
 
-**Main explanation:** In the individual review, each reviewer examines the work product alone. Reviewers log anomalies, recommendations and questions. They can use techniques such as a checklist.
+**Main explanation:** In the individual review, each reviewer examines the work product alone. Reviewers can use techniques such as a checklist.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -575,16 +575,16 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 3.2.3, page 36  
 **Why review:** New or changed wording
 
-**Question:** Who collects the anomalies from reviewers and writes down the decisions?
+**Question:** In a review, Ana writes down the decisions and new anomalies, Ben decided that this document is reviewed, and Cem will correct the document. Which roles do they have?
 
 | | Option | Explanation |
 |---|---|---|
-| A | Author | Wrong. The author fixes the work product. |
-| ✅ B | Scribe | Correct. The scribe is also called the recorder. |
-| C | Manager | Wrong. The manager does not record the findings. |
-| D | Review leader | Wrong. The leader has overall responsibility for the review. |
+| A | Ana: author, Ben: scribe, Cem: manager | Wrong. The author corrects the document, and the scribe writes down the decisions. |
+| ✅ B | Ana: scribe, Ben: manager, Cem: author | Correct. Each task fits the role. |
+| C | Ana: scribe, Ben: author, Cem: manager | Wrong. The manager decides what is reviewed. The author makes the corrections. |
+| D | Ana: manager, Ben: scribe, Cem: author | Wrong. The scribe writes down the decisions. The manager decides what is reviewed. |
 
-**Main explanation:** The scribe collects the anomalies and records review information, such as decisions and new anomalies that are found during the meeting.
+**Main explanation:** The scribe collects anomalies and records review information. The manager decides what is reviewed and provides resources. The author creates and fixes the work product.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -596,16 +596,16 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 3.2.3, page 36  
 **Why review:** New or changed wording
 
-**Question:** Who has overall responsibility for the review, such as choosing people and organizing time and place?
+**Question:** A review did not take place, because nobody chose the participants or arranged a date. Which role is responsible for this?
 
 | | Option | Explanation |
 |---|---|---|
 | A | Author | Wrong. The author creates and fixes the work product. |
-| ✅ B | Review leader | Correct. The review leader organizes the whole review. |
-| C | Scribe | Wrong. The scribe records findings and decisions. |
-| D | Reviewer | Wrong. The reviewer checks the work product. |
+| ✅ B | Review leader | Correct. This role has the overall responsibility and organizes when and where the review takes place. |
+| C | Scribe | Wrong. The scribe records the information in the review. |
+| D | Reviewer | Wrong. A reviewer examines the work product. |
 
-**Main explanation:** The review leader has overall responsibility. This includes choosing the participants and organizing when and where the review takes place.
+**Main explanation:** The review leader takes overall responsibility for the review, such as deciding who will be involved and organizing when and where it takes place.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -680,14 +680,14 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 3.2.4, page 36–37  
 **Why review:** New or changed wording
 
-**Question:** Qualified engineers meet with a moderator to agree on a solution for a technical problem. Which review type fits BEST?
+**Question:** Which goal fits a technical review better than a walkthrough?
 
 | | Option | Explanation |
 |---|---|---|
-| A | Inspection | Wrong. Its main goal is to find as many anomalies as possible. |
-| B | Informal review | Wrong. An informal review has no defined process. |
-| ✅ C | Technical review | Correct. Agreement and decisions on a technical problem are typical goals here. |
-| D | Walkthrough | Wrong. A walkthrough is led by the author. |
+| A | Teaching new colleagues how a feature works | Wrong. This is a typical goal of a walkthrough. |
+| B | Getting a quick opinion without any report | Wrong. This is typical for an informal review. |
+| ✅ C | Agreeing on the solution of a technical problem | Correct. Technically qualified reviewers reach a consensus and make a decision. |
+| D | Collecting ideas while the author explains the design | Wrong. This is a typical goal of a walkthrough. |
 
 **Main explanation:** In a technical review, qualified reviewers work with a moderator. Typical objectives are to agree and decide on a technical problem, and also to detect anomalies.
 

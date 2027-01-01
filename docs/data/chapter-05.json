@@ -340,7 +340,11 @@
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 48–51)",
           "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=48"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "5.2",
@@ -532,7 +536,11 @@
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 51–53)",
           "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=51"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "5.3",
@@ -705,7 +713,11 @@
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 53–55)",
           "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=53"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "5.4",
@@ -801,7 +813,11 @@
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 56)",
           "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=56"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "5.5",
@@ -939,7 +955,11 @@
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 56–57)",
           "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=56"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     }
   ]
 }

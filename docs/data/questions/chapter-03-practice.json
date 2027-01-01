@@ -44,7 +44,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q002",
@@ -88,7 +92,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q003",
@@ -132,7 +140,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q004",
@@ -176,7 +188,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1. Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q005",
@@ -220,7 +236,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q006",
@@ -264,7 +284,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q007",
@@ -308,7 +332,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q008",
@@ -352,7 +380,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q009",
@@ -396,7 +428,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q010",
@@ -440,7 +476,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q011",
@@ -484,7 +524,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q012",
@@ -528,7 +572,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q013",
@@ -572,7 +620,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q014",
@@ -616,7 +668,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q015",
@@ -660,7 +716,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q016",
@@ -704,7 +764,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q017",
@@ -748,7 +812,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q018",
@@ -792,7 +860,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q019",
@@ -836,7 +908,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q020",
@@ -880,7 +956,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q021",
@@ -924,7 +1004,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q022",
@@ -933,7 +1017,7 @@
       "learningObjective": "FL-3.2.2",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "Before a review, the leader checks that everyone can open the document and knows their role. Which activity is this?",
+      "question": "Two reviewers open the review meeting with: \"We never received the document.\" Which activity of the review process was not done well?",
       "options": [
         {
           "id": "a",
@@ -945,7 +1029,7 @@
         },
         {
           "id": "c",
-          "text": "Planning"
+          "text": "Fixing and reporting"
         },
         {
           "id": "d",
@@ -957,10 +1041,10 @@
       ],
       "explanation": "During review initiation, the team makes sure that each participant has access to the work product, understands the role and has everything that is needed.",
       "optionExplanations": {
-        "a": "Wrong. Here reviewers check the work product.",
-        "b": "Correct. Its goal is to make sure that everyone is ready to start.",
-        "c": "Wrong. Planning defines scope, criteria, and time.",
-        "d": "Wrong. Here the team discusses the anomalies found."
+        "a": "Wrong. The reviewers could not start it, because they had no document.",
+        "b": "Correct. This activity makes sure that everyone has access and knows the role.",
+        "c": "Wrong. This comes at the end of the process.",
+        "d": "Wrong. This is the discussion of the anomalies."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "35–36",
@@ -968,7 +1052,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q023",
@@ -1012,7 +1100,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q024",
@@ -1021,34 +1113,34 @@
       "learningObjective": "FL-3.2.2",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A reviewer uses a checklist alone at their desk and writes down questions and possible problems. Which activity is this?",
+      "question": "Which sentence is typical for the activity INDIVIDUAL REVIEW?",
       "options": [
         {
           "id": "a",
-          "text": "Individual review"
+          "text": "\"I read the document alone and write down my questions.\""
         },
         {
           "id": "b",
-          "text": "Planning"
+          "text": "\"We agree on the scope and the exit criteria of the review.\""
         },
         {
           "id": "c",
-          "text": "Communication and analysis"
+          "text": "\"We go through the list and decide who handles each point.\""
         },
         {
           "id": "d",
-          "text": "Review initiation"
+          "text": "\"I send the document to all participants and explain the roles.\""
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "In the individual review, each reviewer examines the work product alone. Reviewers log anomalies, recommendations and questions. They can use techniques such as a checklist.",
+      "explanation": "In the individual review, each reviewer examines the work product alone. Reviewers can use techniques such as a checklist.",
       "optionExplanations": {
-        "a": "Correct. Each reviewer checks the work product and logs findings.",
-        "b": "Wrong. This happens before anyone checks the document.",
-        "c": "Wrong. This is where findings are discussed together.",
-        "d": "Wrong. This is about getting everyone ready."
+        "a": "Correct. Each reviewer examines the work product and logs anomalies, recommendations and questions.",
+        "b": "Wrong. This is planning.",
+        "c": "Wrong. This is communication and analysis.",
+        "d": "Wrong. This is review initiation."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "35–36",
@@ -1056,7 +1148,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q025",
@@ -1100,7 +1196,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q026",
@@ -1144,7 +1244,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q027",
@@ -1188,7 +1292,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q028",
@@ -1197,34 +1305,34 @@
       "learningObjective": "FL-3.2.3",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "Who collects the anomalies from reviewers and writes down the decisions?",
+      "question": "In a review, Ana writes down the decisions and new anomalies, Ben decided that this document is reviewed, and Cem will correct the document. Which roles do they have?",
       "options": [
         {
           "id": "a",
-          "text": "Author"
+          "text": "Ana: author, Ben: scribe, Cem: manager"
         },
         {
           "id": "b",
-          "text": "Scribe"
+          "text": "Ana: scribe, Ben: manager, Cem: author"
         },
         {
           "id": "c",
-          "text": "Manager"
+          "text": "Ana: scribe, Ben: author, Cem: manager"
         },
         {
           "id": "d",
-          "text": "Review leader"
+          "text": "Ana: manager, Ben: scribe, Cem: author"
         }
       ],
       "correctAnswers": [
         "b"
       ],
-      "explanation": "The scribe collects the anomalies and records review information, such as decisions and new anomalies that are found during the meeting.",
+      "explanation": "The scribe collects anomalies and records review information. The manager decides what is reviewed and provides resources. The author creates and fixes the work product.",
       "optionExplanations": {
-        "a": "Wrong. The author fixes the work product.",
-        "b": "Correct. The scribe is also called the recorder.",
-        "c": "Wrong. The manager does not record the findings.",
-        "d": "Wrong. The leader has overall responsibility for the review."
+        "a": "Wrong. The author corrects the document, and the scribe writes down the decisions.",
+        "b": "Correct. Each task fits the role.",
+        "c": "Wrong. The manager decides what is reviewed. The author makes the corrections.",
+        "d": "Wrong. The scribe writes down the decisions. The manager decides what is reviewed."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "36",
@@ -1232,7 +1340,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q029",
@@ -1241,7 +1353,7 @@
       "learningObjective": "FL-3.2.3",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "Who has overall responsibility for the review, such as choosing people and organizing time and place?",
+      "question": "A review did not take place, because nobody chose the participants or arranged a date. Which role is responsible for this?",
       "options": [
         {
           "id": "a",
@@ -1263,12 +1375,12 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "The review leader has overall responsibility. This includes choosing the participants and organizing when and where the review takes place.",
+      "explanation": "The review leader takes overall responsibility for the review, such as deciding who will be involved and organizing when and where it takes place.",
       "optionExplanations": {
         "a": "Wrong. The author creates and fixes the work product.",
-        "b": "Correct. The review leader organizes the whole review.",
-        "c": "Wrong. The scribe records findings and decisions.",
-        "d": "Wrong. The reviewer checks the work product."
+        "b": "Correct. This role has the overall responsibility and organizes when and where the review takes place.",
+        "c": "Wrong. The scribe records the information in the review.",
+        "d": "Wrong. A reviewer examines the work product."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "36",
@@ -1276,7 +1388,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q030",
@@ -1320,7 +1436,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q031",
@@ -1364,7 +1484,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q032",
@@ -1408,7 +1532,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q033",
@@ -1417,23 +1545,23 @@
       "learningObjective": "FL-3.2.4",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "Qualified engineers meet with a moderator to agree on a solution for a technical problem. Which review type fits BEST?",
+      "question": "Which goal fits a technical review better than a walkthrough?",
       "options": [
         {
           "id": "a",
-          "text": "Inspection"
+          "text": "Teaching new colleagues how a feature works"
         },
         {
           "id": "b",
-          "text": "Informal review"
+          "text": "Getting a quick opinion without any report"
         },
         {
           "id": "c",
-          "text": "Technical review"
+          "text": "Agreeing on the solution of a technical problem"
         },
         {
           "id": "d",
-          "text": "Walkthrough"
+          "text": "Collecting ideas while the author explains the design"
         }
       ],
       "correctAnswers": [
@@ -1441,10 +1569,10 @@
       ],
       "explanation": "In a technical review, qualified reviewers work with a moderator. Typical objectives are to agree and decide on a technical problem, and also to detect anomalies.",
       "optionExplanations": {
-        "a": "Wrong. Its main goal is to find as many anomalies as possible.",
-        "b": "Wrong. An informal review has no defined process.",
-        "c": "Correct. Agreement and decisions on a technical problem are typical goals here.",
-        "d": "Wrong. A walkthrough is led by the author."
+        "a": "Wrong. This is a typical goal of a walkthrough.",
+        "b": "Wrong. This is typical for an informal review.",
+        "c": "Correct. Technically qualified reviewers reach a consensus and make a decision.",
+        "d": "Wrong. This is a typical goal of a walkthrough."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "36–37",
@@ -1452,7 +1580,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q034",
@@ -1496,7 +1628,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q035",
@@ -1540,7 +1676,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q036",
@@ -1584,7 +1724,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q037",
@@ -1628,7 +1772,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q038",
@@ -1672,7 +1820,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q039",
@@ -1716,7 +1868,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH03-Q040",
@@ -1760,7 +1916,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     }
   ]
 }

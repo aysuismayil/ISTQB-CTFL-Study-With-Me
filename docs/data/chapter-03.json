@@ -113,7 +113,11 @@
           "url": "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/"
         }
       ],
-      "verifiedAgainst": "ISTQB CTFL Syllabus v4.0.1, section 3.1, printed pp. 33–34; checked 2026-12-26"
+      "verifiedAgainst": "ISTQB CTFL Syllabus v4.0.1, section 3.1, printed pp. 33–34; checked 2026-12-26",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "3.2",
@@ -241,7 +245,11 @@
           "url": "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/"
         }
       ],
-      "verifiedAgainst": "ISTQB CTFL Syllabus v4.0.1, section 3.2, printed pp. 35–37; checked 2026-12-26"
+      "verifiedAgainst": "ISTQB CTFL Syllabus v4.0.1, section 3.2, printed pp. 35–37; checked 2026-12-26",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     }
   ]
 }

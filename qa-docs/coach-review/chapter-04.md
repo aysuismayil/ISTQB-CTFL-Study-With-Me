@@ -1,6 +1,6 @@
-# Coach review: Chapter 04
+# Coach review: Chapter 04 questions
 
-Made by `node tools/build-review-pack.js`. Not independently validated yet.
+Made by `node tools/build-review-pack.js`. This content was checked with AI support. An independent coach has to approve it.
 
 ### CH04-Q001 · priority A
 
@@ -187,33 +187,35 @@ Calculation: 3 ÷ (8 - 2) × 100 = 50
 **Syllabus v4.0.1:** section 4.2.4, page 41  
 **Why review:** New draft, not published
 
-**Question:** The order can receive three events: pay, ship and cancel. How many invalid transitions must the tests try for full all transitions coverage?
+**Question:** A subscription can receive four events: pay, pause, resume and cancel. How many invalid transitions must the tests try for full all transitions coverage?
 
-*State transition diagram of an online order. Start: New*
+*State transition diagram of a subscription. Start: Trial*
 
 | From | Event | To |
 |---|---|---|
-| New | pay | Paid |
-| Paid | ship | Shipped |
-| New | cancel | Cancelled |
-| Paid | cancel | Cancelled |
+| Trial | pay | Active |
+| Active | pause | Paused |
+| Paused | resume | Active |
+| Trial | cancel | Ended |
+| Active | cancel | Ended |
+| Paused | cancel | Ended |
 
 | | Option | Explanation |
 |---|---|---|
-| A | 4 | Wrong. This is the number of valid transitions. |
-| B | 6 | Wrong. Count every state with every event, also for Shipped and Cancelled. |
-| ✅ C | 8 | Correct. The state table has 12 cells, and four of them are valid. |
-| D | 12 | Wrong. This is the number of all cells, with the valid ones. |
+| A | 6 | Wrong. This is the number of valid transitions. |
+| B | 8 | Wrong. Count each state with each event, also for the state Ended. |
+| ✅ C | 10 | Correct. The state table has 16 cells, and six of them are valid. |
+| D | 16 | Wrong. This is the number of all cells, with the valid ones. |
 
-**Main explanation:** Four states and three events give 12 cells in the state table. Four cells are valid transitions, so eight are invalid.
+**Main explanation:** All transitions coverage needs each valid transition and an attempt of each invalid one. Invalid transitions are the empty cells of the state table.
 
 **Step by step:**
 
-1. 4 states × 3 events = 12 cells in the state table.
-2. The diagram has 4 valid transitions.
-3. 12 − 4 = 8 invalid transitions.
+1. 4 states × 4 events = 16 cells in the state table.
+2. The diagram has 6 valid transitions.
+3. 16 − 6 = 10 invalid transitions.
 
-Calculation: 4 × 3 - 4 = 8
+Calculation: 4 × 4 - 6 = 10
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -646,33 +648,32 @@ Calculation: 3 ÷ 6 × 100 = 50
 **Syllabus v4.0.1:** section 4.2.4, page 41–42  
 **Why review:** New draft, not published
 
-**Question:** Each test case starts in the state Logged out. Which single test case reaches 100% all states coverage?
+**Question:** Each test case starts in the state Draft. Which single test case reaches 100% all states coverage?
 
-*State transition diagram of a PIN check. Start: Logged out*
+*State transition diagram of a document. Start: Draft*
 
 | From | Event | To |
 |---|---|---|
-| Logged out | valid PIN | Logged in |
-| Logged in | log out | Logged out |
-| Logged out | wrong PIN | Retry |
-| Retry | valid PIN | Logged in |
-| Retry | wrong PIN | Locked |
-| Locked | reset | Logged out |
+| Draft | send | In review |
+| In review | reject | Draft |
+| In review | approve | Approved |
+| Approved | edit | Draft |
+| Approved | archive | Archived |
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | valid PIN, log out, wrong PIN, wrong PIN | Correct. It visits Logged out, Logged in, Retry and Locked. |
-| B | wrong PIN, valid PIN, log out, valid PIN | Wrong. It never reaches Locked. |
-| C | wrong PIN, wrong PIN, reset, wrong PIN | Wrong. It never reaches Logged in. |
-| D | valid PIN, log out, valid PIN, log out | Wrong. It never reaches Retry and Locked. |
+| ✅ A | send, approve, archive | Correct. It visits Draft, In review, Approved and Archived. |
+| B | send, reject, send, approve | Wrong. It never reaches Archived. |
+| C | send, approve, edit, send | Wrong. It never reaches Archived. |
+| D | send, reject, send, reject | Wrong. It never reaches Approved and Archived. |
 
-**Main explanation:** All states coverage needs each state at least once. It does not need each transition.
+**Main explanation:** All states coverage needs each state at least once. It does not need each transition. Here "reject" and "edit" are not used.
 
 **Step by step:**
 
 1. Write down the state after each event.
-2. First option: Logged out → Logged in → Logged out → Retry → Locked.
-3. All four states are there. In the other options, one or two states are missing.
+2. send: In review. approve: Approved. archive: Archived.
+3. With the start state Draft, all four states are visited.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -1088,7 +1089,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 **Syllabus v4.0.1:** section 4.5.3, page 46  
 **Why review:** New draft, not published
 
-**Question:** A team uses ATDD for the story in the table. Which test case should it write FIRST?
+**Question:** A team uses ATDD for the story in the table. It wants to start, as usual, with a test case that confirms the correct behavior. Which test case fits?
 
 *Story: As a member, I want to cancel my booking online, so that I do not have to call*
 
@@ -1100,18 +1101,18 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 | | Option | Explanation |
 |---|---|---|
-| A | A member tries to cancel the booking of another member and sees an error | Wrong. This is a negative test. Negative tests come after the positive ones. |
-| ✅ B | A member cancels her own booking 3 days before the start and gets the full refund | Correct. This is a positive test of the main behavior. |
-| C | 1,000 members cancel at the same moment, and each page opens within 2 seconds | Wrong. Non-functional tests come later, and the story has no such criterion. |
-| D | A visitor without an account opens the link to cancel a booking and sees an error | Wrong. This is a negative test. Negative tests come after the positive ones. |
+| A | A member tries to cancel the booking of another member and sees an error | Wrong. It checks that something is refused. This is a negative test. |
+| ✅ B | A member cancels her own booking 3 days before the start and gets the full refund | Correct. It shows the normal way through the story and fits AC1. |
+| C | 1,000 members cancel at the same moment, and each page opens within 2 seconds | Wrong. It checks the speed. This is a non-functional test, and the story has no such criterion. |
+| D | A visitor without an account opens the link to cancel a booking and sees an error | Wrong. It checks that something is refused. This is a negative test. |
 
-**Main explanation:** In ATDD, the first test cases are usually positive. They confirm the correct behavior without errors. Then come negative tests and non-functional tests.
+**Main explanation:** In ATDD, the first test cases are typically positive: they confirm the correct behavior without errors. Negative and non-functional tests typically follow. This is a common order, not a strict rule.
 
 **Step by step:**
 
-1. Sort the options: positive, negative or non-functional.
-2. Options A and D end with an error, so they are negative. Option C is about speed.
-3. Option B shows the normal way and fits AC1.
+1. Ask for each option: does it show the normal way, a refusal, or a quality such as speed?
+2. Two options end with an error: negative. One is about speed: non-functional.
+3. One option shows the normal way, and its result follows from AC1.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -1123,30 +1124,30 @@ Calculation: 3 ÷ 6 × 100 = 50
 **Syllabus v4.0.1:** section 4.5.3, page 46  
 **Why review:** New draft, not published
 
-**Question:** A team writes test cases for the story in the table. Which test case does NOT belong to this story?
+**Question:** A team writes acceptance tests for the story in the table. Which test case goes BEYOND the story?
 
-*Story: As a member, I want to cancel my reservation online, so that I do not have to call*
+*Story: As a member, I want to change my profile photo, so that friends recognize me*
 
 | Criterion | Text |
 |---|---|
-| AC1 | More than 24 hours before the start: full refund |
-| AC2 | 24 hours or less before the start: no refund |
-| AC3 | Members can cancel only their own bookings |
+| AC1 | JPG and PNG files are accepted, other files are refused with a message |
+| AC2 | A file over 5 MB is refused, and the app asks for a smaller file |
+| AC3 | Without a photo, the app shows the initials of the member |
 
 | | Option | Explanation |
 |---|---|---|
-| A | A member cancels 30 hours before the start and gets the full refund | Wrong. It belongs to the story: it tests AC1. |
-| B | A member cancels 24 hours before the start and gets no refund | Wrong. It belongs to the story: it tests AC2 at the boundary. |
-| C | A member cannot cancel a booking that belongs to her colleague | Wrong. It belongs to the story: it tests AC3. |
-| ✅ D | A member moves a booking to another day and pays the difference | Correct. Moving a booking is a different feature, outside this story. |
+| A | Upload a JPG photo of 4 MB: the new photo is shown | Wrong. It belongs to the story: it tests AC1. |
+| B | Upload a PDF file: the app shows an error message | Wrong. It belongs to the story: it is a negative test for AC1. |
+| C | Upload a photo of 6 MB: the app asks for a smaller file | Wrong. It belongs to the story: it tests AC2. |
+| ✅ D | Upload a photo and add a color filter: the filter is shown | Correct. No criterion speaks about filters. This would be a new story. |
 
-**Main explanation:** The test cases must cover all the characteristics of the story, but they should not go beyond the story.
+**Main explanation:** The test cases must cover all the characteristics of the user story, but they should not go beyond the story. New wishes need their own story.
 
 **Step by step:**
 
 1. Compare each test case with the criteria.
-2. 30 hours fits AC1. Exactly 24 hours fits AC2. The booking of a colleague fits AC3.
-3. No criterion speaks about moving a booking.
+2. JPG and PDF belong to AC1, and 6 MB belongs to AC2.
+3. Nothing in the criteria is about filters.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 

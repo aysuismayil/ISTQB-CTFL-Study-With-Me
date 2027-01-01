@@ -11,6 +11,7 @@ import json
 import os
 import sys
 from playwright.sync_api import sync_playwright
+from site_data import launch
 
 BASE = os.environ.get("BASE_URL", "http://localhost:8000/")
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "data")
@@ -48,7 +49,7 @@ def saved(page):
 
 
 with sync_playwright() as p:
-    browser = p.chromium.launch()
+    browser = launch(p)
     for device, size in (("desktop", (1280, 900)), ("mobile", (390, 844))):
         page = browser.new_page(viewport={"width": size[0], "height": size[1]})
         errors = []

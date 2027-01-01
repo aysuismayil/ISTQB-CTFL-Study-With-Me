@@ -1,58 +1,62 @@
-// Release readiness check for Chapter 01.
-// Lists everything that still blocks the public release. Exit code 0 = ready, 1 = not ready.
+// Release readiness check. Exit code 0 = the published part is ready, 1 = something blocks it.
+// Chapters 04-06 and the mock exams may be open only after an independent coach approved every question and lesson.
 // Run: node tools/check-release.js
 const fs = require('fs');
 const path = require('path');
 const E = require('../docs/assets/js/quiz-engine.js');
-const read = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'docs', 'data', f), 'utf8'));
+const { isApproved, reviewItems } = require('./review-items.js');
+const ROOT = path.join(__dirname, '..');
+const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'docs', 'data', f), 'utf8'));
 
-const TARGET = { '1.1': 5, '1.2': 8, '1.3': 7, '1.4': 13, '1.5': 7 };
+const QUESTIONS = { 1: 40, 2: 40, 3: 40, 4: 40, 5: 40, 6: 10 };
+const LESSONS = { 1: 5, 2: 3, 3: 2, 4: 5, 5: 5, 6: 2 };
+const CH1_SECTIONS = { '1.1': 5, '1.2': 8, '1.3': 7, '1.4': 13, '1.5': 7 };
+const OPEN_BEFORE_COACH_RULE = [1, 2, 3]; // published in 2026, coach approval is still pending and shown on the site
 const syl = read('syllabus.json');
-const ch1 = syl.chapters[0];
-const content = read('chapter-01.json');
-const questions = read('questions/chapter-01-practice.json').questions;
-const blockers = [];
-const ok = [];
-
-function check(cond, good, bad) { (cond ? ok : blockers).push(cond ? good : bad); }
+const items = reviewItems(ROOT).items;
+const rehearsal = process.env.RELEASE_REHEARSAL === '1';
+const blockers = [], ok = [], closed = [];
+const check = (cond, good, bad) => (cond ? ok : blockers).push(cond ? good : bad);
+const approved = (x) => isApproved(x.item) && (rehearsal || !/rehearsal/i.test(x.item.review.coach.name));
+const needsCoach = (unit, name) => {
+  const all = items.filter((x) => x.unit === unit), open = all.filter((x) => !approved(x));
+  check(all.length && !open.length, name + ': every item approved by a coach', name + ' is open, but a coach has not approved ' + open.length + ' of ' + all.length + ' items');
+};
 
 check(syl.exam.distributionVerified, 'Exam question split verified', 'Exam question split not verified against "Exam Structures and Rules Tables"');
-const loBad = ch1.learningObjectives.filter((l) => !l.verified).map((l) => l.code);
-check(!loBad.length, 'All Chapter 01 learning objectives verified', loBad.length + ' Chapter 01 learning objectives not verified (codes, K-levels, wording): ' + loBad.join(', '));
-const topicBad = content.topics.filter((t) => t.reviewStatus !== 'Verified' || !t.syllabusPage).map((t) => t.id);
-check(!topicBad.length, 'All Chapter 01 lessons verified with page numbers', topicBad.length + ' lessons not verified or missing printed page number: ' + topicBad.join(', '));
-const loNoNotes = ch1.learningObjectives.filter((l) => l.coverage.studyNotes !== 'done').map((l) => l.code);
-check(!loNoNotes.length, 'Study notes reviewed for every LO', loNoNotes.length + ' LOs with study notes not marked reviewed (coverage.studyNotes = "done")');
+check(rehearsal || !items.some((x) => x.item.review && x.item.review.coach && /rehearsal/i.test(x.item.review.coach.name)), 'No rehearsal approvals in the data', 'The data has approvals from a rehearsal');
 
-const rep = E.validateSet(questions);
-check(!rep.invalid.length, 'All questions pass validation', rep.invalid.length + ' questions fail validation');
-const verified = E.filterForQuiz(rep.valid, {});
-Object.keys(TARGET).forEach((sec) => {
-  const n = verified.filter((q) => q.section === sec || q.section.indexOf(sec + '.') === 0).length;
-  check(n >= TARGET[sec], 'Section ' + sec + ': ' + n + '/' + TARGET[sec] + ' verified questions', 'Section ' + sec + ': ' + n + '/' + TARGET[sec] + ' verified questions');
+syl.chapters.forEach((ch) => {
+  const n = ch.number, name = 'Chapter 0' + n;
+  if (ch.status !== 'Available') {
+    check(ch.status === 'Coming Soon' && !ch.complete, name + ' is closed (Coming Soon)', name + ' has a wrong status');
+    closed.push(name);
+    return;
+  }
+  const lessons = read('chapter-0' + n + '.json').topics, rep = E.validateSet(read('questions/chapter-0' + n + '-practice.json').questions), open = E.filterForQuiz(rep.valid, {});
+  check(ch.complete === true && ch.contentReview === 'Verified', name + ' marked complete and checked', name + ' not marked complete (syllabus.json: complete = true, contentReview = "Verified")');
+  check(lessons.length === LESSONS[n] && lessons.every((t) => t.reviewStatus === 'Verified' && t.syllabusPage), name + ': ' + LESSONS[n] + ' lessons with page numbers', name + ' lessons incomplete');
+  check(!rep.invalid.length && open.length === QUESTIONS[n], name + ': ' + QUESTIONS[n] + ' valid public questions', name + ': ' + open.length + ' of ' + QUESTIONS[n] + ' questions are public and valid');
+  check(open.every((q) => q.kLevelVerified), name + ': K-levels verified', name + ' has questions with a K-level that is not verified');
+  check(ch.learningObjectives.every((l) => l.verified && l.coverage.studyNotes === 'done' && open.some((q) => q.learningObjective === l.code)), name + ': every learning objective has notes and practice', name + ' has learning objectives without notes or practice');
+  if (!OPEN_BEFORE_COACH_RULE.includes(n)) needsCoach('chapter-' + n, name);
+  if (n === 1) Object.keys(CH1_SECTIONS).forEach((sec) => {
+    const have = open.filter((q) => q.section === sec || q.section.indexOf(sec + '.') === 0).length;
+    check(have >= CH1_SECTIONS[sec], 'Section ' + sec + ': ' + have + '/' + CH1_SECTIONS[sec] + ' questions', 'Section ' + sec + ': ' + have + '/' + CH1_SECTIONS[sec] + ' questions');
+  });
 });
-const kBad = verified.filter((q) => !q.kLevelVerified).length;
-check(!kBad, 'K-levels verified on all verified questions', kBad + ' verified questions have kLevelVerified = false');
-check(ch1.complete === true && ch1.contentReview === 'Verified', 'Chapter 01 marked complete', 'Chapter 01 not marked complete (syllabus.json: complete = true, contentReview = "Verified")');
-const ch2 = syl.chapters[1];
-const c2 = read('chapter-02.json');
-const q2 = E.validateSet(read('questions/chapter-02-practice.json').questions);
-check(ch2.status === 'Available' && ch2.complete && ch2.contentReview === 'Verified', 'Chapter 02 marked available and reviewed', 'Chapter 02 not ready');
-check(c2.topics.length === 3 && c2.topics.every((t) => t.reviewStatus === 'Verified' && t.syllabusPage), 'Chapter 02 lessons reviewed', 'Chapter 02 lessons incomplete');
-check(!q2.invalid.length && E.filterForQuiz(q2.valid, {}).length === 40, 'Chapter 02: 40 valid public questions', 'Chapter 02 questions incomplete');
-check(ch2.learningObjectives.every((l) => q2.valid.some((q) => q.learningObjective === l.code)), 'Every Chapter 02 LO has practice', 'Chapter 02 LO practice missing');
-const ch3 = syl.chapters[2];
-const c3 = read('chapter-03.json');
-const q3 = E.validateSet(read('questions/chapter-03-practice.json').questions);
-check(ch3.status === 'Available' && ch3.complete && ch3.contentReview === 'Verified', 'Chapter 03 marked available and reviewed', 'Chapter 03 not ready');
-check(c3.topics.length === 2 && c3.topics.every((t) => t.reviewStatus === 'Verified' && t.syllabusPage), 'Chapter 03 lessons reviewed', 'Chapter 03 lessons incomplete');
-check(!q3.invalid.length && E.filterForQuiz(q3.valid, {}).length === 40, 'Chapter 03: 40 valid public questions', 'Chapter 03 questions incomplete');
-check(ch3.learningObjectives.every((l) => q3.valid.some((q) => q.learningObjective === l.code)), 'Every Chapter 03 LO has practice', 'Chapter 03 LO practice missing');
-const others = syl.chapters.slice(3).filter((c) => c.status !== 'Coming Soon').map((c) => c.number);
-check(!others.length, 'Chapters 04–06 still Coming Soon', 'Chapters marked available too early: ' + others.join(', '));
 
-console.log('Chapter 01 release readiness\n');
+read('question-sets.json').mockExams.forEach((m) => {
+  if (m.status !== 'Available') { closed.push(m.title); return; }
+  const open = E.filterForQuiz(E.validateSet(read(m.file).questions).valid, {});
+  check(open.length === 40, m.title + ': 40 valid public questions', m.title + ': ' + open.length + ' of 40 questions are public and valid');
+  check(syl.chapters.every((c) => c.status === 'Available'), m.title + ': all six chapters are open', m.title + ' is open before all six chapters are open');
+  needsCoach(m.id, m.title);
+});
+
+console.log('Release readiness\n');
 ok.forEach((m) => console.log('  OK       ' + m));
 blockers.forEach((m) => console.log('  BLOCKER  ' + m));
-console.log('\n' + (blockers.length ? 'NOT READY: ' + blockers.length + ' blocker(s).' : 'READY for public release.'));
+if (closed.length) console.log('\nNot published yet: ' + closed.join(', '));
+console.log('\n' + (blockers.length ? 'NOT READY: ' + blockers.length + ' blocker(s).' : 'READY: everything that is open may be public.'));
 process.exit(blockers.length ? 1 : 0);

@@ -102,7 +102,11 @@
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 39–46)",
           "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=39"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "4.2",
@@ -390,7 +394,11 @@
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 39–42)",
           "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=39"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "4.3",
@@ -532,7 +540,11 @@
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 42–43)",
           "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=42"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "4.4",
@@ -660,7 +672,11 @@
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 43–45)",
           "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=43"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "4.5",
@@ -731,7 +747,7 @@
             "ATDD is a test-first approach. Test cases are created before the story is built. People with different views write them: customers, developers and testers.",
             "Step 1: a specification workshop. The team analyzes, discusses and writes the story and its acceptance criteria. Unclear points are solved here.",
             "Step 2: the test cases, based on the acceptance criteria. They are examples of how the software works.",
-            "First come positive tests, then negative tests, and then tests for non-functional characteristics. Write them so that the stakeholders understand them.",
+            "A typical order is: positive tests first, then negative tests, and then tests for non-functional characteristics. This is a common practice, not a strict rule. Write the tests so that the stakeholders understand them.",
             "The tests must cover the whole story, but they should not go beyond it. Two tests should not describe the same thing. Automated acceptance tests become executable requirements."
           ]
         }
@@ -771,12 +787,12 @@
       ],
       "mistakes": [
         "Thinking that the acceptance criteria are the \"conversation\".",
-        "Starting ATDD with negative tests.",
+        "Forgetting the negative tests in ATDD.",
         "Writing tests for features that are not in the story."
       ],
       "examTips": [
         "Given/When/Then means scenario-oriented.",
-        "Order in ATDD: positive, negative, non-functional.",
+        "Typical order in ATDD: positive, negative, non-functional. Teams can choose another order.",
         "Check each test against each acceptance criterion."
       ],
       "quizSection": "4.5",
@@ -786,7 +802,11 @@
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 45–46)",
           "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=45"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     }
   ]
 }

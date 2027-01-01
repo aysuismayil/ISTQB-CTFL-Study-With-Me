@@ -1,6 +1,6 @@
-# Coach review: Chapter 02
+# Coach review: Chapter 02 questions
 
-Made by `node tools/build-review-pack.js`. Not independently validated yet.
+Made by `node tools/build-review-pack.js`. This content was checked with AI support. An independent coach has to approve it.
 
 ### CH02-Q001 · priority A
 

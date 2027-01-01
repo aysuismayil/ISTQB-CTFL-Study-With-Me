@@ -1,50 +1,97 @@
-// Builds the coach review pack from the question files:  node tools/build-review-pack.js
-// Output: qa-docs/coach-review/  (one Markdown file per chapter and one CSV file for a spreadsheet)
+// Builds the coach review pack:  node tools/build-review-pack.js
+// Output: qa-docs/coach-review/  (Markdown files to read, and one CSV file for the decisions)
 const fs = require('fs');
 const path = require('path');
 const { checkBank, readBank } = require('./check-questions.js');
+const { fingerprint, reviewItems } = require('./review-items.js');
 const { calculationText } = require('../docs/assets/js/figures.js');
 
-const OUT = path.join(__dirname, '..', 'qa-docs', 'coach-review');
-const [syllabus, sets] = readBank();
+const ROOT = path.join(__dirname, '..');
+const OUT = path.join(ROOT, 'qa-docs', 'coach-review');
+const { items, syllabus, manifest } = reviewItems(ROOT);
 const flags = {};
-checkBank(syllabus, sets).flags.forEach((f) => { if (!f.text.startsWith('Human review')) (flags[f.id] = flags[f.id] || []).push(f.text); });
+checkBank(...readBank()).flags.forEach((f) => { if (!f.text.startsWith('Human review')) (flags[f.id] = flags[f.id] || []).push(f.text); });
 const objectives = Object.fromEntries(syllabus.chapters.flatMap((c) => c.learningObjectives).map((l) => [l.code, l]));
+
 const csv = (t) => '"' + String(t).replace(/"/g, '""') + '"';
-const rows = [['Question ID', 'Priority', 'Chapter', 'Learning objective', 'K-level', 'Syllabus section', 'Syllabus page', 'Why review', 'Question', 'Options', 'Correct answer', 'Explanation', 'Coach decision (OK / Change / Remove)', 'Coach comment']];
-const isDraft = (q) => q.reviewStatus === 'Draft';
-const table = (rows) => rows.map((r, i) => '| ' + r.map((c) => c.replace(/\|/g, '\\|')).join(' | ') + ' |' + (i ? '' : '\n|' + '---|'.repeat(r.length))).join('\n');
+const cell = (t) => String(t).replace(/\|/g, '\\|').replace(/\n/g, '<br>');
+const table = (rows) => rows.map((r, i) => '| ' + r.map(cell).join(' | ') + ' |' + (i ? '' : '\n|' + '---|'.repeat(r.length))).join('\n');
 const figureRows = (f) => (f.type === 'table' ? [f.columns].concat(f.rows) : [['From', 'Event', 'To']].concat(f.transitions));
 const figureTitle = (f) => f.caption + (f.type === 'states' ? '. Start: ' + f.start : '');
-const priority = (q) => (q.humanReview ? 'A' : flags[q.id] ? 'B' : 'C');
-const reason = (q) => [isDraft(q) ? 'New draft, not published' : q.humanReview ? 'New or changed wording' : ''].concat(flags[q.id] || []).filter(Boolean).join('; ') || 'Normal check';
-const summary = [];
+const figure = (f) => (f ? '\n\n*' + figureTitle(f) + '*\n\n' + table(figureRows(f)) : '');
+const numbered = (list) => list.map((s, i) => i + 1 + '. ' + s).join('\n');
+const decision = '\n\n**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:\n';
+const coach = (x) => x.review && x.review.coach;
+const priority = ({ id, item }) => (coach(item) ? 'Done' : item.reviewStatus === 'Draft' || item.humanReview ? 'A' : flags[id] ? 'B' : 'C');
+const reason = ({ id, item }) => [coach(item) ? 'Approved by ' + coach(item).name + ', ' + coach(item).date : item.reviewStatus === 'Draft' ? 'New draft, not published' : item.humanReview ? 'New or changed wording' : ''].concat(flags[id] || []).filter(Boolean).join('; ') || 'Normal check';
+
+const rows = [['ID', 'Priority', 'Part', 'Learning objective', 'K-level', 'Syllabus section', 'Syllabus page', 'Why review', 'Question', 'Options', 'Correct answer', 'Explanation', 'Coach decision (OK / Change / Remove)', 'Coach comment', 'Content code (do not change)']];
+
+function questionMd(x) {
+  const q = x.item;
+  const options = (f) => q.options.map((o) => o.id.toUpperCase() + ') ' + f(o)).join('\n');
+  rows.push([q.id, priority(x), x.unit, q.learningObjective, q.kLevel, q.section, q.syllabusPage, reason(x),
+    q.question + (q.figure ? '\n\n' + figureTitle(q.figure) + '\n' + figureRows(q.figure).map((r) => r.join(' | ')).join('\n') : ''),
+    options((o) => o.text), q.correctAnswers.join(', ').toUpperCase(),
+    q.explanation + (q.steps ? '\n' + numbered(q.steps) : '') + (q.calculation ? '\n' + calculationText(q.calculation) : '') + '\n' + options((o) => q.optionExplanations[o.id]), '', '', fingerprint(q)]);
+  return '### ' + q.id + ' · priority ' + priority(x) + '\n\n**' + q.learningObjective + ' (' + q.kLevel + ')** ' + objectives[q.learningObjective].text +
+    '  \n**Syllabus v' + q.syllabusVersion + ':** section ' + q.section + ', page ' + q.syllabusPage + '  \n**Why review:** ' + reason(x) +
+    '\n\n**Question:** ' + q.question.replace(/\n/g, '  \n') + figure(q.figure) + '\n\n| | Option | Explanation |\n|---|---|---|\n' +
+    q.options.map((o) => '| ' + (q.correctAnswers.includes(o.id) ? '✅ ' : '') + o.id.toUpperCase() + ' | ' + cell(o.text) + ' | ' + cell(q.optionExplanations[o.id]) + ' |').join('\n') +
+    '\n\n**Main explanation:** ' + q.explanation + (q.steps ? '\n\n**Step by step:**\n\n' + numbered(q.steps) : '') + (q.calculation ? '\n\n' + calculationText(q.calculation) : '') + decision;
+}
+
+function lessonMd(x) {
+  const t = x.item, chapter = Number(t.id.split('.')[0]), link = 'https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/' + chapter + '/' + t.id;
+  const open = syllabus.chapters[chapter - 1].status === 'Available';
+  rows.push([x.id, priority(x), x.unit, '', '', t.syllabusSection, t.syllabusPage, reason(x), t.id + ' ' + t.title + '\nRead it in lessons-0' + chapter + '.md' + (open ? '\n' + link : ''), '', '', '', '', '', fingerprint(t)]);
+  return '## ' + x.id + ': ' + t.title + ' · priority ' + priority(x) + '\n\n**Syllabus v4.0.1:** section ' + t.syllabusSection + ', page ' + t.syllabusPage + '  \n**Why review:** ' + reason(x) + '\n\n' +
+    t.explanation.map((b) => '### ' + b.heading + '\n\n' + b.paragraphs.join('\n\n') + figure(b.figure)).join('\n\n') +
+    '\n\n### Practical QA example: ' + t.example.title + '\n\n' + numbered(t.example.steps) +
+    '\n\n### Important terms\n\n' + t.terms.map((m) => '- **' + m.term + ':** ' + m.meaning).join('\n') +
+    '\n\n### Common mistakes\n\n' + t.mistakes.map((m) => '- ' + m).join('\n') + '\n\n### Exam tips\n\n' + t.examTips.map((m) => '- ' + m).join('\n') + decision;
+}
 
 fs.mkdirSync(OUT, { recursive: true });
-sets.forEach((set) => {
-  const questions = set.questions.filter((q) => q.reviewStatus === 'Verified' || isDraft(q))
-    .sort((a, b) => priority(a).localeCompare(priority(b)) || a.id.localeCompare(b.id));
-  const n = questions[0].chapter, count = (p) => questions.filter((q) => priority(q) === p).length;
-  const file = 'chapter-0' + n + '.md';
-  summary.push('| [Chapter 0' + n + '](' + file + ')' + (questions.every(isDraft) ? ' (draft, not published)' : '') + ' | ' + count('A') + ' | ' + count('B') + ' | ' + count('C') + ' | ' + questions.length + ' |');
-  const parts = questions.map((q) => {
-    rows.push([q.id, priority(q), n, q.learningObjective, q.kLevel, q.section, q.syllabusPage, reason(q),
-      q.question + (q.figure ? '\n\n' + figureTitle(q.figure) + '\n' + figureRows(q.figure).map((r) => r.join(' | ')).join('\n') : ''),
-      q.options.map((o) => o.id.toUpperCase() + ') ' + o.text).join('\n'), q.correctAnswers.join(', ').toUpperCase(),
-      q.explanation + (q.steps ? '\n' + q.steps.map((s, i) => i + 1 + '. ' + s).join('\n') : '') + (q.calculation ? '\n' + calculationText(q.calculation) : '') + '\n' + q.options.map((o) => o.id.toUpperCase() + ') ' + q.optionExplanations[o.id]).join('\n'), '', '']);
-    const cell = (t) => t.replace(/\|/g, '\\|');
-    return '### ' + q.id + ' · priority ' + priority(q) + '\n\n' +
-      '**' + q.learningObjective + ' (' + q.kLevel + ')** ' + objectives[q.learningObjective].text + '  \n' +
-      '**Syllabus v' + q.syllabusVersion + ':** section ' + q.section + ', page ' + q.syllabusPage + '  \n' +
-      '**Why review:** ' + reason(q) + '\n\n**Question:** ' + q.question.replace(/\n/g, '  \n') + (q.figure ? '\n\n*' + figureTitle(q.figure) + '*\n\n' + table(figureRows(q.figure)) : '') + '\n\n| | Option | Explanation |\n|---|---|---|\n' +
-      q.options.map((o) => '| ' + (q.correctAnswers.includes(o.id) ? '✅ ' : '') + o.id.toUpperCase() + ' | ' + cell(o.text) + ' | ' + cell(q.optionExplanations[o.id]) + ' |').join('\n') +
-      '\n\n**Main explanation:** ' + q.explanation + (q.steps ? '\n\n**Step by step:**\n\n' + q.steps.map((s, i) => i + 1 + '. ' + s).join('\n') : '') + (q.calculation ? '\n\n' + calculationText(q.calculation) : '') + '\n\n**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:\n';
-  });
-  fs.writeFileSync(path.join(OUT, file), '# Coach review: Chapter 0' + n + '\n\nMade by `node tools/build-review-pack.js`. Not independently validated yet.\n\n' + parts.join('\n---\n\n'));
-});
+const order = ['A', 'B', 'C', 'Done'];
+const summary = [['Part', 'A: new or changed', 'B: flagged by the checker', 'C: other', 'Approved by a coach', 'All']];
+function write(file, title, list, toMd) {
+  const sorted = [...list].sort((a, b) => order.indexOf(priority(a)) - order.indexOf(priority(b)) || a.id.localeCompare(b.id, 'en', { numeric: true }));
+  summary.push(['[' + title + '](' + file + ')', ...order.map((p) => sorted.filter((x) => priority(x) === p).length), sorted.length]);
+  fs.writeFileSync(path.join(OUT, file), '# Coach review: ' + title + '\n\nMade by `node tools/build-review-pack.js`. This content was checked with AI support. An independent coach has to approve it.\n\n' + sorted.map(toMd).join('\n---\n\n'));
+}
+syllabus.chapters.forEach((ch) => write('chapter-0' + ch.number + '.md', 'Chapter 0' + ch.number + ' questions', items.filter((x) => x.unit === 'chapter-' + ch.number && x.kind === 'question'), questionMd));
+manifest.mockExams.forEach((m, i) => write('mock-exam-' + (i + 1) + '.md', m.title, items.filter((x) => x.unit === m.id), questionMd));
+syllabus.chapters.forEach((ch) => write('lessons-0' + ch.number + '.md', 'Chapter 0' + ch.number + ' lessons', items.filter((x) => x.unit === 'chapter-' + ch.number && x.kind === 'lesson'), lessonMd));
 fs.writeFileSync(path.join(OUT, 'coach-review.csv'), '\ufeff' + rows.map((r) => r.map(csv).join(',')).join('\r\n') + '\r\n');
-fs.writeFileSync(path.join(OUT, 'README.md'), '# Coach review pack\n\n**Status: waiting for an independent review.** Drafts are not on the public site. The questions were compared with the syllabus, but no independent reviewer has approved them yet.\n\n' +
-  '| Chapter | A: new or changed | B: flagged by the checker | C: other | All |\n|---|---|---|---|---|\n' + summary.join('\n') +
-  '\n\n## How to review\n\n1. Start with priority A, then B, then C.\n2. Read the question and choose an answer before you look at the ✅.\n3. Compare it with the syllabus section and page.\n4. Check that no wrong option could also be right.\n5. Write OK, Change or Remove in [coach-review.csv](coach-review.csv). It opens in Excel and Google Sheets.\n\n' +
-  '## After the review\n\n- OK for a draft: set `reviewStatus` to `Verified` too.\n- OK: delete `humanReview` from the question and add the reviewer and date to `reviewNotes`.\n- Change or Remove: fix it, or set `reviewStatus` to `Draft`.\n- When a whole chapter is OK, set `coachReview` to `Confirmed` in `docs/data/syllabus.json`.\n');
-console.log(summary.join('\n'));
+
+const total = summary.slice(1).reduce((a, r) => a.map((n, i) => n + r[i + 1]), [0, 0, 0, 0, 0]);
+fs.writeFileSync(path.join(OUT, 'README.md'), `# Coach review pack
+
+**Approved by an independent coach: ${total[3]} of ${total[4]}.** All items were checked against the syllabus with AI support. This is not an independent approval.
+
+${table(summary)}
+| **All** | ${total.map((n) => '**' + n + '**').join(' | ')} |
+
+## How to review
+
+1. Start with priority A, then B, then C.
+2. Read the question and choose an answer before you look at the ✅.
+3. Compare it with the syllabus section and page.
+4. Check that no wrong option could also be right.
+5. Write **OK**, **Change** or **Remove** in the column "Coach decision" of [coach-review.csv](coach-review.csv). It opens in Excel and Google Sheets. Do not change the columns "ID" and "Content code".
+
+These questions need judgment, so no test can confirm them: CH04-Q038, CH04-Q039, CH05-Q039, CH05-Q040, and the questions for FL-4.5.3 and FL-5.5.1 in the mock exams.
+
+## After the review
+
+Save the file as CSV and run:
+
+\`\`\`bash
+node tools/release.js --review coach-review.csv --reviewer "Name of the coach"           # shows what would happen
+node tools/release.js --review coach-review.csv --reviewer "Name of the coach" --write   # prepares the release
+\`\`\`
+
+The tool publishes a chapter or a mock exam only when every question and lesson in it is OK. If the content was changed after the review, the approval does not count. Details: [release guide](../release-guide.md).
+`);
+console.log(summary.map((r) => r.join(' | ')).join('\n') + '\nAll | ' + total.join(' | '));

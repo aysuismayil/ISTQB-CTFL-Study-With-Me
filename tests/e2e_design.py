@@ -2,6 +2,7 @@
 import json
 import os
 from playwright.sync_api import sync_playwright, expect
+from site_data import launch
 
 BASE = os.environ.get('BASE_URL', 'http://localhost:8000/')
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'data', 'syllabus.json'), encoding='utf-8') as f:
@@ -9,7 +10,7 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs',
 WIDTHS = [320, 375, 390, 768, 861, 1024, 1440]
 
 with sync_playwright() as pw:
-    browser = pw.chromium.launch()
+    browser = launch(pw)
     page = browser.new_page()
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))

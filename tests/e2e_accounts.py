@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 from playwright.sync_api import sync_playwright, expect
+from site_data import launch
 
 BASE = os.environ.get('BASE_URL', 'http://localhost:8000/')
 SDK = Path(os.environ['SUPABASE_JS'])
@@ -73,7 +74,7 @@ def login(p):
 
 
 with sync_playwright() as pw:
-    browser = pw.chromium.launch()
+    browser = launch(pw)
     laptop = page(1280)
     laptop.goto(BASE + '#/chapter/1/1.1')
     laptop.click('#btn-lesson-done')

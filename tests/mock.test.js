@@ -1,22 +1,50 @@
-// Mixed mock exam: every exam must follow the official structure.
+// The three original mock exams: official structure, new questions, no repeats.
 const test = require('node:test');
 const assert = require('node:assert');
 const E = require('../docs/assets/js/quiz-engine.js');
-const all = [1, 2, 3, 4, 5, 6].flatMap((n) => require('../docs/data/questions/chapter-0' + n + '-practice.json').questions);
 const syllabus = require('../docs/data/syllabus.json');
-const seeded = (s) => () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
-const count = (qs, f) => qs.filter(f).length;
+const manifest = require('../docs/data/question-sets.json');
+const load = (s) => require('../docs/data/' + s.file).questions;
+const practice = manifest.sets.flatMap(load);
+const exams = manifest.mockExams.map((m) => ({ id: m.id, questions: load(m) }));
+// Questions per chapter and K-level: ISTQB Exam Structures & Rules Tables, CTFL v4.0
+const RULES = { 1: { K1: 2, K2: 6 }, 2: { K1: 2, K2: 4 }, 3: { K1: 2, K2: 2 }, 4: { K2: 6, K3: 5 }, 5: { K1: 1, K2: 5, K3: 3 }, 6: { K1: 1, K2: 1 } };
+const words = (q) => new Set((q.question + ' ' + q.options.map((o) => o.text).join(' ')).toLowerCase().match(/[a-z]{4,}/g));
 
-test('TC-MOCK-001 500 mock exams follow the official structure', () => {
-  for (let s = 1; s <= 500; s++) {
-    const exam = E.buildMock(all, seeded(s));
-    assert.strictEqual(exam.length, 40);
-    assert.strictEqual(new Set(exam.map((q) => q.learningObjective)).size, 40, 'a learning objective is used twice');
-    syllabus.chapters.forEach((c) => assert.strictEqual(count(exam, (q) => q.chapter === c.number), c.examQuestions, 'chapter ' + c.number));
-    assert.deepStrictEqual(['K1', 'K2', 'K3'].map((k) => count(exam, (q) => q.kLevel === k)), [8, 24, 8]);
-  }
+test('TC-MOCK-001 three exams with 40 questions and the official structure', () => {
+  assert.strictEqual(exams.length, 3);
+  exams.forEach(({ id, questions }) => {
+    assert.strictEqual(E.validateSet(questions).invalid.length, 0, id);
+    assert.strictEqual(questions.length, 40, id);
+    syllabus.chapters.forEach((c) => assert.strictEqual(questions.filter((q) => q.chapter === c.number).length, c.examQuestions, id + ' chapter ' + c.number));
+    Object.entries(RULES).forEach(([ch, levels]) => ['K1', 'K2', 'K3'].forEach((k) => assert.strictEqual(questions.filter((q) => q.chapter === Number(ch) && q.kLevel === k).length, levels[k] || 0, id + ' chapter ' + ch + ' ' + k)));
+    assert.strictEqual(new Set(questions.map((q) => q.learningObjective)).size, 40, id + ': a learning objective is used twice');
+  });
 });
 
-test('TC-MOCK-002 the exam is not built when questions are missing', () => {
-  assert.throws(() => E.buildMock(all.filter((q) => q.chapter !== 6)), /chapter 6/);
+test('TC-MOCK-002 no question is used twice, in the mock exams or in the practice', () => {
+  const all = practice.concat(...exams.map((e) => e.questions));
+  assert.strictEqual(new Set(all.map((q) => q.id)).size, all.length);
+  exams.flatMap((e) => e.questions).forEach((m) => all.forEach((q) => {
+    if (q.id === m.id) return;
+    const a = words(m), b = words(q), both = [...a].filter((w) => b.has(w)).length;
+    assert.ok(both / (a.size + b.size - both) < 0.6, m.id + ' is too close to ' + q.id);
+  }));
+});
+
+test('TC-MOCK-003 each exam has different question types and a spread of answers', () => {
+  exams.forEach(({ id, questions }) => {
+    assert.ok(questions.filter((q) => q.correctAnswers.length === 2 && q.options.length === 5).length >= 2, id + ' two answers');
+    assert.ok(questions.some((q) => q.figure && q.figure.type === 'states'), id + ' diagram');
+    assert.ok(questions.filter((q) => q.figure && q.figure.type === 'table').length >= 4, id + ' tables');
+    assert.ok(questions.filter((q) => q.kLevel === 'K3').every((q) => q.steps), id + ' step-by-step help');
+    const single = questions.filter((q) => q.correctAnswers.length === 1);
+    ['a', 'b', 'c', 'd'].forEach((l) => { const n = single.filter((q) => q.correctAnswers[0] === l).length; assert.ok(n >= 6 && n <= 13, id + ' answer ' + l + ': ' + n); });
+  });
+});
+
+test('TC-MOCK-004 practice questions cover all 64 learning objectives', () => {
+  const codes = syllabus.chapters.flatMap((c) => c.learningObjectives.map((l) => l.code));
+  assert.strictEqual(codes.length, 64);
+  codes.forEach((c) => assert.ok(practice.filter((q) => q.learningObjective === c).length >= 2, c));
 });

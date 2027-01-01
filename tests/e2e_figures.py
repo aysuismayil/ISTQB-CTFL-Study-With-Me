@@ -8,6 +8,7 @@ import json
 import os
 import sys
 from playwright.sync_api import sync_playwright
+from site_data import CLOSED, OPEN, launch
 
 BASE = os.environ.get("BASE_URL", "http://localhost:8000/")
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "data", "questions")
@@ -27,19 +28,19 @@ def no_side_scroll(page):
 
 
 with sync_playwright() as p:
-    browser = p.chromium.launch()
+    browser = launch(p)
 
     # Visitors
     page = browser.new_page()
     page.goto(BASE + "#/quizzes")
     page.wait_for_selector("text=Short chapter practice")
     text = page.locator("#app").inner_text()
-    check("TC-FIG-005", "visitor: quiz list shows Chapters 01-03 only", page.locator("#app .card").count() == 3 and not any("Chapter 0%d" % n in text for n in (4, 5, 6)))
-    for n in (4, 5, 6):
+    check("TC-FIG-005", "visitor: quiz list shows the open chapters only", page.locator("#app .card").count() == len(OPEN) and not any("Chapter 0%d" % n in text for n in CLOSED))
+    for n in CLOSED:
         page.goto(BASE + "#/quiz/ch0%d-practice" % n)
         page.wait_for_selector("#no-questions")
         check("TC-FIG-005", "visitor: Chapter 0%d quiz has no questions" % n, page.locator("#btn-start").count() == 0)
-    for path in ("4", "4/4.2", "5", "5/5.1", "6", "6/6.1"):
+    for path in [x for n in CLOSED for x in (str(n), "%d/%d.1" % (n, n))]:
         page.goto(BASE + "#/chapter/" + path)
         page.wait_for_selector("text=Lessons for this chapter are not published yet")
         check("TC-FIG-005", "visitor: #/chapter/%s says Coming Soon" % path, page.locator(".figure").count() == 0)
@@ -96,9 +97,9 @@ with sync_playwright() as p:
         for topic in ("4.1", "4.2", "4.3", "4.4", "4.5", "5.1", "5.2", "5.3", "5.4", "5.5", "6.1", "6.2"):
             page.goto(BASE + "?review=1#/chapter/%s/%s" % (topic[0], topic))
             page.wait_for_selector("h1:has-text('%s')" % topic)
-            page.wait_for_selector("#lesson-review-notice")
+            check("TC-FIG-010", device + " lesson " + topic + ": draft warning only for a draft", (page.locator("#lesson-review-notice").count() == 1) == (int(topic[0]) in CLOSED))
             page.wait_for_selector(".figure-table")
-            check("TC-FIG-010", device + " draft lesson " + topic + " shows its table and a draft warning", no_side_scroll(page))
+            check("TC-FIG-010", device + " draft lesson " + topic + " shows its table", no_side_scroll(page))
             if SHOTS:
                 page.screenshot(path=os.path.join(SHOTS, "%s-lesson-%s.png" % (device, topic)), full_page=True)
         check("TC-FIG-011", device + " no page errors", not errors, str(errors))

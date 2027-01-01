@@ -28,9 +28,10 @@
     return 'Syllabus v' + q.syllabusVersion + ', section ' + q.section + ' — ' + page;
   }
 
-  /* Changed questions stay marked until a person confirms them (humanReview in the question file). */
+  /* Says who checked the question. An AI check is never shown as an independent approval. */
   function pendingNote(q) {
-    return q.humanReview ? h('p', { class: 'pending-note', text: 'New wording. Coach review pending.' }) : null;
+    if (!q.review) return null;
+    return h('p', { class: 'pending-note', text: q.review.coach ? 'Approved by an independent reviewer.' : 'Checked against the syllabus with AI support. Independent coach approval: pending.' });
   }
 
   function stopTimer() {

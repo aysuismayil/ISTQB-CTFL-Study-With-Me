@@ -34,6 +34,23 @@
     return badge('Reviewer preview — not verified', 'warn');
   }
 
+  /* Names the chapters in a sentence: "Chapters 01, 02 and 03", "Chapters 04–06", "Chapter 05". */
+  function chapterNames(list, range) {
+    var n = list.map(function (ch) { return pad(ch.number); });
+    if (n.length < 2) return 'Chapter ' + n.join('');
+    return 'Chapters ' + (range && n.length > 2 && list[n.length - 1].number - list[0].number === n.length - 1 ? n[0] + '–' + n[n.length - 1] : n.slice(0, -1).join(', ') + ' and ' + n[n.length - 1]);
+  }
+  function available(syl) { return syl.chapters.filter(function (ch) { return ch.status === 'Available'; }); }
+  function comingSoon(syl) {
+    var rest = syl.chapters.filter(function (ch) { return ch.status !== 'Available'; });
+    return rest.length ? chapterNames(rest, true) + (rest.length > 1 ? ' are' : ' is') + ' Coming Soon.' : '';
+  }
+  function coachPending(syl) {
+    var open = available(syl).filter(function (ch) { return ch.coachReview !== 'Confirmed'; });
+    return open.length ? open : null;
+  }
+  function loadChapters(syl) { return Promise.all(available(syl).map(function (ch) { return load(ch.contentFile); })); }
+
   /* A lesson is public-ready only when a reviewer verified it and added the printed page number. */
   function topicVerified(t) { return t.reviewStatus === 'Verified' && !!t.syllabusPage; }
 
@@ -346,7 +363,7 @@
       chapters,
       h('p', { id: 'metrics-note', text: 'Official Exam Questions shows how many questions from the chapter are in the real exam. Those questions are not on this site. Available Practice Questions are original and unofficial.' }),
       h('p', { text: 'Hi, I\'m Aysu Ismayilzada, a QA Engineer. This is my independent study project and learning journal for the CTFL exam. The goal is to cover the full syllabus — every chapter and every learning objective — not just collect practice questions.' }),
-      h('p', { class: 'notice', id: 'release-plan', text: 'Chapters 01, 02 and 03 are available, with original practice questions for each chapter. Chapters 04–06 are Coming Soon.' }),
+      h('p', { class: 'notice', id: 'release-plan', text: comingSoon(syl) ? chapterNames(available(syl)) + ' are available, with original practice questions for each chapter. ' + comingSoon(syl) : 'All six chapters are available, with original practice questions for each chapter.' }),
       h('section', { id: 'final-exam-prep', 'aria-labelledby': 'final-exam-prep-title' }, [
         h('h2', { id: 'final-exam-prep-title', text: se.title }),
         h('p', { text: se.intro }),
@@ -450,7 +467,7 @@
       setPage(title, [
         h('p', {}, [statusBadge(ch), ' ', reviewBadge(ch), finished ? badge('Chapter completed', 'done') : null]),
         h('p', { class: 'lead', text: 'Exam questions from this chapter: ' + ch.examQuestions + ' of 40.' }),
-        ch.complete ? null : h('div', { class: 'notice warn', id: 'reviewer-preview-notice', text: 'Reviewer preview: this chapter is a first draft, not a completed public lesson. It is not marked complete until its content has been reviewed against the official syllabus. Learning objectives, K-levels and page numbers are not verified yet.' }),
+        ch.complete ? null : h('div', { class: 'notice warn', id: 'reviewer-preview-notice', text: 'Reviewer preview: this chapter is a first draft, not a completed public lesson. It is not marked complete until its content has been reviewed against the official syllabus. No independent coach has approved it yet.' }),
         completionMeter('Chapter progress', content.topics),
         h('h2', { text: 'Lessons' }),
         topics,
@@ -594,14 +611,14 @@
 
       setPage('Learning Objective Coverage Matrix', [
         h('p', { class: 'lead', text: 'Goal: every official learning objective covered by study notes, a practical example, and practice questions.' }),
-        h('p', { text: '"Draft" means written but not checked yet. "Checked" means compared with the official syllabus. An independent coach review of Chapters 01 to 03 is still pending.' }),
+        h('p', { text: '"Draft" means written but not checked yet. "Checked" means compared with the official syllabus. ' + (coachPending(syl) ? 'An independent coach review of ' + chapterNames(coachPending(syl)) + ' is still pending.' : 'An independent coach has reviewed all available chapters.') }),
         syl.loListVerified ? null : h('div', { class: 'notice warn', text: 'The learning objective list (codes, K-levels, wording) still needs to be checked against the official Syllabus v' + syl.syllabusVersion + '.' }),
         summary
       ].concat(tables));
     });
   }
 
-  function pageQuizzes() {
+  function pageQuizzes(syl) {
     return loadAllQuestions().then(function (sets) {
       var cards = sets.filter(function (s) {
         // Draft chapters stay hidden from visitors.
@@ -632,7 +649,7 @@
           h('li', { text: 'Study Mode: one question at a time, instant feedback, and an explanation for every option.' }),
           h('li', { text: 'Exam Mode: no answers until you submit, optional timer, mark questions for review, then review your mistakes.' })
         ]),
-        h('p', { text: 'All questions here are original and unofficial. They were compared with the official syllabus. An independent coach review is still pending, so tell me if you find a mistake.' })
+        h('p', { text: 'All questions here are original and unofficial. They were compared with the official syllabus. ' + (coachPending(syl) ? 'An independent coach review is still pending, so tell me if you find a mistake.' : 'An independent coach has reviewed them. Please tell me if you still find a mistake.') })
       ].concat(cards));
     });
   }
@@ -690,30 +707,47 @@
     });
   }
 
-  /* Reviewer preview of an original mock exam. The result is not saved in My Progress. */
-  function pageMock() {
-    return loadAllQuestions().then(function (sets) {
-      var exam = QuizEngine.MOCK_EXAM, area = h('div', { id: 'quiz-area' });
-      var all = QuizEngine.filterForQuiz([].concat.apply([], sets.map(function (s) { return s.all; })), { includeDrafts: true });
-      var setup = h('div', { class: 'card', id: 'quiz-setup' }, [
-        h('p', { text: exam.questions + ' questions from all six chapters, ' + exam.minutes + ' minutes. You need ' + exam.passScore + ' correct answers to pass.' }),
-        h('p', { text: 'The answers are hidden until you submit. The questions are chosen again each time.' }),
-        h('div', { class: 'btn-row' }, [h('button', { type: 'button', class: 'btn', id: 'btn-start', onclick: function () {
-          setup.hidden = true;
-          QuizUI.start(area, { set: { type: 'mock-exam' }, questions: QuizEngine.buildMock(all), mode: 'exam', timeMinutes: exam.minutes, passScore: exam.passScore, targetScore: exam.readinessTarget,
-            restart: function () { QuizUI.stop(); area.innerHTML = ''; setup.hidden = false; document.getElementById('btn-start').focus(); } });
-        } }, ['Start mock exam'])])
-      ]);
-      setPage('Mixed mock exam', [
-        h('div', { class: 'notice warn', role: 'status', text: 'Reviewer preview: this exam uses draft practice questions. Your result is not saved.' }),
-        h('p', {}, [badge('Unofficial', 'soon'), ' ', badge('Original questions')]),
-        setup, area
-      ]);
+  /* Original mock exams. Drafts are visible only in the reviewer preview, and their results are not saved. */
+  function visibleMocks(manifest) {
+    return (manifest.mockExams || []).filter(function (m) { return reviewMode || m.status === 'Available'; });
+  }
+
+  function pageMock(id) {
+    return load('question-sets.json').then(function (manifest) {
+      var mock = visibleMocks(manifest).find(function (m) { return m.id === id; });
+      if (!mock) return pageNotFound();
+      return load(mock.file).then(function (data) {
+        var exam = QuizEngine.MOCK_EXAM, draft = mock.status !== 'Available', area = h('div', { id: 'quiz-area' });
+        var questions = QuizEngine.filterForQuiz(QuizEngine.validateSet(data.questions).valid, { includeDrafts: draft });
+        if (questions.length !== exam.questions) throw new Error(mock.title + ' is not complete: ' + questions.length + ' of ' + exam.questions + ' questions.');
+        var setup = h('div', { class: 'card', id: 'quiz-setup' }, [
+          h('ul', {}, [
+            h('li', { text: exam.questions + ' questions from all six chapters, ' + exam.minutes + ' minutes' }),
+            h('li', { text: 'You pass with ' + exam.passScore + ' of ' + exam.questions + '. A good personal target is ' + exam.readinessTarget + '.' }),
+            h('li', { text: 'Answers and explanations are hidden until you submit' }),
+            h('li', { text: 'At the end of the time, the exam is submitted automatically' })
+          ]),
+          h('div', { class: 'btn-row' }, [h('button', { type: 'button', class: 'btn', id: 'btn-start', onclick: function () {
+            setup.hidden = true;
+            QuizUI.start(area, { set: mock, questions: questions, mode: 'exam', timeMinutes: exam.minutes, passScore: exam.passScore, targetScore: exam.readinessTarget,
+              // One or two questions per section say little about a section, so weak topics stay based on the chapter quizzes.
+              onDone: function (res) { if (!draft) Progress.recordQuiz({ setId: mock.id, title: mock.title, mode: 'exam', correct: res.correct, total: res.questionCount, bySection: {} }); },
+              restart: function () { QuizUI.stop(); area.innerHTML = ''; setup.hidden = false; document.getElementById('btn-start').focus(); } });
+          } }, ['Start mock exam'])])
+        ]);
+        setPage(mock.title, [
+          h('p', {}, [h('a', { href: '#/practice-exams' }, ['← Practice Exams'])]),
+          draft ? h('div', { class: 'notice warn', role: 'status', text: 'Reviewer preview: no independent coach has approved this exam yet. Your result is not saved.' }) : null,
+          h('p', {}, [badge('Unofficial', 'soon'), ' ', badge('Original questions')]),
+          setup, area
+        ]);
+      });
     });
   }
 
   function pagePracticeExams(syl) {
-    return load('sample-exams.json').then(function (se) {
+    return Promise.all([load('sample-exams.json'), load('question-sets.json')]).then(function (r) {
+      var se = r[0], mocks = visibleMocks(r[1]);
       var m = syl.exam;
       function step(n, title, kind, body) {
         return h('li', { class: 'card roadmap-step' }, [h('h3', {}, ['Step ' + n + ': ' + title + ' ', kind])].concat(body));
@@ -722,12 +756,10 @@
         h('p', { class: 'lead', text: 'Your preparation roadmap: learn each chapter, practice with our chapter quizzes, then test yourself with the four official ISTQB sample exams.' }),
         h('ol', { id: 'prep-roadmap', style: 'list-style:none;padding:0;margin:0' }, [
           step(1, 'Learn each chapter', badge('This site'), [
-            h('p', { text: 'Read the available lessons together with the official syllabus. Chapters 04–06 are Coming Soon.' }),
-            h('div', { class: 'btn-row' }, [
-              h('a', { class: 'btn secondary', href: '#/chapter/1' }, ['Go to Chapter 01']),
-              h('a', { class: 'btn secondary', href: '#/chapter/2' }, ['Go to Chapter 02']),
-              h('a', { class: 'btn secondary', href: '#/chapter/3' }, ['Go to Chapter 03'])
-            ])
+            h('p', { text: 'Read the available lessons together with the official syllabus. ' + comingSoon(syl) }),
+            h('div', { class: 'btn-row' }, available(syl).map(function (ch) {
+              return h('a', { class: 'btn secondary', href: '#/chapter/' + ch.number }, ['Go to Chapter ' + pad(ch.number)]);
+            }))
           ]),
           step(2, 'Practice with chapter quizzes', badge('Unofficial', 'soon'), [
             h('p', { text: 'Short, original quizzes for one chapter or section, with Study Mode and Exam Mode. They help you learn. They are not official exams.' }),
@@ -748,9 +780,17 @@
             h('p', { text: se.readinessTargetNote })
           ])
         ]),
-        reviewMode ? h('section', { id: 'mock-preview' }, [
-          h('h2', { text: 'Original mock exam' }),
-          h('div', { class: 'card' }, [h('p', {}, [badge('Unofficial', 'soon'), ' ', badge('Reviewer preview', 'warn')]), h('p', { text: 'A mixed exam with original questions. It is not one of the official sample exams above.' }), h('a', { class: 'btn secondary', href: '#/mock' }, ['Open the mock exam'])])
+        mocks.length ? h('section', { id: 'mock-exams' }, [
+          h('h2', { text: 'Original mock exams' }),
+          h('p', { text: 'Full practice exams with original questions. They are unofficial and separate from the official sample exams above.' }),
+          h('div', { class: 'grid' }, mocks.map(function (mock) {
+            return h('div', { class: 'card' }, [
+              h('h3', { text: mock.title }),
+              h('p', {}, [badge('Unofficial', 'soon'), ' ', mock.status === 'Available' ? badge('Available') : badge('Reviewer preview', 'warn')]),
+              h('p', { text: m.questions + ' questions, ' + m.minutes + ' minutes' }),
+              h('a', { class: 'btn secondary', href: '#/mock/' + mock.id }, ['Open ' + mock.title])
+            ]);
+          }))
         ]) : null,
         h('h2', { text: 'Official vs. original questions' }),
         officialVsOriginal(),
@@ -776,14 +816,14 @@
     ]);
   }
 
-  function pageGlossary() {
-    return Promise.all([load('glossary.json'), load('chapter-01.json'), load('chapter-02.json'), load('chapter-03.json')]).then(function (r) {
+  function pageGlossary(syl) {
+    return Promise.all([load('glossary.json'), loadChapters(syl)]).then(function (r) {
       var terms = r[0].terms.slice();
       var seen = {};
       terms.forEach(function (t) { seen[t.term.toLowerCase()] = true; });
-      [1, 2, 3].forEach(function (chapter) { r[chapter].topics.forEach(function (tp) {
+      r[1].forEach(function (content) { content.topics.forEach(function (tp) {
         tp.terms.forEach(function (t) {
-          if (!seen[t.term.toLowerCase()]) { seen[t.term.toLowerCase()] = true; terms.push({ term: t.term, meaning: t.meaning, chapter: chapter }); }
+          if (!seen[t.term.toLowerCase()]) { seen[t.term.toLowerCase()] = true; terms.push({ term: t.term, meaning: t.meaning, chapter: content.chapter }); }
         });
       }); });
       terms.sort(function (a, b) { return a.term.localeCompare(b.term); });
@@ -827,7 +867,7 @@
   }
 
   function pageProgress(syl) {
-    return Promise.all([load('chapter-01.json'), load('chapter-02.json'), load('chapter-03.json')]).then(function (contents) {
+    return loadChapters(syl).then(function (contents) {
       var p = Progress.get();
       var lessonIds = contents.flatMap(function (c) { return c.topics.map(function (t) { return t.id; }); });
       var doneLessons = lessonIds.filter(function (id) { return p.lessons[id]; });
@@ -852,9 +892,8 @@
       function fmt(e) { return e ? e.correct + ' / ' + e.total + ' (' + e.pct + '%) — ' + e.title + ', ' + e.mode + ' mode' : 'No quiz yet'; }
 
       var resume = contents.flatMap(function (c) { return c.topics; }).find(function (topic) { return p.position?.path === '#/chapter/' + topic.id.split('.')[0] + '/' + topic.id; });
-      var available = syl.chapters.filter(function (ch) { return ch.status === 'Available'; });
       setPage('My Progress', [
-        completionMeter('Overall progress', available.flatMap(function (ch) { return ch.sections; })),
+        completionMeter('Overall progress', available(syl).flatMap(function (ch) { return ch.sections; })),
         resume ? h('a', { class: 'btn secondary', href: p.position.path, text: 'Resume lesson ' + resume.id + ' — ' + resume.title }) : null,
         h('div', { class: 'notice' }, [
           Progress.current === Progress.guest ? 'Guest progress is saved in this browser only.' : 'Your account syncs completed lessons and quiz scores across devices.',
@@ -910,12 +949,12 @@
         case 'study-plan': return pageStudyPlan();
         case 'chapter': return pageChapter(syl, parseInt(parts[1], 10), parts[2]);
         case 'coverage': return pageCoverage(syl);
-        case 'quizzes': return pageQuizzes();
+        case 'quizzes': return pageQuizzes(syl);
         case 'quiz': return pageQuiz(parts[1], params);
-        case 'mock': return reviewMode ? pageMock() : pageNotFound();
+        case 'mock': return pageMock(parts[1]);
         case 'practice-exams': return pagePracticeExams(syl);
         case 'examples': return pageExamples();
-        case 'glossary': return pageGlossary();
+        case 'glossary': return pageGlossary(syl);
         case 'resources': return pageResources();
         case 'progress': return pageProgress(syl);
         case 'report': return pageReport();

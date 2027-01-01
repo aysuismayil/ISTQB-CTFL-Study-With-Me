@@ -43,7 +43,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q002",
@@ -92,7 +96,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q003",
@@ -135,7 +143,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q004",
@@ -178,7 +190,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q005",
@@ -221,7 +237,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q006",
@@ -264,7 +284,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q007",
@@ -307,7 +331,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q008",
@@ -360,7 +388,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q009",
@@ -412,7 +444,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q010",
@@ -490,7 +526,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q011",
@@ -499,46 +539,88 @@
       "learningObjective": "FL-5.1.4",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "Four team members estimate the test effort of a story with Planning Poker. Their cards show 3, 3, 5 and 13. What should they do next?",
+      "question": "A team uses three-point estimation for the tasks in the table. It wants to talk again about the task with the most UNCERTAIN estimate. Which task is this?",
       "options": [
         {
           "id": "a",
-          "text": "Discuss the reasons, and then estimate again"
+          "text": "Test data"
         },
         {
           "id": "b",
-          "text": "Use the average of the four cards, which is 6"
+          "text": "Test design"
         },
         {
           "id": "c",
-          "text": "Use the highest card, 13, to be on the safe side"
+          "text": "Test execution"
         },
         {
           "id": "d",
-          "text": "Remove the 13, and use 3 as the final estimate"
+          "text": "Test report"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Planning Poker is a variant of Wideband Delphi. Experts estimate alone, discuss big differences and repeat this until they agree.",
-      "steps": [
-        "Compare the cards: 13 is far away from 3, 3 and 5.",
-        "The people with very different cards explain their reasons.",
-        "Everyone estimates again. This is repeated until there is a consensus."
-      ],
+      "explanation": "The standard deviation SD = (b − a) ÷ 6 shows how uncertain an estimate is. A large task can have a more certain estimate than a small one.",
       "optionExplanations": {
-        "a": "Correct. Estimates that are far away from the others are discussed, and a new round follows.",
-        "b": "Wrong. An average hides that one person may know about a problem.",
-        "c": "Wrong. The group should agree on a value.",
-        "d": "Wrong. The person with the 13 may have a good reason."
+        "a": "Correct. It has the largest standard deviation: 3 hours.",
+        "b": "Wrong. Its standard deviation is 1 hour.",
+        "c": "Wrong. It needs the most time, but its standard deviation is only 2 hours.",
+        "d": "Wrong. Its standard deviation is 0.5 hours."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "49–50",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "steps": [
+        "Test data: (20 − 2) ÷ 6 = 3.",
+        "Test design: (9 − 3) ÷ 6 = 1.",
+        "Test execution: (26 − 14) ÷ 6 = 2.",
+        "Test report: (4 − 1) ÷ 6 = 0.5. The largest value is 3."
+      ],
+      "figure": {
+        "type": "table",
+        "caption": "Estimates in hours",
+        "columns": [
+          "Task",
+          "Best case",
+          "Most likely",
+          "Worst case"
+        ],
+        "rows": [
+          [
+            "Test data",
+            "2",
+            "5",
+            "20"
+          ],
+          [
+            "Test design",
+            "3",
+            "6",
+            "9"
+          ],
+          [
+            "Test execution",
+            "14",
+            "17",
+            "26"
+          ],
+          [
+            "Test report",
+            "1",
+            "2",
+            "4"
+          ]
+        ]
+      },
+      "recalculated": "TC-CALC-001",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q012",
@@ -614,7 +696,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q013",
@@ -700,7 +786,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q014",
@@ -776,7 +866,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q015",
@@ -856,7 +950,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q016",
@@ -931,7 +1029,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q017",
@@ -974,7 +1076,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q018",
@@ -1017,7 +1123,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q019",
@@ -1066,7 +1176,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q020",
@@ -1109,7 +1223,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q021",
@@ -1152,7 +1270,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q022",
@@ -1161,79 +1283,81 @@
       "learningObjective": "FL-5.2.1",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "A team calculates the risk level as likelihood × impact. Which risk has the highest level?",
-      "figure": {
-        "type": "table",
-        "caption": "Risks",
-        "columns": [
-          "Risk",
-          "Likelihood",
-          "Impact"
-        ],
-        "rows": [
-          [
-            "A",
-            "50%",
-            "$2,000"
-          ],
-          [
-            "B",
-            "5%",
-            "$60,000"
-          ],
-          [
-            "C",
-            "20%",
-            "$10,000"
-          ],
-          [
-            "D",
-            "80%",
-            "$1,000"
-          ]
-        ]
-      },
+      "question": "A team uses the risk matrix in the table. A data leak in its app is unlikely (likelihood: low), but it would be a disaster (impact: high). Which risk level does the matrix give?",
       "options": [
         {
           "id": "a",
-          "text": "Risk A"
+          "text": "Low"
         },
         {
           "id": "b",
-          "text": "Risk B"
+          "text": "Medium"
         },
         {
           "id": "c",
-          "text": "Risk C"
+          "text": "High"
         },
         {
           "id": "d",
-          "text": "Risk D"
+          "text": "No level, because the event is unlikely"
         }
       ],
       "correctAnswers": [
         "b"
       ],
-      "explanation": "The higher the risk level, the more important is its treatment. Always use both factors.",
-      "steps": [
-        "A: 0.50 × 2,000 = 1,000.",
-        "B: 0.05 × 60,000 = 3,000.",
-        "C: 0.20 × 10,000 = 2,000.",
-        "D: 0.80 × 1,000 = 800. The highest level is B."
-      ],
+      "explanation": "The risk level is a measure of the risk. It is found from the likelihood and the impact, for example with numbers or with a risk matrix.",
       "optionExplanations": {
-        "a": "Wrong. 50% of $2,000 is $1,000.",
-        "b": "Correct. 5% of $60,000 is $3,000. A rare risk can still be the most important one.",
-        "c": "Wrong. 20% of $10,000 is $2,000.",
-        "d": "Wrong. 80% of $1,000 is $800. A high likelihood alone is not enough."
+        "a": "Wrong. This would be the level for low likelihood and low impact.",
+        "b": "Correct. Go to the row \"Low\" and the column \"High impact\".",
+        "c": "Wrong. The matrix gives \"High\" only if the likelihood is at least medium.",
+        "d": "Wrong. A risk with a low likelihood still has a level."
       },
-      "recalculated": "TC-CALC-001",
       "syllabusVersion": "4.0.1",
       "syllabusPage": "52",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "steps": [
+        "Likelihood: low. Take the first row.",
+        "Impact: high. Take the last column.",
+        "The cell says \"Medium\"."
+      ],
+      "figure": {
+        "type": "table",
+        "caption": "Risk matrix of the team",
+        "columns": [
+          "Likelihood",
+          "Low impact",
+          "Medium impact",
+          "High impact"
+        ],
+        "rows": [
+          [
+            "Low",
+            "Low",
+            "Low",
+            "Medium"
+          ],
+          [
+            "Medium",
+            "Low",
+            "Medium",
+            "High"
+          ],
+          [
+            "High",
+            "Medium",
+            "High",
+            "High"
+          ]
+        ]
+      },
+      "recalculated": "TC-CALC-001",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q023",
@@ -1276,7 +1400,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q024",
@@ -1325,7 +1453,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q025",
@@ -1368,7 +1500,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q026",
@@ -1411,7 +1547,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q027",
@@ -1460,7 +1600,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q028",
@@ -1503,7 +1647,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q029",
@@ -1552,7 +1700,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q030",
@@ -1595,7 +1747,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q031",
@@ -1638,7 +1794,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q032",
@@ -1681,7 +1841,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q033",
@@ -1724,7 +1888,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q034",
@@ -1767,7 +1935,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q035",
@@ -1810,7 +1982,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q036",
@@ -1853,7 +2029,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q037",
@@ -1896,7 +2076,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q038",
@@ -1939,7 +2123,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q039",
@@ -1948,7 +2136,46 @@
       "learningObjective": "FL-5.5.1",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "A tester writes the defect report in the table. A developer reads it and cannot decide if the app is wrong. Which important information is missing?",
+      "question": "A developer follows the report in the table, but on his device the total goes down as it should. Which missing information would help him MOST to reproduce the problem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The test data: which item and which coupon were used"
+        },
+        {
+          "id": "b",
+          "text": "The environment: on which device the tester worked"
+        },
+        {
+          "id": "c",
+          "text": "The expected result: what the total should be"
+        },
+        {
+          "id": "d",
+          "text": "The severity: how strong the effect is"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "A defect report must contain enough detail to reproduce the problem. Exact steps include the test data, for example the item, the price and the coupon code.",
+      "optionExplanations": {
+        "a": "Correct. The problem may happen only with one coupon or one type of item.",
+        "b": "Wrong. The device, the system version and the app version are in the report.",
+        "c": "Wrong. The expected result is there: the total goes down by 10%.",
+        "d": "Wrong. It is in the report, and it does not help to reproduce the problem."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "56–57",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "steps": [
+        "Play the steps through like the developer.",
+        "\"Add an item\" and \"enter a coupon\": which ones? The report does not say.",
+        "Environment, expected result and severity are there."
+      ],
       "figure": {
         "type": "table",
         "caption": "Defect report BUG-214",
@@ -1971,11 +2198,15 @@
           ],
           [
             "Steps",
-            "1. Add a $60 jacket to the cart. 2. Open the cart. 3. Enter the coupon SAVE10"
+            "1. Add an item to the cart. 2. Open the cart. 3. Enter a coupon"
+          ],
+          [
+            "Expected result",
+            "The total goes down by 10%"
           ],
           [
             "Actual result",
-            "The total is $60"
+            "The total stays the same"
           ],
           [
             "Severity / priority",
@@ -1987,45 +2218,10 @@
           ]
         ]
       },
-      "options": [
-        {
-          "id": "a",
-          "text": "The expected result"
-        },
-        {
-          "id": "b",
-          "text": "The test environment"
-        },
-        {
-          "id": "c",
-          "text": "The steps to reproduce"
-        },
-        {
-          "id": "d",
-          "text": "The severity"
-        }
-      ],
-      "correctAnswers": [
-        "a"
-      ],
-      "explanation": "A defect report needs the expected and the actual result. The difference between them shows the problem.",
-      "steps": [
-        "Compare the report with the typical content: ID, title, date, author, environment, steps, expected result, actual result, severity, priority, status.",
-        "The actual result is there: $60.",
-        "Nothing says what the total should be. The expected result is missing."
-      ],
-      "optionExplanations": {
-        "a": "Correct. The report does not say which total is right, or why.",
-        "b": "Wrong. The phone, the system version and the app version are in the report.",
-        "c": "Wrong. The three steps are in the report.",
-        "d": "Wrong. The severity is in the report."
-      },
-      "syllabusVersion": "4.0.1",
-      "syllabusPage": "56–57",
-      "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
-      "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH05-Q040",
@@ -2099,7 +2295,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     }
   ]
 }

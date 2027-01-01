@@ -55,5 +55,30 @@
       "label": "Unofficial original practice questions"
     }
   ],
-  "mockExams": []
+  "mockExams": [
+    {
+      "id": "mock-1",
+      "title": "Mock Exam 1",
+      "type": "mock-exam",
+      "status": "Draft",
+      "file": "questions/mock-exam-1.json",
+      "label": "Unofficial original mock exam"
+    },
+    {
+      "id": "mock-2",
+      "title": "Mock Exam 2",
+      "type": "mock-exam",
+      "status": "Draft",
+      "file": "questions/mock-exam-2.json",
+      "label": "Unofficial original mock exam"
+    },
+    {
+      "id": "mock-3",
+      "title": "Mock Exam 3",
+      "type": "mock-exam",
+      "status": "Draft",
+      "file": "questions/mock-exam-3.json",
+      "label": "Unofficial original mock exam"
+    }
+  ]
 }

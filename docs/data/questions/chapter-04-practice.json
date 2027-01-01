@@ -84,7 +84,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q002",
@@ -134,7 +138,11 @@
       "reviewStatus": "Draft",
       "author": "Study With Me project",
       "humanReview": "Draft: a coach must approve this question before it is published.",
-      "recalculated": "TC-CALC-001"
+      "recalculated": "TC-CALC-001",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q003",
@@ -224,7 +232,11 @@
       "reviewStatus": "Draft",
       "author": "Study With Me project",
       "humanReview": "Draft: a coach must approve this question before it is published.",
-      "recalculated": "TC-CALC-001"
+      "recalculated": "TC-CALC-001",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q004",
@@ -349,7 +361,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q005",
@@ -447,7 +463,11 @@
       "reviewStatus": "Draft",
       "author": "Study With Me project",
       "humanReview": "Draft: a coach must approve this question before it is published.",
-      "recalculated": "TC-CALC-001"
+      "recalculated": "TC-CALC-001",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q006",
@@ -456,99 +476,113 @@
       "learningObjective": "FL-4.2.4",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "The order can receive three events: pay, ship and cancel. How many invalid transitions must the tests try for full all transitions coverage?",
-      "figure": {
-        "type": "states",
-        "caption": "State transition diagram of an online order",
-        "start": "New",
-        "states": [
-          {
-            "name": "New",
-            "col": 0,
-            "row": 0
-          },
-          {
-            "name": "Paid",
-            "col": 1,
-            "row": 0
-          },
-          {
-            "name": "Shipped",
-            "col": 2,
-            "row": 0
-          },
-          {
-            "name": "Cancelled",
-            "col": 1,
-            "row": 1
-          }
-        ],
-        "transitions": [
-          [
-            "New",
-            "pay",
-            "Paid"
-          ],
-          [
-            "Paid",
-            "ship",
-            "Shipped"
-          ],
-          [
-            "New",
-            "cancel",
-            "Cancelled"
-          ],
-          [
-            "Paid",
-            "cancel",
-            "Cancelled"
-          ]
-        ]
-      },
+      "question": "A subscription can receive four events: pay, pause, resume and cancel. How many invalid transitions must the tests try for full all transitions coverage?",
       "options": [
         {
           "id": "a",
-          "text": "4"
-        },
-        {
-          "id": "b",
           "text": "6"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "8"
         },
         {
+          "id": "c",
+          "text": "10"
+        },
+        {
           "id": "d",
-          "text": "12"
+          "text": "16"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Four states and three events give 12 cells in the state table. Four cells are valid transitions, so eight are invalid.",
-      "steps": [
-        "4 states × 3 events = 12 cells in the state table.",
-        "The diagram has 4 valid transitions.",
-        "12 − 4 = 8 invalid transitions."
-      ],
+      "explanation": "All transitions coverage needs each valid transition and an attempt of each invalid one. Invalid transitions are the empty cells of the state table.",
       "optionExplanations": {
         "a": "Wrong. This is the number of valid transitions.",
-        "b": "Wrong. Count every state with every event, also for Shipped and Cancelled.",
-        "c": "Correct. The state table has 12 cells, and four of them are valid.",
+        "b": "Wrong. Count each state with each event, also for the state Ended.",
+        "c": "Correct. The state table has 16 cells, and six of them are valid.",
         "d": "Wrong. This is the number of all cells, with the valid ones."
-      },
-      "calculation": {
-        "expression": "4 * 3 - 4",
-        "result": 8
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "41",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "steps": [
+        "4 states × 4 events = 16 cells in the state table.",
+        "The diagram has 6 valid transitions.",
+        "16 − 6 = 10 invalid transitions."
+      ],
+      "figure": {
+        "type": "states",
+        "caption": "State transition diagram of a subscription",
+        "start": "Trial",
+        "states": [
+          {
+            "name": "Trial",
+            "col": 0,
+            "row": 0
+          },
+          {
+            "name": "Active",
+            "col": 1,
+            "row": 0
+          },
+          {
+            "name": "Paused",
+            "col": 2,
+            "row": 0
+          },
+          {
+            "name": "Ended",
+            "col": 1,
+            "row": 1
+          }
+        ],
+        "transitions": [
+          [
+            "Trial",
+            "pay",
+            "Active"
+          ],
+          [
+            "Active",
+            "pause",
+            "Paused"
+          ],
+          [
+            "Paused",
+            "resume",
+            "Active"
+          ],
+          [
+            "Trial",
+            "cancel",
+            "Ended"
+          ],
+          [
+            "Active",
+            "cancel",
+            "Ended"
+          ],
+          [
+            "Paused",
+            "cancel",
+            "Ended"
+          ]
+        ]
+      },
+      "calculation": {
+        "expression": "4 * 4 - 6",
+        "result": 10
+      },
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q007",
@@ -591,7 +625,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q008",
@@ -634,7 +672,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q009",
@@ -720,7 +762,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q010",
@@ -792,7 +838,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q011",
@@ -871,7 +921,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q012",
@@ -947,7 +1001,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q013",
@@ -1000,7 +1058,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q014",
@@ -1049,7 +1111,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q015",
@@ -1099,7 +1165,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q016",
@@ -1203,7 +1273,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q017",
@@ -1288,7 +1362,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q018",
@@ -1340,7 +1418,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q019",
@@ -1452,7 +1534,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q020",
@@ -1461,106 +1547,105 @@
       "learningObjective": "FL-4.2.4",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "Each test case starts in the state Logged out. Which single test case reaches 100% all states coverage?",
+      "question": "Each test case starts in the state Draft. Which single test case reaches 100% all states coverage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "send, approve, archive"
+        },
+        {
+          "id": "b",
+          "text": "send, reject, send, approve"
+        },
+        {
+          "id": "c",
+          "text": "send, approve, edit, send"
+        },
+        {
+          "id": "d",
+          "text": "send, reject, send, reject"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "All states coverage needs each state at least once. It does not need each transition. Here \"reject\" and \"edit\" are not used.",
+      "optionExplanations": {
+        "a": "Correct. It visits Draft, In review, Approved and Archived.",
+        "b": "Wrong. It never reaches Archived.",
+        "c": "Wrong. It never reaches Archived.",
+        "d": "Wrong. It never reaches Approved and Archived."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "41–42",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "steps": [
+        "Write down the state after each event.",
+        "send: In review. approve: Approved. archive: Archived.",
+        "With the start state Draft, all four states are visited."
+      ],
       "figure": {
         "type": "states",
-        "caption": "State transition diagram of a PIN check",
-        "start": "Logged out",
+        "caption": "State transition diagram of a document",
+        "start": "Draft",
         "states": [
           {
-            "name": "Logged out",
+            "name": "Draft",
             "col": 0,
             "row": 0
           },
           {
-            "name": "Logged in",
+            "name": "In review",
             "col": 2,
             "row": 0
           },
           {
-            "name": "Retry",
+            "name": "Approved",
             "col": 1,
             "row": 1
           },
           {
-            "name": "Locked",
+            "name": "Archived",
             "col": 1,
             "row": 2
           }
         ],
         "transitions": [
           [
-            "Logged out",
-            "valid PIN",
-            "Logged in"
+            "Draft",
+            "send",
+            "In review"
           ],
           [
-            "Logged in",
-            "log out",
-            "Logged out"
+            "In review",
+            "reject",
+            "Draft"
           ],
           [
-            "Logged out",
-            "wrong PIN",
-            "Retry"
+            "In review",
+            "approve",
+            "Approved"
           ],
           [
-            "Retry",
-            "valid PIN",
-            "Logged in"
+            "Approved",
+            "edit",
+            "Draft"
           ],
           [
-            "Retry",
-            "wrong PIN",
-            "Locked"
-          ],
-          [
-            "Locked",
-            "reset",
-            "Logged out"
+            "Approved",
+            "archive",
+            "Archived"
           ]
         ]
       },
-      "options": [
-        {
-          "id": "a",
-          "text": "valid PIN, log out, wrong PIN, wrong PIN"
-        },
-        {
-          "id": "b",
-          "text": "wrong PIN, valid PIN, log out, valid PIN"
-        },
-        {
-          "id": "c",
-          "text": "wrong PIN, wrong PIN, reset, wrong PIN"
-        },
-        {
-          "id": "d",
-          "text": "valid PIN, log out, valid PIN, log out"
-        }
-      ],
-      "correctAnswers": [
-        "a"
-      ],
-      "explanation": "All states coverage needs each state at least once. It does not need each transition.",
-      "steps": [
-        "Write down the state after each event.",
-        "First option: Logged out → Logged in → Logged out → Retry → Locked.",
-        "All four states are there. In the other options, one or two states are missing."
-      ],
-      "optionExplanations": {
-        "a": "Correct. It visits Logged out, Logged in, Retry and Locked.",
-        "b": "Wrong. It never reaches Locked.",
-        "c": "Wrong. It never reaches Logged in.",
-        "d": "Wrong. It never reaches Retry and Locked."
-      },
       "recalculated": "TC-CALC-001",
-      "syllabusVersion": "4.0.1",
-      "syllabusPage": "41–42",
-      "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
-      "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q021",
@@ -1640,7 +1725,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q022",
@@ -1718,7 +1807,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q023",
@@ -1761,7 +1854,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q024",
@@ -1840,7 +1937,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q025",
@@ -1883,7 +1984,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q026",
@@ -1926,7 +2031,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q027",
@@ -1969,7 +2078,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q028",
@@ -2012,7 +2125,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q029",
@@ -2055,7 +2172,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q030",
@@ -2098,7 +2219,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q031",
@@ -2141,7 +2266,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q032",
@@ -2184,7 +2313,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q033",
@@ -2227,7 +2360,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q034",
@@ -2270,7 +2407,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q035",
@@ -2313,7 +2454,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q036",
@@ -2356,7 +2501,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q037",
@@ -2399,7 +2548,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q038",
@@ -2408,7 +2561,7 @@
       "learningObjective": "FL-4.5.3",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "A team uses ATDD for the story in the table. Which test case should it write FIRST?",
+      "question": "A team uses ATDD for the story in the table. It wants to start, as usual, with a test case that confirms the correct behavior. Which test case fits?",
       "figure": {
         "type": "table",
         "caption": "Story: As a member, I want to cancel my booking online, so that I do not have to call",
@@ -2452,24 +2605,28 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "In ATDD, the first test cases are usually positive. They confirm the correct behavior without errors. Then come negative tests and non-functional tests.",
+      "explanation": "In ATDD, the first test cases are typically positive: they confirm the correct behavior without errors. Negative and non-functional tests typically follow. This is a common order, not a strict rule.",
       "steps": [
-        "Sort the options: positive, negative or non-functional.",
-        "Options A and D end with an error, so they are negative. Option C is about speed.",
-        "Option B shows the normal way and fits AC1."
+        "Ask for each option: does it show the normal way, a refusal, or a quality such as speed?",
+        "Two options end with an error: negative. One is about speed: non-functional.",
+        "One option shows the normal way, and its result follows from AC1."
       ],
       "optionExplanations": {
-        "a": "Wrong. This is a negative test. Negative tests come after the positive ones.",
-        "b": "Correct. This is a positive test of the main behavior.",
-        "c": "Wrong. Non-functional tests come later, and the story has no such criterion.",
-        "d": "Wrong. This is a negative test. Negative tests come after the positive ones."
+        "a": "Wrong. It checks that something is refused. This is a negative test.",
+        "b": "Correct. It shows the normal way through the story and fits AC1.",
+        "c": "Wrong. It checks the speed. This is a non-functional test, and the story has no such criterion.",
+        "d": "Wrong. It checks that something is refused. This is a negative test."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "46",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q039",
@@ -2478,10 +2635,49 @@
       "learningObjective": "FL-4.5.3",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "A team writes test cases for the story in the table. Which test case does NOT belong to this story?",
+      "question": "A team writes acceptance tests for the story in the table. Which test case goes BEYOND the story?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Upload a JPG photo of 4 MB: the new photo is shown"
+        },
+        {
+          "id": "b",
+          "text": "Upload a PDF file: the app shows an error message"
+        },
+        {
+          "id": "c",
+          "text": "Upload a photo of 6 MB: the app asks for a smaller file"
+        },
+        {
+          "id": "d",
+          "text": "Upload a photo and add a color filter: the filter is shown"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "The test cases must cover all the characteristics of the user story, but they should not go beyond the story. New wishes need their own story.",
+      "optionExplanations": {
+        "a": "Wrong. It belongs to the story: it tests AC1.",
+        "b": "Wrong. It belongs to the story: it is a negative test for AC1.",
+        "c": "Wrong. It belongs to the story: it tests AC2.",
+        "d": "Correct. No criterion speaks about filters. This would be a new story."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "46",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "steps": [
+        "Compare each test case with the criteria.",
+        "JPG and PDF belong to AC1, and 6 MB belongs to AC2.",
+        "Nothing in the criteria is about filters."
+      ],
       "figure": {
         "type": "table",
-        "caption": "Story: As a member, I want to cancel my reservation online, so that I do not have to call",
+        "caption": "Story: As a member, I want to change my profile photo, so that friends recognize me",
         "columns": [
           "Criterion",
           "Text"
@@ -2489,57 +2685,22 @@
         "rows": [
           [
             "AC1",
-            "More than 24 hours before the start: full refund"
+            "JPG and PNG files are accepted, other files are refused with a message"
           ],
           [
             "AC2",
-            "24 hours or less before the start: no refund"
+            "A file over 5 MB is refused, and the app asks for a smaller file"
           ],
           [
             "AC3",
-            "Members can cancel only their own bookings"
+            "Without a photo, the app shows the initials of the member"
           ]
         ]
       },
-      "options": [
-        {
-          "id": "a",
-          "text": "A member cancels 30 hours before the start and gets the full refund"
-        },
-        {
-          "id": "b",
-          "text": "A member cancels 24 hours before the start and gets no refund"
-        },
-        {
-          "id": "c",
-          "text": "A member cannot cancel a booking that belongs to her colleague"
-        },
-        {
-          "id": "d",
-          "text": "A member moves a booking to another day and pays the difference"
-        }
-      ],
-      "correctAnswers": [
-        "d"
-      ],
-      "explanation": "The test cases must cover all the characteristics of the story, but they should not go beyond the story.",
-      "steps": [
-        "Compare each test case with the criteria.",
-        "30 hours fits AC1. Exactly 24 hours fits AC2. The booking of a colleague fits AC3.",
-        "No criterion speaks about moving a booking."
-      ],
-      "optionExplanations": {
-        "a": "Wrong. It belongs to the story: it tests AC1.",
-        "b": "Wrong. It belongs to the story: it tests AC2 at the boundary.",
-        "c": "Wrong. It belongs to the story: it tests AC3.",
-        "d": "Correct. Moving a booking is a different feature, outside this story."
-      },
-      "syllabusVersion": "4.0.1",
-      "syllabusPage": "46",
-      "sourceType": "Original (unofficial)",
-      "reviewStatus": "Draft",
-      "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH04-Q040",
@@ -2611,7 +2772,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     }
   ]
 }

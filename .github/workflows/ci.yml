@@ -28,7 +28,9 @@ jobs:
         run: |
           node tools/build-data-bundle.js
           node tools/check-questions.js --report > /dev/null
+          node tools/build-coverage-md.js > /dev/null
           node tools/build-review-pack.js > /dev/null
+          node tools/build-readme-status.js
           git diff --exit-code
 
   browser:
@@ -44,23 +46,63 @@ jobs:
       - run: pip install playwright && playwright install --with-deps chromium
       - run: npm install --prefix /tmp/sdk --ignore-scripts @supabase/supabase-js@2.89.0
       - name: Run the browser tests
-        run: |
-          python3 -m http.server 8000 --directory docs > /dev/null 2>&1 &
-          sleep 2
-          for t in smoke release answer_saving question_bank figures mock navigation design accounts; do
-            echo "== $t"
-            python3 tests/e2e_$t.py
-          done
+        run: bash tests/run-browser-tests.sh
       - name: Weekly check of the live site
         if: github.event_name != 'pull_request' && github.event_name != 'push'
         run: python3 tests/e2e_question_bank.py
         env:
           BASE_URL: https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/
 
+  other-browsers:
+    name: Browser tests (${{ matrix.browser }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [firefox, webkit]
+    env:
+      SUPABASE_JS: /tmp/sdk/node_modules/@supabase/supabase-js/dist/umd/supabase.js
+      BROWSER: ${{ matrix.browser }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && playwright install --with-deps ${{ matrix.browser }}
+      - run: npm install --prefix /tmp/sdk --ignore-scripts @supabase/supabase-js@2.89.0
+      - name: Run the browser tests
+        run: bash tests/run-browser-tests.sh
+
+  rehearsal:
+    name: Release rehearsal (test copy, nothing is published)
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_JS: /tmp/sdk/node_modules/@supabase/supabase-js/dist/umd/supabase.js
+      RELEASE_REHEARSAL: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && playwright install --with-deps chromium
+      - run: npm install --prefix /tmp/sdk --ignore-scripts @supabase/supabase-js@2.89.0
+      - name: Release everything in a copy
+        run: |
+          mkdir /tmp/copy
+          tar --exclude=.git -cf - . | tar -xf - -C /tmp/copy
+          node tools/release.js --rehearsal /tmp/copy
+      - name: Test the copy
+        working-directory: /tmp/copy
+        run: |
+          npm test
+          node tools/check-questions.js > /dev/null
+          node tools/check-release.js
+          bash tests/run-browser-tests.sh
+
   publish:
     name: Publish to GitHub Pages
     if: github.event_name == 'push'
-    needs: [questions, browser]
+    needs: [questions, browser, other-browsers, rehearsal]
     runs-on: ubuntu-latest
     permissions:
       pages: write

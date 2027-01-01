@@ -1,6 +1,6 @@
-# Coach review: Chapter 05
+# Coach review: Chapter 05 questions
 
-Made by `node tools/build-review-pack.js`. Not independently validated yet.
+Made by `node tools/build-review-pack.js`. This content was checked with AI support. An independent coach has to approve it.
 
 ### CH05-Q001 · priority A
 
@@ -253,22 +253,32 @@ Calculation: (36 + 42 + (30 + 36 + 42) ÷ 3) ÷ 3 = 38
 **Syllabus v4.0.1:** section 5.1.4, page 49–50  
 **Why review:** New draft, not published
 
-**Question:** Four team members estimate the test effort of a story with Planning Poker. Their cards show 3, 3, 5 and 13. What should they do next?
+**Question:** A team uses three-point estimation for the tasks in the table. It wants to talk again about the task with the most UNCERTAIN estimate. Which task is this?
+
+*Estimates in hours*
+
+| Task | Best case | Most likely | Worst case |
+|---|---|---|---|
+| Test data | 2 | 5 | 20 |
+| Test design | 3 | 6 | 9 |
+| Test execution | 14 | 17 | 26 |
+| Test report | 1 | 2 | 4 |
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Discuss the reasons, and then estimate again | Correct. Estimates that are far away from the others are discussed, and a new round follows. |
-| B | Use the average of the four cards, which is 6 | Wrong. An average hides that one person may know about a problem. |
-| C | Use the highest card, 13, to be on the safe side | Wrong. The group should agree on a value. |
-| D | Remove the 13, and use 3 as the final estimate | Wrong. The person with the 13 may have a good reason. |
+| ✅ A | Test data | Correct. It has the largest standard deviation: 3 hours. |
+| B | Test design | Wrong. Its standard deviation is 1 hour. |
+| C | Test execution | Wrong. It needs the most time, but its standard deviation is only 2 hours. |
+| D | Test report | Wrong. Its standard deviation is 0.5 hours. |
 
-**Main explanation:** Planning Poker is a variant of Wideband Delphi. Experts estimate alone, discuss big differences and repeat this until they agree.
+**Main explanation:** The standard deviation SD = (b − a) ÷ 6 shows how uncertain an estimate is. A large task can have a more certain estimate than a small one.
 
 **Step by step:**
 
-1. Compare the cards: 13 is far away from 3, 3 and 5.
-2. The people with very different cards explain their reasons.
-3. Everyone estimates again. This is repeated until there is a consensus.
+1. Test data: (20 − 2) ÷ 6 = 3.
+2. Test design: (9 − 3) ÷ 6 = 1.
+3. Test execution: (26 − 14) ÷ 6 = 2.
+4. Test report: (4 − 1) ÷ 6 = 0.5. The largest value is 3.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -578,32 +588,30 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 **Syllabus v4.0.1:** section 5.2.1, page 52  
 **Why review:** New draft, not published
 
-**Question:** A team calculates the risk level as likelihood × impact. Which risk has the highest level?
+**Question:** A team uses the risk matrix in the table. A data leak in its app is unlikely (likelihood: low), but it would be a disaster (impact: high). Which risk level does the matrix give?
 
-*Risks*
+*Risk matrix of the team*
 
-| Risk | Likelihood | Impact |
-|---|---|---|
-| A | 50% | $2,000 |
-| B | 5% | $60,000 |
-| C | 20% | $10,000 |
-| D | 80% | $1,000 |
+| Likelihood | Low impact | Medium impact | High impact |
+|---|---|---|---|
+| Low | Low | Low | Medium |
+| Medium | Low | Medium | High |
+| High | Medium | High | High |
 
 | | Option | Explanation |
 |---|---|---|
-| A | Risk A | Wrong. 50% of $2,000 is $1,000. |
-| ✅ B | Risk B | Correct. 5% of $60,000 is $3,000. A rare risk can still be the most important one. |
-| C | Risk C | Wrong. 20% of $10,000 is $2,000. |
-| D | Risk D | Wrong. 80% of $1,000 is $800. A high likelihood alone is not enough. |
+| A | Low | Wrong. This would be the level for low likelihood and low impact. |
+| ✅ B | Medium | Correct. Go to the row "Low" and the column "High impact". |
+| C | High | Wrong. The matrix gives "High" only if the likelihood is at least medium. |
+| D | No level, because the event is unlikely | Wrong. A risk with a low likelihood still has a level. |
 
-**Main explanation:** The higher the risk level, the more important is its treatment. Always use both factors.
+**Main explanation:** The risk level is a measure of the risk. It is found from the likelihood and the impact, for example with numbers or with a risk matrix.
 
 **Step by step:**
 
-1. A: 0.50 × 2,000 = 1,000.
-2. B: 0.05 × 60,000 = 3,000.
-3. C: 0.20 × 10,000 = 2,000.
-4. D: 0.80 × 1,000 = 800. The highest level is B.
+1. Likelihood: low. Take the first row.
+2. Impact: high. Take the last column.
+3. The cell says "Medium".
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -962,7 +970,7 @@ D. Contingency plan
 **Syllabus v4.0.1:** section 5.5.1, page 56–57  
 **Why review:** New draft, not published
 
-**Question:** A tester writes the defect report in the table. A developer reads it and cannot decide if the app is wrong. Which important information is missing?
+**Question:** A developer follows the report in the table, but on his device the total goes down as it should. Which missing information would help him MOST to reproduce the problem?
 
 *Defect report BUG-214*
 
@@ -971,25 +979,26 @@ D. Contingency plan
 | Title | Total does not change after a coupon is added |
 | Date and author | January 4, tester of the shop team |
 | Environment | iPhone 14, iOS 18, app version 5.2 |
-| Steps | 1. Add a $60 jacket to the cart. 2. Open the cart. 3. Enter the coupon SAVE10 |
-| Actual result | The total is $60 |
+| Steps | 1. Add an item to the cart. 2. Open the cart. 3. Enter a coupon |
+| Expected result | The total goes down by 10% |
+| Actual result | The total stays the same |
 | Severity / priority | High / High |
 | Status | Open |
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | The expected result | Correct. The report does not say which total is right, or why. |
-| B | The test environment | Wrong. The phone, the system version and the app version are in the report. |
-| C | The steps to reproduce | Wrong. The three steps are in the report. |
-| D | The severity | Wrong. The severity is in the report. |
+| ✅ A | The test data: which item and which coupon were used | Correct. The problem may happen only with one coupon or one type of item. |
+| B | The environment: on which device the tester worked | Wrong. The device, the system version and the app version are in the report. |
+| C | The expected result: what the total should be | Wrong. The expected result is there: the total goes down by 10%. |
+| D | The severity: how strong the effect is | Wrong. It is in the report, and it does not help to reproduce the problem. |
 
-**Main explanation:** A defect report needs the expected and the actual result. The difference between them shows the problem.
+**Main explanation:** A defect report must contain enough detail to reproduce the problem. Exact steps include the test data, for example the item, the price and the coupon code.
 
 **Step by step:**
 
-1. Compare the report with the typical content: ID, title, date, author, environment, steps, expected result, actual result, severity, priority, status.
-2. The actual result is there: $60.
-3. Nothing says what the total should be. The expected result is missing.
+1. Play the steps through like the developer.
+2. "Add an item" and "enter a coupon": which ones? The report does not say.
+3. Environment, expected result and severity are there.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 

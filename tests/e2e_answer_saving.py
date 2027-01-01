@@ -16,6 +16,7 @@ import json
 import os
 import sys
 from playwright.sync_api import sync_playwright
+from site_data import launch, phone
 
 BASE = os.environ.get("BASE_URL", "http://localhost:8000/")
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -141,13 +142,10 @@ def run(browser, label, ctx_kw, mobile):
 
 
 with sync_playwright() as p:
-    kw = {}
-    if os.path.exists("/usr/bin/google-chrome"):
-        kw["executable_path"] = "/usr/bin/google-chrome"
-    browser = p.chromium.launch(**kw)
+    browser = launch(p)
     run(browser, "Desktop", {"viewport": {"width": 1280, "height": 900}}, False)
     # 6. Same scenarios at a mobile viewport with touch
-    run(browser, "Mobile", {"viewport": {"width": 390, "height": 844}, "is_mobile": True, "has_touch": True}, True)
+    run(browser, "Mobile", phone(390, 844), True)
     browser.close()
 
 failed = [r for r in results if not r[2]]

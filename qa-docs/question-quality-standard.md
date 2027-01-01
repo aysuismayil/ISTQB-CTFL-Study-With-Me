@@ -1,6 +1,6 @@
 # Question quality standard
 
-These rules are the same for every chapter, including Chapters 04–06 when they are ready.
+These rules are the same for every chapter, including Chapters 04–06 and the mock exams.
 
 ## Sources, in this order
 
@@ -27,7 +27,8 @@ Do not copy official questions or change a few words in them. Do not use exam du
 - Clues: a right answer that is much longer or shorter, or "always" and "only" in every wrong option
 - Similar questions, or only one question for a learning objective
 - Questions for understanding (K2) that may only test memory
-- Changed questions with a `humanReview` note
+- Questions without an approval of an independent coach
+- New or changed questions with a `humanReview` note
 
 The spread of answer letters is only a flag. Never change a good question to get equal numbers of A, B, C and D.
 
@@ -40,8 +41,17 @@ A script cannot tell if a fact is true or a question is good. For each flagged q
 3. Is every wrong option something a real student could choose?
 4. Is the scenario realistic, and does the question need it?
 5. Does each explanation teach something?
-6. If all is fine, delete the `humanReview` line from the JSON file. If not, fix it or set `reviewStatus` to `Draft`.
-7. Run `node tools/build-data-bundle.js` and `node tools/check-questions.js --report`.
+6. Write the decision in the [coach review file](coach-review/README.md). Do not change the review fields in the JSON files by hand.
+7. The [release tool](release-guide.md) saves the approval.
+
+## Two different reviews
+
+| Field | Meaning |
+|---|---|
+| `review.ai` | Date of the last check against the syllabus with AI support. This is not an approval |
+| `review.coach` | Name, date and content code of an independent approval, or `null` |
+
+The site shows both after each answer.
 
 The current list is in [question-review-report.md](question-review-report.md).
 

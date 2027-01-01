@@ -171,7 +171,11 @@
           "url": "https://istqb.org/?download_id=3376&sdm_process_download=1",
           "answerUrl": "https://istqb.org/?download_id=3380&sdm_process_download=1"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "2.2",
@@ -312,7 +316,11 @@
           "url": "https://istqb.org/?download_id=3376&sdm_process_download=1",
           "answerUrl": "https://istqb.org/?download_id=3380&sdm_process_download=1"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "2.3",
@@ -396,7 +404,11 @@
           "url": "https://istqb.org/?download_id=3376&sdm_process_download=1",
           "answerUrl": "https://istqb.org/?download_id=3380&sdm_process_download=1"
         }
-      ]
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     }
   ],
   "reviewStatus": "Verified"

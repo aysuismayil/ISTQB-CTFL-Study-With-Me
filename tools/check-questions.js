@@ -75,7 +75,8 @@ function checkQuestion(q, objectives) {
     flags.push('K3 question with numbers and no "calculation" field: check the numbers by hand');
   }
   if (q.kLevel !== 'K1' && q.question.length < 60 && !/\bNOT\b|BEST|MOST/.test(q.question)) flags.push('Short ' + q.kLevel + ' question: check that it asks for understanding, not only memory');
-  if (q.humanReview) flags.push('Human review: ' + q.humanReview);
+  if (q.review && !q.review.coach) flags.push('Human review: an independent coach has not approved this question yet.');
+  if (q.review && q.review.coach && !(q.review.coach.name && q.review.coach.date)) errors.push('Coach approval needs a name and a date');
   return { errors, flags };
 }
 
@@ -123,7 +124,8 @@ function toMarkdown(result) {
 
 function readBank() {
   const read = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'docs', 'data', f), 'utf8'));
-  return [read('syllabus.json'), read('question-sets.json').sets.map((s) => ({ id: s.id, questions: read(s.file).questions }))];
+  const m = read('question-sets.json');
+  return [read('syllabus.json'), m.sets.concat(m.mockExams).map((s) => ({ id: s.id, title: s.title, mock: s.type === 'mock-exam', questions: read(s.file).questions }))];
 }
 
 module.exports = { checkBank, checkQuestion, calculate, toMarkdown, readBank };

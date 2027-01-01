@@ -44,7 +44,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.1. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.1, printed p. 25, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q002",
@@ -88,7 +92,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.1. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.1, printed p. 25, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q003",
@@ -132,7 +140,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.2. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.2, printed p. 25–26, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q004",
@@ -176,7 +188,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.2. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.2, printed p. 25–26, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q005",
@@ -220,7 +236,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.3. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.3, printed p. 26, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q006",
@@ -264,7 +284,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.3. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.3, printed p. 26, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q007",
@@ -308,7 +332,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.4. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.4, printed p. 26–27, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q008",
@@ -352,7 +380,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.4. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.4, printed p. 26–27, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q009",
@@ -396,7 +428,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.5. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.5, printed p. 27, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q010",
@@ -440,7 +476,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.5. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.5, printed p. 27, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q011",
@@ -484,7 +524,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.6. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.6, printed p. 28, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q012",
@@ -528,7 +572,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.6. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.6, printed p. 28, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q013",
@@ -572,7 +620,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.1. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q014",
@@ -616,7 +668,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.1. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q015",
@@ -660,7 +716,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.2. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.2, printed p. 29–30, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q016",
@@ -704,7 +764,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.2. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.2, printed p. 29–30, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q017",
@@ -748,7 +812,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.3. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.3, printed p. 30–31, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q018",
@@ -792,7 +860,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.3. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.3, printed p. 30–31, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q019",
@@ -836,7 +908,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.3.1. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.3.1, printed p. 31, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q020",
@@ -880,7 +956,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.3.1. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.3.1, printed p. 31, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q021",
@@ -924,7 +1004,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.1, printed p. 25, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q022",
@@ -968,7 +1052,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.1, printed p. 25, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q023",
@@ -1012,7 +1100,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.2. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.2, printed p. 25–26, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q024",
@@ -1056,7 +1148,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.2. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.2, printed p. 25–26, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q025",
@@ -1100,7 +1196,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.3. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.3, printed p. 26, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q026",
@@ -1144,7 +1244,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.3. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.3, printed p. 26, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q027",
@@ -1188,7 +1292,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.4. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.4, printed p. 26–27, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q028",
@@ -1232,7 +1340,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.4. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.4, printed p. 26–27, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q029",
@@ -1276,7 +1388,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.5. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.5, printed p. 27, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q030",
@@ -1320,7 +1436,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.5. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.5, printed p. 27, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q031",
@@ -1364,7 +1484,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.6. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.6, printed p. 28, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q032",
@@ -1408,7 +1532,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.1.6. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.6, printed p. 28, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q033",
@@ -1452,7 +1580,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q034",
@@ -1496,7 +1628,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q035",
@@ -1540,7 +1676,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.2, printed p. 29–30, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new explanation."
+      "humanReview": "Pending: a person must confirm the new explanation.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q036",
@@ -1584,7 +1724,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.2. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.2, printed p. 29–30, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q037",
@@ -1628,7 +1772,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.3, printed p. 30–31, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q038",
@@ -1672,7 +1820,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.3. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.3, printed p. 30–31, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q039",
@@ -1716,7 +1868,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.3.1. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.3.1, printed p. 31, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH02-Q040",
@@ -1760,7 +1916,11 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.3.1. Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.3.1, printed p. 31, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
-      "humanReview": "Pending: a person must confirm the new wording."
+      "humanReview": "Pending: a person must confirm the new wording.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     }
   ]
 }

@@ -43,7 +43,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH06-Q002",
@@ -86,7 +90,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH06-Q003",
@@ -129,7 +137,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH06-Q004",
@@ -172,7 +184,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH06-Q005",
@@ -215,7 +231,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH06-Q006",
@@ -258,7 +278,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH06-Q007",
@@ -301,7 +325,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH06-Q008",
@@ -350,7 +378,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH06-Q009",
@@ -393,7 +425,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     },
     {
       "id": "CH06-Q010",
@@ -436,7 +472,11 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
     }
   ]
 }
