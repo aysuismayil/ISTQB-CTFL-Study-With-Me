@@ -103,9 +103,17 @@
     var h1 = h('h1', { tabindex: '-1', text: title });
     app.appendChild(h1);
     nodes.forEach(function (n) { if (n) app.appendChild(n); });
+    wideTables();
     document.title = title + ' — ISTQB CTFL Study With Me';
     if (!firstRender) { h1.focus(); window.scrollTo(0, 0); }
     firstRender = false;
+  }
+
+  /* A table that is wider than the screen can be scrolled with the keyboard too. */
+  function wideTables() {
+    app.querySelectorAll('.table-wrap:not([role])').forEach(function (box) {
+      if (box.scrollWidth > box.clientWidth) box.tabIndex = 0; else box.removeAttribute('tabindex');
+    });
   }
 
   function showError(err) {
@@ -974,6 +982,7 @@
     });
   }
   window.addEventListener('hashchange', route);
+  window.addEventListener('resize', wideTables);
   window.addEventListener('progress-refresh', function () {
     // Never restart an active quiz or move a reader back to the top of a lesson.
     if (location.hash === '#/progress' || location.hash === '#/chapter/1') route();

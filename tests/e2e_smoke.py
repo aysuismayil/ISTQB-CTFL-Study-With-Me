@@ -312,6 +312,12 @@ with sync_playwright() as p:
     shot(mp, "07-quiz-mobile.png")
 
     check("TC-GEN-001", "No JavaScript errors in console", not errors, "; ".join(errors[:3]))
+    ph = browser.new_context(**phone()).new_page()
+    ph.goto(BASE + "#/coverage")
+    ph.wait_for_selector(".coverage-table")
+    boxes = ph.eval_on_selector_all(".table-wrap", "bs => bs.map(b => [b.scrollWidth > b.clientWidth, b.tabIndex === 0])")
+    check("TC-A11Y-004", "Phone: every wide table can be scrolled with the keyboard", any(w for w, _ in boxes) and all(w == t for w, t in boxes), str(boxes))
+
     browser.close()
 
 failed = [r for r in results if not r[2]]

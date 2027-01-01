@@ -52,6 +52,7 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-A11Y-001 | Skip link | Fresh page load | 1. Press Tab 2. Press Enter | Skip link gets focus first. Enter moves focus to main content without changing the page | A-e2e | Passed |
 | TC-A11Y-002 | Keyboard-only quiz | Study Mode | 1. Use Arrow keys to pick an answer 2. Tab to Submit 3. Press Enter | Answer is selected and submitted with keyboard only | A-e2e | Passed |
 | TC-A11Y-003 | Screen reader check | NVDA or VoiceOver | 1. Take a quiz with a screen reader | Question, options, feedback and timer are announced | Manual | Not run |
+| TC-A11Y-004 | Wide tables with the keyboard | Phone-sized window | 1. Open Learning Objective Coverage 2. Press Tab until a wide table has the focus 3. Use the arrow keys | The table scrolls. Tables that fit the screen are not a Tab stop | A-e2e | Passed |
 | TC-LNK-001 | Internal links | Site is running | 1. Open all menu pages 2. Crawl every `#/` link from Home | No internal link leads to "Page not found" (21 pages crawled). External links open in a new tab with `rel=noopener` | A-e2e, A-rel | Passed |
 | TC-LNK-003 | Links to repository files | — | 1. Run unit tests | Every repo file the site links to exists (study plan, error log, practice exams, resources, examples, chapter folders, issue templates) | A-unit | Passed |
 | TC-LNK-002 | External links | Internet access | 1. Click every link to istqb.org, glossary, GitHub, ASTQB, AT*SQA | All open the right page, no 404 | Manual | Not run |
