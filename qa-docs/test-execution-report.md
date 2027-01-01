@@ -4,7 +4,37 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 13 — 2027-01-01 (current) — content audit and drafts for Chapters 04 to 06
+## Run 14 — 2027-01-01 (current) — release candidate: six chapters and three mock exams
+
+**Scope:** draft branch only. Nothing in this run is published.
+
+| # | Check | Result |
+|---|---|---|
+| 1 | All 210 practice questions, 22 lessons and 120 mock exam questions read and compared with Syllabus v4.0.1, with AI support | Done. This is not an independent approval |
+| 2 | Independent coach approval | **0 of 352 items** |
+| 3 | K3 questions with numbers, tables or diagrams | 27 practice and 19 mock exam questions are solved again by a test, all options checked. The others need judgment and a coach |
+| 4 | Question checker, 330 questions | 0 errors. Open flags: only "a coach has not approved this question yet" |
+| 5 | Mock Exams 1–3 | 40 questions each, 8/6/4/11/9/2, 8 K1, 24 K2, 8 K3. 63 of 64 learning objectives. The practice questions cover all 64 |
+| 6 | Unit tests | 100 passed |
+| 7 | Browser tests in Chromium, Firefox and WebKit: smoke 72, release 29, answer saving 26, question bank 43, figures 512, mock exams 79, navigation 8, design, accounts and sync | Passed |
+| 8 | Release rehearsal: everything released in a copy, all tests run there | Passed |
+| 9 | Progress saved with the published version, then opened with the release candidate | The saved data is the same |
+| 10 | Accessibility scan (axe-core, WCAG 2.1 A and AA), 132 page views, light and dark, desktop and phone size | 0 violations after one fix: wide tables on a phone can now be scrolled with the keyboard |
+| 11 | 14 public pages compared with the live version, light and dark, desktop and phone size | 13 are the same. The coverage page now shows the draft numbers of Chapters 04–06 |
+
+**Problem with the test server.** In two WebKit runs, one page load stopped for 30 seconds, each time in a different place. The standard Python server has only 5 places in its queue, and the site loads more than ten files at once. In a load test with 1,600 requests it dropped 1,173 connections. The new server for the tests (`tests/serve.py`) dropped none. GitHub Pages is not affected.
+
+**Firefox and the accounts test.** Firefox reports a message about a busy lock that supabase-js handles itself. The test ignores only this message, and a new check in all browsers finds errors that nobody handles.
+
+**Not tested**
+- Real Google sign-in, real emails and the real database. The accounts test uses simulated answers, and no real user data was touched.
+- Real phones, the real Safari app and Edge. WebKit is the engine of Safari, but not the same program.
+- A real screen reader.
+- The real difficulty of the mock exams. Nobody has taken them with a timer yet.
+
+**Still needed:** the independent coach review. See the [release guide](release-guide.md).
+
+## Run 13 — 2027-01-01 — content audit and drafts for Chapters 04 to 06
 
 **Scope:** draft branch only. Nothing in this run is published.
 
