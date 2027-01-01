@@ -72,4 +72,5 @@ Automation: `A-unit` = `tests/quiz-engine.test.js` · `A-e2e` = `tests/e2e_smoke
 | TC-BANK-001 to 003 | Question bank checks | — | 1. Run unit tests | Questions are unique. Correct letters are 15–35% each in every chapter. README numbers match the files | A-unit | Passed |
 | TC-MET-001, 002 | Numbers on the chapter cards | — | 1. Open Home on desktop and phone | Each card shows three numbers that match the data files. No sideways scroll | A-e2e | Passed |
 | TC-ACC-001 to 006 | Every public question can be answered | — | 1. Answer every question in Study Mode 2. Answer half right in Exam Mode | Every question opens with explanations. Scores are right. Results are saved. No page errors | A-e2e | Passed |
+| TC-NAV-010 | Changing pages on a slow connection | Slow data files | 1. Open My Progress 2. Open Official Resources before it has loaded 3. Repeat with a quiz | The last page that was opened stays open. A started quiz stays open | A-e2e | Passed |
 | TC-ACC-007 | Older results after an update | A saved result exists | 1. Reload the site 2. Open My Progress | The older result is still there | A-e2e | Passed |

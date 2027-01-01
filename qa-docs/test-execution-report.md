@@ -255,5 +255,13 @@ First pass results before fixes: unit 8/9 passed (BUG-001), browser 39/43 then 4
 - **Fix:** the test waits for `#progress-table`. It now looks for the full result in both the latest and best score rows, not only for "31". No website code or user data was changed.
 - **Retest:** passed on a normal and a slow local copy. **Status: Fixed. The live check runs after the merge.**
 
+### BUG-007 — A slow page replaced the page that the user opened next
+- **Severity / Priority:** Medium / Medium
+- **Steps:** use a slow connection. Open My Progress. Before it has loaded, open Official Resources.
+- **Actual result:** the address shows Official Resources, but a moment later the page shows My Progress. The same could close a quiz that was just opened.
+- **Expected result:** the last page that the user opened stays open.
+- **Fix:** each page visit has a number. Data for an old visit is ignored (`app.js`, `load`).
+- **Retest:** `tests/e2e_navigation.py` fails without the fix and passes with it. **Status: Fixed.**
+
 ## Not run yet (manual)
 See "Known manual testing limitations (v1.0)" above.

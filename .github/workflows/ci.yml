@@ -47,7 +47,7 @@ jobs:
         run: |
           python3 -m http.server 8000 --directory docs > /dev/null 2>&1 &
           sleep 2
-          for t in smoke release answer_saving question_bank design accounts; do
+          for t in smoke release answer_saving question_bank navigation design accounts; do
             echo "== $t"
             python3 tests/e2e_$t.py
           done
