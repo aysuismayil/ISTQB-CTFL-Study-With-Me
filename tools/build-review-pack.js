@@ -31,14 +31,14 @@ sets.forEach((set) => {
     rows.push([q.id, priority(q), n, q.learningObjective, q.kLevel, q.section, q.syllabusPage, reason(q),
       q.question + (q.figure ? '\n\n' + figureTitle(q.figure) + '\n' + figureRows(q.figure).map((r) => r.join(' | ')).join('\n') : ''),
       q.options.map((o) => o.id.toUpperCase() + ') ' + o.text).join('\n'), q.correctAnswers.join(', ').toUpperCase(),
-      q.explanation + (q.calculation ? '\n' + calculationText(q.calculation) : '') + '\n' + q.options.map((o) => o.id.toUpperCase() + ') ' + q.optionExplanations[o.id]).join('\n'), '', '']);
+      q.explanation + (q.steps ? '\n' + q.steps.map((s, i) => i + 1 + '. ' + s).join('\n') : '') + (q.calculation ? '\n' + calculationText(q.calculation) : '') + '\n' + q.options.map((o) => o.id.toUpperCase() + ') ' + q.optionExplanations[o.id]).join('\n'), '', '']);
     const cell = (t) => t.replace(/\|/g, '\\|');
     return '### ' + q.id + ' · priority ' + priority(q) + '\n\n' +
       '**' + q.learningObjective + ' (' + q.kLevel + ')** ' + objectives[q.learningObjective].text + '  \n' +
       '**Syllabus v' + q.syllabusVersion + ':** section ' + q.section + ', page ' + q.syllabusPage + '  \n' +
-      '**Why review:** ' + reason(q) + '\n\n**Question:** ' + q.question + (q.figure ? '\n\n*' + figureTitle(q.figure) + '*\n\n' + table(figureRows(q.figure)) : '') + '\n\n| | Option | Explanation |\n|---|---|---|\n' +
+      '**Why review:** ' + reason(q) + '\n\n**Question:** ' + q.question.replace(/\n/g, '  \n') + (q.figure ? '\n\n*' + figureTitle(q.figure) + '*\n\n' + table(figureRows(q.figure)) : '') + '\n\n| | Option | Explanation |\n|---|---|---|\n' +
       q.options.map((o) => '| ' + (q.correctAnswers.includes(o.id) ? '✅ ' : '') + o.id.toUpperCase() + ' | ' + cell(o.text) + ' | ' + cell(q.optionExplanations[o.id]) + ' |').join('\n') +
-      '\n\n**Main explanation:** ' + q.explanation + (q.calculation ? ' ' + calculationText(q.calculation) : '') + '\n\n**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:\n';
+      '\n\n**Main explanation:** ' + q.explanation + (q.steps ? '\n\n**Step by step:**\n\n' + q.steps.map((s, i) => i + 1 + '. ' + s).join('\n') : '') + (q.calculation ? '\n\n' + calculationText(q.calculation) : '') + '\n\n**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:\n';
   });
   fs.writeFileSync(path.join(OUT, file), '# Coach review: Chapter 0' + n + '\n\nMade by `node tools/build-review-pack.js`. Not independently validated yet.\n\n' + parts.join('\n---\n\n'));
 });

@@ -201,6 +201,31 @@
     return res;
   }
 
+  /* Exam rules per chapter: number of questions for each K-level (ISTQB Exam Structures & Rules Tables, CTFL v4.0). */
+  var MOCK_RULES = { 1: { K1: 2, K2: 6 }, 2: { K1: 2, K2: 4 }, 3: { K1: 2, K2: 2 }, 4: { K2: 6, K3: 5 }, 5: { K1: 1, K2: 5, K3: 3 }, 6: { K1: 1, K2: 1 } };
+
+  /* Picks 40 questions by these rules. One learning objective is never used twice in one exam.
+     random: a function like Math.random. Tests use a fixed one. */
+  function buildMock(questions, random) {
+    random = random || Math.random;
+    function shuffle(list) {
+      var a = list.slice();
+      for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+      return a;
+    }
+    var picked = [], used = {};
+    Object.keys(MOCK_RULES).forEach(function (ch) {
+      Object.keys(MOCK_RULES[ch]).forEach(function (k) {
+        var need = MOCK_RULES[ch][k];
+        shuffle(questions).forEach(function (q) {
+          if (need && q.chapter === Number(ch) && q.kLevel === k && !used[q.learningObjective]) { used[q.learningObjective] = true; picked.push(q); need--; }
+        });
+        if (need) throw new Error('Not enough ' + k + ' questions for chapter ' + ch);
+      });
+    });
+    return shuffle(picked);
+  }
+
   /* Full mock exam settings (official exam structure). The readiness target is personal, not official. */
   var MOCK_EXAM = { questions: 40, minutes: 60, passScore: 26, readinessTarget: 34 };
 
@@ -224,7 +249,9 @@
     answeredCount: answeredCount,
     timeLeft: timeLeft,
     finish: finish,
-    results: results
+    results: results,
+    MOCK_RULES: MOCK_RULES,
+    buildMock: buildMock
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

@@ -249,7 +249,7 @@ th { background: var(--soft); }
 .progress-track { height: 10px; background: var(--soft); border-radius: 999px; overflow: hidden; margin: 8px 0 16px; }
 .progress-fill { height: 100%; background: var(--warm); width: 0; }
 
-.question-text { font-size: 1.1rem; font-weight: 600; margin: 4px 0 6px; }
+.question-text { font-size: 1.1rem; font-weight: 600; margin: 4px 0 6px; white-space: pre-line; }
 .select-hint { color: var(--accent-dark); font-weight: 600; margin: 0 0 10px; }
 
 fieldset.options { border: 0; padding: 0; margin: 0; }
@@ -789,6 +789,7 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 12px; }
 .figure-label { fill: var(--text); font-size: 14px; }
 .figure-label-bg { fill: var(--surface); }
 .figure-text summary { cursor: pointer; padding: 8px 0; color: var(--accent); }
+.steps { margin: 6px 0 10px; padding-left: 22px; }
 @media (max-width: 600px) {
   .figure-table th, .figure-table td { padding: 8px 7px; }
 }

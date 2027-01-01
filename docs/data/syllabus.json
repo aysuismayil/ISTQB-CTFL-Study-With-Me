@@ -522,10 +522,10 @@
       "title": "Test Analysis and Design",
       "repoFolder": "chapter-04-test-analysis-and-design",
       "status": "Coming Soon",
-      "contentReview": "In progress",
+      "contentReview": "Draft",
       "complete": false,
       "examQuestions": 11,
-      "contentFile": null,
+      "contentFile": "chapter-04.json",
       "sections": [
         {
           "id": "4.1",
@@ -556,8 +556,8 @@
           "text": "Distinguish black-box test techniques, white-box test techniques and experience-based test techniques",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 38
@@ -569,7 +569,7 @@
           "text": "Use equivalence partitioning to derive test cases",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
+            "studyNotes": "draft",
             "practicalExample": "repo",
             "exampleLink": "practical-qa-examples/ep-bva-example.md"
           },
@@ -582,7 +582,7 @@
           "text": "Use boundary value analysis to derive test cases",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
+            "studyNotes": "draft",
             "practicalExample": "repo",
             "exampleLink": "practical-qa-examples/ep-bva-example.md"
           },
@@ -595,7 +595,7 @@
           "text": "Use decision table testing to derive test cases",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
+            "studyNotes": "draft",
             "practicalExample": "repo",
             "exampleLink": "practical-qa-examples/decision-table-example.md"
           },
@@ -608,7 +608,7 @@
           "text": "Use state transition testing to derive test cases",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
+            "studyNotes": "draft",
             "practicalExample": "repo",
             "exampleLink": "practical-qa-examples/state-transition-example.md"
           },
@@ -621,8 +621,8 @@
           "text": "Explain statement testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 38
@@ -634,8 +634,8 @@
           "text": "Explain branch testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 38
@@ -647,8 +647,8 @@
           "text": "Explain the value of white-box testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 38
@@ -660,8 +660,8 @@
           "text": "Explain error guessing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 38
@@ -673,8 +673,8 @@
           "text": "Explain exploratory testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 38
@@ -686,8 +686,8 @@
           "text": "Explain checklist-based testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 38
@@ -699,8 +699,8 @@
           "text": "Explain how to write user stories in collaboration with developers and business representatives",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 38
@@ -712,8 +712,8 @@
           "text": "Classify the different options for writing acceptance criteria",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 38
@@ -725,8 +725,8 @@
           "text": "Use acceptance test-driven development (ATDD) to derive test cases",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 38
@@ -739,10 +739,10 @@
       "title": "Managing the Test Activities",
       "repoFolder": "chapter-05-managing-test-activities",
       "status": "Coming Soon",
-      "contentReview": "Not started",
+      "contentReview": "Draft",
       "complete": false,
       "examQuestions": 9,
-      "contentFile": null,
+      "contentFile": "chapter-05.json",
       "sections": [
         {
           "id": "5.1",
@@ -773,8 +773,8 @@
           "text": "Exemplify the purpose and content of a test plan",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -786,8 +786,8 @@
           "text": "Recognize how a tester adds value to iteration and release planning",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -799,8 +799,8 @@
           "text": "Compare and contrast entry criteria and exit criteria",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -812,8 +812,8 @@
           "text": "Use estimation techniques to calculate the required test effort",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -825,8 +825,8 @@
           "text": "Apply test case prioritization",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -838,8 +838,8 @@
           "text": "Recall the concepts of the test pyramid",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -851,8 +851,8 @@
           "text": "Summarize the testing quadrants and their relationships with test levels and test types",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -864,8 +864,8 @@
           "text": "Identify risk level by using risk likelihood and risk impact",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -877,8 +877,8 @@
           "text": "Distinguish between project risks and product risks",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -890,8 +890,8 @@
           "text": "Explain how product risk analysis may influence thoroughness and test scope",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -903,8 +903,8 @@
           "text": "Explain what measures can be taken in response to analyzed product risks",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -916,8 +916,8 @@
           "text": "Recall metrics used for testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -929,8 +929,8 @@
           "text": "Summarize the purposes, content, and audiences for test reports",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -942,8 +942,8 @@
           "text": "Exemplify how to communicate the status of testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -955,8 +955,8 @@
           "text": "Summarize how configuration management supports testing",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47
@@ -968,8 +968,8 @@
           "text": "Prepare a defect report",
           "verified": true,
           "coverage": {
-            "studyNotes": "none",
-            "practicalExample": "none",
+            "studyNotes": "draft",
+            "practicalExample": "draft",
             "exampleLink": null
           },
           "syllabusPage": 47

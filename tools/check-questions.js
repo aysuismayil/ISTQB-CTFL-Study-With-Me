@@ -61,6 +61,8 @@ function checkQuestion(q, objectives) {
   if (wrongOptions.every((o) => ABSOLUTE.test(o.text)) && !q.options.some((o) => q.correctAnswers.includes(o.id) && ABSOLUTE.test(o.text))) {
     flags.push('Clue: every wrong option uses a word like "always" or "only"');
   }
+  if (q.steps && (!Array.isArray(q.steps) || q.steps.length < 2 || q.steps.some((s) => !s))) errors.push('Steps: write at least two steps');
+  if (q.chapter > 3 && q.kLevel === 'K3' && !q.steps) errors.push('A K3 question needs step-by-step help');
   if (q.calculation) {
     try {
       const value = calculate(q.calculation.expression);
@@ -69,7 +71,7 @@ function checkQuestion(q, objectives) {
         errors.push('Calculation: the right answer does not show ' + q.calculation.result);
       }
     } catch (e) { errors.push('Calculation cannot be checked: ' + e.message); }
-  } else if (q.kLevel === 'K3' && q.options.every((o) => /\d/.test(o.text))) {
+  } else if (q.kLevel === 'K3' && !q.recalculated && q.options.every((o) => /\d/.test(o.text))) {
     flags.push('K3 question with numbers and no "calculation" field: check the numbers by hand');
   }
   if (q.kLevel !== 'K1' && q.question.length < 60 && !/\bNOT\b|BEST|MOST/.test(q.question)) flags.push('Short ' + q.kLevel + ' question: check that it asks for understanding, not only memory');

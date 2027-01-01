@@ -9,7 +9,7 @@
       "learningObjective": "FL-6.1.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A team keeps requirements, tests and defects in separate files. Nobody can see which defects belong to which test. Which type of tool helps MOST?",
+      "question": "A team keeps requirements in one file, test cases in another and defects in emails. Nobody can see which defects belong to which test. Which type of tool helps MOST?",
       "options": [
         {
           "id": "a",
@@ -31,12 +31,12 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Test management tools help to manage requirements, tests, defects and configuration in one place.",
+      "explanation": "Test management tools support the management of requirements, tests, defects and configuration.",
       "optionExplanations": {
-        "a": "Correct. It keeps requirements, tests and defects together and links them.",
-        "b": "Wrong. It helps with reviews and static analysis.",
-        "c": "Wrong. It runs tests, but the team has a problem with information.",
-        "d": "Wrong. It helps people talk, but it does not link tests with defects."
+        "a": "Correct. For example, TestRail together with Jira can link requirements, tests and defects.",
+        "b": "Wrong. It supports reviews and static analysis.",
+        "c": "Wrong. It runs tests, but the team has a problem with managing information.",
+        "d": "Wrong. It helps people to communicate, but it does not manage tests and defects."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "59",
@@ -107,7 +107,7 @@
         },
         {
           "id": "c",
-          "text": "It makes a test possible that people cannot do by hand"
+          "text": "It supports a test that is very hard to do by hand"
         },
         {
           "id": "d",
@@ -117,12 +117,12 @@
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Some non-functional tests, such as load tests, are very hard or impossible to do by hand. The tool creates the load.",
+      "explanation": "Some non-functional tests, such as load tests, are difficult or impossible to do by hand. The tool creates the load.",
       "optionExplanations": {
-        "a": "Wrong. That is the job of a test design tool.",
-        "b": "Wrong. That is static analysis.",
-        "c": "Correct. Nobody can bring 5,000 people to click at the same moment.",
-        "d": "Wrong. That is the job of a test management tool."
+        "a": "Wrong. This is typical for a test design tool.",
+        "b": "Wrong. This is static analysis.",
+        "c": "Correct. A load testing tool can simulate many users at the same moment.",
+        "d": "Wrong. This is typical for a test management tool."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "59",
@@ -138,34 +138,34 @@
       "learningObjective": "FL-6.1.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "After every code change, the software must be built, tested and deployed without manual steps. Which type of tool supports this MOST directly?",
+      "question": "Match each type of tool (1–4) with an example (A–D).\n1. Test design and implementation\n2. Test execution and coverage\n3. DevOps\n4. Scalability and deployment standardization\nA. Runs the regression tests and measures the branch coverage\nB. Builds and tests each code change, for example GitHub Actions\nC. Starts the same container for each tester, for example Docker\nD. Creates 200 test users with different countries and ages",
       "options": [
         {
           "id": "a",
-          "text": "Test design tool"
+          "text": "1A, 2D, 3B, 4C"
         },
         {
           "id": "b",
-          "text": "Static testing tool"
+          "text": "1D, 2A, 3C, 4B"
         },
         {
           "id": "c",
-          "text": "Collaboration tool"
+          "text": "1D, 2B, 3A, 4C"
         },
         {
           "id": "d",
-          "text": "DevOps tool"
+          "text": "1D, 2A, 3B, 4C"
         }
       ],
       "correctAnswers": [
         "d"
       ],
-      "explanation": "DevOps tools support the delivery pipeline: automated builds, tests and deployment.",
+      "explanation": "Look at the activity: create test data, run tests and measure coverage, automate the pipeline, or give everyone the same environment.",
       "optionExplanations": {
-        "a": "Wrong. It helps to create test cases and test data.",
-        "b": "Wrong. It can be one step in the pipeline, but it does not build or deploy.",
-        "c": "Wrong. It helps people to communicate.",
-        "d": "Correct. It supports automated builds and the CI/CD pipeline."
+        "a": "Wrong. Creating test data (D) is test design and implementation. Running tests (A) is test execution.",
+        "b": "Wrong. Building each change (B) is DevOps. The container (C) gives the same environment again.",
+        "c": "Wrong. Measuring coverage (A) is test execution and coverage. Building each change (B) is DevOps.",
+        "d": "Correct. Each type of tool matches its example."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "59",
@@ -181,7 +181,7 @@
       "learningObjective": "FL-6.1.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A tester uses a spreadsheet to compare the test results of two builds. Which statement about the spreadsheet is correct?",
+      "question": "A tester uses a spreadsheet to compare the API results of two builds. Which statement about the spreadsheet is correct?",
       "options": [
         {
           "id": "a",
@@ -203,9 +203,9 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "The name of the product does not matter. A spreadsheet is a test tool when it supports testing.",
+      "explanation": "The list of tool types is not complete. A spreadsheet is a test tool when it assists in testing.",
       "optionExplanations": {
-        "a": "Correct. Any tool that helps with testing can be a test tool.",
+        "a": "Correct. Any tool that assists in testing can be a test tool.",
         "b": "Wrong. What matters is how the team uses it.",
         "c": "Wrong. No link is needed.",
         "d": "Wrong. Many test tools do not run tests."
@@ -224,34 +224,34 @@
       "learningObjective": "FL-6.2.1",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "Which of these is a potential BENEFIT of test automation?",
+      "question": "A QA engineer automates 200 API checks in Postman. After each build, they send the same requests and compare the responses in the same way. Which potential benefit does this show BEST?",
       "options": [
         {
           "id": "a",
-          "text": "The tool needs no maintenance after setup"
+          "text": "Less dependence on the tool vendor"
         },
         {
           "id": "b",
-          "text": "People no longer need to think about results"
+          "text": "Better estimates of the maintenance work"
         },
         {
           "id": "c",
-          "text": "Regression tests need less manual work"
+          "text": "Repeatable tests with fewer simple mistakes"
         },
         {
           "id": "d",
-          "text": "The vendor decides the test strategy"
+          "text": "More time for the developers to fix defects"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Automation saves time on work that repeats, such as regression tests.",
+      "explanation": "Greater consistency and repeatability help to prevent simple human errors.",
       "optionExplanations": {
-        "a": "Wrong. Scripts and tools need maintenance.",
-        "b": "Wrong. Too much trust in the tool is a risk.",
-        "c": "Correct. The tool repeats the same tests, so people save time.",
-        "d": "Wrong. The team decides the strategy. Depending on a vendor is a risk."
+        "a": "Wrong. The team still depends on the tool.",
+        "b": "Wrong. Automation does not estimate its own maintenance.",
+        "c": "Correct. The tool repeats the steps in the same way each time.",
+        "d": "Wrong. The scenario is about how the checks are done."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "59–60",
@@ -267,34 +267,34 @@
       "learningObjective": "FL-6.2.1",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "Which of these is a potential RISK of test automation?",
+      "question": "A team plans two days to automate its regression tests. Since then, the scripts have failed after each change of the screens, and the repairs take hours. Which risk did the team overlook?",
       "options": [
         {
           "id": "a",
-          "text": "Faster feedback about a new build"
+          "text": "An open-source tool that nobody updates"
         },
         {
           "id": "b",
-          "text": "Script maintenance is underestimated"
+          "text": "A wrong estimate of the maintenance effort"
         },
         {
           "id": "c",
-          "text": "Tests run in the same order each time"
+          "text": "A tool that does not meet the safety rules"
         },
         {
           "id": "d",
-          "text": "Coverage is easier to measure"
+          "text": "Too much trust in the results of the tool"
         }
       ],
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Wrong estimates of time, cost and maintenance effort are a typical risk.",
+      "explanation": "Inaccurate estimates of the time, cost and effort for introducing a tool and maintaining the scripts are a risk of test automation.",
       "optionExplanations": {
-        "a": "Wrong. This is a benefit.",
-        "b": "Correct. Teams often plan too little time for maintenance.",
-        "c": "Wrong. This is a benefit, because the results are easy to repeat.",
-        "d": "Wrong. This is a benefit."
+        "a": "Wrong. The scripts are the problem, not the updates of the tool.",
+        "b": "Correct. The team planned the start, but not the work that comes after it.",
+        "c": "Wrong. The scenario has no safety rules.",
+        "d": "Wrong. The team notices the failures and repairs the scripts."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "59–60",
@@ -310,40 +310,40 @@
       "learningObjective": "FL-6.2.1",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "Which TWO of these are potential benefits of test automation?",
+      "question": "A QA lead writes a proposal for an automation tool. Which TWO points belong in the list of potential BENEFITS?",
       "options": [
         {
           "id": "a",
-          "text": "The team depends on one vendor"
+          "text": "The same vendor delivers the tool and the support"
         },
         {
           "id": "b",
-          "text": "There are fewer simple human errors"
+          "text": "Earlier feedback about defects in a new build"
         },
         {
           "id": "c",
-          "text": "The tool may not fit the platform"
+          "text": "Extra work to make the tool fit the platform"
         },
         {
           "id": "d",
-          "text": "Testers get more time to design new tests"
+          "text": "Easier access to data, such as failure rates"
         },
         {
           "id": "e",
-          "text": "People trust the tool too much"
+          "text": "Less critical thinking when people check results"
         }
       ],
       "correctAnswers": [
         "b",
         "d"
       ],
-      "explanation": "Consistent execution prevents simple mistakes, and testers get time for deeper tests.",
+      "explanation": "Faster feedback and easier access to test information are potential benefits. Vendor dependence, platform problems and too much trust are risks.",
       "optionExplanations": {
-        "a": "Wrong. This is a risk.",
-        "b": "Correct. A tool repeats the steps in the same way each time.",
-        "c": "Wrong. This is a risk.",
-        "d": "Correct. The tool does the repeated work.",
-        "e": "Wrong. This is a risk."
+        "a": "Wrong. Depending on one vendor is a risk.",
+        "b": "Correct. Shorter execution times give faster feedback.",
+        "c": "Wrong. Poor compatibility with the platform is a risk.",
+        "d": "Correct. Tools can collect and show this information for test reports.",
+        "e": "Wrong. Relying on a tool too much is a risk."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "59–60",

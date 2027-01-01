@@ -11,6 +11,7 @@
   var cache = {};
   var refreshLesson = null;
   var refreshRings = null;
+  var visits = 0; // goes up by one each time the visitor opens a page
   var firstRender = true; // don't move focus on first page load, so the skip link stays first
 
   /* Reviewer preview: open the site with ?review=1 to see Draft questions. Never shown to normal visitors. */
@@ -67,7 +68,10 @@
         return r.json();
       }).catch(function (e) { delete cache[path]; throw e; });
     }
-    return cache[path];
+    /* A page that the visitor has already left must not draw over the new one (slow connection). */
+    var visit = visits;
+    var gone = function () { return new Promise(function () {}); };
+    return cache[path].then(function (d) { return visit === visits ? d : gone(); }, function (e) { if (visit === visits) throw e; return gone(); });
   }
 
   function statusBadge(ch) {
@@ -177,7 +181,7 @@
     var hash = location.hash || '#/home';
     var base = hash.split('?')[0];
     var parts = base.split('/');
-    var key = parts[1] === 'chapter' ? '#/chapter/' + parts[2] : parts[1] === 'quiz' ? '#/quizzes' : '#/' + (parts[1] || 'home');
+    var key = parts[1] === 'mock' ? '#/practice-exams' : parts[1] === 'chapter' ? '#/chapter/' + parts[2] : parts[1] === 'quiz' ? '#/quizzes' : '#/' + (parts[1] || 'home');
     document.querySelectorAll('#nav-list a').forEach(function (a) {
       if (a.getAttribute('href') === key) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
@@ -686,6 +690,28 @@
     });
   }
 
+  /* Reviewer preview of an original mock exam. The result is not saved in My Progress. */
+  function pageMock() {
+    return loadAllQuestions().then(function (sets) {
+      var exam = QuizEngine.MOCK_EXAM, area = h('div', { id: 'quiz-area' });
+      var all = QuizEngine.filterForQuiz([].concat.apply([], sets.map(function (s) { return s.all; })), { includeDrafts: true });
+      var setup = h('div', { class: 'card', id: 'quiz-setup' }, [
+        h('p', { text: exam.questions + ' questions from all six chapters, ' + exam.minutes + ' minutes. You need ' + exam.passScore + ' correct answers to pass.' }),
+        h('p', { text: 'The answers are hidden until you submit. The questions are chosen again each time.' }),
+        h('div', { class: 'btn-row' }, [h('button', { type: 'button', class: 'btn', id: 'btn-start', onclick: function () {
+          setup.hidden = true;
+          QuizUI.start(area, { set: { type: 'mock-exam' }, questions: QuizEngine.buildMock(all), mode: 'exam', timeMinutes: exam.minutes, passScore: exam.passScore, targetScore: exam.readinessTarget,
+            restart: function () { QuizUI.stop(); area.innerHTML = ''; setup.hidden = false; document.getElementById('btn-start').focus(); } });
+        } }, ['Start mock exam'])])
+      ]);
+      setPage('Mixed mock exam', [
+        h('div', { class: 'notice warn', role: 'status', text: 'Reviewer preview: this exam uses draft practice questions. Your result is not saved.' }),
+        h('p', {}, [badge('Unofficial', 'soon'), ' ', badge('Original questions')]),
+        setup, area
+      ]);
+    });
+  }
+
   function pagePracticeExams(syl) {
     return load('sample-exams.json').then(function (se) {
       var m = syl.exam;
@@ -722,6 +748,10 @@
             h('p', { text: se.readinessTargetNote })
           ])
         ]),
+        reviewMode ? h('section', { id: 'mock-preview' }, [
+          h('h2', { text: 'Original mock exam' }),
+          h('div', { class: 'card' }, [h('p', {}, [badge('Unofficial', 'soon'), ' ', badge('Reviewer preview', 'warn')]), h('p', { text: 'A mixed exam with original questions. It is not one of the official sample exams above.' }), h('a', { class: 'btn secondary', href: '#/mock' }, ['Open the mock exam'])])
+        ]) : null,
         h('h2', { text: 'Official vs. original questions' }),
         officialVsOriginal(),
         h('p', {}, ['Official documents: ', ext(OFFICIAL_CTFL, 'ISTQB CTFL v4.0 page')])
@@ -865,6 +895,7 @@
   /* ---------- router ---------- */
 
   function route() {
+    visits++;
     var hash = location.hash || '#/home';
     var qIndex = hash.indexOf('?');
     var path = (qIndex >= 0 ? hash.slice(0, qIndex) : hash).replace(/^#\/?/, '');
@@ -881,6 +912,7 @@
         case 'coverage': return pageCoverage(syl);
         case 'quizzes': return pageQuizzes();
         case 'quiz': return pageQuiz(parts[1], params);
+        case 'mock': return reviewMode ? pageMock() : pageNotFound();
         case 'practice-exams': return pagePracticeExams(syl);
         case 'examples': return pageExamples();
         case 'glossary': return pageGlossary();

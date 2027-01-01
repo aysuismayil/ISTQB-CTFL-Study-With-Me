@@ -63,6 +63,12 @@
         "c"
       ],
       "explanation": "The coverage items are 0, 1, 99 and 100. The tests use three of these four values.",
+      "steps": [
+        "Boundary values: 0 is the last invalid value, 1 and 99 are the limits of the valid range, 100 is the first invalid value.",
+        "The coverage items are 0, 1, 99 and 100.",
+        "The tests use 0, 1 and 99. The value 50 is not a boundary.",
+        "3 of 4 items are covered: 75%."
+      ],
       "optionExplanations": {
         "a": "Wrong. The tests use more than one boundary value.",
         "b": "Wrong. Count 0, 1 and 99. The value 50 is not a boundary.",
@@ -110,6 +116,12 @@
         "a"
       ],
       "explanation": "The boundary values are 17, 18, 65 and 66. With their neighbors, the full list is 16, 17, 18, 19, 64, 65, 66 and 67.",
+      "steps": [
+        "Boundary values: 17, 18, 65 and 66.",
+        "Add both neighbors of each one: 16–18, 17–19, 64–66, 65–67.",
+        "Without repeats: 16, 17, 18, 19, 64, 65, 66, 67.",
+        "Remove the tested ages. 16, 19, 64 and 67 are left."
+      ],
       "optionExplanations": {
         "a": "Correct. Each boundary value also needs both of its neighbors.",
         "b": "Wrong. The neighbors inside the range, 19 and 64, are missing too.",
@@ -121,7 +133,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "recalculated": "TC-CALC-001"
     },
     {
       "id": "CH04-Q003",
@@ -194,6 +207,11 @@
         "d"
       ],
       "explanation": "Find the column where Member is F and Order of $50 or more is T. That is R3.",
+      "steps": [
+        "Member is F, so look at R3 and R4.",
+        "$80 is $50 or more, so the rule is R3.",
+        "R3 has an X at \"Free delivery\" and no X at \"5% discount\"."
+      ],
       "optionExplanations": {
         "a": "Wrong. This is rule R1, for members.",
         "b": "Wrong. This is rule R2, for a member with a small order.",
@@ -205,7 +223,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "recalculated": "TC-CALC-001"
     },
     {
       "id": "CH04-Q004",
@@ -309,6 +328,12 @@
         "b"
       ],
       "explanation": "Coverage counts only the rules that are possible. Eight rules minus two gives six. Three of them are tested.",
+      "steps": [
+        "The table has 8 rules.",
+        "R5 and R6 are not possible: 8 − 2 = 6.",
+        "The tests cover R1, R2 and R7: 3 rules.",
+        "3 of 6 is 50%."
+      ],
       "optionExplanations": {
         "a": "Wrong. This counts all eight rules, also the two that are not possible.",
         "b": "Correct. Three of the six possible rules are tested.",
@@ -405,6 +430,11 @@
         "b"
       ],
       "explanation": "There are three ways to an end state: pay then ship, pay then cancel, and cancel at once. Each one has a transition that the others do not have.",
+      "steps": [
+        "Find the ways to an end state: pay → ship, pay → cancel, cancel.",
+        "Each way has one transition that the other two do not have.",
+        "So no way can be left out: 3 test cases."
+      ],
       "optionExplanations": {
         "a": "Wrong. Two test cases leave one valid transition out.",
         "b": "Correct. For example: pay and ship, then pay and cancel, then cancel.",
@@ -416,7 +446,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
-      "humanReview": "Draft: a coach must approve this question before it is published."
+      "humanReview": "Draft: a coach must approve this question before it is published.",
+      "recalculated": "TC-CALC-001"
     },
     {
       "id": "CH04-Q006",
@@ -497,6 +528,11 @@
         "c"
       ],
       "explanation": "Four states and three events give 12 cells in the state table. Four cells are valid transitions, so eight are invalid.",
+      "steps": [
+        "4 states × 3 events = 12 cells in the state table.",
+        "The diagram has 4 valid transitions.",
+        "12 − 4 = 8 invalid transitions."
+      ],
       "optionExplanations": {
         "a": "Wrong. This is the number of valid transitions.",
         "b": "Wrong. Count every state with every event, also for Shipped and Cancelled.",
@@ -509,6 +545,2069 @@
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "41",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q007",
+      "chapter": 4,
+      "section": "4.1.1",
+      "learningObjective": "FL-4.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Three testers prepare tests for a flight search. Ana uses the rules in the user story. Ben looks at which code branches have not run yet. Cleo uses what she knows about defects in similar apps. Which types of techniques do they use?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ana: white-box, Ben: black-box, Cleo: experience-based"
+        },
+        {
+          "id": "b",
+          "text": "Ana: black-box, Ben: white-box, Cleo: experience-based"
+        },
+        {
+          "id": "c",
+          "text": "Ana: experience-based, Ben: white-box, Cleo: black-box"
+        },
+        {
+          "id": "d",
+          "text": "Ana: black-box, Ben: experience-based, Cleo: white-box"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Ask where the tests come from: the specified behavior (black-box), the internal structure (white-box) or the knowledge of the tester (experience-based).",
+      "optionExplanations": {
+        "a": "Wrong. Ana uses the specification, and Ben uses the code.",
+        "b": "Correct. The sources are the specification, the code and the tester's knowledge.",
+        "c": "Wrong. Ana uses a written rule, and Cleo uses her experience.",
+        "d": "Wrong. Ben looks at the code, and Cleo does not."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "39",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q008",
+      "chapter": 4,
+      "section": "4.1.1",
+      "learningObjective": "FL-4.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Developers rewrite the code of a price module. The required behavior stays the same. Which existing tests are MOST likely to stay useful without changes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "White-box tests, because they check the implementation"
+        },
+        {
+          "id": "b",
+          "text": "White-box tests, because they measure the coverage"
+        },
+        {
+          "id": "c",
+          "text": "Black-box tests, because the behavior is the same"
+        },
+        {
+          "id": "d",
+          "text": "Experience-based tests, because they need no expected result"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Black-box tests are independent of how the software is implemented. They stay useful when the code changes and the behavior does not.",
+      "optionExplanations": {
+        "a": "Wrong. These tests depend on the code, and the code changes.",
+        "b": "Wrong. The coverage of the old code says little about the new code.",
+        "c": "Correct. They are based on the specified behavior, not on the code.",
+        "d": "Wrong. These tests need expected behavior too, and this is not the reason."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "39",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q009",
+      "chapter": 4,
+      "section": "4.2.1",
+      "learningObjective": "FL-4.2.1",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A delivery service uses the weight rules in the table. The tests so far use 3, 5, 12 and 40 kg. Which TWO values complete the equivalence partitioning coverage of all partitions? Select TWO options.",
+      "figure": {
+        "type": "table",
+        "caption": "Weight rules (whole kilograms)",
+        "columns": [
+          "Weight",
+          "Result"
+        ],
+        "rows": [
+          [
+            "0 or less",
+            "Not accepted"
+          ],
+          [
+            "1 to 5",
+            "$8"
+          ],
+          [
+            "6 to 15",
+            "$12"
+          ],
+          [
+            "16 to 30",
+            "$20"
+          ],
+          [
+            "More than 30",
+            "Not accepted"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "0 kg"
+        },
+        {
+          "id": "b",
+          "text": "1 kg"
+        },
+        {
+          "id": "c",
+          "text": "6 kg"
+        },
+        {
+          "id": "d",
+          "text": "20 kg"
+        },
+        {
+          "id": "e",
+          "text": "31 kg"
+        }
+      ],
+      "correctAnswers": [
+        "a",
+        "d"
+      ],
+      "explanation": "Each partition, valid or invalid, needs at least one value. A second value from the same partition does not add coverage.",
+      "steps": [
+        "The table has 5 partitions.",
+        "3 and 5 are in the same partition: 1 to 5.",
+        "12 covers 6 to 15, and 40 covers \"more than 30\".",
+        "Still open: \"0 or less\" and \"16 to 30\"."
+      ],
+      "optionExplanations": {
+        "a": "Correct. It covers the invalid partition \"0 or less\".",
+        "b": "Wrong. The partition 1 to 5 is already covered by 3 and 5.",
+        "c": "Wrong. The partition 6 to 15 is already covered by 12.",
+        "d": "Correct. It covers the partition 16 to 30.",
+        "e": "Wrong. The partition \"more than 30\" is already covered by 40."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "39–40",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q010",
+      "chapter": 4,
+      "section": "4.2.1",
+      "learningObjective": "FL-4.2.1",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A booking form has three fields. Each value in the table is its own partition, and all combinations are possible. What is the smallest number of test cases for full Each Choice coverage?",
+      "figure": {
+        "type": "table",
+        "caption": "Fields and partitions",
+        "columns": [
+          "Field",
+          "Partitions"
+        ],
+        "rows": [
+          [
+            "Room",
+            "Standard, Suite"
+          ],
+          [
+            "Payment",
+            "Card, Gift card, Invoice"
+          ],
+          [
+            "Guest",
+            "New, Member"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Each Choice coverage needs each partition of each field at least once. It does not need combinations, so the field with the most partitions decides.",
+      "steps": [
+        "Room has 2 partitions, Payment has 3, Guest has 2.",
+        "One test case uses one partition from each field.",
+        "Payment needs 3 test cases. The other fields fit into them.",
+        "Example: Standard/Card/New, Suite/Gift card/Member, Suite/Invoice/New."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. Two test cases can use only two of the three payment types.",
+        "b": "Correct. Three test cases are enough to use each value at least once.",
+        "c": "Wrong. This is the number of all partitions. One test case covers one partition from each field.",
+        "d": "Wrong. This is the number of all combinations. Each Choice does not need them."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "39–40",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q011",
+      "chapter": 4,
+      "section": "4.2.1",
+      "learningObjective": "FL-4.2.1",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A museum sells tickets by age. The system must accept ages from 0 to 120 and reject all other whole numbers. The tests use the ages 5, 9, 15, 17, 30 and 64. What is the equivalence partitioning coverage of all partitions?",
+      "figure": {
+        "type": "table",
+        "caption": "Ticket types",
+        "columns": [
+          "Age",
+          "Ticket"
+        ],
+        "rows": [
+          [
+            "0 to 12",
+            "Child"
+          ],
+          [
+            "13 to 17",
+            "Youth"
+          ],
+          [
+            "18 to 64",
+            "Adult"
+          ],
+          [
+            "65 to 120",
+            "Senior"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "50%"
+        },
+        {
+          "id": "b",
+          "text": "67%"
+        },
+        {
+          "id": "c",
+          "text": "75%"
+        },
+        {
+          "id": "d",
+          "text": "100%"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Count the partitions, not the tests. Two values from one partition cover it only once.",
+      "steps": [
+        "Valid partitions: child, youth, adult, senior. That is 4.",
+        "Invalid partitions: less than 0, and more than 120. That is 2 more.",
+        "5 and 9 are child, 15 and 17 are youth, 30 and 64 are adult.",
+        "3 of 6 partitions are covered: 50%."
+      ],
+      "optionExplanations": {
+        "a": "Correct. The tests cover 3 of the 6 partitions.",
+        "b": "Wrong. 64 is still an adult, so the senior partition is not covered.",
+        "c": "Wrong. This counts only the four valid partitions. The invalid ones count too.",
+        "d": "Wrong. Six tests do not cover six partitions. Some are in the same partition."
+      },
+      "calculation": {
+        "expression": "3 / 6 * 100",
+        "result": 50
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "39–40",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q012",
+      "chapter": 4,
+      "section": "4.2.1",
+      "learningObjective": "FL-4.2.1",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A password must have 8 to 20 characters and at least one digit. The table shows the tests so far. Which extra test completes Each Choice coverage of all valid and invalid partitions?",
+      "figure": {
+        "type": "table",
+        "caption": "Tests so far",
+        "columns": [
+          "Test",
+          "Length",
+          "Has a digit"
+        ],
+        "rows": [
+          [
+            "T1",
+            "10",
+            "Yes"
+          ],
+          [
+            "T2",
+            "5",
+            "Yes"
+          ],
+          [
+            "T3",
+            "25",
+            "Yes"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8 characters, with a digit"
+        },
+        {
+          "id": "b",
+          "text": "7 characters, with a digit"
+        },
+        {
+          "id": "c",
+          "text": "21 characters, with a digit"
+        },
+        {
+          "id": "d",
+          "text": "12 characters, without a digit"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "There are two sets of partitions: the length (too short, valid, too long) and the digit (yes, no). Each Choice needs each of these five partitions once.",
+      "steps": [
+        "Length: less than 8, 8 to 20, more than 20. All three are covered.",
+        "Digit: yes, no. Only \"yes\" is covered.",
+        "The extra test needs a password without a digit.",
+        "A valid length is a good choice. Then only one thing is wrong, and the cause of an error is clear."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. Both partitions are already covered by T1.",
+        "b": "Wrong. \"Too short\" is already covered by T2.",
+        "c": "Wrong. \"Too long\" is already covered by T3.",
+        "d": "Correct. \"No digit\" is the only partition that is still open."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "39–40",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q013",
+      "chapter": 4,
+      "section": "4.2.2",
+      "learningObjective": "FL-4.2.2",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "An admin can enter a discount from 10 to 50 percent, in whole numbers. A tester has tried 9, 10, 11 and 50. How much 3-value BVA coverage does she have?",
+      "options": [
+        {
+          "id": "a",
+          "text": "33%"
+        },
+        {
+          "id": "b",
+          "text": "50%"
+        },
+        {
+          "id": "c",
+          "text": "75%"
+        },
+        {
+          "id": "d",
+          "text": "100%"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "In 3-value BVA, the items are each boundary value and both of its neighbors.",
+      "steps": [
+        "Boundary values: 9, 10, 50 and 51.",
+        "With both neighbors: 8, 9, 10, 11, 49, 50, 51, 52. That is 8 items.",
+        "The tests use 9, 10, 11 and 50. All four are in the list.",
+        "4 of 8 is 50%."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. This counts 12 items. Values that belong to two boundaries are counted once.",
+        "b": "Correct. The tests cover 4 of the 8 coverage items.",
+        "c": "Wrong. This is the 2-value coverage: 9, 10 and 50 of 9, 10, 50 and 51.",
+        "d": "Wrong. Values such as 8, 49, 51 and 52 are still missing."
+      },
+      "calculation": {
+        "expression": "4 / 8 * 100",
+        "result": 50
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "40",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q014",
+      "chapter": 4,
+      "section": "4.2.2",
+      "learningObjective": "FL-4.2.2",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A heater must be on when the temperature is below 18 °C. By mistake, the developer wrote \"on if temperature = 17\". Only whole degrees are possible. Which test value shows this defect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16 °C"
+        },
+        {
+          "id": "b",
+          "text": "17 °C"
+        },
+        {
+          "id": "c",
+          "text": "18 °C"
+        },
+        {
+          "id": "d",
+          "text": "19 °C"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "2-value BVA uses 17 and 18 here, and both tests pass. 3-value BVA also uses 16, so it finds this defect.",
+      "steps": [
+        "Write the correct result for each value: 16 on, 17 on, 18 off, 19 off.",
+        "Write the result of the wrong code: 16 off, 17 on, 18 off, 19 off.",
+        "Only 16 gives a different result."
+      ],
+      "optionExplanations": {
+        "a": "Correct. The heater must be on, but the code leaves it off.",
+        "b": "Wrong. The heater is on, as it should be. The defect stays hidden.",
+        "c": "Wrong. The heater is off, as it should be. The defect stays hidden.",
+        "d": "Wrong. The heater is off, as it should be. The defect stays hidden."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "40",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q015",
+      "chapter": 4,
+      "section": "4.2.2",
+      "learningObjective": "FL-4.2.2",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A sensor can send only whole numbers from 0 to 200. The app shows no warning for 0–50, a yellow warning for 51–80 and a red warning for 81–200. Which set of values gives full 2-value boundary value coverage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25, 65, 140"
+        },
+        {
+          "id": "b",
+          "text": "50, 51, 80, 81"
+        },
+        {
+          "id": "c",
+          "text": "0, 51, 81, 200"
+        },
+        {
+          "id": "d",
+          "text": "0, 50, 51, 80, 81, 200"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "The boundary values of a partition are its smallest and its largest value. The neighbor in the next partition is in this list too.",
+      "steps": [
+        "Write the limits of each partition: 0 and 50, 51 and 80, 81 and 200.",
+        "The neighbor of 50 is 51, and the neighbor of 80 is 81. Both are already in the list.",
+        "0 and 200 have no neighbor in another partition, because the sensor cannot send other values.",
+        "Full set: 0, 50, 51, 80, 81, 200."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. These values are in the middle of the partitions. This is equivalence partitioning.",
+        "b": "Wrong. 0 and 200 are boundary values of their partitions too.",
+        "c": "Wrong. The last values of the first two partitions, 50 and 80, are missing.",
+        "d": "Correct. These are the first and last values of all three partitions."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "40",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q016",
+      "chapter": 4,
+      "section": "4.2.3",
+      "learningObjective": "FL-4.2.3",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A library uses the decision table for returned books. Which action does the table give for a member whose book is late AND lost?",
+      "figure": {
+        "type": "table",
+        "caption": "Decision table: returned books (T = true, F = false, – = not relevant, X = the action happens)",
+        "columns": [
+          "",
+          "R1",
+          "R2",
+          "R3",
+          "R4"
+        ],
+        "rows": [
+          [
+            "Book is lost",
+            "T",
+            "F",
+            "F",
+            "F"
+          ],
+          [
+            "Book is late",
+            "–",
+            "T",
+            "T",
+            "F"
+          ],
+          [
+            "Person is a member",
+            "–",
+            "T",
+            "F",
+            "–"
+          ],
+          [
+            "Pay the full price",
+            "X",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Pay a $1 late fee",
+            "",
+            "X",
+            "",
+            ""
+          ],
+          [
+            "Pay a $3 late fee",
+            "",
+            "",
+            "X",
+            ""
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A $1 late fee"
+        },
+        {
+          "id": "b",
+          "text": "The full price and a $1 late fee"
+        },
+        {
+          "id": "c",
+          "text": "The full price of the book"
+        },
+        {
+          "id": "d",
+          "text": "No action, because no rule fits"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "A dash (–) means that the condition is not relevant for the result. R1 covers a lost book, late or not, for members and for other people.",
+      "steps": [
+        "The book is lost: only R1 has T in the first row.",
+        "\"Late\" and \"member\" have a dash in R1, so they do not change the result.",
+        "R1 has an X at \"Pay the full price\"."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. This is R2, but R2 is only for books that are not lost.",
+        "b": "Wrong. R1 has only one X. Rules are not added together.",
+        "c": "Correct. R1 is for each lost book. The dash means that the value does not matter.",
+        "d": "Wrong. R1 fits. A dash is not the same as F."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "41",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q017",
+      "chapter": 4,
+      "section": "4.2.3",
+      "learningObjective": "FL-4.2.3",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A shop plans the rules in the table for a free gift. For which customer do two rules give different results?",
+      "figure": {
+        "type": "table",
+        "caption": "Planned rules (T = true, F = false, – = not relevant, X = the action happens)",
+        "columns": [
+          "",
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "rows": [
+          [
+            "Premium customer",
+            "T",
+            "–",
+            "F"
+          ],
+          [
+            "Cart over $100",
+            "–",
+            "T",
+            "F"
+          ],
+          [
+            "Free gift",
+            "X",
+            "",
+            ""
+          ],
+          [
+            "No gift",
+            "",
+            "X",
+            "X"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Premium customer, cart of $40"
+        },
+        {
+          "id": "b",
+          "text": "Regular customer, cart of $150"
+        },
+        {
+          "id": "c",
+          "text": "Regular customer, cart of $40"
+        },
+        {
+          "id": "d",
+          "text": "Premium customer, cart of $150"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Decision tables help to find conflicts in the rules before coding. Here two rules fit the same customer.",
+      "steps": [
+        "Check each customer against all three rules.",
+        "Premium and $150: R1 fits (premium), and R2 fits too (over $100).",
+        "R1 says \"free gift\", R2 says \"no gift\". The rules contradict each other."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. Only R1 fits: the customer gets a gift.",
+        "b": "Wrong. Only R2 fits: no gift.",
+        "c": "Wrong. Only R3 fits: no gift.",
+        "d": "Correct. R1 gives a gift, and R2 gives no gift."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "41",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q018",
+      "chapter": 4,
+      "section": "4.2.3",
+      "learningObjective": "FL-4.2.3",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A decision table has four conditions. Each one is true or false. The full table has one rule for each combination, and 6 of these combinations are not possible. Tests already cover 4 possible rules, and each test covers one rule. How many more test cases are needed for 100% coverage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Coverage needs each possible rule at least once. Combinations that are not possible do not count.",
+      "steps": [
+        "Four conditions with two values: 2 × 2 × 2 × 2 = 16 rules.",
+        "6 are not possible: 16 − 6 = 10.",
+        "4 are already tested: 10 − 4 = 6."
+      ],
+      "optionExplanations": {
+        "a": "Correct. Ten rules are possible, and four of them are already covered.",
+        "b": "Wrong. This is the number of possible rules. Four of them are already covered.",
+        "c": "Wrong. This forgets that 6 combinations are not possible.",
+        "d": "Wrong. This is the number of all combinations."
+      },
+      "calculation": {
+        "expression": "2 * 2 * 2 * 2 - 6 - 4",
+        "result": 6
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "41",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q019",
+      "chapter": 4,
+      "section": "4.2.4",
+      "learningObjective": "FL-4.2.4",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "One test case starts in the state Logged out and uses these events: valid PIN, log out, wrong PIN. What is the valid transitions coverage?",
+      "figure": {
+        "type": "states",
+        "caption": "State transition diagram of a login with a PIN",
+        "start": "Logged out",
+        "states": [
+          {
+            "name": "Logged out",
+            "col": 0,
+            "row": 0
+          },
+          {
+            "name": "Logged in",
+            "col": 2,
+            "row": 0
+          },
+          {
+            "name": "Retry",
+            "col": 1,
+            "row": 1
+          },
+          {
+            "name": "Locked",
+            "col": 1,
+            "row": 2
+          }
+        ],
+        "transitions": [
+          [
+            "Logged out",
+            "valid PIN",
+            "Logged in"
+          ],
+          [
+            "Logged in",
+            "log out",
+            "Logged out"
+          ],
+          [
+            "Logged out",
+            "wrong PIN",
+            "Retry"
+          ],
+          [
+            "Retry",
+            "valid PIN",
+            "Logged in"
+          ],
+          [
+            "Retry",
+            "wrong PIN",
+            "Locked"
+          ],
+          [
+            "Locked",
+            "reset",
+            "Logged out"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "19%"
+        },
+        {
+          "id": "b",
+          "text": "50%"
+        },
+        {
+          "id": "c",
+          "text": "75%"
+        },
+        {
+          "id": "d",
+          "text": "100%"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "For this criterion, the coverage items are the single valid transitions in the diagram.",
+      "steps": [
+        "Count the arrows between the states: 6 valid transitions.",
+        "Follow the test: Logged out → Logged in → Logged out → Retry.",
+        "These are 3 different transitions.",
+        "3 of 6 is 50%."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. This uses all 16 cells of the state table. Valid transitions coverage counts only the valid ones.",
+        "b": "Correct. The test covers 3 of the 6 valid transitions.",
+        "c": "Wrong. This is the all states coverage: 3 of 4 states.",
+        "d": "Wrong. For example, the transition from Locked with reset is not covered."
+      },
+      "calculation": {
+        "expression": "3 / 6 * 100",
+        "result": 50
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "41–42",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q020",
+      "chapter": 4,
+      "section": "4.2.4",
+      "learningObjective": "FL-4.2.4",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "Each test case starts in the state Logged out. Which single test case reaches 100% all states coverage?",
+      "figure": {
+        "type": "states",
+        "caption": "State transition diagram of a PIN check",
+        "start": "Logged out",
+        "states": [
+          {
+            "name": "Logged out",
+            "col": 0,
+            "row": 0
+          },
+          {
+            "name": "Logged in",
+            "col": 2,
+            "row": 0
+          },
+          {
+            "name": "Retry",
+            "col": 1,
+            "row": 1
+          },
+          {
+            "name": "Locked",
+            "col": 1,
+            "row": 2
+          }
+        ],
+        "transitions": [
+          [
+            "Logged out",
+            "valid PIN",
+            "Logged in"
+          ],
+          [
+            "Logged in",
+            "log out",
+            "Logged out"
+          ],
+          [
+            "Logged out",
+            "wrong PIN",
+            "Retry"
+          ],
+          [
+            "Retry",
+            "valid PIN",
+            "Logged in"
+          ],
+          [
+            "Retry",
+            "wrong PIN",
+            "Locked"
+          ],
+          [
+            "Locked",
+            "reset",
+            "Logged out"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "valid PIN, log out, wrong PIN, wrong PIN"
+        },
+        {
+          "id": "b",
+          "text": "wrong PIN, valid PIN, log out, valid PIN"
+        },
+        {
+          "id": "c",
+          "text": "wrong PIN, wrong PIN, reset, wrong PIN"
+        },
+        {
+          "id": "d",
+          "text": "valid PIN, log out, valid PIN, log out"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "All states coverage needs each state at least once. It does not need each transition.",
+      "steps": [
+        "Write down the state after each event.",
+        "First option: Logged out → Logged in → Logged out → Retry → Locked.",
+        "All four states are there. In the other options, one or two states are missing."
+      ],
+      "optionExplanations": {
+        "a": "Correct. It visits Logged out, Logged in, Retry and Locked.",
+        "b": "Wrong. It never reaches Locked.",
+        "c": "Wrong. It never reaches Logged in.",
+        "d": "Wrong. It never reaches Retry and Locked."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "41–42",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q021",
+      "chapter": 4,
+      "section": "4.2.4",
+      "learningObjective": "FL-4.2.4",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "The table shows a music player. An empty cell is an invalid transition, and the state then stays the same. Each test starts in Stopped. Which test checks exactly ONE invalid transition?",
+      "figure": {
+        "type": "table",
+        "caption": "State table of a music player",
+        "columns": [
+          "State",
+          "play",
+          "pause",
+          "stop"
+        ],
+        "rows": [
+          [
+            "Stopped",
+            "Playing",
+            "",
+            ""
+          ],
+          [
+            "Playing",
+            "",
+            "Paused",
+            "Stopped"
+          ],
+          [
+            "Paused",
+            "Playing",
+            "",
+            "Stopped"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "play, pause, play, stop"
+        },
+        {
+          "id": "b",
+          "text": "pause, play, play"
+        },
+        {
+          "id": "c",
+          "text": "play, stop, play, pause"
+        },
+        {
+          "id": "d",
+          "text": "play, pause, pause"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Test only one invalid transition in one test case. With more than one, a first defect can hide the next one (defect masking).",
+      "steps": [
+        "Follow each event in the table.",
+        "play: Stopped → Playing (valid). pause: Playing → Paused (valid).",
+        "pause in Paused: the cell is empty, so this is invalid.",
+        "Total: one invalid transition."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. All four transitions are valid.",
+        "b": "Wrong. It has two invalid transitions: pause in Stopped, and play in Playing.",
+        "c": "Wrong. All four transitions are valid.",
+        "d": "Correct. Only the second pause, in the state Paused, is invalid."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "41–42",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q022",
+      "chapter": 4,
+      "section": "4.3.1",
+      "learningObjective": "FL-4.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The only test uses the quantity 12. What does this test reach?",
+      "figure": {
+        "type": "table",
+        "caption": "Code of a price function",
+        "columns": [
+          "Line",
+          "Code"
+        ],
+        "rows": [
+          [
+            "1",
+            "read quantity"
+          ],
+          [
+            "2",
+            "total = quantity * 5"
+          ],
+          [
+            "3",
+            "if quantity > 10 then"
+          ],
+          [
+            "4",
+            "    total = total - 3"
+          ],
+          [
+            "5",
+            "print total"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "100% statement coverage, but the false result of line 3 is not tested"
+        },
+        {
+          "id": "b",
+          "text": "100% statement coverage, and both results of line 3 are tested"
+        },
+        {
+          "id": "c",
+          "text": "80% statement coverage, because one result of line 3 is not tested"
+        },
+        {
+          "id": "d",
+          "text": "50% statement coverage, because one of two results is tested"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Statement coverage is the number of executed statements divided by all executable statements. It can be 100% although a decision was tested in only one way.",
+      "steps": [
+        "Line 3: 12 is more than 10, so line 4 runs.",
+        "Lines 1, 2, 3, 4 and 5 run: 5 of 5 statements.",
+        "The way from line 3 directly to line 5 was not used."
+      ],
+      "optionExplanations": {
+        "a": "Correct. All five lines run, but a quantity of 10 or less is not tested.",
+        "b": "Wrong. With 12, the condition is true. The false result is not tested.",
+        "c": "Wrong. Statement coverage counts lines that run, not results of decisions.",
+        "d": "Wrong. This mixes statement coverage with branch coverage."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "42",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q023",
+      "chapter": 4,
+      "section": "4.3.1",
+      "learningObjective": "FL-4.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The tests of a component reach 100% statement coverage, and all of them pass. Which conclusion is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Each decision was tested with true and with false"
+        },
+        {
+          "id": "b",
+          "text": "Each executable statement ran at least once"
+        },
+        {
+          "id": "c",
+          "text": "Each requirement of the component is implemented"
+        },
+        {
+          "id": "d",
+          "text": "Each statement gives the right result for all data"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "100% statement coverage shows that each executable statement ran at least once. It does not show that the code is free of defects.",
+      "optionExplanations": {
+        "a": "Wrong. This needs branch coverage.",
+        "b": "Correct. This is exactly what 100% statement coverage means.",
+        "c": "Wrong. The tests look at the code that exists. Missing code is not visible.",
+        "d": "Wrong. A statement can fail with other data, for example a division by zero."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "42",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q024",
+      "chapter": 4,
+      "section": "4.3.2",
+      "learningObjective": "FL-4.3.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The two conditions in the code do not depend on each other. What is the smallest number of test cases for 100% branch coverage?",
+      "figure": {
+        "type": "table",
+        "caption": "Code of a checkout function",
+        "columns": [
+          "Line",
+          "Code"
+        ],
+        "rows": [
+          [
+            "1",
+            "if customer is a member then"
+          ],
+          [
+            "2",
+            "    add 5 points"
+          ],
+          [
+            "3",
+            "if cart is over $100 then"
+          ],
+          [
+            "4",
+            "    add a free gift"
+          ],
+          [
+            "5",
+            "print the receipt"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Branch coverage needs each branch at least once. One test case can cover a branch of both decisions.",
+      "steps": [
+        "Each decision has two branches: true and false.",
+        "Test 1: member, cart of $120. Both true branches are covered.",
+        "Test 2: not a member, cart of $20. Both false branches are covered."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. One test with both conditions true gives 100% statement coverage, but no false branch.",
+        "b": "Correct. One test makes both conditions true, and one test makes both false.",
+        "c": "Wrong. Two tests are already enough.",
+        "d": "Wrong. Four tests cover all combinations. Branch coverage does not need them."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "43",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q025",
+      "chapter": 4,
+      "section": "4.3.2",
+      "learningObjective": "FL-4.3.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team compares statement coverage and branch coverage. Which statement is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "100% statement coverage also means 100% branch coverage"
+        },
+        {
+          "id": "b",
+          "text": "100% branch coverage means that all paths were tested"
+        },
+        {
+          "id": "c",
+          "text": "100% branch coverage also means 100% statement coverage"
+        },
+        {
+          "id": "d",
+          "text": "100% branch coverage counts only decisions, not other branches"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Branch coverage subsumes statement coverage. It does not work the other way around.",
+      "optionExplanations": {
+        "a": "Wrong. An \"if\" without an \"else\" can have a false branch that no test uses.",
+        "b": "Wrong. A path is a complete way through the code. There can be more paths than branches.",
+        "c": "Correct. A test set that uses all branches also runs all statements.",
+        "d": "Wrong. Unconditional branches are coverage items too."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "43",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q026",
+      "chapter": 4,
+      "section": "4.3.3",
+      "learningObjective": "FL-4.3.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The specification of an old module is out of date. What is an advantage of white-box testing in this situation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It shows if the users are happy with the module"
+        },
+        {
+          "id": "b",
+          "text": "It shows which business rules were never built"
+        },
+        {
+          "id": "c",
+          "text": "It needs no expected results for its test cases"
+        },
+        {
+          "id": "d",
+          "text": "It can find defects by using the code itself"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "White-box testing takes the entire implementation into account. This helps when the specification is vague, out of date or incomplete.",
+      "optionExplanations": {
+        "a": "Wrong. This needs feedback from users.",
+        "b": "Wrong. Missing code is a weak point of white-box testing.",
+        "c": "Wrong. Each test case needs an expected result.",
+        "d": "Correct. The whole implementation is used, so a weak specification is less of a problem."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "43",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q027",
+      "chapter": 4,
+      "section": "4.3.3",
+      "learningObjective": "FL-4.3.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A requirement says that orders over $500 need an approval. The developer forgot to build this rule. The white-box tests reach 100% branch coverage, and all of them pass. Why did they not find the problem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are based on the code, and this rule is not in the code"
+        },
+        {
+          "id": "b",
+          "text": "They reached branch coverage, but not statement coverage"
+        },
+        {
+          "id": "c",
+          "text": "They can be used in component testing, but not for orders"
+        },
+        {
+          "id": "d",
+          "text": "They were run dynamically, and this needs static testing"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "If the software does not implement a requirement, white-box testing may not find this omission. That is why it should be combined with black-box testing.",
+      "optionExplanations": {
+        "a": "Correct. A missing feature has no statements and no branches.",
+        "b": "Wrong. 100% branch coverage includes 100% statement coverage.",
+        "c": "Wrong. White-box testing can be used at each test level.",
+        "d": "Wrong. Black-box tests of the running software could find this problem."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "43",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q028",
+      "chapter": 4,
+      "section": "4.4.1",
+      "learningObjective": "FL-4.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester knows that the developers of a search page often forget empty results and special characters. She designs tests for exactly these mistakes. Which technique does she use?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Boundary value analysis"
+        },
+        {
+          "id": "b",
+          "text": "Exploratory testing"
+        },
+        {
+          "id": "c",
+          "text": "Error guessing"
+        },
+        {
+          "id": "d",
+          "text": "Checklist-based testing"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Error guessing uses knowledge about how the application worked before, typical mistakes of developers and failures in similar applications.",
+      "optionExplanations": {
+        "a": "Wrong. It uses the limits of ordered partitions.",
+        "b": "Wrong. Here tests are designed, run and evaluated while the tester learns.",
+        "c": "Correct. She uses knowledge about typical mistakes of the developers.",
+        "d": "Wrong. She does not work with a list of test conditions."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "43–44",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q029",
+      "chapter": 4,
+      "section": "4.4.1",
+      "learningObjective": "FL-4.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team wants to use error guessing in a methodical way, with fault attacks. What should it do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test without a plan for one hour, and then discuss the results"
+        },
+        {
+          "id": "b",
+          "text": "Divide the input data into groups, and test one value from each"
+        },
+        {
+          "id": "c",
+          "text": "Ask the users to work with the product and report problems"
+        },
+        {
+          "id": "d",
+          "text": "List possible errors and failures, and design tests to cause them"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Fault attacks start with a list of possible errors, defects and failures. Then tests are designed to find the defects or cause the failures.",
+      "optionExplanations": {
+        "a": "Wrong. This is closer to a session of exploratory testing.",
+        "b": "Wrong. This is equivalence partitioning.",
+        "c": "Wrong. This can give useful information, but it is not a fault attack.",
+        "d": "Correct. The list can come from experience, defect data or common knowledge."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "43–44",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q030",
+      "chapter": 4,
+      "section": "4.4.2",
+      "learningObjective": "FL-4.4.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A feature goes live tomorrow. The specification has only two lines, and an experienced tester knows the product well. Which approach fits BEST?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exploratory testing, because there is little time and information"
+        },
+        {
+          "id": "b",
+          "text": "Decision table testing, because the rules are not written down"
+        },
+        {
+          "id": "c",
+          "text": "Statement testing, because it replaces the missing requirements"
+        },
+        {
+          "id": "d",
+          "text": "ATDD, because acceptance tests are written after the feature"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Exploratory testing is useful when specifications are missing or poor, or when time is short. It works better with an experienced tester.",
+      "optionExplanations": {
+        "a": "Correct. It is useful with few specifications or a lot of time pressure.",
+        "b": "Wrong. A decision table needs the rules.",
+        "c": "Wrong. The code shows what was built, not what was needed.",
+        "d": "Wrong. In ATDD, the tests are written before the feature is built."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "44",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q031",
+      "chapter": 4,
+      "section": "4.4.2",
+      "learningObjective": "FL-4.4.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team runs session-based exploratory testing with sessions of 60 minutes. What does the test charter do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It lists each step and each expected result of the session"
+        },
+        {
+          "id": "b",
+          "text": "It gives the test objectives that guide the session"
+        },
+        {
+          "id": "c",
+          "text": "It records the problems that were found in the session"
+        },
+        {
+          "id": "d",
+          "text": "It sets the exit criteria for the whole test level"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "In session-based testing, a time box limits the session and a charter with test objectives guides it. A debriefing follows.",
+      "optionExplanations": {
+        "a": "Wrong. This is a detailed test case. A charter leaves room to explore.",
+        "b": "Correct. The tester knows what to explore, but chooses the steps.",
+        "c": "Wrong. This is written in the session notes or session sheet.",
+        "d": "Wrong. Exit criteria are part of the test plan."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "44",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q032",
+      "chapter": 4,
+      "section": "4.4.3",
+      "learningObjective": "FL-4.4.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which item fits BEST in a checklist for testing web forms?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Does the form have a good quality?"
+        },
+        {
+          "id": "b",
+          "text": "Have all the planned test cases been run?"
+        },
+        {
+          "id": "c",
+          "text": "Does each error message say how to fix the problem?"
+        },
+        {
+          "id": "d",
+          "text": "Does the HTML code follow the coding standard?"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "A checklist should not contain items that a tool can check, items that are better as entry or exit criteria, or items that are too general.",
+      "optionExplanations": {
+        "a": "Wrong. This is too general. Two testers would check different things.",
+        "b": "Wrong. This is an exit criterion, not a test condition for the form.",
+        "c": "Correct. It is a clear question, and a person can check it.",
+        "d": "Wrong. A tool can check this automatically."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "44–45",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q033",
+      "chapter": 4,
+      "section": "4.4.3",
+      "learningObjective": "FL-4.4.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team has used the same checklist for two years. It finds fewer and fewer new defects. What is the BEST solution?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Add new items each month, and keep all the old ones"
+        },
+        {
+          "id": "b",
+          "text": "Use it in more test sessions, but do not change it"
+        },
+        {
+          "id": "c",
+          "text": "Write the exact steps for each item in the checklist"
+        },
+        {
+          "id": "d",
+          "text": "Update it regularly, based on the analysis of defects"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Developers learn to avoid the same errors, so some items become less useful. Checklists should be updated after a defect analysis, but they should not become too long.",
+      "optionExplanations": {
+        "a": "Wrong. The checklist becomes too long.",
+        "b": "Wrong. The same items find fewer and fewer new defects.",
+        "c": "Wrong. The tests become more repeatable, but they still look at the same things.",
+        "d": "Correct. Old items lose their value, and new defects show what is missing."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "44–45",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q034",
+      "chapter": 4,
+      "section": "4.5.1",
+      "learningObjective": "FL-4.5.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A product owner writes a user story in Jira. Then the team talks about how the feature will be used. At the end, they agree on the acceptance criteria. Which of the \"3 C's\" are the acceptance criteria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Card"
+        },
+        {
+          "id": "b",
+          "text": "Confirmation"
+        },
+        {
+          "id": "c",
+          "text": "Conversation"
+        },
+        {
+          "id": "d",
+          "text": "Collaboration"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "The three parts of a user story are card, conversation and confirmation.",
+      "optionExplanations": {
+        "a": "Wrong. The card is the medium that describes the story, here the Jira ticket.",
+        "b": "Correct. The acceptance criteria confirm when the story is done as expected.",
+        "c": "Wrong. The conversation explains how the software will be used.",
+        "d": "Wrong. Collaboration is important, but it is not one of the 3 C's."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "45",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q035",
+      "chapter": 4,
+      "section": "4.5.1",
+      "learningObjective": "FL-4.5.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A story says: \"As a shopper, I want the search to be good, so that I find products faster.\" The tester cannot decide when this story is done. Which INVEST property is clearly missing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Independent"
+        },
+        {
+          "id": "b",
+          "text": "Negotiable"
+        },
+        {
+          "id": "c",
+          "text": "Valuable"
+        },
+        {
+          "id": "d",
+          "text": "Testable"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "INVEST means independent, negotiable, valuable, estimable, small and testable. If nobody knows how to test a story, it may not be clear enough.",
+      "optionExplanations": {
+        "a": "Wrong. The story does not depend on another story.",
+        "b": "Wrong. The team can still discuss the details.",
+        "c": "Wrong. The story names a value: to find products faster.",
+        "d": "Correct. \"Good\" cannot be checked. The story needs clear criteria."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "45",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q036",
+      "chapter": 4,
+      "section": "4.5.2",
+      "learningObjective": "FL-4.5.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The acceptance criteria of a tax calculator are written as a table with input values and expected results. Which format is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rule-oriented format"
+        },
+        {
+          "id": "b",
+          "text": "Scenario-oriented format"
+        },
+        {
+          "id": "c",
+          "text": "Session-oriented format"
+        },
+        {
+          "id": "d",
+          "text": "Risk-oriented format"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "The two most common formats are scenario-oriented, such as Given/When/Then, and rule-oriented, such as a checklist or a table of inputs and outputs.",
+      "optionExplanations": {
+        "a": "Correct. A list of rules to check, or a table of inputs and outputs, is rule-oriented.",
+        "b": "Wrong. This format describes a situation, often with Given/When/Then.",
+        "c": "Wrong. Sessions belong to exploratory testing.",
+        "d": "Wrong. Risk decides what to test first. It is not a format for these criteria."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "45–46",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q037",
+      "chapter": 4,
+      "section": "4.5.2",
+      "learningObjective": "FL-4.5.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which acceptance criterion is written in the SCENARIO-oriented format?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The password has 8 to 20 characters, and one of them is a digit"
+        },
+        {
+          "id": "b",
+          "text": "Input: 7 characters. Output: the message \"Password is too short\""
+        },
+        {
+          "id": "c",
+          "text": "Given a locked account, when the user resets the PIN, then it opens"
+        },
+        {
+          "id": "d",
+          "text": "The reset link works for 24 hours, and a user can use it once"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Given/When/Then describes the start situation, the action and the expected result. It comes from behavior-driven development (BDD).",
+      "optionExplanations": {
+        "a": "Wrong. This is a rule, so it is rule-oriented.",
+        "b": "Wrong. An input with its output is rule-oriented.",
+        "c": "Correct. Given/When/Then describes a scenario.",
+        "d": "Wrong. These are two rules, so it is rule-oriented."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "45–46",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q038",
+      "chapter": 4,
+      "section": "4.5.3",
+      "learningObjective": "FL-4.5.3",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A team uses ATDD for the story in the table. Which test case should it write FIRST?",
+      "figure": {
+        "type": "table",
+        "caption": "Story: As a member, I want to cancel my booking online, so that I do not have to call",
+        "columns": [
+          "Criterion",
+          "Text"
+        ],
+        "rows": [
+          [
+            "AC1",
+            "More than 24 hours before the start: full refund"
+          ],
+          [
+            "AC2",
+            "24 hours or less before the start: no refund"
+          ],
+          [
+            "AC3",
+            "Members can cancel only their own bookings"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A member tries to cancel the booking of another member and sees an error"
+        },
+        {
+          "id": "b",
+          "text": "A member cancels her own booking 3 days before the start and gets the full refund"
+        },
+        {
+          "id": "c",
+          "text": "1,000 members cancel at the same moment, and each page opens within 2 seconds"
+        },
+        {
+          "id": "d",
+          "text": "A visitor without an account opens the link to cancel a booking and sees an error"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "In ATDD, the first test cases are usually positive. They confirm the correct behavior without errors. Then come negative tests and non-functional tests.",
+      "steps": [
+        "Sort the options: positive, negative or non-functional.",
+        "Options A and D end with an error, so they are negative. Option C is about speed.",
+        "Option B shows the normal way and fits AC1."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. This is a negative test. Negative tests come after the positive ones.",
+        "b": "Correct. This is a positive test of the main behavior.",
+        "c": "Wrong. Non-functional tests come later, and the story has no such criterion.",
+        "d": "Wrong. This is a negative test. Negative tests come after the positive ones."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "46",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q039",
+      "chapter": 4,
+      "section": "4.5.3",
+      "learningObjective": "FL-4.5.3",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A team writes test cases for the story in the table. Which test case does NOT belong to this story?",
+      "figure": {
+        "type": "table",
+        "caption": "Story: As a member, I want to cancel my reservation online, so that I do not have to call",
+        "columns": [
+          "Criterion",
+          "Text"
+        ],
+        "rows": [
+          [
+            "AC1",
+            "More than 24 hours before the start: full refund"
+          ],
+          [
+            "AC2",
+            "24 hours or less before the start: no refund"
+          ],
+          [
+            "AC3",
+            "Members can cancel only their own bookings"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A member cancels 30 hours before the start and gets the full refund"
+        },
+        {
+          "id": "b",
+          "text": "A member cancels 24 hours before the start and gets no refund"
+        },
+        {
+          "id": "c",
+          "text": "A member cannot cancel a booking that belongs to her colleague"
+        },
+        {
+          "id": "d",
+          "text": "A member moves a booking to another day and pays the difference"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "The test cases must cover all the characteristics of the story, but they should not go beyond the story.",
+      "steps": [
+        "Compare each test case with the criteria.",
+        "30 hours fits AC1. Exactly 24 hours fits AC2. The booking of a colleague fits AC3.",
+        "No criterion speaks about moving a booking."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. It belongs to the story: it tests AC1.",
+        "b": "Wrong. It belongs to the story: it tests AC2 at the boundary.",
+        "c": "Wrong. It belongs to the story: it tests AC3.",
+        "d": "Correct. Moving a booking is a different feature, outside this story."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "46",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH04-Q040",
+      "chapter": 4,
+      "section": "4.5.3",
+      "learningObjective": "FL-4.5.3",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "Which test case has the correct expected result for the acceptance criteria in the table?",
+      "figure": {
+        "type": "table",
+        "caption": "Story: As a customer, I want to use a voucher, so that I pay less",
+        "columns": [
+          "Criterion",
+          "Text"
+        ],
+        "rows": [
+          [
+            "AC1",
+            "A voucher takes $10 off an order of $50 or more"
+          ],
+          [
+            "AC2",
+            "One voucher can be used for each order"
+          ],
+          [
+            "AC3",
+            "An expired voucher has no effect"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Order of $50 with one valid voucher: the customer pays $40"
+        },
+        {
+          "id": "b",
+          "text": "Order of $45 with one valid voucher: the customer pays $35"
+        },
+        {
+          "id": "c",
+          "text": "Order of $80 with two valid vouchers: the customer pays $60"
+        },
+        {
+          "id": "d",
+          "text": "Order of $60 with one expired voucher: the customer pays $50"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "In ATDD, test cases are examples of how the software must work. Each expected result must follow from the acceptance criteria.",
+      "steps": [
+        "$50 is \"$50 or more\", so the voucher works: $40.",
+        "$45 is too little: $45.",
+        "Two vouchers count as one: 80 − 10 = $70.",
+        "Expired voucher: $60."
+      ],
+      "optionExplanations": {
+        "a": "Correct. $50 is enough for the voucher: 50 − 10 = 40.",
+        "b": "Wrong. The order is under $50, so the customer pays $45.",
+        "c": "Wrong. Only one voucher counts, so the customer pays $70.",
+        "d": "Wrong. An expired voucher does not count, so the customer pays $60."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "46",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",

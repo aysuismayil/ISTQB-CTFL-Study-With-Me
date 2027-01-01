@@ -889,41 +889,42 @@
       "learningObjective": "FL-2.1.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A team changes from a long sequential release to monthly working increments. A tester proposes the same once-at-the-end test cycle. What is the BEST response?",
+      "question": "A team changes from one long release to monthly increments. A tester wants to keep one big test cycle at the end. What is the BEST response?",
       "options": [
         {
           "id": "a",
-          "text": "Keep the old cycle because the product is still the same"
+          "text": "Keep the cycle at the end, but plan more testers for it"
         },
         {
           "id": "b",
-          "text": "Run acceptance tests only in the first increment"
+          "text": "Test the new features each month, and the old ones at the end"
         },
         {
           "id": "c",
-          "text": "Replace all dynamic testing with document reviews"
+          "text": "Run acceptance tests each month, and drop the lower levels"
         },
         {
           "id": "d",
-          "text": "Plan testing and regression checks in each increment"
+          "text": "Test each increment, and include regression tests"
         }
       ],
       "correctAnswers": [
         "d"
       ],
-      "explanation": "Every working increment needs timely feedback and regression checks.",
+      "explanation": "In incremental development, each increment is tested. Regression testing grows in importance, because each increment can affect earlier features.",
       "optionExplanations": {
-        "a": "Wrong. The lifecycle affects timing even if the product stays the same.",
-        "b": "Wrong. Acceptance testing only in the first increment misses later changes.",
-        "c": "Wrong. Reviews help but do not replace dynamic checks of each increment.",
-        "d": "Correct. Every working increment needs timely feedback and regression checks."
+        "a": "Wrong. Feedback would still come too late.",
+        "b": "Wrong. New changes can break old features each month.",
+        "c": "Wrong. Lower levels find other defects, and find them earlier.",
+        "d": "Correct. Each increment needs feedback, and earlier features can break."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "25",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.1, printed p. 25, 2026-12-17. Style informed by official sample exams A–D; no source question copied."
+      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.1, printed p. 25, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH02-Q022",
@@ -932,41 +933,42 @@
       "learningObjective": "FL-2.1.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "In a sequential project, the team has approved detailed specifications but no executable build yet. Which combination of activities is MOST suitable now?",
+      "question": "A team moves from a sequential lifecycle to Agile development. Requirements can now change in any sprint. Which change in testing fits BEST?",
       "options": [
         {
           "id": "a",
-          "text": "Review specifications and derive test cases"
+          "text": "Lighter test documents and more automated regression tests"
         },
         {
           "id": "b",
-          "text": "Perform system performance tests and release the app"
+          "text": "More detailed test cases, written before the first sprint"
         },
         {
           "id": "c",
-          "text": "Run full regression tests against the missing build"
+          "text": "Fewer regression tests, because each change is small"
         },
         {
           "id": "d",
-          "text": "Wait for a complete build before doing any QA work"
+          "text": "Dynamic tests that start after the last sprint"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Early reviews, analysis and design are possible before code exists.",
+      "explanation": "Agile development expects change. It favors light documentation, automated regression tests and experience-based manual tests.",
       "optionExplanations": {
-        "a": "Correct. Early reviews, analysis and design are possible before code exists.",
-        "b": "Wrong. A system build does not exist for these checks.",
-        "c": "Wrong. Regression execution needs software to run.",
-        "d": "Wrong. Testing work can begin before a build exists."
+        "a": "Correct. Frequent changes are easier to handle with less documentation and more automation.",
+        "b": "Wrong. Many of them would be out of date after the first changes.",
+        "c": "Wrong. Small changes can break existing features too.",
+        "d": "Wrong. Each sprint delivers something that can be tested."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "25",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.1, printed p. 25, 2026-12-17. Style informed by official sample exams A–D; no source question copied."
+      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.1.1, printed p. 25, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH02-Q023",
@@ -1151,34 +1153,34 @@
       "learningObjective": "FL-2.1.4",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A team moves repeated regression checks from people into its delivery pipeline. What is a likely benefit?",
+      "question": "After a team introduces DevOps, each build shows load and security results on the team's dashboard. Which benefit for testing is this?",
       "options": [
         {
           "id": "a",
-          "text": "The automated checks no longer need upkeep"
+          "text": "Less need to maintain the delivery pipeline"
         },
         {
           "id": "b",
-          "text": "The users no longer need to try the product"
+          "text": "Less need for tests from the user's point of view"
         },
         {
           "id": "c",
-          "text": "The risk of regressions becomes lower"
+          "text": "A better view of non-functional quality"
         },
         {
           "id": "d",
-          "text": "The production system can no longer fail"
+          "text": "A higher level of independent testing"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Automated regression tests in the pipeline reduce repeated manual work and lower the risk of regressions.",
+      "explanation": "From a testing view, one benefit of DevOps is a better view of non-functional quality characteristics, such as performance.",
       "optionExplanations": {
-        "a": "Wrong. Automated tests need maintenance when the product changes.",
-        "b": "Wrong. Testing from the user's view is still needed.",
-        "c": "Correct. Frequent automated regression tests show problems early.",
-        "d": "Wrong. No set of checks can guarantee this."
+        "a": "Wrong. The pipeline still needs maintenance.",
+        "b": "Wrong. Manual tests from the user's view can still be needed.",
+        "c": "Correct. Performance and reliability become easier to see with DevOps.",
+        "d": "Wrong. DevOps brings development, testing and operations closer together."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "26–27",
@@ -1239,34 +1241,34 @@
       "learningObjective": "FL-2.1.5",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A user story says that search results should appear \"quickly\". Before coding, a tester asks for a measurable target. Why is this an example of shift left?",
+      "question": "A team writes its test cases for a discount rule before it writes the code. The code is then written to pass these tests. Why is this an example of shift left?",
       "options": [
         {
           "id": "a",
-          "text": "A performance test is run earlier than planned"
+          "text": "The tests make later system testing unnecessary"
         },
         {
           "id": "b",
-          "text": "An unclear requirement is found before coding"
+          "text": "Testing starts before the code exists"
         },
         {
           "id": "c",
-          "text": "Later performance testing is no longer needed"
+          "text": "The tests check the code without running it"
         },
         {
           "id": "d",
-          "text": "A defect in the code is reported to the developer"
+          "text": "The users run the tests during development"
         }
       ],
       "correctAnswers": [
         "b"
       ],
-      "explanation": "The tester finds ambiguity before implementation.",
+      "explanation": "Writing test cases before the code, and running the code against them during implementation, is a shift-left practice.",
       "optionExplanations": {
-        "a": "Wrong. No test has been run yet.",
-        "b": "Correct. A review of the story finds the problem early.",
-        "c": "Wrong. The target still has to be tested later.",
-        "d": "Wrong. There is no code yet."
+        "a": "Wrong. Shift left does not remove testing later in the lifecycle.",
+        "b": "Correct. Writing tests first moves testing to an earlier point.",
+        "c": "Wrong. This is static testing. These tests run the code.",
+        "d": "Wrong. The team writes and runs these tests."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "27",
@@ -1327,34 +1329,34 @@
       "learningObjective": "FL-2.1.6",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "What should a team discuss in a retrospective to improve its testing?",
+      "question": "A retrospective shows that three defects came from missing rules in the requirements. The team now checks new requirements together with a tester. Which benefit does this show BEST?",
       "options": [
         {
           "id": "a",
-          "text": "Who caused the most defects in the release"
+          "text": "Higher test independence"
         },
         {
           "id": "b",
-          "text": "Which open defects to fix first"
+          "text": "Shorter test execution"
         },
         {
           "id": "c",
-          "text": "How many tests each tester has run"
+          "text": "More accurate test reports"
         },
         {
           "id": "d",
-          "text": "What went well and what to improve"
+          "text": "Better quality of the test basis"
         }
       ],
       "correctAnswers": [
         "d"
       ],
-      "explanation": "In a retrospective, participants discuss what was successful, what was not, and how to improve. The team records the results and follows them up.",
+      "explanation": "Retrospectives can improve the quality of the test basis, for example when the team finds and solves problems in the requirements.",
       "optionExplanations": {
-        "a": "Wrong. Blame does not improve the process.",
-        "b": "Wrong. This is defect management, not a retrospective.",
-        "c": "Wrong. This number alone does not show what to improve.",
-        "d": "Correct. These answers lead to improvement actions."
+        "a": "Wrong. Testers now work closer with the others.",
+        "b": "Wrong. The change is about requirements, not about running tests.",
+        "c": "Wrong. The scenario is not about reports.",
+        "d": "Correct. Requirements are part of the test basis, and they become more complete."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "28",
@@ -1437,7 +1439,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "An external service interface is system integration.",
+      "explanation": "The test object decides the level. One function is component testing, two internal modules are component integration testing, and a connection to another system is system integration testing.",
       "optionExplanations": {
         "a": "Wrong. An isolated function is component testing.",
         "b": "Correct. An external service interface is system integration.",
@@ -1449,7 +1451,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17. Style informed by official sample exams A–D; no source question copied."
+      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH02-Q034",
@@ -1480,7 +1483,7 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "The complete system and its behavior are the focus.",
+      "explanation": "System testing looks at the behavior of the complete product. Simulating an external service does not change the level, because the test object is still the whole system.",
       "optionExplanations": {
         "a": "Wrong. The object is the complete product, not a component.",
         "b": "Wrong. The focus is more than an internal interface.",
@@ -1492,7 +1495,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17. Style informed by official sample exams A–D; no source question copied."
+      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH02-Q035",
@@ -1523,7 +1527,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Specification-based is black-box; structure-based is white-box.",
+      "explanation": "Black-box tests come from the specification. White-box tests come from the internal structure, such as the code. Both types can be used at any test level.",
       "optionExplanations": {
         "a": "Wrong. These describe a quality aspect, not the source of test cases.",
         "b": "Correct. Specification-based is black-box; structure-based is white-box.",
@@ -1535,7 +1539,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.2, printed p. 29–30, 2026-12-17. Style informed by official sample exams A–D; no source question copied."
+      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.2, printed p. 29–30, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH02-Q036",
@@ -1588,41 +1593,42 @@
       "learningObjective": "FL-2.2.3",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A developer fixes a cart discount defect. A tester reruns the failing discount case and then checks totals with gift cards. Which statement is CORRECT?",
+      "question": "A developer fixes a cart discount defect. A tester repeats the failing discount case and then checks totals with gift cards. Which statement is CORRECT?",
       "options": [
         {
           "id": "a",
-          "text": "The first is confirmation; the second is regression"
+          "text": "The first is confirmation testing, the second is regression testing"
         },
         {
           "id": "b",
-          "text": "Both are only confirmation tests"
+          "text": "The first is regression testing, the second is confirmation testing"
         },
         {
           "id": "c",
-          "text": "The first is regression; the second is confirmation"
+          "text": "Both are confirmation testing, because the same defect is involved"
         },
         {
           "id": "d",
-          "text": "Neither test is needed once the code compiles"
+          "text": "Both are regression testing, because the code has changed"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "The original failure is confirmed fixed, then other behavior is checked.",
+      "explanation": "Confirmation testing checks that the defect is fixed. Regression testing checks that the change has no bad effect on other parts.",
       "optionExplanations": {
-        "a": "Correct. The original failure is confirmed fixed, then other behavior is checked.",
-        "b": "Wrong. The gift-card check looks for a side effect.",
-        "c": "Wrong. The order of the two purposes is reversed.",
-        "d": "Wrong. Compilation does not prove the behavior works."
+        "a": "Correct. First the fix is checked, then possible side effects.",
+        "b": "Wrong. The two purposes are the other way around.",
+        "c": "Wrong. The gift card check looks for side effects.",
+        "d": "Wrong. The first test checks if the defect is fixed."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "30–31",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.3, printed p. 30–31, 2026-12-17. Style informed by official sample exams A–D; no source question copied."
+      "reviewNotes": "Original scenario reviewed against ISTQB CTFL Syllabus v4.0.1, section 2.2.3, printed p. 30–31, 2026-12-17. Style informed by official sample exams A–D; no source question copied.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH02-Q038",
@@ -1675,34 +1681,34 @@
       "learningObjective": "FL-2.3.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "Which event is a trigger for maintenance testing?",
+      "question": "A hotel uses a live booking system and is building a new loyalty app. Which event is a trigger for MAINTENANCE testing?",
       "options": [
         {
           "id": "a",
-          "text": "An upgrade of the platform that a live system runs on"
+          "text": "The booking system moves to a new version of its database"
         },
         {
           "id": "b",
-          "text": "A first draft of the requirements for a new product"
+          "text": "The team finds an unclear rule in the plan for the loyalty app"
         },
         {
           "id": "c",
-          "text": "A failed component test during initial development"
+          "text": "A component test of the loyalty app fails during development"
         },
         {
           "id": "d",
-          "text": "A review of the test plan for a new product"
+          "text": "The product owner accepts the first design of the loyalty app"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Triggers for maintenance testing are modifications, upgrades or migrations of the environment, and retirement of the system.",
+      "explanation": "Triggers for maintenance testing are modifications, upgrades or migrations of the environment, and retirement of a live system.",
       "optionExplanations": {
-        "a": "Correct. A change in the environment of a live system needs maintenance testing.",
-        "b": "Wrong. The product does not exist yet.",
-        "c": "Wrong. This is part of normal development testing.",
-        "d": "Wrong. This is static testing of a new work product."
+        "a": "Correct. A change in the environment of a live system is a trigger.",
+        "b": "Wrong. The app is not live. This comes from static testing.",
+        "c": "Wrong. This is part of the normal development of a new product.",
+        "d": "Wrong. Accepting a design does not change a live system."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "31",

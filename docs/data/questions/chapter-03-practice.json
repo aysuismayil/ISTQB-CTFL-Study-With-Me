@@ -31,7 +31,7 @@
       "correctAnswers": [
         "c"
       ],
-      "explanation": "People can read and understand a test plan, so they can review it. See syllabus section 3.1.1.",
+      "explanation": "A review needs only a work product that people can read. Memory use, response time and load can be measured only while the software runs.",
       "optionExplanations": {
         "a": "Wrong. Memory use can only be measured during execution.",
         "b": "Wrong. Response time is measured while the software runs.",
@@ -43,7 +43,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q002",
@@ -56,37 +57,38 @@
       "options": [
         {
           "id": "a",
-          "text": "A finished user interface that real users can open and click"
+          "text": "A test environment that is close to production"
         },
         {
           "id": "b",
-          "text": "A signed approval from the product owner and the test manager"
+          "text": "The approval of the product owner"
         },
         {
           "id": "c",
-          "text": "A full set of executed test cases"
+          "text": "Test cases with expected results"
         },
         {
           "id": "d",
-          "text": "A structure, such as code, a model, or text with formal syntax"
+          "text": "A structure, such as code or a formal syntax"
         }
       ],
       "correctAnswers": [
         "d"
       ],
-      "explanation": "The tool needs a structure to compare the work product against. See syllabus section 3.1.1.",
+      "explanation": "For static analysis, a work product needs a structure to check against, such as a model, code or text with a formal syntax.",
       "optionExplanations": {
-        "a": "Wrong. Static analysis does not use the running interface.",
-        "b": "Wrong. Approval is not a technical condition for static analysis.",
+        "a": "Wrong. Static analysis does not run the software.",
+        "b": "Wrong. Approval is not a technical condition.",
         "c": "Wrong. Static analysis does not need test cases.",
-        "d": "Correct. The tool needs a structure to compare the work product against."
+        "d": "Correct. The tool compares the work product with the rules of this structure."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "33",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q003",
@@ -117,7 +119,7 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "It is hard for people to read, and there can be legal reasons not to analyze it with tools. See syllabus section 3.1.1.",
+      "explanation": "Almost any work product can be examined with static testing. Third-party executable code is an exception, because it is hard to understand and a license may not allow tools to analyze it.",
       "optionExplanations": {
         "a": "Wrong. A charter is short readable text, so it can be reviewed.",
         "b": "Wrong. People can read and discuss a user story.",
@@ -129,7 +131,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q004",
@@ -138,34 +141,34 @@
       "learningObjective": "FL-3.1.1",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "A tester wants to include testware in a review. Which of these can be reviewed?",
+      "question": "A team wants to check its testware with static testing. Which statement is CORRECT?",
       "options": [
         {
           "id": "a",
-          "text": "Test cases and test charters"
+          "text": "Test cases and test charters can be reviewed like other documents"
         },
         {
           "id": "b",
-          "text": "Requirements, but not test cases"
+          "text": "Test scripts have to run before someone can review them"
         },
         {
           "id": "c",
-          "text": "Source code, but not test scripts"
+          "text": "Test plans can be reviewed after the test results are known"
         },
         {
           "id": "d",
-          "text": "User stories, but not test plans"
+          "text": "Testware needs a formal syntax before people can review it"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Testware is a readable work product, so a review works for it. See syllabus section 3.1.1.",
+      "explanation": "Test plans, test cases, test procedures and test charters are readable work products, so a review works for them.",
       "optionExplanations": {
-        "a": "Correct. People can read and understand them, so they can be reviewed.",
-        "b": "Wrong. Both can be reviewed.",
-        "c": "Wrong. Test scripts are code too, so they can be reviewed.",
-        "d": "Wrong. Test plans are documents that people can review."
+        "a": "Correct. Almost any work product that people can read can be reviewed.",
+        "b": "Wrong. Scripts are code. People can review them without running them.",
+        "c": "Wrong. A review of the plan is most useful before testing starts.",
+        "d": "Wrong. Tools need a structure. People can review normal text."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "33",
@@ -182,41 +185,42 @@
       "learningObjective": "FL-3.1.1",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "Which simple rule helps you decide if a document can be reviewed by people?",
+      "question": "A team has a static analysis tool and also does reviews. For which work product should it plan a review, because the tool is not suitable?",
       "options": [
         {
           "id": "a",
-          "text": "It was written by a developer on the same team"
+          "text": "The source code of a Java class"
         },
         {
           "id": "b",
-          "text": "It is longer than one page"
+          "text": "A configuration file in XML format"
         },
         {
           "id": "c",
-          "text": "People can read it and understand it"
+          "text": "A contract written in normal language"
         },
         {
           "id": "d",
-          "text": "It can be started as a program"
+          "text": "A model in a formal notation"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Almost any work product that people can read and understand can be reviewed. See syllabus section 3.1.1.",
+      "explanation": "Reviews need a text that people can understand. Static analysis needs a structure that a tool can check.",
       "optionExplanations": {
-        "a": "Wrong. The author’s job does not decide this.",
-        "b": "Wrong. Length does not decide if a review is possible.",
-        "c": "Correct. Almost any work product that people can read and understand can be reviewed.",
-        "d": "Wrong. Reviews do not need executable items."
+        "a": "Wrong. Code has a structure, so tools can check it.",
+        "b": "Wrong. XML has a formal syntax, so tools can check it.",
+        "c": "Correct. People can read it, but it has no formal structure for a tool.",
+        "d": "Wrong. A tool can compare the model with the rules of the notation."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "33",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.1, printed p. 33, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q006",
@@ -247,7 +251,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Fixing the story now is easier than changing finished code later. See syllabus section 3.1.2.",
+      "explanation": "Static testing can start before any code exists. It can find gaps, conflicts and unclear rules in the requirements, when a fix is still cheap.",
       "optionExplanations": {
         "a": "Wrong. A review does not prove that something is correct.",
         "b": "Correct. Fixing the story now is easier than changing finished code later.",
@@ -259,7 +263,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q007",
@@ -268,41 +273,42 @@
       "learningObjective": "FL-3.1.2",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A manager says, “Reviews take time, so they make the project more expensive.” What is the BEST answer?",
+      "question": "A manager says: \"Reviews take time, so they make the project more expensive.\" What is the BEST answer?",
       "options": [
         {
           "id": "a",
-          "text": "Reviews are free because no test environment is needed"
+          "text": "Reviews cost more than they save, but they improve teamwork"
         },
         {
           "id": "b",
-          "text": "Reviews always make a project cost more, but quality standards usually require them anyway"
+          "text": "Reviews save money when a tool does them instead of people"
         },
         {
           "id": "c",
-          "text": "Reviews cost time, but the total cost is usually lower because less rework is needed later"
+          "text": "Reviews take time, but less rework later usually saves more"
         },
         {
           "id": "d",
-          "text": "Reviews only save money when a tool does them"
+          "text": "Reviews are free, because they need no test environment"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Time spent on reviews is often saved later on fixing defects. See syllabus section 3.1.2.",
+      "explanation": "Reviews can be expensive to do, but the total project cost is usually much lower, because less time is needed for fixing defects later.",
       "optionExplanations": {
-        "a": "Wrong. Reviews need people’s time, so they are not free.",
-        "b": "Wrong. The total project cost is usually lower with reviews.",
-        "c": "Correct. Time spent on reviews is often saved later on fixing defects.",
-        "d": "Wrong. Reviews by people also bring value."
+        "a": "Wrong. They can improve teamwork, but the total cost is usually lower too.",
+        "b": "Wrong. Reviews by people also save money.",
+        "c": "Correct. Defects that are found early need less time and effort to fix.",
+        "d": "Wrong. Reviews need the time of people."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "33–34",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q008",
@@ -333,7 +339,7 @@
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Unreachable code never runs, so a dynamic test cannot show it. See syllabus section 3.1.2.",
+      "explanation": "Dynamic testing finds only problems in code that runs. Static testing also finds problems such as unreachable code or design patterns that were not used as planned.",
       "optionExplanations": {
         "a": "Wrong. Running the cart can show a wrong total.",
         "b": "Wrong. You see this only when the software runs.",
@@ -345,7 +351,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q009",
@@ -362,33 +369,34 @@
         },
         {
           "id": "b",
-          "text": "They no longer need acceptance criteria"
+          "text": "They know that the feature will be fast enough"
         },
         {
           "id": "c",
-          "text": "They can skip talking to stakeholders"
+          "text": "They need fewer test levels after development"
         },
         {
           "id": "d",
-          "text": "They confirm that the feature will be fast enough"
+          "text": "They can write the code without acceptance criteria"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Talking about the same document early improves communication. See syllabus section 3.1.2.",
+      "explanation": "A review gives people with different roles the chance to agree on the meaning of a requirement before it is built.",
       "optionExplanations": {
-        "a": "Correct. Talking about the same document early improves communication.",
-        "b": "Wrong. Clear acceptance criteria are still needed.",
-        "c": "Wrong. Reviews work better with more stakeholders, not fewer.",
-        "d": "Wrong. Performance is checked by running the software."
+        "a": "Correct. Static testing improves communication between the people involved.",
+        "b": "Wrong. Performance is measured while the software runs.",
+        "c": "Wrong. A review does not replace later test levels.",
+        "d": "Wrong. Clear acceptance criteria are still needed."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "33–34",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q010",
@@ -419,7 +427,7 @@
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Tools find certain code defects quickly, and no test cases are needed. See syllabus section 3.1.2.",
+      "explanation": "Static analysis can find some code defects with less effort than dynamic testing. It usually leads to fewer code defects, but reviews and dynamic tests are still needed.",
       "optionExplanations": {
         "a": "Wrong. Real use needs people and running software.",
         "b": "Wrong. Tools and reviews find different problems.",
@@ -431,7 +439,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.2, printed p. 33–34, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q011",
@@ -462,7 +471,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "In dynamic testing, you see a failure first and then look for the defect behind it. See syllabus section 3.1.3.",
+      "explanation": "Static testing finds the defect itself in the work product. Dynamic testing causes a failure, and the defect behind it is found later, during debugging.",
       "optionExplanations": {
         "a": "Wrong. Both can be done by people and with tools.",
         "b": "Correct. In dynamic testing, you see a failure first and then look for the defect behind it.",
@@ -474,7 +483,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q012",
@@ -483,41 +493,42 @@
       "learningObjective": "FL-3.1.3",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "What do static and dynamic testing have in common?",
+      "question": "A project lead wants to stop reviews, because \"dynamic testing will find the same defects later\". What is the BEST answer?",
       "options": [
         {
           "id": "a",
-          "text": "Both find exactly the same types of defects"
+          "text": "This is right, because both find the same types of defects"
         },
         {
           "id": "b",
-          "text": "Both need the software to be running"
+          "text": "This is right for documents, but reviews are needed for code"
         },
         {
           "id": "c",
-          "text": "Both can be used on a printed requirement document"
+          "text": "This is wrong, because reviews show failures and tests show defects"
         },
         {
           "id": "d",
-          "text": "Both aim to find defects in work products"
+          "text": "This is wrong, because each of them finds some defects better"
         }
       ],
       "correctAnswers": [
         "d"
       ],
-      "explanation": "They share this goal and support each other. See syllabus section 3.1.3.",
+      "explanation": "Static and dynamic testing both aim to find defects. They find different types of defects, so a team needs both.",
       "optionExplanations": {
-        "a": "Wrong. Some types are found by only one of them.",
-        "b": "Wrong. Static testing does not run the software.",
-        "c": "Wrong. A requirement cannot be executed.",
-        "d": "Correct. They share this goal and support each other."
+        "a": "Wrong. Some types of defects are found by only one of them.",
+        "b": "Wrong. Documents cannot run, so they need static testing.",
+        "c": "Wrong. It is the other way around.",
+        "d": "Correct. They have the same goal, but they support each other."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "34",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q013",
@@ -548,7 +559,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Maintainability does not depend on running the code. Response time does. See syllabus section 3.1.3.",
+      "explanation": "Static testing can measure quality that does not depend on running the code, such as maintainability. Dynamic testing can measure quality that does, such as performance efficiency.",
       "optionExplanations": {
         "a": "Wrong. This is the wrong way around.",
         "b": "Correct. Maintainability does not depend on running the code. Response time does.",
@@ -560,7 +571,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q014",
@@ -591,7 +603,7 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Reviewers and tools can look at any path without triggering it. See syllabus section 3.1.3.",
+      "explanation": "Dynamic testing must first create the rare situation. Static testing can examine the same code directly, so it is easier to find defects on paths that run seldom.",
       "optionExplanations": {
         "a": "Correct. Reviewers and tools can look at any path without triggering it.",
         "b": "Wrong. Timing is measured during execution.",
@@ -603,7 +615,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q015",
@@ -634,7 +647,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Reading and comparing the requirements shows the contradiction. See syllabus section 3.1.3.",
+      "explanation": "Requirement defects, such as conflicts, gaps and unclear words, are typical for static testing. The other three problems appear only while the software runs.",
       "optionExplanations": {
         "a": "Wrong. You need to run the app on that phone.",
         "b": "Correct. Reading and comparing the requirements shows the contradiction.",
@@ -646,7 +659,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.1.3, printed p. 34, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q016",
@@ -677,7 +691,7 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Early feedback gives the team time to react. See syllabus section 3.2.1.",
+      "explanation": "When stakeholders give feedback early and often, the team learns about possible quality problems in time to solve them.",
       "optionExplanations": {
         "a": "Correct. Early feedback gives the team time to react.",
         "b": "Wrong. Changes still need regression testing.",
@@ -689,7 +703,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q017",
@@ -702,37 +717,38 @@
       "options": [
         {
           "id": "a",
-          "text": "The team will find defects too early, so the release has to move forward"
+          "text": "The test environment is not ready for system testing"
         },
         {
           "id": "b",
-          "text": "The product cannot be tested dynamically"
+          "text": "The static analysis tool finds fewer code defects"
         },
         {
           "id": "c",
-          "text": "The product will have too few automated tests"
+          "text": "The team has to write all its regression tests again"
         },
         {
           "id": "d",
-          "text": "The product may not match what they wanted, so costly rework is needed"
+          "text": "The product does not match their needs, and rework is costly"
         }
       ],
       "correctAnswers": [
         "d"
       ],
-      "explanation": "Little involvement during the work often leads to late surprises. See syllabus section 3.2.1.",
+      "explanation": "Without early feedback, the product may not meet the vision of the stakeholders. This can lead to costly rework, missed deadlines or a failed project.",
       "optionExplanations": {
-        "a": "Wrong. Late feedback means problems are found late.",
-        "b": "Wrong. The software exists, so it can be run.",
-        "c": "Wrong. Test automation is a different topic.",
-        "d": "Correct. Little involvement during the work often leads to late surprises."
+        "a": "Wrong. This does not depend on the stakeholders' feedback.",
+        "b": "Wrong. The tool does not depend on feedback from stakeholders.",
+        "c": "Wrong. Late feedback does not automatically change these tests.",
+        "d": "Correct. Little contact during the work often leads to late changes."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "35",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q018",
@@ -741,41 +757,42 @@
       "learningObjective": "FL-3.2.1",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "How does frequent feedback help with changing requirements?",
+      "question": "How does frequent feedback help a team with changing requirements?",
       "options": [
         {
           "id": "a",
-          "text": "The team understands changes sooner and can build them sooner"
+          "text": "The team understands changes earlier and can build them sooner"
         },
         {
           "id": "b",
-          "text": "It stops all requirement changes"
+          "text": "The stakeholders agree to stop changes after the first sprint"
         },
         {
           "id": "c",
-          "text": "It means changes do not need testing"
+          "text": "The changed features need less testing than new ones"
         },
         {
           "id": "d",
-          "text": "It moves all requirement changes to the next planned release"
+          "text": "The team can collect the changes and build them at the end"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Regular contact makes changes clear early. See syllabus section 3.2.1.",
+      "explanation": "With early and frequent feedback, the team learns about changes soon and understands them better.",
       "optionExplanations": {
         "a": "Correct. Regular contact makes changes clear early.",
-        "b": "Wrong. Changes can still happen.",
-        "c": "Wrong. Changed features still need tests.",
-        "d": "Wrong. Feedback does not decide the release."
+        "b": "Wrong. Requirements can still change.",
+        "c": "Wrong. Changed features need tests, and nearby features need regression tests.",
+        "d": "Wrong. This delays the changes instead of helping with them."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "35",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q019",
@@ -788,37 +805,38 @@
       "options": [
         {
           "id": "a",
-          "text": "Features with the longest descriptions"
+          "text": "Features with the largest number of test cases"
         },
         {
           "id": "b",
-          "text": "Features that are the easiest to automate and the fastest to run in the pipeline"
+          "text": "Features that are the easiest to automate"
         },
         {
           "id": "c",
-          "text": "Features with the most value for stakeholders and the most important risks"
+          "text": "Features with high value and high risk"
         },
         {
           "id": "d",
-          "text": "Features that developers like the most"
+          "text": "Features that the team has built most recently"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Feedback shows what matters most. See syllabus section 3.2.1.",
+      "explanation": "Feedback helps the team to concentrate on the features that give the most value to stakeholders and have the most effect on the risks.",
       "optionExplanations": {
-        "a": "Wrong. The length of the text says nothing about value.",
+        "a": "Wrong. The number of tests says nothing about the value.",
         "b": "Wrong. Easy automation is not the same as value.",
-        "c": "Correct. Feedback shows what matters most.",
-        "d": "Wrong. Personal interest is not the goal."
+        "c": "Correct. Feedback shows what matters most to the stakeholders.",
+        "d": "Wrong. A new feature is not always the most important one."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "35",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q020",
@@ -827,41 +845,42 @@
       "learningObjective": "FL-3.2.1",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "A team shows a small working part to stakeholders every two weeks. What does this mainly help to prevent?",
+      "question": "A team shows a small working part to stakeholders every two weeks. Which problem does this BEST help to prevent?",
       "options": [
         {
           "id": "a",
-          "text": "All coding defects"
+          "text": "Code that does not follow the naming rules"
         },
         {
           "id": "b",
-          "text": "Misunderstandings about the requirements"
+          "text": "Requirements that the team understood wrongly"
         },
         {
           "id": "c",
-          "text": "The need for a test environment"
+          "text": "Test results that change because of an unstable environment"
         },
         {
           "id": "d",
-          "text": "The need for a clear Definition of Done"
+          "text": "Memory problems that appear after many hours of use"
         }
       ],
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Stakeholders can quickly say when something is not what they meant. See syllabus section 3.2.1.",
+      "explanation": "Early and frequent feedback prevents misunderstandings about requirements.",
       "optionExplanations": {
-        "a": "Wrong. Feedback does not remove all defects.",
+        "a": "Wrong. A static analysis tool finds this better.",
         "b": "Correct. Stakeholders can quickly say when something is not what they meant.",
-        "c": "Wrong. The team still needs an environment.",
-        "d": "Wrong. Clear completion criteria are still useful."
+        "c": "Wrong. Feedback from stakeholders does not fix the environment.",
+        "d": "Wrong. This needs a long dynamic test."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "35",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.1, printed p. 35, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q021",
@@ -892,7 +911,7 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "Planning sets what will be reviewed, why, and when the review is finished. See syllabus section 3.2.2.",
+      "explanation": "The review process has five activities: planning, review initiation, individual review, communication and analysis, and fixing and reporting. Scope, purpose and exit criteria belong to planning.",
       "optionExplanations": {
         "a": "Wrong. Here everyone gets access and gets ready to start.",
         "b": "Wrong. Here each reviewer looks for anomalies.",
@@ -904,7 +923,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q022",
@@ -935,7 +955,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Its goal is to make sure that everyone is ready to start. See syllabus section 3.2.2.",
+      "explanation": "During review initiation, the team makes sure that each participant has access to the work product, understands the role and has everything that is needed.",
       "optionExplanations": {
         "a": "Wrong. Here reviewers check the work product.",
         "b": "Correct. Its goal is to make sure that everyone is ready to start.",
@@ -947,7 +967,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q023",
@@ -956,41 +977,42 @@
       "learningObjective": "FL-3.2.2",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "Reviewers logged 12 anomalies. What should happen next?",
+      "question": "In a requirements review, five reviewers logged 12 anomalies. What does the team do next in the review process?",
       "options": [
         {
           "id": "a",
-          "text": "All 12 are reported as defects at once"
+          "text": "It reports all 12 as defects and gives them to the author"
         },
         {
           "id": "b",
-          "text": "The author deletes the ones they do not agree with and fixes all of the others alone"
+          "text": "The author decides alone which of the 12 to fix"
         },
         {
           "id": "c",
-          "text": "The team discusses each one and decides its status, owner, and next action"
+          "text": "It discusses each one and decides its status, owner and action"
         },
         {
           "id": "d",
-          "text": "The document is rejected automatically"
+          "text": "It checks the exit criteria and accepts the document"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "An anomaly is not always a defect, so it needs analysis first. See syllabus section 3.2.2.",
+      "explanation": "After the individual review comes communication and analysis. The team discusses each anomaly and decides its status, its owner and the next action.",
       "optionExplanations": {
-        "a": "Wrong. Some anomalies may not be defects.",
-        "b": "Wrong. Decisions are made together, not by the author alone.",
-        "c": "Correct. An anomaly is not always a defect, so it needs analysis first.",
-        "d": "Wrong. The team decides after the analysis."
+        "a": "Wrong. An anomaly is not always a defect. It needs analysis first.",
+        "b": "Wrong. The team discusses the anomalies together.",
+        "c": "Correct. This is the activity \"communication and analysis\".",
+        "d": "Wrong. This comes at the end, after the defects are handled."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "35–36",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q024",
@@ -1021,7 +1043,7 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Each reviewer checks the work product and logs findings. See syllabus section 3.2.2.",
+      "explanation": "In the individual review, each reviewer examines the work product alone. Reviewers log anomalies, recommendations and questions. They can use techniques such as a checklist.",
       "optionExplanations": {
         "a": "Correct. Each reviewer checks the work product and logs findings.",
         "b": "Wrong. This happens before anyone checks the document.",
@@ -1033,7 +1055,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q025",
@@ -1042,41 +1065,42 @@
       "learningObjective": "FL-3.2.2",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "When can a reviewed work product be accepted?",
+      "question": "The exit criteria of a review say that no major defect may be open. The meeting is over, the report is written, and two major defects are still open. When can the work product be accepted?",
       "options": [
         {
           "id": "a",
-          "text": "When every reviewer has found at least one defect"
+          "text": "Now, because the review meeting is over"
         },
         {
           "id": "b",
-          "text": "When the exit criteria of the review are met"
+          "text": "After the two major defects are fixed and the criteria are met"
         },
         {
           "id": "c",
-          "text": "When the author says it is ready"
+          "text": "After the author says when the two defects will be fixed"
         },
         {
           "id": "d",
-          "text": "When the review meeting is over"
+          "text": "Now, because the review report is written"
         }
       ],
       "correctAnswers": [
         "b"
       ],
-      "explanation": "The team agreed on these criteria during planning. See syllabus section 3.2.2.",
+      "explanation": "The work product can be accepted when the exit criteria are met. The team defines these criteria during planning.",
       "optionExplanations": {
-        "a": "Wrong. The number of findings per person does not matter.",
-        "b": "Correct. The team agreed on these criteria during planning.",
-        "c": "Wrong. The criteria decide, not only the author.",
-        "d": "Wrong. A meeting can end with open problems."
+        "a": "Wrong. A meeting can end with open problems.",
+        "b": "Correct. The agreed exit criteria decide.",
+        "c": "Wrong. A plan to fix them does not meet the criteria.",
+        "d": "Wrong. The report alone does not meet the criteria."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "35–36",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.2, printed p. 35–36, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q026",
@@ -1107,7 +1131,7 @@
       "correctAnswers": [
         "c"
       ],
-      "explanation": "The manager provides resources, such as staff and time. See syllabus section 3.2.3.",
+      "explanation": "The manager decides what is reviewed and provides resources. The review leader organizes the review, and the moderator runs the meetings.",
       "optionExplanations": {
         "a": "Wrong. The moderator runs the meeting.",
         "b": "Wrong. The author creates and fixes the work product.",
@@ -1119,7 +1143,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q027",
@@ -1150,7 +1175,7 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "The moderator, also called the facilitator, guides the discussion and watches the time. See syllabus section 3.2.3.",
+      "explanation": "The moderator makes review meetings effective. This includes time management, mediation and a safe place where everyone can speak freely.",
       "optionExplanations": {
         "a": "Wrong. The manager decides what to review and gives resources.",
         "b": "Wrong. The scribe writes down findings and decisions.",
@@ -1162,7 +1187,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q028",
@@ -1193,7 +1219,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "The scribe is also called the recorder. See syllabus section 3.2.3.",
+      "explanation": "The scribe collects the anomalies and records review information, such as decisions and new anomalies that are found during the meeting.",
       "optionExplanations": {
         "a": "Wrong. The author fixes the work product.",
         "b": "Correct. The scribe is also called the recorder.",
@@ -1205,7 +1231,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q029",
@@ -1236,7 +1263,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "The review leader organizes the whole review. See syllabus section 3.2.3.",
+      "explanation": "The review leader has overall responsibility. This includes choosing the participants and organizing when and where the review takes place.",
       "optionExplanations": {
         "a": "Wrong. The author creates and fixes the work product.",
         "b": "Correct. The review leader organizes the whole review.",
@@ -1248,7 +1275,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q030",
@@ -1279,7 +1307,7 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "A reviewer can be a team member, an expert, or another stakeholder. See syllabus section 3.2.3.",
+      "explanation": "Reviewers do the review. They can work on the project, be experts on a subject or be other stakeholders. They do not need to be in the same team.",
       "optionExplanations": {
         "a": "Wrong. The expert is not organizing the review.",
         "b": "Wrong. The expert is not running the meeting.",
@@ -1291,7 +1319,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.3, printed p. 36, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q031",
@@ -1322,7 +1351,7 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "It has no defined process and no formal documented result. See syllabus section 3.2.4.",
+      "explanation": "An informal review has no defined process and no formal output. Its main objective is to detect anomalies.",
       "optionExplanations": {
         "a": "Correct. It has no defined process and no formal documented result.",
         "b": "Wrong. This type has qualified reviewers and a moderator.",
@@ -1334,7 +1363,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q032",
@@ -1365,7 +1395,7 @@
       "correctAnswers": [
         "c"
       ],
-      "explanation": "The author leads it. Teaching reviewers and getting ideas are typical goals. See syllabus section 3.2.4.",
+      "explanation": "The author leads a walkthrough. It can have many objectives, such as teaching reviewers, getting agreement, creating ideas and detecting anomalies.",
       "optionExplanations": {
         "a": "Wrong. In an inspection, the author cannot be the review leader.",
         "b": "Wrong. This is a planned meeting with goals, not just a quick look.",
@@ -1377,7 +1407,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q033",
@@ -1408,7 +1439,7 @@
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Agreement and decisions on a technical problem are typical goals here. See syllabus section 3.2.4.",
+      "explanation": "In a technical review, qualified reviewers work with a moderator. Typical objectives are to agree and decide on a technical problem, and also to detect anomalies.",
       "optionExplanations": {
         "a": "Wrong. Its main goal is to find as many anomalies as possible.",
         "b": "Wrong. An informal review has no defined process.",
@@ -1420,7 +1451,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q034",
@@ -1451,7 +1483,7 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "It is the most formal type, and metrics help to improve the process. See syllabus section 3.2.4.",
+      "explanation": "An inspection is the most formal review type. It follows the complete process, aims to find the maximum number of anomalies and collects metrics for process improvement.",
       "optionExplanations": {
         "a": "Wrong. It has no full process and no formal metrics.",
         "b": "Wrong. It focuses more on technical decisions and agreement.",
@@ -1463,7 +1495,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q035",
@@ -1494,7 +1527,7 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "This keeps the inspection objective. See syllabus section 3.2.4.",
+      "explanation": "The author knows the work product too well to lead or record the inspection neutrally. The author can still take part and answer questions.",
       "optionExplanations": {
         "a": "Correct. This keeps the inspection objective.",
         "b": "Wrong. An inspection has a clear limit for the author.",
@@ -1506,7 +1539,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.4, printed p. 36–37, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q036",
@@ -1537,7 +1571,7 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "People must feel safe, or they will hide problems. See syllabus section 3.2.5.",
+      "explanation": "The objectives of a review must be clear, and rating the participants must not be one of them. People who fear a bad rating may hide problems.",
       "optionExplanations": {
         "a": "Correct. People must feel safe, or they will hide problems.",
         "b": "Wrong. This is a normal goal of a review.",
@@ -1549,7 +1583,8 @@
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new explanation."
     },
     {
       "id": "CH03-Q037",
@@ -1562,15 +1597,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Give the reviewers less time to prepare"
+          "text": "Ask the reviewers to read the summary of each chapter"
         },
         {
           "id": "b",
-          "text": "Skip the exit criteria to save time"
+          "text": "Invite more reviewers to one long meeting"
         },
         {
           "id": "c",
-          "text": "Review everything in one long meeting with the whole team"
+          "text": "Review it in one day, so that nobody forgets the start"
         },
         {
           "id": "d",
@@ -1580,19 +1615,20 @@
       "correctAnswers": [
         "d"
       ],
-      "explanation": "People lose focus when they review too much at once. See syllabus section 3.2.5.",
+      "explanation": "Reviewing in small parts is a success factor, because reviewers lose concentration in a long review.",
       "optionExplanations": {
-        "a": "Wrong. Reviewers need enough time to prepare.",
-        "b": "Wrong. Clear exit criteria help the review.",
-        "c": "Wrong. Focus drops in a very long meeting.",
-        "d": "Correct. People lose focus when they review too much at once."
+        "a": "Wrong. Problems in the details would be missed.",
+        "b": "Wrong. More people do not make a long meeting easier to follow.",
+        "c": "Wrong. People lose focus when the review is too long.",
+        "d": "Correct. Small parts help people to keep their concentration."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "37",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q038",
@@ -1605,7 +1641,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Keep the review results secret from the author"
+          "text": "Ask the author to lead the review of each document"
         },
         {
           "id": "b",
@@ -1613,29 +1649,30 @@
         },
         {
           "id": "c",
-          "text": "Choose the most formal review type for every document"
+          "text": "Choose the most formal review type for each document"
         },
         {
           "id": "d",
-          "text": "Use the number of defects to rate the author"
+          "text": "Use the number of defects to rate the authors"
         }
       ],
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Support from management, time, and training are success factors. See syllabus section 3.2.5.",
+      "explanation": "Support from management, enough time and training are success factors for reviews.",
       "optionExplanations": {
-        "a": "Wrong. Authors need feedback to improve.",
-        "b": "Correct. Support from management, time, and training are success factors.",
-        "c": "Wrong. The type should fit the goal and the situation.",
-        "d": "Wrong. Rating people harms reviews."
+        "a": "Wrong. This is normal in a walkthrough, but not for each review type.",
+        "b": "Correct. Support, time and training are success factors.",
+        "c": "Wrong. The type should fit the objectives and the work product.",
+        "d": "Wrong. People hide problems when they are rated."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "37",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q039",
@@ -1648,37 +1685,38 @@
       "options": [
         {
           "id": "a",
-          "text": "Always use the same type as in the last project, so people do not get confused"
+          "text": "Take the type that worked well in the last project"
         },
         {
           "id": "b",
-          "text": "Always start with an inspection"
+          "text": "Start with the most formal type, then get less formal"
         },
         {
           "id": "c",
-          "text": "Use the type that finds no anomalies"
+          "text": "Take the type that needs the least preparation"
         },
         {
           "id": "d",
-          "text": "Based on the goals, the work product, the people, and the project needs"
+          "text": "Match it to the objectives, work product and participants"
         }
       ],
       "correctAnswers": [
         "d"
       ],
-      "explanation": "There is no single best type for every case. See syllabus section 3.2.5.",
+      "explanation": "Choosing a review type that fits the objectives, the work product, the participants and the project is a success factor.",
       "optionExplanations": {
-        "a": "Wrong. The last project may have been very different.",
-        "b": "Wrong. An inspection is not right for every case.",
-        "c": "Wrong. Finding anomalies is a goal of reviews.",
-        "d": "Correct. There is no single best type for every case."
+        "a": "Wrong. The next work product may need something different.",
+        "b": "Wrong. Formal reviews are not needed in each case.",
+        "c": "Wrong. Little effort is not the goal. The type must fit the objectives.",
+        "d": "Correct. The type must fit what the team wants to achieve."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "37",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     },
     {
       "id": "CH03-Q040",
@@ -1695,33 +1733,34 @@
         },
         {
           "id": "b",
-          "text": "Delete it after the meeting"
+          "text": "Keep it with the manager until the project is over"
         },
         {
           "id": "c",
-          "text": "Use it to compare team members"
+          "text": "Use it for the yearly rating of the author"
         },
         {
           "id": "d",
-          "text": "Send it only to the scribe, who keeps it in a private folder"
+          "text": "Store it for audits, and share it when an auditor asks"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Feedback helps people improve the product and their work. See syllabus section 3.2.5.",
+      "explanation": "Giving feedback to stakeholders and authors helps them to improve the product and their activities.",
       "optionExplanations": {
-        "a": "Correct. Feedback helps people improve the product and their work.",
-        "b": "Wrong. Then nobody can learn from it.",
-        "c": "Wrong. Reviews should not judge people.",
-        "d": "Wrong. The scribe records it, but others need it to improve."
+        "a": "Correct. Feedback helps people to improve the product and their work.",
+        "b": "Wrong. Then the author cannot use it in time.",
+        "c": "Wrong. Rating people harms reviews.",
+        "d": "Wrong. Audits are one use, but people need the feedback now."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "37",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Verified",
       "author": "Study With Me project",
-      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26."
+      "reviewNotes": "Checked against ISTQB CTFL Syllabus v4.0.1, section 3.2.5, printed p. 37, 2026-12-26.",
+      "humanReview": "Pending: a person must confirm the new wording."
     }
   ]
 }

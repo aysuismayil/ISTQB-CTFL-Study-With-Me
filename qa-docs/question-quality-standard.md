@@ -52,3 +52,7 @@ K3 questions in Chapters 04 and 05 need numbers. Add a `calculation`, so the scr
 ```json
 "calculation": { "expression": "(4 + 4 * 6 + 14) / 6", "result": 7 }
 ```
+
+Each K3 question also needs `steps`: the way to the answer in simple words. The site shows them after the answer.
+
+`tests/answers.test.js` solves the K3 questions again from the numbers, tables and diagrams. It checks every option, so it also finds a second right answer. Questions solved there have `"recalculated": "TC-CALC-001"`. Questions that need judgment are on a list in that file, and a coach must check them.

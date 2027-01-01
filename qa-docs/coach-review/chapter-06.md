@@ -8,16 +8,16 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 6.1.1, page 59  
 **Why review:** New draft, not published
 
-**Question:** A team keeps requirements, tests and defects in separate files. Nobody can see which defects belong to which test. Which type of tool helps MOST?
+**Question:** A team keeps requirements in one file, test cases in another and defects in emails. Nobody can see which defects belong to which test. Which type of tool helps MOST?
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Test management tool | Correct. It keeps requirements, tests and defects together and links them. |
-| B | Static testing tool | Wrong. It helps with reviews and static analysis. |
-| C | Test execution tool | Wrong. It runs tests, but the team has a problem with information. |
-| D | Collaboration tool | Wrong. It helps people talk, but it does not link tests with defects. |
+| ✅ A | Test management tool | Correct. For example, TestRail together with Jira can link requirements, tests and defects. |
+| B | Static testing tool | Wrong. It supports reviews and static analysis. |
+| C | Test execution tool | Wrong. It runs tests, but the team has a problem with managing information. |
+| D | Collaboration tool | Wrong. It helps people to communicate, but it does not manage tests and defects. |
 
-**Main explanation:** Test management tools help to manage requirements, tests, defects and configuration in one place.
+**Main explanation:** Test management tools support the management of requirements, tests, defects and configuration.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -54,12 +54,12 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 | | Option | Explanation |
 |---|---|---|
-| A | It writes the test cases from the requirements | Wrong. That is the job of a test design tool. |
-| B | It checks the code of the site without running it | Wrong. That is static analysis. |
-| ✅ C | It makes a test possible that people cannot do by hand | Correct. Nobody can bring 5,000 people to click at the same moment. |
-| D | It shows which defects are still open for the site | Wrong. That is the job of a test management tool. |
+| A | It writes the test cases from the requirements | Wrong. This is typical for a test design tool. |
+| B | It checks the code of the site without running it | Wrong. This is static analysis. |
+| ✅ C | It supports a test that is very hard to do by hand | Correct. A load testing tool can simulate many users at the same moment. |
+| D | It shows which defects are still open for the site | Wrong. This is typical for a test management tool. |
 
-**Main explanation:** Some non-functional tests, such as load tests, are very hard or impossible to do by hand. The tool creates the load.
+**Main explanation:** Some non-functional tests, such as load tests, are difficult or impossible to do by hand. The tool creates the load.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -71,16 +71,24 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 6.1.1, page 59  
 **Why review:** New draft, not published
 
-**Question:** After every code change, the software must be built, tested and deployed without manual steps. Which type of tool supports this MOST directly?
+**Question:** Match each type of tool (1–4) with an example (A–D).  
+1. Test design and implementation  
+2. Test execution and coverage  
+3. DevOps  
+4. Scalability and deployment standardization  
+A. Runs the regression tests and measures the branch coverage  
+B. Builds and tests each code change, for example GitHub Actions  
+C. Starts the same container for each tester, for example Docker  
+D. Creates 200 test users with different countries and ages
 
 | | Option | Explanation |
 |---|---|---|
-| A | Test design tool | Wrong. It helps to create test cases and test data. |
-| B | Static testing tool | Wrong. It can be one step in the pipeline, but it does not build or deploy. |
-| C | Collaboration tool | Wrong. It helps people to communicate. |
-| ✅ D | DevOps tool | Correct. It supports automated builds and the CI/CD pipeline. |
+| A | 1A, 2D, 3B, 4C | Wrong. Creating test data (D) is test design and implementation. Running tests (A) is test execution. |
+| B | 1D, 2A, 3C, 4B | Wrong. Building each change (B) is DevOps. The container (C) gives the same environment again. |
+| C | 1D, 2B, 3A, 4C | Wrong. Measuring coverage (A) is test execution and coverage. Building each change (B) is DevOps. |
+| ✅ D | 1D, 2A, 3B, 4C | Correct. Each type of tool matches its example. |
 
-**Main explanation:** DevOps tools support the delivery pipeline: automated builds, tests and deployment.
+**Main explanation:** Look at the activity: create test data, run tests and measure coverage, automate the pipeline, or give everyone the same environment.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -92,16 +100,16 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 6.1.1, page 59  
 **Why review:** New draft, not published
 
-**Question:** A tester uses a spreadsheet to compare the test results of two builds. Which statement about the spreadsheet is correct?
+**Question:** A tester uses a spreadsheet to compare the API results of two builds. Which statement about the spreadsheet is correct?
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | It is a test tool here, because it helps with testing | Correct. Any tool that helps with testing can be a test tool. |
+| ✅ A | It is a test tool here, because it helps with testing | Correct. Any tool that assists in testing can be a test tool. |
 | B | It is not a test tool, because it was made for office work | Wrong. What matters is how the team uses it. |
 | C | It becomes a test tool after it is linked to a defect tracker | Wrong. No link is needed. |
 | D | It would be a test tool if it could run the tests by itself | Wrong. Many test tools do not run tests. |
 
-**Main explanation:** The name of the product does not matter. A spreadsheet is a test tool when it supports testing.
+**Main explanation:** The list of tool types is not complete. A spreadsheet is a test tool when it assists in testing.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -111,18 +119,18 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 **FL-6.2.1 (K1)** Recall the benefits and risks of test automation  
 **Syllabus v4.0.1:** section 6.2.1, page 59–60  
-**Why review:** New draft, not published; Very similar to CH06-Q007; Very similar to CH06-Q008
+**Why review:** New draft, not published
 
-**Question:** Which of these is a potential BENEFIT of test automation?
+**Question:** A QA engineer automates 200 API checks in Postman. After each build, they send the same requests and compare the responses in the same way. Which potential benefit does this show BEST?
 
 | | Option | Explanation |
 |---|---|---|
-| A | The tool needs no maintenance after setup | Wrong. Scripts and tools need maintenance. |
-| B | People no longer need to think about results | Wrong. Too much trust in the tool is a risk. |
-| ✅ C | Regression tests need less manual work | Correct. The tool repeats the same tests, so people save time. |
-| D | The vendor decides the test strategy | Wrong. The team decides the strategy. Depending on a vendor is a risk. |
+| A | Less dependence on the tool vendor | Wrong. The team still depends on the tool. |
+| B | Better estimates of the maintenance work | Wrong. Automation does not estimate its own maintenance. |
+| ✅ C | Repeatable tests with fewer simple mistakes | Correct. The tool repeats the steps in the same way each time. |
+| D | More time for the developers to fix defects | Wrong. The scenario is about how the checks are done. |
 
-**Main explanation:** Automation saves time on work that repeats, such as regression tests.
+**Main explanation:** Greater consistency and repeatability help to prevent simple human errors.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -132,18 +140,18 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 **FL-6.2.1 (K1)** Recall the benefits and risks of test automation  
 **Syllabus v4.0.1:** section 6.2.1, page 59–60  
-**Why review:** New draft, not published; Very similar to CH06-Q008
+**Why review:** New draft, not published
 
-**Question:** Which of these is a potential RISK of test automation?
+**Question:** A team plans two days to automate its regression tests. Since then, the scripts have failed after each change of the screens, and the repairs take hours. Which risk did the team overlook?
 
 | | Option | Explanation |
 |---|---|---|
-| A | Faster feedback about a new build | Wrong. This is a benefit. |
-| ✅ B | Script maintenance is underestimated | Correct. Teams often plan too little time for maintenance. |
-| C | Tests run in the same order each time | Wrong. This is a benefit, because the results are easy to repeat. |
-| D | Coverage is easier to measure | Wrong. This is a benefit. |
+| A | An open-source tool that nobody updates | Wrong. The scripts are the problem, not the updates of the tool. |
+| ✅ B | A wrong estimate of the maintenance effort | Correct. The team planned the start, but not the work that comes after it. |
+| C | A tool that does not meet the safety rules | Wrong. The scenario has no safety rules. |
+| D | Too much trust in the results of the tool | Wrong. The team notices the failures and repairs the scripts. |
 
-**Main explanation:** Wrong estimates of time, cost and maintenance effort are a typical risk.
+**Main explanation:** Inaccurate estimates of the time, cost and effort for introducing a tool and maintaining the scripts are a risk of test automation.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -155,17 +163,17 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 6.2.1, page 59–60  
 **Why review:** New draft, not published
 
-**Question:** Which TWO of these are potential benefits of test automation?
+**Question:** A QA lead writes a proposal for an automation tool. Which TWO points belong in the list of potential BENEFITS?
 
 | | Option | Explanation |
 |---|---|---|
-| A | The team depends on one vendor | Wrong. This is a risk. |
-| ✅ B | There are fewer simple human errors | Correct. A tool repeats the steps in the same way each time. |
-| C | The tool may not fit the platform | Wrong. This is a risk. |
-| ✅ D | Testers get more time to design new tests | Correct. The tool does the repeated work. |
-| E | People trust the tool too much | Wrong. This is a risk. |
+| A | The same vendor delivers the tool and the support | Wrong. Depending on one vendor is a risk. |
+| ✅ B | Earlier feedback about defects in a new build | Correct. Shorter execution times give faster feedback. |
+| C | Extra work to make the tool fit the platform | Wrong. Poor compatibility with the platform is a risk. |
+| ✅ D | Easier access to data, such as failure rates | Correct. Tools can collect and show this information for test reports. |
+| E | Less critical thinking when people check results | Wrong. Relying on a tool too much is a risk. |
 
-**Main explanation:** Consistent execution prevents simple mistakes, and testers get time for deeper tests.
+**Main explanation:** Faster feedback and easier access to test information are potential benefits. Vendor dependence, platform problems and too much trust are risks.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 

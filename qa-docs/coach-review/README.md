@@ -4,10 +4,11 @@
 
 | Chapter | A: new or changed | B: flagged by the checker | C: other | All |
 |---|---|---|---|---|
-| [Chapter 01](chapter-01.md) | 19 | 2 | 19 | 40 |
-| [Chapter 02](chapter-02.md) | 34 | 0 | 6 | 40 |
-| [Chapter 03](chapter-03.md) | 1 | 4 | 35 | 40 |
-| [Chapter 04](chapter-04.md) (draft, not published) | 6 | 0 | 0 | 6 |
+| [Chapter 01](chapter-01.md) | 34 | 0 | 6 | 40 |
+| [Chapter 02](chapter-02.md) | 40 | 0 | 0 | 40 |
+| [Chapter 03](chapter-03.md) | 40 | 0 | 0 | 40 |
+| [Chapter 04](chapter-04.md) (draft, not published) | 40 | 0 | 0 | 40 |
+| [Chapter 05](chapter-05.md) (draft, not published) | 40 | 0 | 0 | 40 |
 | [Chapter 06](chapter-06.md) (draft, not published) | 10 | 0 | 0 | 10 |
 
 ## How to review

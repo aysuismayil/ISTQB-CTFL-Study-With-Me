@@ -1,0 +1,2105 @@
+{
+  "setId": "ch05-practice",
+  "syllabusVersion": "4.0.1",
+  "questions": [
+    {
+      "id": "CH05-Q001",
+      "chapter": 5,
+      "section": "5.1.1",
+      "learningObjective": "FL-5.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A new stakeholder asks: \"We already have test cases. Why do we need a test plan?\" What is the BEST answer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It lists the steps and the expected result of each test"
+        },
+        {
+          "id": "b",
+          "text": "It records which tests have passed and which have failed"
+        },
+        {
+          "id": "c",
+          "text": "It shows how and when the test objectives will be reached"
+        },
+        {
+          "id": "d",
+          "text": "It describes the defects that the team expects to find"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "A test plan describes the test objectives, resources and processes. It helps the team to think about risks, schedules, people, tools, costs and effort.",
+      "optionExplanations": {
+        "a": "Wrong. This is the content of the test cases.",
+        "b": "Wrong. This is in the test logs and the test reports.",
+        "c": "Correct. It documents the means and the schedule, and it helps the team to communicate.",
+        "d": "Wrong. Nobody can list the defects in advance. The plan can contain risks."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "48",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q002",
+      "chapter": 5,
+      "section": "5.1.1",
+      "learningObjective": "FL-5.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A QA lead writes a test plan for a new booking app. Which TWO items belong in the test plan? Select TWO options.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The test approach, with test levels and techniques"
+        },
+        {
+          "id": "b",
+          "text": "The steps to reproduce a payment defect"
+        },
+        {
+          "id": "c",
+          "text": "A risk register with the known risks"
+        },
+        {
+          "id": "d",
+          "text": "The log of the tests that ran yesterday"
+        },
+        {
+          "id": "e",
+          "text": "The code of the automated login test"
+        }
+      ],
+      "correctAnswers": [
+        "a",
+        "c"
+      ],
+      "explanation": "Typical content: context, assumptions and constraints, stakeholders, communication, risk register, test approach, budget and schedule.",
+      "optionExplanations": {
+        "a": "Correct. The approach is typical content of a test plan.",
+        "b": "Wrong. They belong in a defect report.",
+        "c": "Correct. Product risks and project risks are typical content.",
+        "d": "Wrong. A test log is created during test execution.",
+        "e": "Wrong. Test scripts are created during test implementation."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "48",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q003",
+      "chapter": 5,
+      "section": "5.1.2",
+      "learningObjective": "FL-5.1.2",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which task does a tester typically do in ITERATION planning?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plan the testing for the whole release"
+        },
+        {
+          "id": "b",
+          "text": "Break down user stories into testing tasks"
+        },
+        {
+          "id": "c",
+          "text": "Help to create the product backlog for the release"
+        },
+        {
+          "id": "d",
+          "text": "Choose the test approach for all the iterations"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Iteration planning looks at one iteration. Testers analyze the risk of its stories, check their testability, break them down into tasks and estimate the test effort.",
+      "optionExplanations": {
+        "a": "Wrong. This is part of release planning.",
+        "b": "Correct. In iteration planning, stories are divided into tasks, especially testing tasks.",
+        "c": "Wrong. The product backlog is a topic of release planning.",
+        "d": "Wrong. This belongs to release planning."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "48–49",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q004",
+      "chapter": 5,
+      "section": "5.1.2",
+      "learningObjective": "FL-5.1.2",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "A team looks three months ahead to the next product release. What can a tester contribute to this planning?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estimate the testing tasks of the next two weeks"
+        },
+        {
+          "id": "b",
+          "text": "Split a story of this iteration into testing tasks"
+        },
+        {
+          "id": "c",
+          "text": "Refine the details of a feature for this iteration"
+        },
+        {
+          "id": "d",
+          "text": "Help to write testable stories with acceptance criteria"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Release planning looks ahead to the release. Testers help to write testable user stories and acceptance criteria, take part in risk analyses, estimate the effort and choose the test approach.",
+      "optionExplanations": {
+        "a": "Wrong. This belongs to iteration planning.",
+        "b": "Wrong. This belongs to iteration planning.",
+        "c": "Wrong. This belongs to iteration planning.",
+        "d": "Correct. Testers also take part in risk analysis and plan the testing for the release."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "48–49",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q005",
+      "chapter": 5,
+      "section": "5.1.3",
+      "learningObjective": "FL-5.1.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team defines criteria for system testing. Which one is an ENTRY criterion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The smoke tests of the new build have passed"
+        },
+        {
+          "id": "b",
+          "text": "The planned requirements coverage has been reached"
+        },
+        {
+          "id": "c",
+          "text": "All the planned regression tests have been automated"
+        },
+        {
+          "id": "d",
+          "text": "All defects that were found have been reported"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Entry criteria are conditions before an activity starts: people, tools, environments, testware and a first level of quality. Exit criteria define when the activity is done.",
+      "optionExplanations": {
+        "a": "Correct. It shows that the quality is good enough to start.",
+        "b": "Wrong. This shows if system testing can stop.",
+        "c": "Wrong. This is a typical exit criterion.",
+        "d": "Wrong. This is a typical exit criterion."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "49",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q006",
+      "chapter": 5,
+      "section": "5.1.3",
+      "learningObjective": "FL-5.1.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "In a Scrum team, a story can enter a sprint only when it has acceptance criteria and an estimate. The story is finished when its tests have passed and no major defect is open. What are these two rules called?",
+      "options": [
+        {
+          "id": "a",
+          "text": "First: Definition of Done. Second: Definition of Ready"
+        },
+        {
+          "id": "b",
+          "text": "Both rules together are the Definition of Done"
+        },
+        {
+          "id": "c",
+          "text": "First: Definition of Ready. Second: Definition of Done"
+        },
+        {
+          "id": "d",
+          "text": "Both rules together are the acceptance criteria"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "In Agile development, the entry criteria for a user story are called Definition of Ready. Exit criteria are often called Definition of Done.",
+      "optionExplanations": {
+        "a": "Wrong. The two names are the other way around.",
+        "b": "Wrong. The first rule is about starting, not about finishing.",
+        "c": "Correct. Ready is for the start, and Done is for the end.",
+        "d": "Wrong. Acceptance criteria belong to one story. These rules are for all stories."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "49",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q007",
+      "chapter": 5,
+      "section": "5.1.3",
+      "learningObjective": "FL-5.1.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The time for testing is over, but the coverage target has not been reached. Can the team stop testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, testing has to go on until the target is reached"
+        },
+        {
+          "id": "b",
+          "text": "Yes, if the stakeholders know the risk and accept it"
+        },
+        {
+          "id": "c",
+          "text": "Yes, because the date shows that the quality is good"
+        },
+        {
+          "id": "d",
+          "text": "Yes, if the testers lower the target on their own"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Running out of time or budget can also be a valid exit criterion. The stakeholders must have reviewed the risk and accepted it.",
+      "optionExplanations": {
+        "a": "Wrong. Other exit criteria are possible, for example the end of the budget.",
+        "b": "Correct. They must review and accept the risk of the release without more testing.",
+        "c": "Wrong. A date says nothing about quality.",
+        "d": "Wrong. The stakeholders need to know about this and decide."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "49",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q008",
+      "chapter": 5,
+      "section": "5.1.4",
+      "learningObjective": "FL-5.1.4",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "Experts estimate a test task with three-point estimation. Best case: 3 hours. Most likely: 6 hours. Worst case: 15 hours. What are the estimate and the standard deviation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 ± 2 hours"
+        },
+        {
+          "id": "b",
+          "text": "7 ± 2 hours"
+        },
+        {
+          "id": "c",
+          "text": "7 ± 4 hours"
+        },
+        {
+          "id": "d",
+          "text": "8 ± 2 hours"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Estimate E = (a + 4m + b) ÷ 6. Standard deviation SD = (b − a) ÷ 6. The result means that the task probably needs 5 to 9 hours.",
+      "steps": [
+        "a = 3 (best), m = 6 (most likely), b = 15 (worst).",
+        "E = (3 + 4 × 6 + 15) ÷ 6 = 42 ÷ 6 = 7.",
+        "SD = (15 − 3) ÷ 6 = 12 ÷ 6 = 2.",
+        "Result: 7 ± 2 hours, so between 5 and 9 hours."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. 6 is only the most likely value. The other two values count too.",
+        "b": "Correct. The estimate is 42 ÷ 6 = 7, and the standard deviation is 12 ÷ 6 = 2.",
+        "c": "Wrong. The standard deviation is (15 − 3) ÷ 6, not ÷ 3.",
+        "d": "Wrong. This is the simple average. The most likely value counts four times."
+      },
+      "calculation": {
+        "expression": "(3 + 4 * 6 + 15) / 6",
+        "result": 7
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "49–50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q009",
+      "chapter": 5,
+      "section": "5.1.4",
+      "learningObjective": "FL-5.1.4",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "In a similar project, the ratio of development effort to test effort was 5:2. The new project needs 350 person-hours of development. What is the estimated test effort?",
+      "options": [
+        {
+          "id": "a",
+          "text": "875 person-hours"
+        },
+        {
+          "id": "b",
+          "text": "250 person-hours"
+        },
+        {
+          "id": "c",
+          "text": "140 person-hours"
+        },
+        {
+          "id": "d",
+          "text": "100 person-hours"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "The ratio 5:2 means: 5 parts of development need 2 parts of testing. The 350 hours are only the development part.",
+      "steps": [
+        "5 parts = 350 person-hours.",
+        "1 part = 350 ÷ 5 = 70.",
+        "Testing has 2 parts: 2 × 70 = 140 person-hours."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. The ratio is turned around: 350 × 5 ÷ 2.",
+        "b": "Wrong. This treats 350 as the total and calculates the development part: 350 × 5 ÷ 7.",
+        "c": "Correct. 350 ÷ 5 × 2 = 140.",
+        "d": "Wrong. This treats 350 as the total effort: 350 × 2 ÷ 7."
+      },
+      "calculation": {
+        "expression": "350 / 5 * 2",
+        "result": 140
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "49–50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q010",
+      "chapter": 5,
+      "section": "5.1.4",
+      "learningObjective": "FL-5.1.4",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "The team estimates the test effort of a sprint as the average of the three sprints before it. If a sprint is not finished yet, its estimate is used. What is the estimate for sprint 5?",
+      "figure": {
+        "type": "table",
+        "caption": "Test effort so far",
+        "columns": [
+          "Sprint",
+          "Hours"
+        ],
+        "rows": [
+          [
+            "1",
+            "30"
+          ],
+          [
+            "2",
+            "36"
+          ],
+          [
+            "3",
+            "42"
+          ],
+          [
+            "4",
+            "Not finished"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "36 hours"
+        },
+        {
+          "id": "b",
+          "text": "38 hours"
+        },
+        {
+          "id": "c",
+          "text": "42 hours"
+        },
+        {
+          "id": "d",
+          "text": "54 hours"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Extrapolation uses data from the current project. It fits iterative development well. Here the model is the average of the last three sprints.",
+      "steps": [
+        "Sprint 4: (30 + 36 + 42) ÷ 3 = 108 ÷ 3 = 36.",
+        "Sprint 5 uses sprints 2, 3 and 4: 36, 42 and 36.",
+        "(36 + 42 + 36) ÷ 3 = 114 ÷ 3 = 38 hours."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. This is the estimate for sprint 4.",
+        "b": "Correct. It is the average of 36, 42 and the estimate 36.",
+        "c": "Wrong. This only repeats the last finished sprint.",
+        "d": "Wrong. This adds 6 hours per sprint. The team uses an average."
+      },
+      "calculation": {
+        "expression": "(36 + 42 + (30 + 36 + 42) / 3) / 3",
+        "result": 38
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "49–50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q011",
+      "chapter": 5,
+      "section": "5.1.4",
+      "learningObjective": "FL-5.1.4",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "Four team members estimate the test effort of a story with Planning Poker. Their cards show 3, 3, 5 and 13. What should they do next?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Discuss the reasons, and then estimate again"
+        },
+        {
+          "id": "b",
+          "text": "Use the average of the four cards, which is 6"
+        },
+        {
+          "id": "c",
+          "text": "Use the highest card, 13, to be on the safe side"
+        },
+        {
+          "id": "d",
+          "text": "Remove the 13, and use 3 as the final estimate"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Planning Poker is a variant of Wideband Delphi. Experts estimate alone, discuss big differences and repeat this until they agree.",
+      "steps": [
+        "Compare the cards: 13 is far away from 3, 3 and 5.",
+        "The people with very different cards explain their reasons.",
+        "Everyone estimates again. This is repeated until there is a consensus."
+      ],
+      "optionExplanations": {
+        "a": "Correct. Estimates that are far away from the others are discussed, and a new round follows.",
+        "b": "Wrong. An average hides that one person may know about a problem.",
+        "c": "Wrong. The group should agree on a value.",
+        "d": "Wrong. The person with the 13 may have a good reason."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "49–50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q012",
+      "chapter": 5,
+      "section": "5.1.4",
+      "learningObjective": "FL-5.1.4",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A tester uses three-point estimation for two tasks in the table and adds the two estimates. What is the total?",
+      "figure": {
+        "type": "table",
+        "caption": "Estimates in hours",
+        "columns": [
+          "Task",
+          "Best case",
+          "Most likely",
+          "Worst case"
+        ],
+        "rows": [
+          [
+            "Test design",
+            "2",
+            "5",
+            "8"
+          ],
+          [
+            "Test execution",
+            "4",
+            "6",
+            "14"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "22 hours"
+        },
+        {
+          "id": "b",
+          "text": "13 hours"
+        },
+        {
+          "id": "c",
+          "text": "12 hours"
+        },
+        {
+          "id": "d",
+          "text": "11 hours"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Calculate E = (a + 4m + b) ÷ 6 for each task. Then add the results. Small tasks are easier to estimate well than one large task.",
+      "steps": [
+        "Test design: (2 + 20 + 8) ÷ 6 = 30 ÷ 6 = 5.",
+        "Test execution: (4 + 24 + 14) ÷ 6 = 42 ÷ 6 = 7.",
+        "Total: 5 + 7 = 12 hours."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. This adds the worst cases: 8 + 14.",
+        "b": "Wrong. This adds the simple averages: 5 + 8.",
+        "c": "Correct. The estimates are 5 and 7 hours.",
+        "d": "Wrong. This adds the most likely values: 5 + 6."
+      },
+      "calculation": {
+        "expression": "(2 + 4 * 5 + 8) / 6 + (4 + 4 * 6 + 14) / 6",
+        "result": 12
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "49–50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q013",
+      "chapter": 5,
+      "section": "5.1.5",
+      "learningObjective": "FL-5.1.5",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "Test cases with a higher priority should run as early as possible. Some test cases can run only after another one. Which order is correct?",
+      "figure": {
+        "type": "table",
+        "caption": "Test cases (priority 1 = highest)",
+        "columns": [
+          "Test case",
+          "Priority",
+          "Can run only after"
+        ],
+        "rows": [
+          [
+            "T1",
+            "3",
+            ""
+          ],
+          [
+            "T2",
+            "1",
+            "T5"
+          ],
+          [
+            "T3",
+            "2",
+            ""
+          ],
+          [
+            "T4",
+            "4",
+            "T1"
+          ],
+          [
+            "T5",
+            "5",
+            ""
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "T2, T3, T1, T4, T5"
+        },
+        {
+          "id": "b",
+          "text": "T5, T2, T3, T1, T4"
+        },
+        {
+          "id": "c",
+          "text": "T3, T1, T4, T5, T2"
+        },
+        {
+          "id": "d",
+          "text": "T5, T4, T1, T3, T2"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "If a test case depends on another one with a lower priority, the one with the lower priority must run first.",
+      "steps": [
+        "T2 has the highest priority, but it needs T5. So start with T5, then T2.",
+        "Next priority: T3 (2). It has no dependency.",
+        "Then T1 (3), and then T4 (4), which needs T1.",
+        "Order: T5, T2, T3, T1, T4."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. T2 cannot run before T5.",
+        "b": "Correct. T5 makes the most important test, T2, possible. The others follow by priority.",
+        "c": "Wrong. T2 has the highest priority, but here it runs last.",
+        "d": "Wrong. This is the reverse order of the priorities, and T4 runs before T1."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q014",
+      "chapter": 5,
+      "section": "5.1.5",
+      "learningObjective": "FL-5.1.5",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A team uses ADDITIONAL coverage to prioritize its test cases. The table shows which requirements each test case covers. Which order is correct?",
+      "figure": {
+        "type": "table",
+        "caption": "Coverage of the requirements",
+        "columns": [
+          "Test case",
+          "Requirements"
+        ],
+        "rows": [
+          [
+            "T1",
+            "R1, R2, R3, R4, R5"
+          ],
+          [
+            "T2",
+            "R1, R2, R3, R6"
+          ],
+          [
+            "T3",
+            "R6, R7"
+          ],
+          [
+            "T4",
+            "R4, R8"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "T1, T2, T3, T4"
+        },
+        {
+          "id": "b",
+          "text": "T1, T4, T3, T2"
+        },
+        {
+          "id": "c",
+          "text": "T2, T1, T3, T4"
+        },
+        {
+          "id": "d",
+          "text": "T1, T3, T4, T2"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "With additional coverage, the test case with the highest coverage runs first. After that, the next one is always the test case that adds the most new coverage.",
+      "steps": [
+        "T1 covers 5 requirements, more than the others. Start with T1.",
+        "Still open: R6, R7 and R8.",
+        "T2 adds R6 (1), T3 adds R6 and R7 (2), T4 adds R8 (1). Take T3.",
+        "Only R8 is open. T4 adds it. T2 adds nothing new, so it is last."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. T2 covers 4 requirements, but after T1 it adds only one new one. T3 adds two.",
+        "b": "Wrong. After T1, T4 adds one new requirement. T3 adds two, so it comes first.",
+        "c": "Wrong. T1 covers the most requirements, so it runs first.",
+        "d": "Correct. Each step takes the test case that adds the most new requirements."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q015",
+      "chapter": 5,
+      "section": "5.1.5",
+      "learningObjective": "FL-5.1.5",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A team uses risk-based prioritization. The risk level is likelihood × impact, and the highest risk runs first. Which order is correct?",
+      "figure": {
+        "type": "table",
+        "caption": "Risks (1 = low, 5 = high)",
+        "columns": [
+          "Test case",
+          "Likelihood",
+          "Impact"
+        ],
+        "rows": [
+          [
+            "A",
+            "2",
+            "5"
+          ],
+          [
+            "B",
+            "4",
+            "3"
+          ],
+          [
+            "C",
+            "5",
+            "1"
+          ],
+          [
+            "D",
+            "3",
+            "5"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "D, B, A, C"
+        },
+        {
+          "id": "b",
+          "text": "C, B, D, A"
+        },
+        {
+          "id": "c",
+          "text": "A, D, B, C"
+        },
+        {
+          "id": "d",
+          "text": "C, A, B, D"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "In risk-based prioritization, the test cases that cover the most important risks run first.",
+      "steps": [
+        "A: 2 × 5 = 10. B: 4 × 3 = 12.",
+        "C: 5 × 1 = 5. D: 3 × 5 = 15.",
+        "From high to low: D (15), B (12), A (10), C (5)."
+      ],
+      "optionExplanations": {
+        "a": "Correct. The risk levels are 15, 12, 10 and 5.",
+        "b": "Wrong. This looks only at the likelihood.",
+        "c": "Wrong. This looks only at the impact.",
+        "d": "Wrong. This starts with the lowest risk."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q016",
+      "chapter": 5,
+      "section": "5.1.5",
+      "learningObjective": "FL-5.1.5",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "Testing starts on Monday morning. Each test takes half a day, and only one test can run at a time. The tests should follow the importance of their requirements as far as possible. In which order should they run?",
+      "figure": {
+        "type": "table",
+        "caption": "Test cases",
+        "columns": [
+          "Test case",
+          "Importance of the requirement",
+          "Available"
+        ],
+        "rows": [
+          [
+            "T1",
+            "High",
+            "Any time"
+          ],
+          [
+            "T2",
+            "Medium",
+            "Any time"
+          ],
+          [
+            "T3",
+            "Low",
+            "Monday morning only"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "T1, T2, T3"
+        },
+        {
+          "id": "b",
+          "text": "T1, T3, T2"
+        },
+        {
+          "id": "c",
+          "text": "T3, T2, T1"
+        },
+        {
+          "id": "d",
+          "text": "T3, T1, T2"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "The order also depends on the availability of resources, such as tools, environments or people that are available only at a certain time.",
+      "steps": [
+        "T3 can run only on Monday morning. So it must be first.",
+        "T1 is more important than T2, so it is next.",
+        "Order: T3, T1, T2."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. The payment test system is not available on Tuesday, so T3 could not run.",
+        "b": "Wrong. On Monday afternoon, the payment test system is not available anymore.",
+        "c": "Wrong. T1 covers a more important requirement than T2.",
+        "d": "Correct. T3 needs its time slot. The others follow the importance."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q017",
+      "chapter": 5,
+      "section": "5.1.6",
+      "learningObjective": "FL-5.1.6",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "What is typical for the tests at the BOTTOM of the test pyramid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are small, fast and isolated"
+        },
+        {
+          "id": "b",
+          "text": "They check complete user journeys"
+        },
+        {
+          "id": "c",
+          "text": "They are few, but cover large parts"
+        },
+        {
+          "id": "d",
+          "text": "They need a complete system to run"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "The lower the layer, the smaller, faster and more isolated the tests are. The higher the layer, the larger and slower they are.",
+      "optionExplanations": {
+        "a": "Correct. Each one checks a small part of the functionality, so many of them are needed.",
+        "b": "Wrong. End-to-end tests are at the top.",
+        "c": "Wrong. This describes the top of the pyramid.",
+        "d": "Wrong. This is typical for the tests at the top."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "50–51",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q018",
+      "chapter": 5,
+      "section": "5.1.6",
+      "learningObjective": "FL-5.1.6",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "A team has 20 component tests, 50 API tests and 600 slow UI tests. What does the test pyramid suggest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Write the same number of tests for each layer"
+        },
+        {
+          "id": "b",
+          "text": "Replace the API tests with more UI tests"
+        },
+        {
+          "id": "c",
+          "text": "Keep the numbers, but run the UI tests first"
+        },
+        {
+          "id": "d",
+          "text": "Move many of the checks to the lower layers"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "The pyramid helps the team to decide on test automation and on the effort for each layer. Here it stands on its head.",
+      "optionExplanations": {
+        "a": "Wrong. The pyramid has more tests at the bottom than at the top.",
+        "b": "Wrong. This makes the top even larger and slower.",
+        "c": "Wrong. The order does not change the structure of the test set.",
+        "d": "Correct. The pyramid has many small, fast tests at the bottom and few at the top."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "50–51",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q019",
+      "chapter": 5,
+      "section": "5.1.7",
+      "learningObjective": "FL-5.1.7",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Match each test (1–4) with its testing quadrant (Q1–Q4).\n1. Automated component tests in the CI pipeline\n2. Usability tests with real users\n3. Tests of a user story, agreed with the product owner\n4. Performance tests of the login",
+      "options": [
+        {
+          "id": "a",
+          "text": "1–Q1, 2–Q2, 3–Q3, 4–Q4"
+        },
+        {
+          "id": "b",
+          "text": "1–Q1, 2–Q3, 3–Q2, 4–Q4"
+        },
+        {
+          "id": "c",
+          "text": "1–Q2, 2–Q3, 3–Q1, 4–Q4"
+        },
+        {
+          "id": "d",
+          "text": "1–Q4, 2–Q3, 3–Q2, 4–Q1"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Ask two questions. Does it face the business or the technology? Does it support the team or critique the product?",
+      "steps": [
+        "1: technology facing, supports the team: Q1.",
+        "2: business facing, critiques the product: Q3.",
+        "3: business facing, supports the team: Q2.",
+        "4: technology facing, critiques the product: Q4."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. Usability tests critique the product (Q3). Story tests support the team (Q2).",
+        "b": "Correct. Each test is in its typical quadrant.",
+        "c": "Wrong. Component tests are technology facing (Q1). Story tests are business facing (Q2).",
+        "d": "Wrong. Component tests support the team (Q1). Performance tests critique the product (Q4)."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "51",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q020",
+      "chapter": 5,
+      "section": "5.1.7",
+      "learningObjective": "FL-5.1.7",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Before a release, testers explore the product from the point of view of its users, mostly by hand. Which description fits this testing in the testing quadrants?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Technology facing, and it supports the team"
+        },
+        {
+          "id": "b",
+          "text": "Business facing, and it supports the team"
+        },
+        {
+          "id": "c",
+          "text": "Business facing, and it critiques the product"
+        },
+        {
+          "id": "d",
+          "text": "Technology facing, and it critiques the product"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Quadrant Q3 contains user-oriented tests, which are often manual. They question the finished product from the user's view.",
+      "optionExplanations": {
+        "a": "Wrong. This is Q1, for example component tests.",
+        "b": "Wrong. This is Q2, for example tests of user stories.",
+        "c": "Correct. This is Q3: exploratory, usability and user acceptance testing.",
+        "d": "Wrong. This is Q4, for example smoke tests and non-functional tests."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "51",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q021",
+      "chapter": 5,
+      "section": "5.2.1",
+      "learningObjective": "FL-5.2.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which two factors give the level of a risk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The number of defects and their priority"
+        },
+        {
+          "id": "b",
+          "text": "The cost of testing and the project budget"
+        },
+        {
+          "id": "c",
+          "text": "The severity and the age of the open defects"
+        },
+        {
+          "id": "d",
+          "text": "The likelihood and the impact of the risk"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Risk likelihood is a probability between 0 and 1. Risk impact is the consequence if the risk happens. Together they give the risk level.",
+      "optionExplanations": {
+        "a": "Wrong. These are defect metrics. A risk is something that may happen in the future.",
+        "b": "Wrong. They can influence decisions, but they do not give the risk level.",
+        "c": "Wrong. These describe defects that already exist.",
+        "d": "Correct. Likelihood is the probability, and impact is the harm."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "52",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q022",
+      "chapter": 5,
+      "section": "5.2.1",
+      "learningObjective": "FL-5.2.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "A team calculates the risk level as likelihood × impact. Which risk has the highest level?",
+      "figure": {
+        "type": "table",
+        "caption": "Risks",
+        "columns": [
+          "Risk",
+          "Likelihood",
+          "Impact"
+        ],
+        "rows": [
+          [
+            "A",
+            "50%",
+            "$2,000"
+          ],
+          [
+            "B",
+            "5%",
+            "$60,000"
+          ],
+          [
+            "C",
+            "20%",
+            "$10,000"
+          ],
+          [
+            "D",
+            "80%",
+            "$1,000"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Risk A"
+        },
+        {
+          "id": "b",
+          "text": "Risk B"
+        },
+        {
+          "id": "c",
+          "text": "Risk C"
+        },
+        {
+          "id": "d",
+          "text": "Risk D"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "The higher the risk level, the more important is its treatment. Always use both factors.",
+      "steps": [
+        "A: 0.50 × 2,000 = 1,000.",
+        "B: 0.05 × 60,000 = 3,000.",
+        "C: 0.20 × 10,000 = 2,000.",
+        "D: 0.80 × 1,000 = 800. The highest level is B."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. 50% of $2,000 is $1,000.",
+        "b": "Correct. 5% of $60,000 is $3,000. A rare risk can still be the most important one.",
+        "c": "Wrong. 20% of $10,000 is $2,000.",
+        "d": "Wrong. 80% of $1,000 is $800. A high likelihood alone is not enough."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "52",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q023",
+      "chapter": 5,
+      "section": "5.2.2",
+      "learningObjective": "FL-5.2.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team builds a banking app and writes down what could go wrong. Which one is a PRODUCT risk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The app may calculate the interest wrongly"
+        },
+        {
+          "id": "b",
+          "text": "The supplier of the test environment may close"
+        },
+        {
+          "id": "c",
+          "text": "The only security tester may leave the company"
+        },
+        {
+          "id": "d",
+          "text": "The list of features may grow during the project"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Product risks are about the quality of the product. Project risks are about the management and control of the project.",
+      "optionExplanations": {
+        "a": "Correct. It is about the quality of the product.",
+        "b": "Wrong. This is a project risk: a supplier issue.",
+        "c": "Wrong. This is a project risk: a people issue.",
+        "d": "Wrong. Scope creep is a project risk."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "52",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q024",
+      "chapter": 5,
+      "section": "5.2.2",
+      "learningObjective": "FL-5.2.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team builds an app for a hospital. Which TWO are PROJECT risks? Select TWO options.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The search for a patient may be too slow"
+        },
+        {
+          "id": "b",
+          "text": "The external team may deliver its part too late"
+        },
+        {
+          "id": "c",
+          "text": "Patient data may be visible to other people"
+        },
+        {
+          "id": "d",
+          "text": "The report may show a wrong total"
+        },
+        {
+          "id": "e",
+          "text": "The testers may not have the needed skills"
+        }
+      ],
+      "correctAnswers": [
+        "b",
+        "e"
+      ],
+      "explanation": "Project risks: organizational, people, technical and supplier issues. Product risks: missing functions, wrong results, slow response, poor usability or security problems.",
+      "optionExplanations": {
+        "a": "Wrong. Slow response is a product risk.",
+        "b": "Correct. A problem with a supplier is a project risk.",
+        "c": "Wrong. A security problem is a product risk.",
+        "d": "Wrong. A wrong calculation is a product risk.",
+        "e": "Correct. Missing skills are a people issue, so this is a project risk."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "52",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q025",
+      "chapter": 5,
+      "section": "5.2.2",
+      "learningObjective": "FL-5.2.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "In the middle of a project, the only performance tester becomes ill for two months. This was in the risk register. Which statement is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It was a product risk, and it makes the app slower"
+        },
+        {
+          "id": "b",
+          "text": "It was a product risk, and it can lead to legal penalties"
+        },
+        {
+          "id": "c",
+          "text": "It was a project risk, and it can affect the schedule"
+        },
+        {
+          "id": "d",
+          "text": "It was a project risk, and it lowers the risk impact"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "When a project risk happens, it can affect the schedule, budget or scope. This affects the ability of the project to reach its objectives.",
+      "optionExplanations": {
+        "a": "Wrong. The illness does not change the app itself.",
+        "b": "Wrong. It is about people in the project, not about product quality.",
+        "c": "Correct. Project risks can affect the schedule, the budget or the scope.",
+        "d": "Wrong. The impact is the harm. It does not become lower when the risk happens."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "52",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q026",
+      "chapter": 5,
+      "section": "5.2.3",
+      "learningObjective": "FL-5.2.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A product risk analysis gives a high risk level for payments and a low one for the help pages. How should this influence the testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test both areas in the same way, to be fair"
+        },
+        {
+          "id": "b",
+          "text": "Test the help pages first, as they are quick to finish"
+        },
+        {
+          "id": "c",
+          "text": "Leave out the help pages in each test level"
+        },
+        {
+          "id": "d",
+          "text": "Test payments earlier and with a higher coverage"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Product risk analysis helps to focus the test effort, so that the remaining product risk becomes as low as possible.",
+      "optionExplanations": {
+        "a": "Wrong. Then the effort does not follow the risk.",
+        "b": "Wrong. Critical defects should be found as early as possible.",
+        "c": "Wrong. A low risk can mean less testing. It does not automatically mean no testing.",
+        "d": "Correct. The results influence the order, the techniques and the coverage."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "52–53",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q027",
+      "chapter": 5,
+      "section": "5.2.3",
+      "learningObjective": "FL-5.2.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which TWO decisions can the results of a product risk analysis influence? Select TWO options.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Which test levels and test types to use"
+        },
+        {
+          "id": "b",
+          "text": "Which team member caused the risk"
+        },
+        {
+          "id": "c",
+          "text": "Which test cases to run first"
+        },
+        {
+          "id": "d",
+          "text": "Which defects have already been closed"
+        },
+        {
+          "id": "e",
+          "text": "Which lessons were learned in the last project"
+        }
+      ],
+      "correctAnswers": [
+        "a",
+        "c"
+      ],
+      "explanation": "The results influence the scope, the test levels and test types, the techniques and coverage, the effort, the order of the tests and other activities that reduce risk.",
+      "optionExplanations": {
+        "a": "Correct. They are chosen to fit the risks.",
+        "b": "Wrong. Risk analysis is not about blame.",
+        "c": "Correct. Tests for high risks run early, to find critical defects soon.",
+        "d": "Wrong. This comes from defect management.",
+        "e": "Wrong. Lessons learned are collected during test completion. They can be an input for the analysis, but not its result."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "52–53",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q028",
+      "chapter": 5,
+      "section": "5.2.4",
+      "learningObjective": "FL-5.2.4",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Match each action (1–4) with a response to a product risk (A–D).\n1. The company buys insurance for data loss\n2. The team adds security tests to the login\n3. The team prepares a switch back to the old system, in case the new one fails\n4. The team knows about a small risk and does nothing\nA. Mitigation by testing\nB. Acceptance\nC. Transfer\nD. Contingency plan",
+      "options": [
+        {
+          "id": "a",
+          "text": "1C, 2A, 3B, 4D"
+        },
+        {
+          "id": "b",
+          "text": "1C, 2A, 3D, 4B"
+        },
+        {
+          "id": "c",
+          "text": "1D, 2A, 3C, 4B"
+        },
+        {
+          "id": "d",
+          "text": "1A, 2C, 3D, 4B"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Mitigation makes the risk smaller. Transfer moves it to another party. Acceptance means to live with it. A contingency plan says what to do if it happens.",
+      "optionExplanations": {
+        "a": "Wrong. Preparing a way back (3) is a contingency plan. Doing nothing (4) is acceptance.",
+        "b": "Correct. Each action fits its response.",
+        "c": "Wrong. Insurance (1) moves the risk to another company. This is a transfer.",
+        "d": "Wrong. Tests (2) reduce the risk. Insurance (1) transfers it."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "53",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q029",
+      "chapter": 5,
+      "section": "5.2.4",
+      "learningObjective": "FL-5.2.4",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Security is a high product risk for a new login. Which TWO actions reduce this risk by testing? Select TWO options.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accept the risk, and write it into the test plan"
+        },
+        {
+          "id": "b",
+          "text": "Choose testers with experience in security"
+        },
+        {
+          "id": "c",
+          "text": "Ask a partner company to carry the cost of an attack"
+        },
+        {
+          "id": "d",
+          "text": "Do reviews and static analysis of the login code"
+        },
+        {
+          "id": "e",
+          "text": "Make fewer regression tests, to have more time"
+        }
+      ],
+      "correctAnswers": [
+        "b",
+        "d"
+      ],
+      "explanation": "Testing can reduce product risks: the right testers, independence, reviews and static analysis, suitable techniques and coverage, the right test types and dynamic testing with regression tests.",
+      "optionExplanations": {
+        "a": "Wrong. This is risk acceptance, not mitigation.",
+        "b": "Correct. The right experience and skills help to find these defects.",
+        "c": "Wrong. This is risk transfer.",
+        "d": "Correct. They can find security defects early.",
+        "e": "Wrong. This does not lower the security risk, and it adds a regression risk."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "53",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q030",
+      "chapter": 5,
+      "section": "5.2.4",
+      "learningObjective": "FL-5.2.4",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The team has started its actions against the main risks. Each week it checks if the actions work and looks for new risks. What is this activity called?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Risk identification"
+        },
+        {
+          "id": "b",
+          "text": "Risk assessment"
+        },
+        {
+          "id": "c",
+          "text": "Risk transfer"
+        },
+        {
+          "id": "d",
+          "text": "Risk monitoring"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Product risk control has two parts: risk mitigation (do the actions) and risk monitoring (check the actions, improve the assessment and find new risks).",
+      "optionExplanations": {
+        "a": "Wrong. This creates the list of risks during risk analysis. Here the team also checks if the actions work.",
+        "b": "Wrong. This gives each risk a likelihood, an impact and a level.",
+        "c": "Wrong. This moves a risk to another party.",
+        "d": "Correct. It makes sure that the actions are effective, and it finds new risks."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "53",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q031",
+      "chapter": 5,
+      "section": "5.3.1",
+      "learningObjective": "FL-5.3.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which metric belongs to TEST PROGRESS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The number of tests run, passed and failed"
+        },
+        {
+          "id": "b",
+          "text": "The mean time to failure of the system"
+        },
+        {
+          "id": "c",
+          "text": "The defect density of each component"
+        },
+        {
+          "id": "d",
+          "text": "The residual level of the product risks"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Typical test progress metrics: progress of test implementation, test environment preparation, tests run or not run, passed or failed, and test execution time.",
+      "optionExplanations": {
+        "a": "Correct. It shows how far the testing is.",
+        "b": "Wrong. This is a product quality metric.",
+        "c": "Wrong. This is a defect metric.",
+        "d": "Wrong. This is a risk metric."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "54",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q032",
+      "chapter": 5,
+      "section": "5.3.1",
+      "learningObjective": "FL-5.3.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "A manager wants to know how good the PRODUCT itself is, not how far the testing is. Which metric helps?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The number of prepared test cases"
+        },
+        {
+          "id": "b",
+          "text": "The cost of the testing so far"
+        },
+        {
+          "id": "c",
+          "text": "The mean time to failure"
+        },
+        {
+          "id": "d",
+          "text": "The number of completed tasks"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Product quality metrics are, for example, availability, response time and mean time to failure.",
+      "optionExplanations": {
+        "a": "Wrong. This is a test progress metric.",
+        "b": "Wrong. This is a cost metric.",
+        "c": "Correct. Availability, response time and mean time to failure describe product quality.",
+        "d": "Wrong. This is a project progress metric."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "54",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q033",
+      "chapter": 5,
+      "section": "5.3.2",
+      "learningObjective": "FL-5.3.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Each Friday, a QA lead reports: 60% of the tests are done, the environment was down for one day, there is one new risk, and these tests are planned for next week. What is this, and why?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A test completion report, because it contains metrics"
+        },
+        {
+          "id": "b",
+          "text": "A test progress report, because testing is still running"
+        },
+        {
+          "id": "c",
+          "text": "A test plan, because it lists the tests for next week"
+        },
+        {
+          "id": "d",
+          "text": "A defect report, because the environment was down"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Progress reports are written regularly. They show the period, the progress, impediments, metrics, new and changed risks, and the testing that is planned next.",
+      "optionExplanations": {
+        "a": "Wrong. Both reports contain metrics. Testing is still running here.",
+        "b": "Correct. It is regular, and it supports the control of the testing.",
+        "c": "Wrong. A plan describes the whole approach. This report looks at one week.",
+        "d": "Wrong. The problem with the environment is an impediment in the report."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "54–55",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q034",
+      "chapter": 5,
+      "section": "5.3.2",
+      "learningObjective": "FL-5.3.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The system test of a release is finished. What belongs in the test COMPLETION report?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The tests that are planned for the next reporting period"
+        },
+        {
+          "id": "b",
+          "text": "The steps to reproduce each defect that was found"
+        },
+        {
+          "id": "c",
+          "text": "An evaluation of the testing against the original plan"
+        },
+        {
+          "id": "d",
+          "text": "The daily tasks of each tester for the coming week"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "A test completion report summarizes a finished stage: an evaluation of testing and product quality against the plan, deviations, impediments, metrics, risks, open defects and lessons learned.",
+      "optionExplanations": {
+        "a": "Wrong. This is typical for a test progress report.",
+        "b": "Wrong. They are in the defect reports.",
+        "c": "Correct. It also contains deviations, remaining risks, open defects and lessons learned.",
+        "d": "Wrong. This is part of planning the daily work."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "54–55",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q035",
+      "chapter": 5,
+      "section": "5.3.3",
+      "learningObjective": "FL-5.3.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A test team works in three countries with different time zones. What is the BEST way to share the daily test status?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A short talk in front of the task board in one office"
+        },
+        {
+          "id": "b",
+          "text": "The test completion report at the end of the project"
+        },
+        {
+          "id": "c",
+          "text": "A phone call with the people who are awake at that time"
+        },
+        {
+          "id": "d",
+          "text": "An online dashboard and a short written message"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Distributed teams often need more formal, written communication, because direct talks are not always possible.",
+      "optionExplanations": {
+        "a": "Wrong. People in the other countries cannot take part.",
+        "b": "Wrong. This is too late for a daily status.",
+        "c": "Wrong. The others miss the information.",
+        "d": "Correct. Everyone can read it during their own working day."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "55",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q036",
+      "chapter": 5,
+      "section": "5.3.3",
+      "learningObjective": "FL-5.3.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Before a release, managers ask if the risk is acceptable. Developers ask which checks failed. What is the BEST way to communicate the test status?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use a form and a level of detail that fits each group"
+        },
+        {
+          "id": "b",
+          "text": "Send the full test log of the release to both groups"
+        },
+        {
+          "id": "c",
+          "text": "Send a summary of the risks to both groups"
+        },
+        {
+          "id": "d",
+          "text": "Wait until both groups agree on one report format"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Communication should be tailored. Possible ways are talks, dashboards, emails, chats, online documents and formal reports. They can be combined.",
+      "optionExplanations": {
+        "a": "Correct. Stakeholders have different interests, so the communication should fit them.",
+        "b": "Wrong. Managers would have to search for the information that they need.",
+        "c": "Wrong. Developers need the details of the failed checks.",
+        "d": "Wrong. Both groups need the information before the release."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "55",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q037",
+      "chapter": 5,
+      "section": "5.4.1",
+      "learningObjective": "FL-5.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A defect was found in build 3.2 last month. A tester must repeat the same test with the same conditions. How does configuration management help?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It decides if the defect should be fixed"
+        },
+        {
+          "id": "b",
+          "text": "It gives access to the same versions of app, tests and environment"
+        },
+        {
+          "id": "c",
+          "text": "It finds the line in the code that caused the defect"
+        },
+        {
+          "id": "d",
+          "text": "It writes new regression tests for each build"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Configuration management identifies, controls and tracks work products. It is possible to go back to an earlier baseline and reproduce earlier test results.",
+      "optionExplanations": {
+        "a": "Wrong. The stakeholders decide this during defect management.",
+        "b": "Correct. All these items have versions, so an earlier state can be created again.",
+        "c": "Wrong. This is part of debugging.",
+        "d": "Wrong. Testers create these tests."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "56",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q038",
+      "chapter": 5,
+      "section": "5.4.1",
+      "learningObjective": "FL-5.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A set of test cases is approved for the release and becomes a baseline. What does this mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The test cases can never be changed again"
+        },
+        {
+          "id": "b",
+          "text": "Each tester can change a private copy without a record"
+        },
+        {
+          "id": "c",
+          "text": "The test cases can be changed through formal change control"
+        },
+        {
+          "id": "d",
+          "text": "The test cases are deleted after the release"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "A configuration item becomes a baseline when it is approved for testing. After that, it changes only through a formal change control process.",
+      "optionExplanations": {
+        "a": "Wrong. Changes are possible, but they are controlled.",
+        "b": "Wrong. Then nobody knows which version was used.",
+        "c": "Correct. Changes to a baseline are recorded.",
+        "d": "Wrong. Testware can be kept and used again."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "56",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q039",
+      "chapter": 5,
+      "section": "5.5.1",
+      "learningObjective": "FL-5.5.1",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A tester writes the defect report in the table. A developer reads it and cannot decide if the app is wrong. Which important information is missing?",
+      "figure": {
+        "type": "table",
+        "caption": "Defect report BUG-214",
+        "columns": [
+          "Field",
+          "Content"
+        ],
+        "rows": [
+          [
+            "Title",
+            "Total does not change after a coupon is added"
+          ],
+          [
+            "Date and author",
+            "January 4, tester of the shop team"
+          ],
+          [
+            "Environment",
+            "iPhone 14, iOS 18, app version 5.2"
+          ],
+          [
+            "Steps",
+            "1. Add a $60 jacket to the cart. 2. Open the cart. 3. Enter the coupon SAVE10"
+          ],
+          [
+            "Actual result",
+            "The total is $60"
+          ],
+          [
+            "Severity / priority",
+            "High / High"
+          ],
+          [
+            "Status",
+            "Open"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "The expected result"
+        },
+        {
+          "id": "b",
+          "text": "The test environment"
+        },
+        {
+          "id": "c",
+          "text": "The steps to reproduce"
+        },
+        {
+          "id": "d",
+          "text": "The severity"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "A defect report needs the expected and the actual result. The difference between them shows the problem.",
+      "steps": [
+        "Compare the report with the typical content: ID, title, date, author, environment, steps, expected result, actual result, severity, priority, status.",
+        "The actual result is there: $60.",
+        "Nothing says what the total should be. The expected result is missing."
+      ],
+      "optionExplanations": {
+        "a": "Correct. The report does not say which total is right, or why.",
+        "b": "Wrong. The phone, the system version and the app version are in the report.",
+        "c": "Wrong. The three steps are in the report.",
+        "d": "Wrong. The severity is in the report."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "56–57",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    },
+    {
+      "id": "CH05-Q040",
+      "chapter": 5,
+      "section": "5.5.1",
+      "learningObjective": "FL-5.5.1",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A tester writes a defect report for the failed test in the table. Which title is the BEST?",
+      "figure": {
+        "type": "table",
+        "caption": "Failed test",
+        "columns": [
+          "Field",
+          "Content"
+        ],
+        "rows": [
+          [
+            "Start",
+            "Account with a balance of $80"
+          ],
+          [
+            "Action",
+            "Transfer $100 to another account"
+          ],
+          [
+            "Expected result",
+            "Message \"Not enough money\", balance stays $80"
+          ],
+          [
+            "Actual result",
+            "The transfer is done, balance is −$20"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Transfers to other accounts do not work correctly"
+        },
+        {
+          "id": "b",
+          "text": "Developer forgot to check the balance of the account"
+        },
+        {
+          "id": "c",
+          "text": "Balance of the account is wrong, please fix it soon"
+        },
+        {
+          "id": "d",
+          "text": "Transfer of $100 is accepted with a balance of $80"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "A good title summarizes the problem in a short, neutral and precise way. The person who fixes it must understand what happens and when.",
+      "steps": [
+        "What happened? The transfer was accepted.",
+        "Under which condition? The balance was lower than the amount.",
+        "Choose the title with both facts and without blame."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. This is too general. Other transfers may work.",
+        "b": "Wrong. This blames a person, and it guesses the cause.",
+        "c": "Wrong. It does not say when the problem happens.",
+        "d": "Correct. It is short and neutral, and it names the problem and the condition."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "56–57",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Draft",
+      "author": "Study With Me project",
+      "humanReview": "Draft: a coach must approve this question before it is published."
+    }
+  ]
+}

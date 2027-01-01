@@ -1,6 +1,6 @@
 # Development plan: Chapters 04, 05 and 06
 
-**Status:** in progress. Tables, diagrams and calculations work. Chapter 06 (2 lessons, 10 questions) and 6 questions for Chapter 04 are drafts. Visitors cannot open them, and no coach has approved them yet. Numbers of exam questions and K-levels come from the ISTQB Exam Structures & Rules Tables (CTFL v4.0).
+**Status:** all drafts are written: Chapter 04 (5 lessons, 40 questions), Chapter 05 (5 lessons, 40 questions) and Chapter 06 (2 lessons, 10 questions). Visitors cannot open them, and no coach has approved them yet. Numbers of exam questions and K-levels come from the ISTQB Exam Structures & Rules Tables (CTFL v4.0). Next: [mock exam plan](mock-exam-plan.md).
 
 ## Size
 

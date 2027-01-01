@@ -41,12 +41,13 @@ test('TC-QUAL-005 clues are flagged', () => {
 
 test('TC-QUAL-006 calculations are checked', () => {
   const k3 = (result) => ({
-    chapter: 4, section: '4.2.1', learningObjective: 'FL-4.2.1', kLevel: 'K3', calculation: { expression: '(4 + 4 * 6 + 14) / 6', result },
+    chapter: 4, section: '4.2.1', learningObjective: 'FL-4.2.1', kLevel: 'K3', calculation: { expression: '(4 + 4 * 6 + 14) / 6', result }, steps: ['Add the values.', 'Divide by 6.'],
     options: [{ id: 'a', text: '6 hours' }, { id: 'b', text: '7 hours' }, { id: 'c', text: '8 hours' }]
   });
   assert.strictEqual(errors(k3(7)), '');
   assert.match(errors(k3(8)), /= 7, not 8/);
   assert.match(flags(Object.assign(k3(7), { calculation: undefined })), /by hand/);
+  assert.match(errors(Object.assign(k3(7), { steps: undefined })), /step-by-step/);
   assert.throws(() => calculate('process.exit()'));
 });
 
@@ -115,7 +116,7 @@ test('TC-FIG-003 draft K3 answers match the tables and diagrams', () => {
 
 test('TC-FIG-004 draft chapters have no public questions and stay Coming Soon', () => {
   const syllabus = require('../docs/data/syllabus.json');
-  [4, 6].forEach((n) => {
+  [4, 5, 6].forEach((n) => {
     assert.ok(require('../docs/data/questions/chapter-0' + n + '-practice.json').questions.every((q) => q.reviewStatus === 'Draft' && q.humanReview), 'chapter ' + n);
     assert.strictEqual(syllabus.chapters[n - 1].status, 'Coming Soon');
   });

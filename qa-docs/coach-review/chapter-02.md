@@ -422,6 +422,48 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 ---
 
+### CH02-Q021 · priority A
+
+**FL-2.1.1 (K2)** Explain the impact of the chosen software development lifecycle on testing  
+**Syllabus v4.0.1:** section 2.1.1, page 25  
+**Why review:** New or changed wording
+
+**Question:** A team changes from one long release to monthly increments. A tester wants to keep one big test cycle at the end. What is the BEST response?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Keep the cycle at the end, but plan more testers for it | Wrong. Feedback would still come too late. |
+| B | Test the new features each month, and the old ones at the end | Wrong. New changes can break old features each month. |
+| C | Run acceptance tests each month, and drop the lower levels | Wrong. Lower levels find other defects, and find them earlier. |
+| ✅ D | Test each increment, and include regression tests | Correct. Each increment needs feedback, and earlier features can break. |
+
+**Main explanation:** In incremental development, each increment is tested. Regression testing grows in importance, because each increment can affect earlier features.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH02-Q022 · priority A
+
+**FL-2.1.1 (K2)** Explain the impact of the chosen software development lifecycle on testing  
+**Syllabus v4.0.1:** section 2.1.1, page 25  
+**Why review:** New or changed wording
+
+**Question:** A team moves from a sequential lifecycle to Agile development. Requirements can now change in any sprint. Which change in testing fits BEST?
+
+| | Option | Explanation |
+|---|---|---|
+| ✅ A | Lighter test documents and more automated regression tests | Correct. Frequent changes are easier to handle with less documentation and more automation. |
+| B | More detailed test cases, written before the first sprint | Wrong. Many of them would be out of date after the first changes. |
+| C | Fewer regression tests, because each change is small | Wrong. Small changes can break existing features too. |
+| D | Dynamic tests that start after the last sprint | Wrong. Each sprint delivers something that can be tested. |
+
+**Main explanation:** Agile development expects change. It favors light documentation, automated regression tests and experience-based manual tests.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
 ### CH02-Q023 · priority A
 
 **FL-2.1.2 (K1)** Recall good testing practices that apply to all software development lifecycles  
@@ -512,16 +554,16 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 2.1.4, page 26–27  
 **Why review:** New or changed wording
 
-**Question:** A team moves repeated regression checks from people into its delivery pipeline. What is a likely benefit?
+**Question:** After a team introduces DevOps, each build shows load and security results on the team's dashboard. Which benefit for testing is this?
 
 | | Option | Explanation |
 |---|---|---|
-| A | The automated checks no longer need upkeep | Wrong. Automated tests need maintenance when the product changes. |
-| B | The users no longer need to try the product | Wrong. Testing from the user's view is still needed. |
-| ✅ C | The risk of regressions becomes lower | Correct. Frequent automated regression tests show problems early. |
-| D | The production system can no longer fail | Wrong. No set of checks can guarantee this. |
+| A | Less need to maintain the delivery pipeline | Wrong. The pipeline still needs maintenance. |
+| B | Less need for tests from the user's point of view | Wrong. Manual tests from the user's view can still be needed. |
+| ✅ C | A better view of non-functional quality | Correct. Performance and reliability become easier to see with DevOps. |
+| D | A higher level of independent testing | Wrong. DevOps brings development, testing and operations closer together. |
 
-**Main explanation:** Automated regression tests in the pipeline reduce repeated manual work and lower the risk of regressions.
+**Main explanation:** From a testing view, one benefit of DevOps is a better view of non-functional quality characteristics, such as performance.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -554,16 +596,16 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 2.1.5, page 27  
 **Why review:** New or changed wording
 
-**Question:** A user story says that search results should appear "quickly". Before coding, a tester asks for a measurable target. Why is this an example of shift left?
+**Question:** A team writes its test cases for a discount rule before it writes the code. The code is then written to pass these tests. Why is this an example of shift left?
 
 | | Option | Explanation |
 |---|---|---|
-| A | A performance test is run earlier than planned | Wrong. No test has been run yet. |
-| ✅ B | An unclear requirement is found before coding | Correct. A review of the story finds the problem early. |
-| C | Later performance testing is no longer needed | Wrong. The target still has to be tested later. |
-| D | A defect in the code is reported to the developer | Wrong. There is no code yet. |
+| A | The tests make later system testing unnecessary | Wrong. Shift left does not remove testing later in the lifecycle. |
+| ✅ B | Testing starts before the code exists | Correct. Writing tests first moves testing to an earlier point. |
+| C | The tests check the code without running it | Wrong. This is static testing. These tests run the code. |
+| D | The users run the tests during development | Wrong. The team writes and runs these tests. |
 
-**Main explanation:** The tester finds ambiguity before implementation.
+**Main explanation:** Writing test cases before the code, and running the code against them during implementation, is a shift-left practice.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -596,16 +638,16 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 2.1.6, page 28  
 **Why review:** New or changed wording
 
-**Question:** What should a team discuss in a retrospective to improve its testing?
+**Question:** A retrospective shows that three defects came from missing rules in the requirements. The team now checks new requirements together with a tester. Which benefit does this show BEST?
 
 | | Option | Explanation |
 |---|---|---|
-| A | Who caused the most defects in the release | Wrong. Blame does not improve the process. |
-| B | Which open defects to fix first | Wrong. This is defect management, not a retrospective. |
-| C | How many tests each tester has run | Wrong. This number alone does not show what to improve. |
-| ✅ D | What went well and what to improve | Correct. These answers lead to improvement actions. |
+| A | Higher test independence | Wrong. Testers now work closer with the others. |
+| B | Shorter test execution | Wrong. The change is about requirements, not about running tests. |
+| C | More accurate test reports | Wrong. The scenario is not about reports. |
+| ✅ D | Better quality of the test basis | Correct. Requirements are part of the test basis, and they become more complete. |
 
-**Main explanation:** In a retrospective, participants discuss what was successful, what was not, and how to improve. The team records the results and follows them up.
+**Main explanation:** Retrospectives can improve the quality of the test basis, for example when the team finds and solves problems in the requirements.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -632,6 +674,69 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 ---
 
+### CH02-Q033 · priority A
+
+**FL-2.2.1 (K2)** Distinguish the different test levels  
+**Syllabus v4.0.1:** section 2.2.1, page 28–29  
+**Why review:** New or changed wording
+
+**Question:** An app combines internal cart and tax modules, then calls an outside payment provider. Which check is at SYSTEM INTEGRATION level?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Check the tax function in isolation | Wrong. An isolated function is component testing. |
+| ✅ B | Check the app-to-payment-provider interface | Correct. An external service interface is system integration. |
+| C | Check cart-to-tax module messages | Wrong. Internal modules are component integration. |
+| D | Ask users whether the whole purchase flow meets their needs | Wrong. Business readiness is acceptance testing. |
+
+**Main explanation:** The test object decides the level. One function is component testing, two internal modules are component integration testing, and a connection to another system is system integration testing.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH02-Q034 · priority A
+
+**FL-2.2.1 (K2)** Distinguish the different test levels  
+**Syllabus v4.0.1:** section 2.2.1, page 28–29  
+**Why review:** New or changed wording
+
+**Question:** A tester checks complete end-to-end ordering in a representative build against the system specification. The external payment service is simulated. What is the main test level?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Component | Wrong. The object is the complete product, not a component. |
+| B | Component integration | Wrong. The focus is more than an internal interface. |
+| C | System integration | Wrong. The external service is simulated, and its interface is not the main focus. |
+| ✅ D | System | Correct. The complete system and its behavior are the focus. |
+
+**Main explanation:** System testing looks at the behavior of the complete product. Simulating an external service does not change the level, because the test object is still the whole system.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH02-Q035 · priority A
+
+**FL-2.2.2 (K2)** Distinguish the different test types  
+**Syllabus v4.0.1:** section 2.2.2, page 29–30  
+**Why review:** New or changed wording
+
+**Question:** A tester derives cases from a payment requirement without inspecting code. Another tester derives cases from code branches. Which pair of test types is represented?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Functional and non-functional | Wrong. These describe a quality aspect, not the source of test cases. |
+| ✅ B | Black-box and white-box | Correct. Specification-based is black-box; structure-based is white-box. |
+| C | System and acceptance | Wrong. These are levels, not the two test types here. |
+| D | Confirmation and regression | Wrong. These concern changes, not the basis for deriving cases. |
+
+**Main explanation:** Black-box tests come from the specification. White-box tests come from the internal structure, such as the code. Both types can be used at any test level.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
 ### CH02-Q036 · priority A
 
 **FL-2.2.2 (K2)** Distinguish the different test types  
@@ -648,6 +753,27 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 | D | Confirmation testing of a fixed defect | Wrong. No fix has been made yet. |
 
 **Main explanation:** Accessibility is part of how well a product can be used, so it belongs to non-functional testing.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH02-Q037 · priority A
+
+**FL-2.2.3 (K2)** Distinguish confirmation testing from regression testing  
+**Syllabus v4.0.1:** section 2.2.3, page 30–31  
+**Why review:** New or changed wording
+
+**Question:** A developer fixes a cart discount defect. A tester repeats the failing discount case and then checks totals with gift cards. Which statement is CORRECT?
+
+| | Option | Explanation |
+|---|---|---|
+| ✅ A | The first is confirmation testing, the second is regression testing | Correct. First the fix is checked, then possible side effects. |
+| B | The first is regression testing, the second is confirmation testing | Wrong. The two purposes are the other way around. |
+| C | Both are confirmation testing, because the same defect is involved | Wrong. The gift card check looks for side effects. |
+| D | Both are regression testing, because the code has changed | Wrong. The first test checks if the defect is fixed. |
+
+**Main explanation:** Confirmation testing checks that the defect is fixed. Regression testing checks that the change has no bad effect on other parts.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -678,18 +804,18 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 **FL-2.3.1 (K2)** Summarize maintenance testing and its triggers  
 **Syllabus v4.0.1:** section 2.3.1, page 31  
-**Why review:** New or changed wording; Short K2 question: check that it asks for understanding, not only memory
+**Why review:** New or changed wording
 
-**Question:** Which event is a trigger for maintenance testing?
+**Question:** A hotel uses a live booking system and is building a new loyalty app. Which event is a trigger for MAINTENANCE testing?
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | An upgrade of the platform that a live system runs on | Correct. A change in the environment of a live system needs maintenance testing. |
-| B | A first draft of the requirements for a new product | Wrong. The product does not exist yet. |
-| C | A failed component test during initial development | Wrong. This is part of normal development testing. |
-| D | A review of the test plan for a new product | Wrong. This is static testing of a new work product. |
+| ✅ A | The booking system moves to a new version of its database | Correct. A change in the environment of a live system is a trigger. |
+| B | The team finds an unclear rule in the plan for the loyalty app | Wrong. The app is not live. This comes from static testing. |
+| C | A component test of the loyalty app fails during development | Wrong. This is part of the normal development of a new product. |
+| D | The product owner accepts the first design of the loyalty app | Wrong. Accepting a design does not change a live system. |
 
-**Main explanation:** Triggers for maintenance testing are modifications, upgrades or migrations of the environment, and retirement of the system.
+**Main explanation:** Triggers for maintenance testing are modifications, upgrades or migrations of the environment, and retirement of a live system.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -711,131 +837,5 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 | D | The time since the last full regression test | Wrong. Time alone does not show what the patch could affect. |
 
 **Main explanation:** The scope of maintenance testing usually depends on the risk of the change, the size of the existing system and the size of the change.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH02-Q021 · priority C
-
-**FL-2.1.1 (K2)** Explain the impact of the chosen software development lifecycle on testing  
-**Syllabus v4.0.1:** section 2.1.1, page 25  
-**Why review:** Normal check
-
-**Question:** A team changes from a long sequential release to monthly working increments. A tester proposes the same once-at-the-end test cycle. What is the BEST response?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Keep the old cycle because the product is still the same | Wrong. The lifecycle affects timing even if the product stays the same. |
-| B | Run acceptance tests only in the first increment | Wrong. Acceptance testing only in the first increment misses later changes. |
-| C | Replace all dynamic testing with document reviews | Wrong. Reviews help but do not replace dynamic checks of each increment. |
-| ✅ D | Plan testing and regression checks in each increment | Correct. Every working increment needs timely feedback and regression checks. |
-
-**Main explanation:** Every working increment needs timely feedback and regression checks.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH02-Q022 · priority C
-
-**FL-2.1.1 (K2)** Explain the impact of the chosen software development lifecycle on testing  
-**Syllabus v4.0.1:** section 2.1.1, page 25  
-**Why review:** Normal check
-
-**Question:** In a sequential project, the team has approved detailed specifications but no executable build yet. Which combination of activities is MOST suitable now?
-
-| | Option | Explanation |
-|---|---|---|
-| ✅ A | Review specifications and derive test cases | Correct. Early reviews, analysis and design are possible before code exists. |
-| B | Perform system performance tests and release the app | Wrong. A system build does not exist for these checks. |
-| C | Run full regression tests against the missing build | Wrong. Regression execution needs software to run. |
-| D | Wait for a complete build before doing any QA work | Wrong. Testing work can begin before a build exists. |
-
-**Main explanation:** Early reviews, analysis and design are possible before code exists.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH02-Q033 · priority C
-
-**FL-2.2.1 (K2)** Distinguish the different test levels  
-**Syllabus v4.0.1:** section 2.2.1, page 28–29  
-**Why review:** Normal check
-
-**Question:** An app combines internal cart and tax modules, then calls an outside payment provider. Which check is at SYSTEM INTEGRATION level?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Check the tax function in isolation | Wrong. An isolated function is component testing. |
-| ✅ B | Check the app-to-payment-provider interface | Correct. An external service interface is system integration. |
-| C | Check cart-to-tax module messages | Wrong. Internal modules are component integration. |
-| D | Ask users whether the whole purchase flow meets their needs | Wrong. Business readiness is acceptance testing. |
-
-**Main explanation:** An external service interface is system integration.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH02-Q034 · priority C
-
-**FL-2.2.1 (K2)** Distinguish the different test levels  
-**Syllabus v4.0.1:** section 2.2.1, page 28–29  
-**Why review:** Normal check
-
-**Question:** A tester checks complete end-to-end ordering in a representative build against the system specification. The external payment service is simulated. What is the main test level?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Component | Wrong. The object is the complete product, not a component. |
-| B | Component integration | Wrong. The focus is more than an internal interface. |
-| C | System integration | Wrong. The external service is simulated, and its interface is not the main focus. |
-| ✅ D | System | Correct. The complete system and its behavior are the focus. |
-
-**Main explanation:** The complete system and its behavior are the focus.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH02-Q035 · priority C
-
-**FL-2.2.2 (K2)** Distinguish the different test types  
-**Syllabus v4.0.1:** section 2.2.2, page 29–30  
-**Why review:** Normal check
-
-**Question:** A tester derives cases from a payment requirement without inspecting code. Another tester derives cases from code branches. Which pair of test types is represented?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Functional and non-functional | Wrong. These describe a quality aspect, not the source of test cases. |
-| ✅ B | Black-box and white-box | Correct. Specification-based is black-box; structure-based is white-box. |
-| C | System and acceptance | Wrong. These are levels, not the two test types here. |
-| D | Confirmation and regression | Wrong. These concern changes, not the basis for deriving cases. |
-
-**Main explanation:** Specification-based is black-box; structure-based is white-box.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH02-Q037 · priority C
-
-**FL-2.2.3 (K2)** Distinguish confirmation testing from regression testing  
-**Syllabus v4.0.1:** section 2.2.3, page 30–31  
-**Why review:** Normal check
-
-**Question:** A developer fixes a cart discount defect. A tester reruns the failing discount case and then checks totals with gift cards. Which statement is CORRECT?
-
-| | Option | Explanation |
-|---|---|---|
-| ✅ A | The first is confirmation; the second is regression | Correct. The original failure is confirmed fixed, then other behavior is checked. |
-| B | Both are only confirmation tests | Wrong. The gift-card check looks for a side effect. |
-| C | The first is regression; the second is confirmation | Wrong. The order of the two purposes is reversed. |
-| D | Neither test is needed once the code compiles | Wrong. Compilation does not prove the behavior works. |
-
-**Main explanation:** The original failure is confirmed fixed, then other behavior is checked.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:

@@ -4,7 +4,31 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 12 — 2026-12-28 (current) — tables, diagrams and draft questions
+## Run 13 — 2027-01-01 (current) — content audit and drafts for Chapters 04 to 06
+
+**Scope:** draft branch only. Nothing in this run is published.
+
+| # | Check | Result |
+|---|---|---|
+| 1 | All 120 questions of Chapters 01–03 read again and compared with Syllabus v4.0.1 | 30 questions rewritten (stem, options or both). 38 questions got a better explanation. IDs, learning objectives and answer letters did not change |
+| 2 | Flags from Run 10 (9 left for the coach) | 0 left. Only the "human review" notes are open |
+| 3 | Chapter 06 | 7 of 10 questions changed. All tool types, benefits and risks are in the lessons |
+| 4 | Chapters 04 and 05 | 40 questions and 5 lessons each |
+| 5 | 32 K3 questions | 27 solved again by a test from the raw data, all options checked. 5 need judgment and a coach |
+| 6 | Unit tests | 70 passed |
+| 7 | Browser tests: smoke 69, release 30, answer saving 26, question bank 43, figures 482, mock exam 27, design, accounts and sync | Passed |
+| 8 | Accessibility scan (axe-core, WCAG 2.1 A and AA), 12 pages in light and dark mode | 0 violations. This does not replace a test with a real screen reader |
+| 9 | Official Sample Exams A–D | Used for structure and difficulty only |
+| 10 | 32 terms compared with the ISTQB Glossary V4.8.2, for example boundary value, test charter, risk level, severity, test control, ATDD | They agree. "Configuration management" and "baseline" could not be opened there, so they were compared with the syllabus only |
+
+**Not tested**
+- Real Google sign-in and real emails. The accounts test uses simulated answers, and no real user data was touched.
+- Safari, Firefox, Edge and real phones. The phone tests use a phone-sized window in Chromium.
+- A real screen reader.
+
+**Still needed:** an independent coach review of 114 questions in Chapters 01–03 with new wording or explanations, and of all 90 drafts.
+
+## Run 12 — 2026-12-28 — tables, diagrams and draft questions
 
 | # | Check | Result |
 |---|---|---|
@@ -265,6 +289,15 @@ First pass results before fixes: unit 8/9 passed (BUG-001), browser 39/43 then 4
 - **Expected result:** the test waits for My Progress and then checks the saved result.
 - **Fix:** the test waits for `#progress-table`. It now looks for the full result in both the latest and best score rows, not only for "31". No website code or user data was changed.
 - **Retest:** passed on a normal and a slow local copy. **Status: Fixed. The live check runs after the merge.**
+
+### BUG-007 — A slow page replaced the page that the user opened next
+- **Severity / Priority:** Medium / Medium
+- **Found by:** TC-NAV-001, run 13. Also on the published site
+- **Steps:** use a slow connection. Open My Progress. Before it has loaded, open Official Resources.
+- **Actual result:** the address shows Official Resources, but a moment later the page shows My Progress. The same could close a quiz that was just opened.
+- **Expected result:** the last page that the user opened stays open.
+- **Fix:** each page visit has a number. Data for an old visit is ignored (`app.js`, `load`).
+- **Retest:** TC-NAV-001 passed. **Status: Fixed on the draft branch, not published yet.**
 
 ## Not run yet (manual)
 See "Known manual testing limitations (v1.0)" above.

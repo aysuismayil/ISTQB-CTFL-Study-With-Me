@@ -11,7 +11,7 @@ from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get("BASE_URL", "http://localhost:8000/")
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "data", "questions")
-QS = {n: json.load(open(os.path.join(ROOT, "chapter-0%d-practice.json" % n), encoding="utf-8"))["questions"] for n in (4, 6)}
+QS = {n: json.load(open(os.path.join(ROOT, "chapter-0%d-practice.json" % n), encoding="utf-8"))["questions"] for n in (4, 5, 6)}
 SHOTS = os.environ.get("SHOTS")
 failed = []
 
@@ -34,12 +34,12 @@ with sync_playwright() as p:
     page.goto(BASE + "#/quizzes")
     page.wait_for_selector("text=Short chapter practice")
     text = page.locator("#app").inner_text()
-    check("TC-FIG-005", "visitor: quiz list shows Chapters 01-03 only", page.locator("#app .card").count() == 3 and "Chapter 04" not in text and "Chapter 06" not in text)
-    for n in (4, 6):
+    check("TC-FIG-005", "visitor: quiz list shows Chapters 01-03 only", page.locator("#app .card").count() == 3 and not any("Chapter 0%d" % n in text for n in (4, 5, 6)))
+    for n in (4, 5, 6):
         page.goto(BASE + "#/quiz/ch0%d-practice" % n)
         page.wait_for_selector("#no-questions")
         check("TC-FIG-005", "visitor: Chapter 0%d quiz has no questions" % n, page.locator("#btn-start").count() == 0)
-    for path in ("6", "6/6.1"):
+    for path in ("4", "4/4.2", "5", "5/5.1", "6", "6/6.1"):
         page.goto(BASE + "#/chapter/" + path)
         page.wait_for_selector("text=Lessons for this chapter are not published yet")
         check("TC-FIG-005", "visitor: #/chapter/%s says Coming Soon" % path, page.locator(".figure").count() == 0)
@@ -49,7 +49,7 @@ with sync_playwright() as p:
         page = browser.new_context(viewport={"width": size[0], "height": size[1]}).new_page()
         errors = []
         page.on("pageerror", lambda e: errors.append(str(e)))
-        for n in (4, 6):
+        for n in (4, 5, 6):
             page.goto(BASE + "?review=1#/quiz/ch0%d-practice" % n)
             page.wait_for_selector("#btn-start")
             page.click("#btn-start")
@@ -89,10 +89,13 @@ with sync_playwright() as p:
                 calc = page.locator(".calculation").all_text_contents()
                 ok = len(calc) == 1 and calc[0].endswith("= %s" % q["calculation"]["result"]) if "calculation" in q else not calc
                 check("TC-FIG-009", name + ": answer is right and the calculation is shown only when there is one", ok and "Correct!" in page.locator(".feedback").inner_text(), str(calc))
+                if "steps" in q:
+                    check("TC-FIG-012", name + ": step-by-step help is shown after the answer", page.locator(".steps li").all_text_contents() == q["steps"])
                 if i < len(QS[n]) - 1:
                     page.click("#btn-next")
-        for topic in ("6.1", "6.2"):
-            page.goto(BASE + "?review=1#/chapter/6/" + topic)
+        for topic in ("4.1", "4.2", "4.3", "4.4", "4.5", "5.1", "5.2", "5.3", "5.4", "5.5", "6.1", "6.2"):
+            page.goto(BASE + "?review=1#/chapter/%s/%s" % (topic[0], topic))
+            page.wait_for_selector("h1:has-text('%s')" % topic)
             page.wait_for_selector("#lesson-review-notice")
             page.wait_for_selector(".figure-table")
             check("TC-FIG-010", device + " draft lesson " + topic + " shows its table and a draft warning", no_side_scroll(page))
