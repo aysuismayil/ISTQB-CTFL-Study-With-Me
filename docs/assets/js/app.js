@@ -11,6 +11,7 @@
   var cache = {};
   var refreshLesson = null;
   var refreshRings = null;
+  var visits = 0; // goes up by one each time the visitor opens a page
   var firstRender = true; // don't move focus on first page load, so the skip link stays first
 
   /* Reviewer preview: open the site with ?review=1 to see Draft questions. Never shown to normal visitors. */
@@ -67,7 +68,10 @@
         return r.json();
       }).catch(function (e) { delete cache[path]; throw e; });
     }
-    return cache[path];
+    /* A page that the visitor has already left must not draw over the new one (slow connection). */
+    var visit = visits;
+    var gone = function () { return new Promise(function () {}); };
+    return cache[path].then(function (d) { return visit === visits ? d : gone(); }, function (e) { if (visit === visits) throw e; return gone(); });
   }
 
   function statusBadge(ch) {
@@ -862,6 +866,7 @@
   /* ---------- router ---------- */
 
   function route() {
+    visits++;
     var hash = location.hash || '#/home';
     var qIndex = hash.indexOf('?');
     var path = (qIndex >= 0 ? hash.slice(0, qIndex) : hash).replace(/^#\/?/, '');
