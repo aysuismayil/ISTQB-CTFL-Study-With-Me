@@ -799,7 +799,7 @@
       "learningObjective": "FL-5.1.5",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "A team uses ADDITIONAL coverage to prioritize its test cases. The table shows which requirements each test case covers. Which order is correct?",
+      "question": "A team uses ADDITIONAL coverage to prioritize its test cases. There are no dependencies between them. The table shows which requirements each test case covers. Which order is correct?",
       "figure": {
         "type": "table",
         "caption": "Coverage of the requirements",

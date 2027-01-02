@@ -197,7 +197,8 @@
             "Risk-based: the test cases for the most important risks run first.",
             "Coverage-based: the test case with the highest coverage runs first. Variant \"additional coverage\": the next one is the test case that adds the most new coverage.",
             "Requirements-based: the test cases for the most important requirements run first. The stakeholders define the importance.",
-            "Dependencies come first: if an important test case needs a less important one, the less important one must run before it. Also look at the time when tools, environments and people are available."
+            "Dependencies come first: if an important test case needs a less important one, the less important one must run before it. Also look at the time when tools, environments and people are available.",
+            "Example for additional coverage: T1 covers R1 and R2. T2 covers R3 and R4. T3 covers R2, R3 and R4. There are no dependencies or other limits. T3 covers the most requirements, so it runs first."
           ],
           "figure": {
             "type": "table",
@@ -205,23 +206,27 @@
             "columns": [
               "Step",
               "Open requirements",
+              "New coverage of each open test",
               "Next test"
             ],
             "rows": [
               [
                 "1",
                 "R1, R2, R3, R4",
-                "T1 covers R1 and R2"
+                "T1: 2, T2: 2, T3: 3",
+                "T3"
               ],
               [
                 "2",
-                "R3, R4",
-                "T3 covers R2, R3 and R4: it adds 2 new ones"
+                "R1",
+                "T1: 1, T2: 0",
+                "T1"
               ],
               [
                 "3",
                 "None",
-                "T2 covers R1 and R3: it adds nothing, so it is last"
+                "T2: 0",
+                "T2"
               ]
             ]
           }

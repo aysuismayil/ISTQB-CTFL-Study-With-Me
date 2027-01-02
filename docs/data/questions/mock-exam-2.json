@@ -908,7 +908,7 @@
       "learningObjective": "FL-4.2.1",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "A shop page has three fields with the partitions in the table. Two tests already exist: \"S, black, gift wrap yes\" and \"M, white, gift wrap no\". How many more tests are needed at least for 100% Each Choice coverage?",
+      "question": "A shop page has three fields with the partitions in the table. All combinations are possible. Two tests already exist: \"S, black, gift wrap yes\" and \"M, white, gift wrap no\". How many more tests are needed at least for 100% Each Choice coverage?",
       "figure": {
         "type": "table",
         "caption": "Fields and partitions",
@@ -1919,7 +1919,7 @@
       "learningObjective": "FL-5.1.5",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "A team orders its tests by ADDITIONAL coverage. An X shows that a test covers a branch. Which test runs as the THIRD one?",
+      "question": "A team orders its tests by ADDITIONAL coverage. The tests have no dependencies. An X shows that a test covers a branch. Which test runs as the THIRD one?",
       "figure": {
         "type": "table",
         "caption": "Branches covered by each test",

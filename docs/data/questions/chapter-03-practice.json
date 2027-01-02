@@ -1519,7 +1519,7 @@
       "correctAnswers": [
         "c"
       ],
-      "explanation": "The author leads a walkthrough. It can have many objectives, such as teaching reviewers, getting agreement, creating ideas and detecting anomalies.",
+      "explanation": "The author leads a walkthrough. It can have many objectives, such as teaching reviewers, getting agreement, creating ideas and detecting anomalies. Reviewers can prepare alone before it, but this is optional.",
       "optionExplanations": {
         "a": "Wrong. In an inspection, the author cannot be the review leader.",
         "b": "Wrong. This is a planned meeting with goals, not just a quick look.",

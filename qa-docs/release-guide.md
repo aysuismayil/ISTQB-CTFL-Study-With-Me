@@ -1,6 +1,28 @@
 # Release guide
 
-How to publish Chapters 04–06 and the three mock exams. Everything is prepared. Only the review and the approvals are missing.
+How to publish Chapters 04–06 and the three mock exams. Everything is prepared. There are two ways:
+
+| | A: AI-assisted release | B: release with coach approval |
+|---|---|---|
+| Needs | The approval of the owner (Aysu) | A coach decision for all 352 items, and the approval of the owner |
+| The site says | "No independent reviewer has approved it yet" | "An independent reviewer has approved it" |
+| Report link for mistakes | On each chapter, lesson, mock exam and answer | The same |
+
+A can be done first, and B later. A never changes the coach status.
+
+## Way A: AI-assisted release
+
+Only after Aysu has approved it:
+
+```bash
+node tools/release.js --ai-assisted --owner "Aysu Ismayilzada"           # shows what would happen
+node tools/release.js --ai-assisted --owner "Aysu Ismayilzada" --write   # prepares the release
+npm test && node tools/check-release.js && bash tests/run-browser-tests.sh
+```
+
+The tool saves the name of the owner and the date in `syllabus.json`. Then continue with step 4 below.
+
+# Way B: release with coach approval
 
 ## 1. Coach review
 
@@ -59,6 +81,7 @@ Open the merged pull request and click **Revert**, then merge the new pull reque
 
 ## Safety rules in the code
 
-- `tools/check-release.js` blocks a pull request if a chapter from 04 to 06 or a mock exam is open without a valid approval.
+- `tools/check-release.js` blocks a pull request if a chapter from 04 to 06 or a mock exam is open without a valid approval of a coach, or of the owner for an AI-assisted release.
+- It also blocks a chapter that says "coach confirmed" when this is not true.
 - An approval belongs to one exact text. If the text changes, it is not valid anymore.
 - A rehearsal works only on a copy. Its approvals are blocked in the real project.

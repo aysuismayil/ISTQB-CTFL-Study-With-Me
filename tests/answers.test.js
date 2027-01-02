@@ -154,3 +154,27 @@ test('TC-CALC-003 numbers in the lessons are right', () => {
   assert.deepStrictEqual([bva2([[-Infinity, 0], [1, 99], [100, Infinity]]).length, bva3([[-Infinity, 0], [1, 99], [100, Infinity]]).length], [4, 8]);
   assert.deepStrictEqual([0.2 * 50000, 0.6 * 500], [10000, 300]);
 });
+
+test('TC-CALC-005 the lesson table for additional coverage is right', () => {
+  const lesson = require('../docs/data/chapter-05.json').topics[0].explanation.find((e) => e.heading.startsWith('5.1.5'));
+  const text = lesson.paragraphs.join(' ');
+  const tests = Object.fromEntries([...text.matchAll(/(T\d) covers ((?:R\d(?:, | and )?)+)/g)].map((m) => [m[1], m[2].match(/R\d/g)]));
+  assert.deepStrictEqual(Object.keys(tests), ['T1', 'T2', 'T3']);
+  let open = uniq(Object.values(tests).flat()).sort(), left = Object.keys(tests);
+  lesson.figure.rows.forEach(([, openCell, gains, next]) => {
+    assert.strictEqual(openCell, open.join(', ') || 'None');
+    const gain = (t) => tests[t].filter((r) => open.includes(r)).length;
+    assert.strictEqual(gains, left.map((t) => t + ': ' + gain(t)).join(', '));
+    const best = Math.max(...left.map(gain));
+    assert.deepStrictEqual(left.filter((t) => gain(t) === best), [next], 'only one test can be the next one');
+    open = open.filter((r) => !tests[next].includes(r)); left = left.filter((t) => t !== next);
+  });
+  assert.strictEqual(left.length, 0);
+});
+
+test('TC-CNT-011 lessons have the complete official lists', () => {
+  const lesson = require('../docs/data/chapter-02.json').topics[1].explanation;
+  const first = (start) => lesson.find((e) => e.heading.startsWith(start)).figure.rows.map((r) => r[0]);
+  assert.deepStrictEqual(first('2.2.1'), ['User acceptance testing (UAT)', 'Operational acceptance testing', 'Contractual acceptance testing', 'Regulatory acceptance testing', 'Alpha testing', 'Beta testing']);
+  assert.deepStrictEqual(first('2.2.2'), ['Performance efficiency', 'Compatibility', 'Usability (also known as interaction capability)', 'Reliability', 'Security', 'Maintainability', 'Portability (also known as flexibility)', 'Safety']);
+});

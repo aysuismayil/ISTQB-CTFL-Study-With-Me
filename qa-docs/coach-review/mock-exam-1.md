@@ -434,7 +434,7 @@ D. Defect
 | C | 30, 31, 121, 600, 601 | Wrong. All partitions are covered, but 121 and 600 are in the same one. Four tests are enough. |
 | D | 1, 30, 120, 600 | Wrong. 1 and 30 are in the same partition, and "601 or more" is missing. |
 
-**Main explanation:** One value per partition is enough for 100% coverage. More values from the same partition add no coverage.
+**Main explanation:** One value per partition is enough for 100% partition coverage. More values from the same partition add no coverage.
 
 **Step by step:**
 

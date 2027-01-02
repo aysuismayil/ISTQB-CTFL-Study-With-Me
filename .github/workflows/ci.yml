@@ -74,8 +74,12 @@ jobs:
         run: bash tests/run-browser-tests.sh
 
   rehearsal:
-    name: Release rehearsal (test copy, nothing is published)
+    name: Release rehearsal ${{ matrix.kind }} (test copy, nothing is published)
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [with-coach-approval, ai-assisted]
     env:
       SUPABASE_JS: /tmp/sdk/node_modules/@supabase/supabase-js/dist/umd/supabase.js
       RELEASE_REHEARSAL: "1"
@@ -90,7 +94,7 @@ jobs:
         run: |
           mkdir /tmp/copy
           tar --exclude=.git -cf - . | tar -xf - -C /tmp/copy
-          node tools/release.js --rehearsal /tmp/copy
+          node tools/release.js --rehearsal /tmp/copy ${{ matrix.kind == 'ai-assisted' && '--ai-assisted' || '' }}
       - name: Test the copy
         working-directory: /tmp/copy
         run: |

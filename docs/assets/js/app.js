@@ -49,6 +49,10 @@
     var open = available(syl).filter(function (ch) { return ch.coachReview !== 'Confirmed'; });
     return open.length ? open : null;
   }
+  /* Says honestly who checked the content, and how to report a mistake. */
+  function contentNote(id, approved) {
+    return h('p', { class: 'notice', id: 'content-note' }, ['Unofficial, AI-assisted study material. ' + (approved ? 'An independent reviewer has approved it.' : 'It was checked against the syllabus with AI support. No independent reviewer has approved it yet.') + ' ', QuizUI.reportLink(id)]);
+  }
   function loadChapters(syl) { return Promise.all(available(syl).map(function (ch) { return load(ch.contentFile); })); }
 
   /* A lesson is public-ready only when a reviewer verified it and added the printed page number. */
@@ -476,6 +480,7 @@
         h('p', {}, [statusBadge(ch), ' ', reviewBadge(ch), finished ? badge('Chapter completed', 'done') : null]),
         h('p', { class: 'lead', text: 'Exam questions from this chapter: ' + ch.examQuestions + ' of 40.' }),
         ch.complete ? null : h('div', { class: 'notice warn', id: 'reviewer-preview-notice', text: 'Reviewer preview: this chapter is a first draft, not a completed public lesson. It is not marked complete until its content has been reviewed against the official syllabus. No independent coach has approved it yet.' }),
+        ch.complete ? contentNote('Chapter ' + pad(num), ch.coachReview === 'Confirmed') : null,
         completionMeter('Chapter progress', content.topics),
         h('h2', { text: 'Lessons' }),
         topics,
@@ -506,6 +511,7 @@
     var nodes = [
       h('p', {}, [h('a', { href: '#/chapter/' + ch.number }, ['← Chapter ' + pad(ch.number) + ' — ' + ch.title])]),
       topicVerified(t) ? null : h('p', { class: 'notice warn', id: 'lesson-review-notice', text: 'Reviewer preview: draft lesson, not yet verified against the official syllabus.' }),
+      topicVerified(t) ? contentNote('Lesson ' + t.id, !!(t.review && t.review.coach)) : null,
       h('div', { class: 'lesson-meta' }, [
         badge('Syllabus v' + syl.syllabusVersion + ', section ' + t.syllabusSection),
         t.syllabusPage ? badge('Printed page ' + t.syllabusPage, 'done') : badge('Page number: not verified yet', 'warn'),
@@ -747,6 +753,7 @@
           h('p', {}, [h('a', { href: '#/practice-exams' }, ['← Practice Exams'])]),
           draft ? h('div', { class: 'notice warn', role: 'status', text: 'Reviewer preview: no independent coach has approved this exam yet. Your result is not saved.' }) : null,
           h('p', {}, [badge('Unofficial', 'soon'), ' ', badge('Original questions')]),
+          draft ? null : contentNote(mock.title, questions.every(function (q) { return q.review && q.review.coach; })),
           setup, area
         ]);
       });

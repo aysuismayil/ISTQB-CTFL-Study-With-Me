@@ -60,6 +60,9 @@ with sync_playwright() as p:
             page.wait_for_selector("#mock-exams")
             check("TC-MOCK-006", name + ": the card says Unofficial", "Unofficial" in page.locator("#mock-exams .card").nth(index).inner_text())
             start(page, mock)
+            if mock in OPEN_MOCKS:
+                approved = all(q["review"]["coach"] for q in questions)
+                check("TC-CNT-012", name + ": says who checked it", ("No independent reviewer has approved it yet" in page.inner_text("#content-note")) != approved)
             check("TC-MOCK-007", name + ": 60-minute timer", re.match(r"(60:00|59:5\d)$", page.locator("#quiz-timer").inner_text()) is not None)
             expected, leak, per_chapter = 0, [], {c["number"]: [0, 0] for c in CHAPTERS}
             for i, q in enumerate(questions):

@@ -956,7 +956,7 @@
       "correctAnswers": [
         "a"
       ],
-      "explanation": "One value per partition is enough for 100% coverage. More values from the same partition add no coverage.",
+      "explanation": "One value per partition is enough for 100% partition coverage. More values from the same partition add no coverage.",
       "steps": [
         "There are four partitions, so at least four tests are needed.",
         "Give each value its partition.",

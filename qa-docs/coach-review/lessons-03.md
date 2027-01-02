@@ -95,7 +95,7 @@ Scribe (recorder): writes down anomalies and decisions. Reviewer: checks the wor
 
 ### 3.2.4 Four review types
 
-Informal review: a quick check to find anomalies, with no defined process and no formal report. Walkthrough: led by the author, often to teach, share ideas, and reach agreement.
+Informal review: a quick check to find anomalies, with no defined process and no formal report. Walkthrough: led by the author, often to teach, share ideas, and reach agreement. Reviewers may check the work product alone before the walkthrough, but this is optional.
 
 Technical review: done by qualified reviewers and led by a moderator, often to make a technical decision. Inspection: the most formal type. It follows the full process, tries to find as many anomalies as possible, and collects metrics. Here, the author cannot be the review leader or the scribe.
 
@@ -128,6 +128,7 @@ Management support, training, and well-run meetings also help. The best teams ma
 - Mixing up the review leader (organizes the whole review) and the moderator (runs the meeting).
 - Thinking every anomaly is a defect.
 - Thinking the author can lead an inspection.
+- Thinking that everyone must prepare alone before a walkthrough. This is optional.
 
 ### Exam tips
 

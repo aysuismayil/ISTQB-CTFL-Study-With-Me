@@ -668,7 +668,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 | ✅ C | Walkthrough | Correct. The author leads it. Teaching reviewers and getting ideas are typical goals. |
 | D | Technical review | Wrong. A technical review is led by a moderator. |
 
-**Main explanation:** The author leads a walkthrough. It can have many objectives, such as teaching reviewers, getting agreement, creating ideas and detecting anomalies.
+**Main explanation:** The author leads a walkthrough. It can have many objectives, such as teaching reviewers, getting agreement, creating ideas and detecting anomalies. Reviewers can prepare alone before it, but this is optional.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 

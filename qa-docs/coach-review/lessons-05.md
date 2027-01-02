@@ -83,13 +83,15 @@ Requirements-based: the test cases for the most important requirements run first
 
 Dependencies come first: if an important test case needs a less important one, the less important one must run before it. Also look at the time when tools, environments and people are available.
 
+Example for additional coverage: T1 covers R1 and R2. T2 covers R3 and R4. T3 covers R2, R3 and R4. There are no dependencies or other limits. T3 covers the most requirements, so it runs first.
+
 *Additional coverage, step by step*
 
-| Step | Open requirements | Next test |
-|---|---|---|
-| 1 | R1, R2, R3, R4 | T1 covers R1 and R2 |
-| 2 | R3, R4 | T3 covers R2, R3 and R4: it adds 2 new ones |
-| 3 | None | T2 covers R1 and R3: it adds nothing, so it is last |
+| Step | Open requirements | New coverage of each open test | Next test |
+|---|---|---|---|
+| 1 | R1, R2, R3, R4 | T1: 2, T2: 2, T3: 3 | T3 |
+| 2 | R1 | T1: 1, T2: 0 | T1 |
+| 3 | None | T2: 0 | T2 |
 
 ### 5.1.6 The test pyramid
 

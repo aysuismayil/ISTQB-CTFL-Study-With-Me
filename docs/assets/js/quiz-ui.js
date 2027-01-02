@@ -31,7 +31,12 @@
   /* Says who checked the question. An AI check is never shown as an independent approval. */
   function pendingNote(q) {
     if (!q.review) return null;
-    return h('p', { class: 'pending-note', text: q.review.coach ? 'Approved by an independent reviewer.' : 'Checked against the syllabus with AI support. Independent coach approval: pending.' });
+    return h('p', { class: 'pending-note' }, [(q.review.coach ? 'Approved by an independent reviewer.' : 'Checked against the syllabus with AI support. Independent coach approval: pending.') + ' ', reportLink(q.id)]);
+  }
+
+  /* Opens the form for content mistakes on GitHub, with the question or lesson in the title. */
+  function reportLink(id) {
+    return h('a', { href: 'https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me/issues/new?template=content_correction.md&title=' + encodeURIComponent('[Content] ' + id + ': '), target: '_blank', rel: 'noopener' }, ['Report a mistake in ' + id]);
   }
 
   function stopTimer() {
@@ -378,5 +383,5 @@
     return wrap;
   }
 
-  root.QuizUI = { start: start, stop: stop, formatTime: formatTime };
+  root.QuizUI = { start: start, stop: stop, formatTime: formatTime, reportLink: reportLink };
 })(window);

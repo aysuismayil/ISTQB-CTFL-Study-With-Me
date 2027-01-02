@@ -421,7 +421,7 @@ Which statements describe success factors?
 **Syllabus v4.0.1:** section 4.2.1, page 39–40  
 **Why review:** New draft, not published
 
-**Question:** A shop page has three fields with the partitions in the table. Two tests already exist: "S, black, gift wrap yes" and "M, white, gift wrap no". How many more tests are needed at least for 100% Each Choice coverage?
+**Question:** A shop page has three fields with the partitions in the table. All combinations are possible. Two tests already exist: "S, black, gift wrap yes" and "M, white, gift wrap no". How many more tests are needed at least for 100% Each Choice coverage?
 
 *Fields and partitions*
 
@@ -872,7 +872,7 @@ Calculation: 520 ÷ 80 × 20 = 130
 **Syllabus v4.0.1:** section 5.1.5, page 50  
 **Why review:** New draft, not published
 
-**Question:** A team orders its tests by ADDITIONAL coverage. An X shows that a test covers a branch. Which test runs as the THIRD one?
+**Question:** A team orders its tests by ADDITIONAL coverage. The tests have no dependencies. An X shows that a test covers a branch. Which test runs as the THIRD one?
 
 *Branches covered by each test*
 

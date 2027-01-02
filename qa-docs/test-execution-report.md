@@ -4,7 +4,25 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 16 — 2027-01-01 (current) — clarifications after the coach check
+## Run 17 — 2027-01-01 (current) — content corrections from the coach
+
+| # | Check | Result |
+|---|---|---|
+| 1 | Lesson 2.2, acceptance testing | Only the level was explained. Now all six main forms are there (syllabus p. 29) |
+| 2 | Lesson 2.2, non-functional testing | Only three examples were there. Now all eight characteristics, with the official names (pp. 29–30) |
+| 3 | Lesson 3.2, walkthrough | Individual preparation before it is optional (p. 36) |
+| 4 | Lesson 4.2, equivalence partitioning | One test per partition gives partition coverage, not complete testing. The smallest number of Each Choice tests needs possible combinations (p. 40) |
+| 5 | Lesson 5.1, additional coverage | **A mistake was fixed.** T1 (2 requirements) was before T3 (3 requirements). The order is now T3, T1, T2 (p. 50). New test TC-CALC-005 calculates the table |
+| 6 | Related questions | CH02-Q013 is now about the forms of acceptance testing. Clearer wording in CH02-Q036, CH03-Q032, CH05-Q014, M1-Q20, M2-Q20 and M2-Q37. No answer letter changed |
+| 7 | All lessons of Chapters 04–06 read again | No other mistake found |
+| 8 | Review status on the site | Each open chapter, lesson and mock exam says that it is unofficial and AI-assisted, and that no independent reviewer has approved it. Each answer has a link to report a mistake |
+| 9 | Release option "AI-assisted" | Rehearsed on a copy. All tests passed. It does not add a coach approval |
+
+**Why the earlier checks missed item 5:** the tests calculated the numbers in the lessons, but not this table. The reading with AI support did not find it. A reading by a person is still important.
+
+Independent approval: still **0 of 352 items**.
+
+## Run 16 — 2027-01-01 — clarifications after the coach check
 
 | # | Check | Result |
 |---|---|---|

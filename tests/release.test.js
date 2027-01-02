@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
 const { spawnSync } = require('node:child_process');
-const { fingerprint, isApproved } = require('../tools/review-items.js');
+const { fingerprint, isApproved, reviewItems } = require('../tools/review-items.js');
 const { parseCsv, readDecisions, plan } = require('../tools/release.js');
 
 const item = (unit, n, extra) => ({ id: unit + '/' + n, unit, item: Object.assign({ text: 'Question ' + n, review: { ai: '2027-01-01', coach: null } }, extra) });
@@ -88,4 +88,25 @@ test('TC-RLS-008 a rehearsal works on a copy, and its approvals can never be pub
   assert.strictEqual(r.status, 0, r.stderr);
   assert.strictEqual(run(to, 'check-release.js', { RELEASE_REHEARSAL: '1' }).status, 0);
   if (fs.existsSync(path.join(home, '.git'))) assert.match(run(to, 'check-release.js').stdout, /BLOCKER {2}The data has approvals from a rehearsal/);
+});
+
+test('TC-RLS-009 the AI-assisted release never adds a coach approval', (t) => {
+  const to = copy(), home = path.join(__dirname, '..');
+  t.after(() => fs.rmSync(to, { recursive: true, force: true }));
+  const before = reviewItems(to).items.filter((x) => isApproved(x.item)).length;
+  assert.strictEqual(run(to, 'release.js', {}, '--ai-assisted').status, 2, 'the name of the owner is needed');
+  const dry = run(to, 'release.js', {}, '--ai-assisted', '--owner', 'Owner');
+  assert.match(dry.stdout, /Nothing was changed/);
+  assert.strictEqual(spawnSync('node', [path.join(home, 'tools', 'release.js'), '--rehearsal', to, '--ai-assisted'], { encoding: 'utf8' }).status, 0);
+  const after = reviewItems(to);
+  assert.strictEqual(after.items.filter((x) => isApproved(x.item)).length, before);
+  assert.ok(after.syllabus.chapters.every((c) => c.status === 'Available'));
+  assert.ok(after.syllabus.chapters.every((c) => c.coachReview === 'Confirmed' ? after.items.filter((x) => x.unit === 'chapter-' + c.number).every((x) => isApproved(x.item)) : c.coachReview === 'Pending'));
+  assert.ok(after.manifest.mockExams.every((m) => m.status === 'Available'));
+  assert.strictEqual(run(to, 'check-release.js', { RELEASE_REHEARSAL: '1' }).status, 0);
+  assert.match(run(to, 'check-release.js').stdout, /BLOCKER {2}The AI-assisted release has no valid approval of the owner/);
+  // A false "coach confirmed" is blocked
+  edit(to, 'syllabus.json', (d) => { d.chapters[4].coachReview = 'Confirmed'; });
+  edit(to, 'chapter-05.json', (d) => { d.topics[0].review.coach = null; });
+  assert.match(run(to, 'check-release.js', { RELEASE_REHEARSAL: '1' }).stdout, /BLOCKER {2}Chapter 05 says that a coach confirmed it/);
 });

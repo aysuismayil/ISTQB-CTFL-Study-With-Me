@@ -61,11 +61,11 @@ Ask one question: where do the tests come from?
 
 ### 4.2.1 Equivalence partitioning (EP)
 
-Divide the data into groups that the software should treat in the same way. Each group is a partition. One test per partition is enough, because all values in it should behave the same.
+Divide the data into groups that the software should treat in the same way. Each group is a partition. We expect that one value finds the same problems as any other value of its partition.
 
 Partitions must not overlap, and no partition can be empty. They can be for inputs, outputs, settings, internal values, time values or interface data. Valid and invalid partitions both count.
 
-Coverage = partitions with at least one test ÷ all partitions × 100.
+Coverage = partitions with at least one test ÷ all partitions × 100. One test per partition gives 100% partition coverage. This is not complete testing: defects can stay hidden, for example at the edges of a partition or when the partitions were chosen wrongly.
 
 *Age field that accepts 18 to 65*
 
@@ -79,7 +79,7 @@ Coverage = partitions with at least one test ÷ all partitions × 100.
 
 With two or more fields, Each Choice coverage is the simplest rule: use each partition of each field at least once. Combinations are not needed.
 
-So the field with the most partitions gives the smallest number of tests. Fields with 2, 3 and 2 partitions need 3 tests, not 12.
+If all the needed combinations are possible, the field with the most partitions gives the smallest number of tests. Fields with 2, 3 and 2 partitions then need 3 tests, not 12. If some values cannot be used together, you may need more tests.
 
 ### 4.2.2 Boundary value analysis (BVA)
 
@@ -167,6 +167,7 @@ All transitions: use each valid transition and try each invalid one. Test only o
 
 ### Common mistakes
 
+- Thinking that 100% partition coverage means complete testing.
 - Counting only the valid partitions in the coverage.
 - Using BVA for values without an order, such as colors.
 - Counting rules that are not possible.

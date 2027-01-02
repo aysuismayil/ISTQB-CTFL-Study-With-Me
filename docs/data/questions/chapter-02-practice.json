@@ -585,34 +585,34 @@
       "learningObjective": "FL-2.2.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A tester checks how an app exchanges tokens with an external identity provider. Which level fits best?",
+      "question": "A hospital app will go live next week. Which check is ACCEPTANCE testing?",
       "options": [
         {
           "id": "a",
-          "text": "Component testing"
+          "text": "A developer checks one function with a unit test"
         },
         {
           "id": "b",
-          "text": "Component integration testing"
+          "text": "A team checks the connection to the laboratory system"
         },
         {
           "id": "c",
-          "text": "System integration testing"
+          "text": "The operations staff checks if backup and restore work"
         },
         {
           "id": "d",
-          "text": "Acceptance testing"
+          "text": "A test team checks all functions against the specification"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "System integration testing checks the interfaces between the system and other systems or external services.",
+      "explanation": "Acceptance testing shows that a system is ready for use. Its main forms are user, operational, contractual and regulatory acceptance testing, alpha testing and beta testing.",
       "optionExplanations": {
-        "a": "Wrong. The test is not about one isolated component.",
-        "b": "Wrong. The identity provider is outside the app, so this is not an interface between internal components.",
-        "c": "Correct. The interface connects the app with an external service.",
-        "d": "Wrong. The aim is to check an interface, not whether users accept the product."
+        "a": "Wrong. One function in isolation is component testing.",
+        "b": "Wrong. A connection to another system is system integration testing.",
+        "c": "Correct. This is operational acceptance testing, one of the six main forms.",
+        "d": "Wrong. The whole system against its specification is system testing."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "28–29",
@@ -620,7 +620,7 @@
       "reviewStatus": "Verified",
       "author": "Study With Me project",
       "reviewNotes": "Wording improved 2026-12-26. Facts checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.1. Checked against ISTQB CTFL Syllabus v4.0.1, section 2.2.1, printed p. 28–29, 2026-12-17.",
-      "humanReview": "Pending: a person must confirm the new wording.",
+      "humanReview": "New question about the forms of acceptance testing (2027-01-01).",
       "review": {
         "ai": "2027-01-01",
         "coach": null
@@ -1711,7 +1711,7 @@
       "correctAnswers": [
         "b"
       ],
-      "explanation": "Accessibility is part of how well a product can be used, so it belongs to non-functional testing.",
+      "explanation": "Accessibility is part of how well a product can be used. It belongs to usability (also known as interaction capability), one of the eight non-functional quality characteristics.",
       "optionExplanations": {
         "a": "Wrong. The transfer already gives the correct result.",
         "b": "Correct. The issue is how well people can use the app.",

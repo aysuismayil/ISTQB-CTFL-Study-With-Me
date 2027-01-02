@@ -1,5 +1,6 @@
 // Release readiness check. Exit code 0 = the published part is ready, 1 = something blocks it.
-// Chapters 04-06 and the mock exams may be open only after an independent coach approved every question and lesson.
+// Chapters 04-06 and the mock exams may be open only if an independent coach approved every question and lesson,
+// or if the owner approved a release as AI-assisted material. Then the site has to say that the coach approval is missing.
 // Run: node tools/check-release.js
 const fs = require('fs');
 const path = require('path');
@@ -18,8 +19,12 @@ const rehearsal = process.env.RELEASE_REHEARSAL === '1';
 const blockers = [], ok = [], closed = [];
 const check = (cond, good, bad) => (cond ? ok : blockers).push(cond ? good : bad);
 const approved = (x) => isApproved(x.item) && (rehearsal || !/rehearsal/i.test(x.item.review.coach.name));
+const owner = syl.release && syl.release.type === 'AI-assisted' && syl.release.ownerApproval;
+const ownerOk = !!(owner && owner.name && owner.date && (rehearsal || !/rehearsal/i.test(owner.name)));
+if (syl.release) check(ownerOk, 'AI-assisted release, approved by the owner ' + (owner && owner.name), 'The AI-assisted release has no valid approval of the owner');
 const needsCoach = (unit, name) => {
   const all = items.filter((x) => x.unit === unit), open = all.filter((x) => !approved(x));
+  if (open.length && ownerOk) { check(all.length && all.every((x) => x.item.review && x.item.review.ai), name + ': AI-assisted, ' + (all.length - open.length) + ' of ' + all.length + ' items approved by a coach', name + ' has items that were never checked'); return; }
   check(all.length && !open.length, name + ': every item approved by a coach', name + ' is open, but a coach has not approved ' + open.length + ' of ' + all.length + ' items');
 };
 
@@ -28,6 +33,8 @@ check(rehearsal || !items.some((x) => x.item.review && x.item.review.coach && /r
 
 syl.chapters.forEach((ch) => {
   const n = ch.number, name = 'Chapter 0' + n;
+  const all = items.filter((x) => x.unit === 'chapter-' + n);
+  check(ch.coachReview !== 'Confirmed' || all.every(approved), name + ': the coach status is true', name + ' says that a coach confirmed it, but not every item is approved');
   if (ch.status !== 'Available') {
     check(ch.status === 'Coming Soon' && !ch.complete, name + ' is closed (Coming Soon)', name + ' has a wrong status');
     closed.push(name);

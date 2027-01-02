@@ -152,7 +152,7 @@ with sync_playwright() as p:
     check("TC-QZ-001", "Submit disabled until an answer is selected", page.is_disabled("#btn-submit"))
     page.click("label[for='opt-CH01-Q001-c']")
     page.click("#btn-submit")
-    check("TC-QZ-001", "Correct answer turns green", page.locator(".option.is-correct").count() == 1 and page.locator(".feedback.ok").count() == 1)
+    check("TC-QZ-001", "Correct answer turns green, with a report link", page.locator(".pending-note a[href*='CH01-Q001']").count() == 1 and page.locator(".option.is-correct").count() == 1 and page.locator(".feedback.ok").count() == 1)
     check("TC-QZ-003", "Score 1 / 1 after one correct", "Score: 1 / 1" in page.inner_text("#quiz-score"))
     check("TC-QZ-001", "Feedback shows section and page status", "section 1.1.1" in page.inner_text(".feedback") and "page 15" in page.inner_text(".feedback"))
     shot(page, "03-study-correct.png")
@@ -312,6 +312,20 @@ with sync_playwright() as p:
     shot(mp, "07-quiz-mobile.png")
 
     check("TC-GEN-001", "No JavaScript errors in console", not errors, "; ".join(errors[:3]))
+    note = browser.new_page()
+    honest = []
+    for ch in [c for c in CHAPTERS if c["number"] in OPEN]:
+        for path in ["%d" % ch["number"]] + ["%d/%s" % (ch["number"], s["id"]) for s in ch["sections"]]:
+            note.goto(BASE + "#/chapter/" + path)
+            note.wait_for_selector("h1:has-text('%s')" % (path.split("/")[1] if "/" in path else "Chapter 0" + path))
+            text = note.inner_text("#content-note")
+            link = note.get_attribute("#content-note a", "href")
+            says_open = "No independent reviewer has approved it yet" in text
+            if "Unofficial, AI-assisted" not in text or says_open == (ch["coachReview"] == "Confirmed") or "content_correction.md&title=" not in link:
+                honest.append(path)
+    check("TC-CNT-012", "Each open chapter and lesson says who checked it and has a report link", not honest, str(honest))
+    note.close()
+
     ph = browser.new_context(**phone()).new_page()
     ph.goto(BASE + "#/coverage")
     ph.wait_for_selector(".coverage-table")

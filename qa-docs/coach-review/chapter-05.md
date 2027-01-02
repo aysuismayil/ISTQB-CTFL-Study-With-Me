@@ -364,7 +364,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 **Syllabus v4.0.1:** section 5.1.5, page 50  
 **Why review:** New draft, not published
 
-**Question:** A team uses ADDITIONAL coverage to prioritize its test cases. The table shows which requirements each test case covers. Which order is correct?
+**Question:** A team uses ADDITIONAL coverage to prioritize its test cases. There are no dependencies between them. The table shows which requirements each test case covers. Which order is correct?
 
 *Coverage of the requirements*
 

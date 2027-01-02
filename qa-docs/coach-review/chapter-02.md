@@ -260,16 +260,16 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 **Syllabus v4.0.1:** section 2.2.1, page 28–29  
 **Why review:** New or changed wording
 
-**Question:** A tester checks how an app exchanges tokens with an external identity provider. Which level fits best?
+**Question:** A hospital app will go live next week. Which check is ACCEPTANCE testing?
 
 | | Option | Explanation |
 |---|---|---|
-| A | Component testing | Wrong. The test is not about one isolated component. |
-| B | Component integration testing | Wrong. The identity provider is outside the app, so this is not an interface between internal components. |
-| ✅ C | System integration testing | Correct. The interface connects the app with an external service. |
-| D | Acceptance testing | Wrong. The aim is to check an interface, not whether users accept the product. |
+| A | A developer checks one function with a unit test | Wrong. One function in isolation is component testing. |
+| B | A team checks the connection to the laboratory system | Wrong. A connection to another system is system integration testing. |
+| ✅ C | The operations staff checks if backup and restore work | Correct. This is operational acceptance testing, one of the six main forms. |
+| D | A test team checks all functions against the specification | Wrong. The whole system against its specification is system testing. |
 
-**Main explanation:** System integration testing checks the interfaces between the system and other systems or external services.
+**Main explanation:** Acceptance testing shows that a system is ready for use. Its main forms are user, operational, contractual and regulatory acceptance testing, alpha testing and beta testing.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -752,7 +752,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 | C | White-box testing of the confirmation | Wrong. The issue is not described from the code structure. |
 | D | Confirmation testing of a fixed defect | Wrong. No fix has been made yet. |
 
-**Main explanation:** Accessibility is part of how well a product can be used, so it belongs to non-functional testing.
+**Main explanation:** Accessibility is part of how well a product can be used. It belongs to usability (also known as interaction capability), one of the eight non-functional quality characteristics.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 

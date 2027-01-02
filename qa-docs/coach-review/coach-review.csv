@@ -419,14 +419,14 @@ A) Wrong. The scenario does not involve the business side.
 B) Wrong. The change does not affect who tests.
 C) Wrong. The change does not affect test levels.
 D) Correct. Defect reports are testware, and they now have the missing detail.","","","5b4683b69c"
-"CH02-Q013","A","chapter-2","FL-2.2.1","K2","2.2.1","28–29","New or changed wording","A tester checks how an app exchanges tokens with an external identity provider. Which level fits best?","A) Component testing
-B) Component integration testing
-C) System integration testing
-D) Acceptance testing","C","System integration testing checks the interfaces between the system and other systems or external services.
-A) Wrong. The test is not about one isolated component.
-B) Wrong. The identity provider is outside the app, so this is not an interface between internal components.
-C) Correct. The interface connects the app with an external service.
-D) Wrong. The aim is to check an interface, not whether users accept the product.","","","e69d003af9"
+"CH02-Q013","A","chapter-2","FL-2.2.1","K2","2.2.1","28–29","New or changed wording","A hospital app will go live next week. Which check is ACCEPTANCE testing?","A) A developer checks one function with a unit test
+B) A team checks the connection to the laboratory system
+C) The operations staff checks if backup and restore work
+D) A test team checks all functions against the specification","C","Acceptance testing shows that a system is ready for use. Its main forms are user, operational, contractual and regulatory acceptance testing, alpha testing and beta testing.
+A) Wrong. One function in isolation is component testing.
+B) Wrong. A connection to another system is system integration testing.
+C) Correct. This is operational acceptance testing, one of the six main forms.
+D) Wrong. The whole system against its specification is system testing.","","","5821b6944e"
 "CH02-Q014","A","chapter-2","FL-2.2.1","K2","2.2.1","28–29","New or changed wording","A developer tests interactions between two modules inside one application. Which level is this?","A) Acceptance testing
 B) System integration testing
 C) System testing
@@ -606,11 +606,11 @@ D) Wrong. These concern changes, not the basis for deriving cases.","","","ed8e1
 "CH02-Q036","A","chapter-2","FL-2.2.2","K2","2.2.2","29–30","New or changed wording","A banking app transfers money correctly, but its screen reader users do not hear the confirmation. Which testing is the MAIN focus for this issue?","A) Functional testing of the transfer
 B) Non-functional testing of usability
 C) White-box testing of the confirmation
-D) Confirmation testing of a fixed defect","B","Accessibility is part of how well a product can be used, so it belongs to non-functional testing.
+D) Confirmation testing of a fixed defect","B","Accessibility is part of how well a product can be used. It belongs to usability (also known as interaction capability), one of the eight non-functional quality characteristics.
 A) Wrong. The transfer already gives the correct result.
 B) Correct. The issue is how well people can use the app.
 C) Wrong. The issue is not described from the code structure.
-D) Wrong. No fix has been made yet.","","","c5e70342d5"
+D) Wrong. No fix has been made yet.","","","8915dd6dba"
 "CH02-Q037","A","chapter-2","FL-2.2.3","K2","2.2.3","30–31","New or changed wording","A developer fixes a cart discount defect. A tester repeats the failing discount case and then checks totals with gift cards. Which statement is CORRECT?","A) The first is confirmation testing, the second is regression testing
 B) The first is regression testing, the second is confirmation testing
 C) Both are confirmation testing, because the same defect is involved
@@ -894,11 +894,11 @@ D) Wrong. A walkthrough is led by the author and has wider goals.","","","02dbc1
 "CH03-Q032","A","chapter-3","FL-3.2.4","K2","3.2.4","36–37","New or changed wording","The author leads the meeting and explains the new flow, so the team can learn and give ideas. Which review type is this?","A) Inspection
 B) Informal review
 C) Walkthrough
-D) Technical review","C","The author leads a walkthrough. It can have many objectives, such as teaching reviewers, getting agreement, creating ideas and detecting anomalies.
+D) Technical review","C","The author leads a walkthrough. It can have many objectives, such as teaching reviewers, getting agreement, creating ideas and detecting anomalies. Reviewers can prepare alone before it, but this is optional.
 A) Wrong. In an inspection, the author cannot be the review leader.
 B) Wrong. This is a planned meeting with goals, not just a quick look.
 C) Correct. The author leads it. Teaching reviewers and getting ideas are typical goals.
-D) Wrong. A technical review is led by a moderator.","","","4f4df21df8"
+D) Wrong. A technical review is led by a moderator.","","","6de92baa53"
 "CH03-Q033","A","chapter-3","FL-3.2.4","K2","3.2.4","36–37","New or changed wording","Which goal fits a technical review better than a walkthrough?","A) Teaching new colleagues how a feature works
 B) Getting a quick opinion without any report
 C) Agreeing on the solution of a technical problem
@@ -1672,7 +1672,7 @@ A) Wrong. T2 cannot run before T5.
 B) Correct. T5 makes the most important test, T2, possible. The others follow by priority.
 C) Wrong. T2 has the highest priority, but here it runs last.
 D) Wrong. This is the reverse order of the priorities, and T4 runs before T1.","","","0fddaaf3e9"
-"CH05-Q014","A","chapter-5","FL-5.1.5","K3","5.1.5","50","New draft, not published","A team uses ADDITIONAL coverage to prioritize its test cases. The table shows which requirements each test case covers. Which order is correct?
+"CH05-Q014","A","chapter-5","FL-5.1.5","K3","5.1.5","50","New draft, not published","A team uses ADDITIONAL coverage to prioritize its test cases. There are no dependencies between them. The table shows which requirements each test case covers. Which order is correct?
 
 Coverage of the requirements
 Test case | Requirements
@@ -1690,7 +1690,7 @@ D) T1, T3, T4, T2","D","With additional coverage, the test case with the highest
 A) Wrong. T2 covers 4 requirements, but after T1 it adds only one new one. T3 adds two.
 B) Wrong. After T1, T4 adds one new requirement. T3 adds two, so it comes first.
 C) Wrong. T1 covers the most requirements, so it runs first.
-D) Correct. Each step takes the test case that adds the most new requirements.","","","d368f5b9c6"
+D) Correct. Each step takes the test case that adds the most new requirements.","","","2c43a87c54"
 "CH05-Q015","A","chapter-5","FL-5.1.5","K3","5.1.5","50","New draft, not published","A team uses risk-based prioritization. The risk level is likelihood × impact, and the highest risk runs first. Which order is correct?
 
 Risks (1 = low, 5 = high)
@@ -2235,7 +2235,7 @@ Minutes | Result
 601 or more | Call the staff","A) 15, 60, 300, 700
 B) 15, 60, 300
 C) 30, 31, 121, 600, 601
-D) 1, 30, 120, 600","A","One value per partition is enough for 100% coverage. More values from the same partition add no coverage.
+D) 1, 30, 120, 600","A","One value per partition is enough for 100% partition coverage. More values from the same partition add no coverage.
 1. There are four partitions, so at least four tests are needed.
 2. Give each value its partition.
 3. Remove the sets that miss a partition.
@@ -2243,7 +2243,7 @@ D) 1, 30, 120, 600","A","One value per partition is enough for 100% coverage. Mo
 A) Correct. One value from each of the four partitions.
 B) Wrong. The partition ""601 or more"" is missing.
 C) Wrong. All partitions are covered, but 121 and 600 are in the same one. Four tests are enough.
-D) Wrong. 1 and 30 are in the same partition, and ""601 or more"" is missing.","","","853d8d3b77"
+D) Wrong. 1 and 30 are in the same partition, and ""601 or more"" is missing.","","","91be15abd1"
 "M1-Q21","A","mock-1","FL-4.2.2","K3","4.2.2","40","New draft, not published","An app accepts photos from 1 to 25 MB, in whole megabytes. A tester has used 1 and 25. Which values complete the 2-value boundary value coverage?","A) 2 and 24
 B) 0 and 24
 C) 0 and 26
@@ -2640,7 +2640,7 @@ A) Wrong. Her knowledge of other pages is not the structure of this code.
 B) Wrong. The written rules are not the internal structure.
 C) Wrong. The order is the other way around.
 D) Correct. The source is first the specification, and then her knowledge.","","","3e7436dc8c"
-"M2-Q20","A","mock-2","FL-4.2.1","K3","4.2.1","39–40","New draft, not published","A shop page has three fields with the partitions in the table. Two tests already exist: ""S, black, gift wrap yes"" and ""M, white, gift wrap no"". How many more tests are needed at least for 100% Each Choice coverage?
+"M2-Q20","A","mock-2","FL-4.2.1","K3","4.2.1","39–40","New draft, not published","A shop page has three fields with the partitions in the table. All combinations are possible. Two tests already exist: ""S, black, gift wrap yes"" and ""M, white, gift wrap no"". How many more tests are needed at least for 100% Each Choice coverage?
 
 Fields and partitions
 Field | Partitions
@@ -2657,7 +2657,7 @@ D) 14","B","Each Choice coverage needs each partition of each field at least onc
 A) Wrong. Two sizes are still open, and one test can use only one size.
 B) Correct. L and XL are still open. The other fields are already covered.
 C) Wrong. Two of the four sizes are already covered.
-D) Wrong. This is all 16 combinations minus 2. Each Choice does not need combinations.","","","e2e18f84fa"
+D) Wrong. This is all 16 combinations minus 2. Each Choice does not need combinations.","","","63a107afca"
 "M2-Q21","A","mock-2","FL-4.2.2","K3","4.2.2","40","New draft, not published","A fridge is OK from 2 to 8 °C, in whole degrees. Colder and warmer values give an alarm. A tester has used 1, 2, 3, 7, 8 and 9 °C. What is the 3-value boundary value coverage?","A) 50%
 B) 75%
 C) 86%
@@ -2840,7 +2840,7 @@ A) Wrong. This is 20% of the development effort. The 20% belong to the total eff
 B) Correct. Development is 80% of the total: 520 ÷ 80 × 20 = 130.
 C) Wrong. This is 80% of 520. The 520 hours are already the 80%.
 D) Wrong. This is the total effort, not the test effort.","","","d8d5eb1d83"
-"M2-Q37","A","mock-2","FL-5.1.5","K3","5.1.5","50","New draft, not published","A team orders its tests by ADDITIONAL coverage. An X shows that a test covers a branch. Which test runs as the THIRD one?
+"M2-Q37","A","mock-2","FL-5.1.5","K3","5.1.5","50","New draft, not published","A team orders its tests by ADDITIONAL coverage. The tests have no dependencies. An X shows that a test covers a branch. Which test runs as the THIRD one?
 
 Branches covered by each test
 Test | B1 | B2 | B3 | B4 | B5 | B6 | B7 | B8
@@ -2858,7 +2858,7 @@ D) T4","C","First comes the test with the highest coverage. Then always the test
 A) Wrong. T1 is the second one. After T2, it adds two new branches.
 B) Wrong. T2 covers the most branches, so it is the first one.
 C) Correct. After T2 and T1, only B8 is open, and T3 covers it.
-D) Wrong. T4 covers three branches, but T2 has already covered all of them. It is the last one.","","","eada65192f"
+D) Wrong. T4 covers three branches, but T2 has already covered all of them. It is the last one.","","","3b786579ba"
 "M2-Q38","A","mock-2","FL-5.5.1","K3","5.5.1","56–57","New draft, not published","The start page shows an old company logo. All functions work. Tomorrow a large campaign with the new logo starts. Which values fit this defect report BEST?","A) Severity: high. Priority: low
 B) Severity: low. Priority: low
 C) Severity: high. Priority: high
@@ -3320,7 +3320,7 @@ Read it in lessons-02.md
 https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/2/2.1","","","","","","3e6dff6f97"
 "LESSON-2.2","C","chapter-2","","","2.2","28–30","Normal check","2.2 Test Levels and Test Types
 Read it in lessons-02.md
-https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/2/2.2","","","","","","6f3b7e803e"
+https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/2/2.2","","","","","","06367c9cd1"
 "LESSON-2.3","C","chapter-2","","","2.3","31","Normal check","2.3 Maintenance Testing
 Read it in lessons-02.md
 https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/2/2.3","","","","","","f55a45b5d4"
@@ -3329,11 +3329,11 @@ Read it in lessons-03.md
 https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/3/3.1","","","","","","03c4cc31c1"
 "LESSON-3.2","C","chapter-3","","","3.2","35–37","Normal check","3.2 Feedback and Review Process
 Read it in lessons-03.md
-https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/3/3.2","","","","","","85d2006057"
+https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/#/chapter/3/3.2","","","","","","a8b6c5bf06"
 "LESSON-4.1","A","chapter-4","","","4.1","39","New draft, not published","4.1 Test Techniques Overview
 Read it in lessons-04.md","","","","","","544a1ab18f"
 "LESSON-4.2","A","chapter-4","","","4.2","39–42","New draft, not published","4.2 Black-Box Test Techniques
-Read it in lessons-04.md","","","","","","e9c12ea610"
+Read it in lessons-04.md","","","","","","788a7531c9"
 "LESSON-4.3","A","chapter-4","","","4.3","42–43","New draft, not published","4.3 White-Box Test Techniques
 Read it in lessons-04.md","","","","","","ee0d1fafd3"
 "LESSON-4.4","A","chapter-4","","","4.4","43–45","New draft, not published","4.4 Experience-based Test Techniques
@@ -3341,7 +3341,7 @@ Read it in lessons-04.md","","","","","","106a4ca8f8"
 "LESSON-4.5","A","chapter-4","","","4.5","45–46","New draft, not published","4.5 Collaboration-based Test Approaches
 Read it in lessons-04.md","","","","","","4843e9d609"
 "LESSON-5.1","A","chapter-5","","","5.1","48–51","New draft, not published","5.1 Test Planning
-Read it in lessons-05.md","","","","","","641029d1f5"
+Read it in lessons-05.md","","","","","","b12da67210"
 "LESSON-5.2","A","chapter-5","","","5.2","51–53","New draft, not published","5.2 Risk Management
 Read it in lessons-05.md","","","","","","f8eeb7d7b9"
 "LESSON-5.3","A","chapter-5","","","5.3","53–55","New draft, not published","5.3 Test Monitoring, Test Control and Test Completion

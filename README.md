@@ -62,7 +62,7 @@ An interactive, beginner-friendly study site built from this repo.
 **Review status**
 
 <!-- status:review -->
-All questions and lessons were checked against the official Syllabus v4.0.1 with AI support. An independent coach has **not approved Chapters 01–03 yet**. The website shows the review status after each question.
+All questions and lessons were checked against the official Syllabus v4.0.1 with AI support. An independent coach has **not approved Chapters 01–03 yet**, so please use them as unofficial, AI-assisted study material. The website shows the review status on each lesson and after each question, with a link to report a mistake.
 <!-- /status -->
 
 The goal is full syllabus coverage, tracked in the [Learning Objective Coverage Matrix](qa-docs/lo-coverage-matrix.md).
@@ -100,7 +100,7 @@ All 64 learning objectives and K-levels, the printed page numbers and the exam q
 
 ### Release Plan
 <!-- status:plan -->
-The website is released step by step. **Chapters 01–03 are available now.** Chapters 04–06 stay Coming Soon until an independent coach has approved them.
+The website is released step by step. **Chapters 01–03 are available now.** Chapters 04–06 are written and stay Coming Soon until their release is approved.
 <!-- /status -->
 
 ### Weekly Study Updates

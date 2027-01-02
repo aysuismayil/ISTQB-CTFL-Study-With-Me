@@ -77,11 +77,37 @@ A test level tells us what part of the product is being tested and for what purp
 
 Levels can overlap in time. Tell them apart by the test object, objective, test basis, likely defects, and who performs the work.
 
+Acceptance testing has six main forms. All of them check if the system is ready to be used.
+
+*Six main forms of acceptance testing*
+
+| Form | What it is about |
+|---|---|
+| User acceptance testing (UAT) | Does the system meet the needs of its intended users? |
+| Operational acceptance testing | Can the operations team run it, for example with backup and restore? |
+| Contractual acceptance testing | Does it meet the criteria in the contract? |
+| Regulatory acceptance testing | Does it follow the laws, rules and standards? |
+| Alpha testing | People outside the development team test it at the place of the developers |
+| Beta testing | Users test it in their own environment |
+
 ### 2.2.2 Four test types
 
-A test type tells us what quality aspect or view we test. Functional testing checks what the product does. Non-functional testing checks how well it works, such as performance, usability, or security. Black-box testing derives tests from expected behavior without using internal structure. White-box testing uses internal structure, such as code or architecture.
+A test type tells us what quality aspect or view we test. Functional testing checks what the product does. Non-functional testing checks how well it behaves. The table shows the eight quality characteristics that it covers. Black-box testing derives tests from expected behavior without using internal structure. White-box testing uses internal structure, such as code or architecture.
 
 Any of these four types may be used at any test level. A level and a type answer different questions.
+
+*Eight non-functional quality characteristics (ISO/IEC 25010)*
+
+| Characteristic | Example question |
+|---|---|
+| Performance efficiency | Does the page open in two seconds? |
+| Compatibility | Does the app work together with other systems? |
+| Usability (also known as interaction capability) | Can users reach their goal easily? |
+| Reliability | Does it keep working for 48 hours? |
+| Security | Is the data safe from people without permission? |
+| Maintainability | Can developers change it easily? |
+| Portability (also known as flexibility) | Can it move to a new platform? |
+| Safety | Does it avoid danger for people and the environment? |
 
 ### 2.2.3 After a change
 
@@ -116,6 +142,7 @@ Confirmation testing checks whether the reported defect is fixed, often by rerun
 - Ask: What object is tested? That points to the level.
 - Ask: What quality or view is tested? That points to the type.
 - Same failing steps after a fix = confirmation; nearby existing behavior = regression.
+- UAT is only one of the six main forms of acceptance testing.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
