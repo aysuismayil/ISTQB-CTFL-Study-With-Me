@@ -394,23 +394,31 @@ D. Inspection
 **Syllabus v4.0.1:** section 4.2.1, page 39–40  
 **Why review:** New draft, not published
 
-**Question:** A phone number field accepts exactly 10 digits. Two tests exist: "5551234567" and "55512". Which TWO inputs belong to partitions that have no test yet? Select TWO options.
+**Question:** A phone number field accepts exactly 10 characters, and all of them must be digits. The tester divides the input in two independent ways, as the table shows. Each input belongs to one partition for the length and to one partition for the characters. Two tests exist: "5551234567" and "55512". Which TWO inputs cover a partition that has no test yet? Select TWO options.
+
+*Partitions of the phone number field*
+
+| Input property | Valid partition | Invalid partitions |
+|---|---|---|
+| Length | Exactly 10 characters | Fewer than 10 characters; more than 10 characters |
+| Characters | Only digits | At least one character that is not a digit |
 
 | | Option | Explanation |
 |---|---|---|
-| A | 9876543210 | Wrong. It has 10 digits. This valid partition is already covered. |
-| B | 123 | Wrong. It has 3 digits. The partition "too short" is already covered. |
-| C | 5550000000 | Wrong. It has 10 digits. This valid partition is already covered. |
-| ✅ D | 555123456789 | Correct. It has 12 digits, so it is in the partition "too long". |
-| ✅ E | 55512A4567 | Correct. It has the right length, but it contains a letter. |
+| A | 9876543210 | Wrong. 10 characters, only digits. Both partitions already have a test. |
+| B | 123 | Wrong. 3 characters, only digits. Both partitions already have a test. |
+| C | 5550000000 | Wrong. 10 characters, only digits. Both partitions already have a test. |
+| ✅ D | 555123456789 | Correct. 12 characters, so it covers "more than 10 characters". |
+| ✅ E | 55512A4567 | Correct. 10 characters, and one of them is a letter. It covers "at least one character that is not a digit". |
 
-**Main explanation:** There are two questions for each input: is the length right, and are there only digits? Invalid partitions need tests too.
+**Main explanation:** Each input property has its own partitions. Check both properties for each input.
 
 **Step by step:**
 
-1. Length: too short, exactly 10, too long. "Too long" has no test.
-2. Characters: digits only, or other characters. "Other characters" has no test.
-3. Find one input for each open partition.
+1. "5551234567" covers "exactly 10 characters" and "only digits".
+2. "55512" covers "fewer than 10 characters" and "only digits".
+3. Still open: "more than 10 characters" and "at least one character that is not a digit".
+4. Find the inputs that belong to one of these two partitions.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -479,7 +487,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 **Syllabus v4.0.1:** section 4.2.4, page 41–42  
 **Why review:** New draft, not published
 
-**Question:** Each test of the cash machine starts in the state Waiting. A tester has run one test: insert, wrong, correct, eject. Which additional test completes 100% valid transitions coverage?
+**Question:** A cash machine counts wrong PINs. When a card is inserted, the counter starts at 0. The first and the second wrong PIN are the event "wrong". The third wrong PIN is the event "third wrong". Each test starts in the state Waiting. A tester has run one test: insert, wrong, correct, eject. Which additional test completes 100% valid transitions coverage?
 
 *State transition diagram of a cash machine. Start: Waiting*
 
@@ -494,18 +502,18 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 | | Option | Explanation |
 |---|---|---|
 | A | insert, correct, eject | Wrong. These transitions are covered. The way to Blocked is still missing. |
-| ✅ B | insert, third wrong | Correct. "third wrong" from PIN to Blocked is the only transition that is still open. |
-| C | insert, wrong, wrong, correct | Wrong. "wrong" from PIN to PIN is covered. The way to Blocked is still missing. |
-| D | third wrong | Wrong. This event is not possible in the state Waiting. The test must insert a card first. |
+| ✅ B | insert, wrong, wrong, third wrong | Correct. After two wrong PINs, the third one uses the last open transition, from PIN to Blocked. |
+| C | insert, wrong, wrong, correct | Wrong. The third PIN is correct, so the machine opens the menu. The way to Blocked is still missing. |
+| D | insert, third wrong | Wrong. This is not possible. After "insert" the counter is 0, so the first wrong PIN is the event "wrong". |
 
-**Main explanation:** First find the arrows that no test has used. Then find a way from the start state to them.
+**Main explanation:** First find the arrow that no test has used. Then find a possible way to it. Here the counter decides when "third wrong" can happen.
 
 **Step by step:**
 
 1. The diagram has 5 valid transitions.
 2. The first test covers 4: insert, wrong, correct and eject.
-3. Open: third wrong, from PIN to Blocked.
-4. The shortest way there is: insert, third wrong.
+3. Open: "third wrong", from PIN to Blocked.
+4. The counter starts at 0, so two "wrong" events must come first: insert, wrong, wrong, third wrong.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 

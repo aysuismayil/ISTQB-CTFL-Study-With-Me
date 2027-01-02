@@ -458,7 +458,7 @@
         "d": "Wrong. This is the number of invalid transitions."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": "41",
+      "syllabusPage": "41–42",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
@@ -476,7 +476,7 @@
       "learningObjective": "FL-4.2.4",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "A subscription can receive four events: pay, pause, resume and cancel. How many invalid transitions must the tests try for full all transitions coverage?",
+      "question": "A subscription knows four events: pay, pause, resume and cancel. The tests can attempt all four events in every state, also in the final state Ended. If a state has no arrow for an event, this is an invalid transition. How many invalid transitions must the tests attempt for 100% all transitions coverage?",
       "options": [
         {
           "id": "a",
@@ -501,20 +501,20 @@
       "explanation": "All transitions coverage needs each valid transition and an attempt of each invalid one. Invalid transitions are the empty cells of the state table.",
       "optionExplanations": {
         "a": "Wrong. This is the number of valid transitions.",
-        "b": "Wrong. Count each state with each event, also for the state Ended.",
+        "b": "Wrong. Count each state with each event. In the state Ended, all four events are invalid, and the tests attempt them too.",
         "c": "Correct. The state table has 16 cells, and six of them are valid.",
         "d": "Wrong. This is the number of all cells, with the valid ones."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": "41",
+      "syllabusPage": "41–42",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
       "humanReview": "Draft: a coach must approve this question before it is published.",
       "steps": [
-        "4 states × 4 events = 16 cells in the state table.",
+        "All four events can be attempted in all four states: 4 × 4 = 16 cells in the state table.",
         "The diagram has 6 valid transitions.",
-        "16 − 6 = 10 invalid transitions."
+        "16 − 6 = 10 invalid transitions: Trial 2, Active 2, Paused 2 and Ended 4."
       ],
       "figure": {
         "type": "states",
@@ -851,7 +851,7 @@
       "learningObjective": "FL-4.2.1",
       "kLevel": "K3",
       "kLevelVerified": true,
-      "question": "A museum sells tickets by age. The system must accept ages from 0 to 120 and reject all other whole numbers. The tests use the ages 5, 9, 15, 17, 30 and 64. What is the equivalence partitioning coverage of all partitions?",
+      "question": "A museum sells tickets by age. The age is always a whole number. There are four valid partitions, one for each ticket type in the table, and two invalid partitions: ages less than 0, and ages more than 120. The tests use the ages 5, 9, 15, 17, 30 and 64. What is the equivalence partitioning coverage of all six partitions?",
       "figure": {
         "type": "table",
         "caption": "Ticket types",
@@ -901,15 +901,15 @@
       ],
       "explanation": "Count the partitions, not the tests. Two values from one partition cover it only once.",
       "steps": [
-        "Valid partitions: child, youth, adult, senior. That is 4.",
-        "Invalid partitions: less than 0, and more than 120. That is 2 more.",
+        "All partitions: child, youth, adult, senior, less than 0, and more than 120. That is 6.",
         "5 and 9 are child, 15 and 17 are youth, 30 and 64 are adult.",
+        "Senior and the two invalid partitions have no test.",
         "3 of 6 partitions are covered: 50%."
       ],
       "optionExplanations": {
         "a": "Correct. The tests cover 3 of the 6 partitions.",
         "b": "Wrong. 64 is still an adult, so the senior partition is not covered.",
-        "c": "Wrong. This counts only the four valid partitions. The invalid ones count too.",
+        "c": "Wrong. This is 3 of the 4 valid partitions. The two invalid ones count too.",
         "d": "Wrong. Six tests do not cover six partitions. Some are in the same partition."
       },
       "calculation": {

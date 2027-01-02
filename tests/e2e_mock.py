@@ -72,6 +72,9 @@ with sync_playwright() as p:
                     per_chapter[q["chapter"]][0] += right
                 if page.locator(".feedback, .is-correct, .is-incorrect, .opt-why, .steps, .calculation").count():
                     leak.append(q["id"])
+                html = page.evaluate("document.body.textContent + [...document.querySelectorAll('#app *')].flatMap(e => [...e.attributes].map(x => x.value)).join(' ')")
+                if q["explanation"] in html or any(w in html for w in q["optionExplanations"].values()) or any(x in html for x in q.get("steps", [])):
+                    leak.append(q["id"] + " shows an explanation")
                 if q.get("figure") and page.locator(".figure").count() != 1:
                     leak.append(q["id"] + " has no figure")
                 if page.evaluate("document.documentElement.scrollWidth > innerWidth + 1"):

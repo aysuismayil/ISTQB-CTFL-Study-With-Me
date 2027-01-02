@@ -4,7 +4,22 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 15 — 2027-01-01 (current) — official exam rules and the live site
+## Run 16 — 2027-01-01 (current) — clarifications after the coach check
+
+| # | Check | Result |
+|---|---|---|
+| 1 | CH04-Q006 | Now says that all four events can be attempted in each state, also in Ended. The answer is the same: 10 |
+| 2 | CH04-Q011 | Now names the two invalid partitions. The answer is the same: 50% |
+| 3 | M3-Q19 | Now has a table with the partitions for the length and for the characters. The answers are the same |
+| 4 | M3-Q22 | **A mistake was fixed.** The old answer "insert, third wrong" was not possible with a PIN counter. The question now explains the counter, and the right answer is "insert, wrong, wrong, third wrong". The test counts the PINs too |
+| 5 | Page reference of FL-4.2.4 questions | 41–42 in all of them. The coverage criteria are on page 42 |
+| 6 | FL-5.1.2 on the Learning Objective Coverage page | 2 practice questions and study notes. New test TC-CNT-010 |
+| 7 | Answers of the mock exams before submitting | Not on the page: no marks, no explanations, no steps. The test now reads the whole page for each of the 120 questions. The data files of a public static site can still be opened by someone who looks for them |
+| 8 | Document with all 22 lessons | Made from the data files of the site. All lesson texts are in it |
+
+Independent approval: still **0 of 352 items**. The coach confirmed the structure of the mock exams, not the content.
+
+## Run 15 — 2027-01-01 — official exam rules and the live site
 
 | # | Check | Result |
 |---|---|---|

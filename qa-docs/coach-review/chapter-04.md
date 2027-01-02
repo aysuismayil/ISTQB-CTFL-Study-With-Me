@@ -148,7 +148,7 @@ Calculation: 3 ÷ (8 - 2) × 100 = 50
 ### CH04-Q005 · priority A
 
 **FL-4.2.4 (K3)** Use state transition testing to derive test cases  
-**Syllabus v4.0.1:** section 4.2.4, page 41  
+**Syllabus v4.0.1:** section 4.2.4, page 41–42  
 **Why review:** New draft, not published
 
 **Question:** Every test case starts in the state New and ends in Shipped or Cancelled. What is the smallest number of test cases for full valid transitions coverage?
@@ -184,10 +184,10 @@ Calculation: 3 ÷ (8 - 2) × 100 = 50
 ### CH04-Q006 · priority A
 
 **FL-4.2.4 (K3)** Use state transition testing to derive test cases  
-**Syllabus v4.0.1:** section 4.2.4, page 41  
+**Syllabus v4.0.1:** section 4.2.4, page 41–42  
 **Why review:** New draft, not published
 
-**Question:** A subscription can receive four events: pay, pause, resume and cancel. How many invalid transitions must the tests try for full all transitions coverage?
+**Question:** A subscription knows four events: pay, pause, resume and cancel. The tests can attempt all four events in every state, also in the final state Ended. If a state has no arrow for an event, this is an invalid transition. How many invalid transitions must the tests attempt for 100% all transitions coverage?
 
 *State transition diagram of a subscription. Start: Trial*
 
@@ -203,7 +203,7 @@ Calculation: 3 ÷ (8 - 2) × 100 = 50
 | | Option | Explanation |
 |---|---|---|
 | A | 6 | Wrong. This is the number of valid transitions. |
-| B | 8 | Wrong. Count each state with each event, also for the state Ended. |
+| B | 8 | Wrong. Count each state with each event. In the state Ended, all four events are invalid, and the tests attempt them too. |
 | ✅ C | 10 | Correct. The state table has 16 cells, and six of them are valid. |
 | D | 16 | Wrong. This is the number of all cells, with the valid ones. |
 
@@ -211,9 +211,9 @@ Calculation: 3 ÷ (8 - 2) × 100 = 50
 
 **Step by step:**
 
-1. 4 states × 4 events = 16 cells in the state table.
+1. All four events can be attempted in all four states: 4 × 4 = 16 cells in the state table.
 2. The diagram has 6 valid transitions.
-3. 16 − 6 = 10 invalid transitions.
+3. 16 − 6 = 10 invalid transitions: Trial 2, Active 2, Paused 2 and Ended 4.
 
 Calculation: 4 × 4 - 6 = 10
 
@@ -344,7 +344,7 @@ Calculation: 4 × 4 - 6 = 10
 **Syllabus v4.0.1:** section 4.2.1, page 39–40  
 **Why review:** New draft, not published
 
-**Question:** A museum sells tickets by age. The system must accept ages from 0 to 120 and reject all other whole numbers. The tests use the ages 5, 9, 15, 17, 30 and 64. What is the equivalence partitioning coverage of all partitions?
+**Question:** A museum sells tickets by age. The age is always a whole number. There are four valid partitions, one for each ticket type in the table, and two invalid partitions: ages less than 0, and ages more than 120. The tests use the ages 5, 9, 15, 17, 30 and 64. What is the equivalence partitioning coverage of all six partitions?
 
 *Ticket types*
 
@@ -359,16 +359,16 @@ Calculation: 4 × 4 - 6 = 10
 |---|---|---|
 | ✅ A | 50% | Correct. The tests cover 3 of the 6 partitions. |
 | B | 67% | Wrong. 64 is still an adult, so the senior partition is not covered. |
-| C | 75% | Wrong. This counts only the four valid partitions. The invalid ones count too. |
+| C | 75% | Wrong. This is 3 of the 4 valid partitions. The two invalid ones count too. |
 | D | 100% | Wrong. Six tests do not cover six partitions. Some are in the same partition. |
 
 **Main explanation:** Count the partitions, not the tests. Two values from one partition cover it only once.
 
 **Step by step:**
 
-1. Valid partitions: child, youth, adult, senior. That is 4.
-2. Invalid partitions: less than 0, and more than 120. That is 2 more.
-3. 5 and 9 are child, 15 and 17 are youth, 30 and 64 are adult.
+1. All partitions: child, youth, adult, senior, less than 0, and more than 120. That is 6.
+2. 5 and 9 are child, 15 and 17 are youth, 30 and 64 are adult.
+3. Senior and the two invalid partitions have no test.
 4. 3 of 6 partitions are covered: 50%.
 
 Calculation: 3 ÷ 6 × 100 = 50

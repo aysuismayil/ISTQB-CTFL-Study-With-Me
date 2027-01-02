@@ -1034,7 +1034,7 @@ A) Wrong. This counts all eight rules, also the two that are not possible.
 B) Correct. Three of the six possible rules are tested.
 C) Wrong. There are six possible rules, not five.
 D) Wrong. The tests cover three rules, not six of eight.","","","d7818aa24f"
-"CH04-Q005","A","chapter-4","FL-4.2.4","K3","4.2.4","41","New draft, not published","Every test case starts in the state New and ends in Shipped or Cancelled. What is the smallest number of test cases for full valid transitions coverage?
+"CH04-Q005","A","chapter-4","FL-4.2.4","K3","4.2.4","41–42","New draft, not published","Every test case starts in the state New and ends in Shipped or Cancelled. What is the smallest number of test cases for full valid transitions coverage?
 
 State transition diagram of an order. Start: New
 From | Event | To
@@ -1051,8 +1051,8 @@ D) 8","B","There are three ways to an end state: pay then ship, pay then cancel,
 A) Wrong. Two test cases leave one valid transition out.
 B) Correct. For example: pay and ship, then pay and cancel, then cancel.
 C) Wrong. There are four transitions, but one test case can cover two of them.
-D) Wrong. This is the number of invalid transitions.","","","a02c1fe3f2"
-"CH04-Q006","A","chapter-4","FL-4.2.4","K3","4.2.4","41","New draft, not published","A subscription can receive four events: pay, pause, resume and cancel. How many invalid transitions must the tests try for full all transitions coverage?
+D) Wrong. This is the number of invalid transitions.","","","b4b5e313c2"
+"CH04-Q006","A","chapter-4","FL-4.2.4","K3","4.2.4","41–42","New draft, not published","A subscription knows four events: pay, pause, resume and cancel. The tests can attempt all four events in every state, also in the final state Ended. If a state has no arrow for an event, this is an invalid transition. How many invalid transitions must the tests attempt for 100% all transitions coverage?
 
 State transition diagram of a subscription. Start: Trial
 From | Event | To
@@ -1065,14 +1065,14 @@ Paused | cancel | Ended","A) 6
 B) 8
 C) 10
 D) 16","C","All transitions coverage needs each valid transition and an attempt of each invalid one. Invalid transitions are the empty cells of the state table.
-1. 4 states × 4 events = 16 cells in the state table.
+1. All four events can be attempted in all four states: 4 × 4 = 16 cells in the state table.
 2. The diagram has 6 valid transitions.
-3. 16 − 6 = 10 invalid transitions.
+3. 16 − 6 = 10 invalid transitions: Trial 2, Active 2, Paused 2 and Ended 4.
 Calculation: 4 × 4 - 6 = 10
 A) Wrong. This is the number of valid transitions.
-B) Wrong. Count each state with each event, also for the state Ended.
+B) Wrong. Count each state with each event. In the state Ended, all four events are invalid, and the tests attempt them too.
 C) Correct. The state table has 16 cells, and six of them are valid.
-D) Wrong. This is the number of all cells, with the valid ones.","","","8259e8878b"
+D) Wrong. This is the number of all cells, with the valid ones.","","","d0cea40c00"
 "CH04-Q007","A","chapter-4","FL-4.1.1","K2","4.1.1","39","New draft, not published","Three testers prepare tests for a flight search. Ana uses the rules in the user story. Ben looks at which code branches have not run yet. Cleo uses what she knows about defects in similar apps. Which types of techniques do they use?","A) Ana: white-box, Ben: black-box, Cleo: experience-based
 B) Ana: black-box, Ben: white-box, Cleo: experience-based
 C) Ana: experience-based, Ben: white-box, Cleo: black-box
@@ -1129,7 +1129,7 @@ A) Wrong. Two test cases can use only two of the three payment types.
 B) Correct. Three test cases are enough to use each value at least once.
 C) Wrong. This is the number of all partitions. One test case covers one partition from each field.
 D) Wrong. This is the number of all combinations. Each Choice does not need them.","","","d756043fe3"
-"CH04-Q011","A","chapter-4","FL-4.2.1","K3","4.2.1","39–40","New draft, not published","A museum sells tickets by age. The system must accept ages from 0 to 120 and reject all other whole numbers. The tests use the ages 5, 9, 15, 17, 30 and 64. What is the equivalence partitioning coverage of all partitions?
+"CH04-Q011","A","chapter-4","FL-4.2.1","K3","4.2.1","39–40","New draft, not published","A museum sells tickets by age. The age is always a whole number. There are four valid partitions, one for each ticket type in the table, and two invalid partitions: ages less than 0, and ages more than 120. The tests use the ages 5, 9, 15, 17, 30 and 64. What is the equivalence partitioning coverage of all six partitions?
 
 Ticket types
 Age | Ticket
@@ -1140,15 +1140,15 @@ Age | Ticket
 B) 67%
 C) 75%
 D) 100%","A","Count the partitions, not the tests. Two values from one partition cover it only once.
-1. Valid partitions: child, youth, adult, senior. That is 4.
-2. Invalid partitions: less than 0, and more than 120. That is 2 more.
-3. 5 and 9 are child, 15 and 17 are youth, 30 and 64 are adult.
+1. All partitions: child, youth, adult, senior, less than 0, and more than 120. That is 6.
+2. 5 and 9 are child, 15 and 17 are youth, 30 and 64 are adult.
+3. Senior and the two invalid partitions have no test.
 4. 3 of 6 partitions are covered: 50%.
 Calculation: 3 ÷ 6 × 100 = 50
 A) Correct. The tests cover 3 of the 6 partitions.
 B) Wrong. 64 is still an adult, so the senior partition is not covered.
-C) Wrong. This counts only the four valid partitions. The invalid ones count too.
-D) Wrong. Six tests do not cover six partitions. Some are in the same partition.","","","3c477eb2dd"
+C) Wrong. This is 3 of the 4 valid partitions. The two invalid ones count too.
+D) Wrong. Six tests do not cover six partitions. Some are in the same partition.","","","af3acabe29"
 "CH04-Q012","A","chapter-4","FL-4.2.1","K3","4.2.1","39–40","New draft, not published","A password must have 8 to 20 characters and at least one digit. The table shows the tests so far. Which extra test completes Each Choice coverage of all valid and invalid partitions?
 
 Tests so far
@@ -3037,19 +3037,25 @@ A) Correct. Led by the author (1), no process (2), experts decide (3), most form
 B) Wrong. A review led by the author (1) is a walkthrough. No process (2) means informal.
 C) Wrong. In (1), the author leads. In (3), qualified reviewers and a moderator work on a technical problem.
 D) Wrong. Experts who decide on a technical problem (3) are typical for a technical review.","","","c546fd90e4"
-"M3-Q19","A","mock-3","FL-4.2.1","K3","4.2.1","39–40","New draft, not published","A phone number field accepts exactly 10 digits. Two tests exist: ""5551234567"" and ""55512"". Which TWO inputs belong to partitions that have no test yet? Select TWO options.","A) 9876543210
+"M3-Q19","A","mock-3","FL-4.2.1","K3","4.2.1","39–40","New draft, not published","A phone number field accepts exactly 10 characters, and all of them must be digits. The tester divides the input in two independent ways, as the table shows. Each input belongs to one partition for the length and to one partition for the characters. Two tests exist: ""5551234567"" and ""55512"". Which TWO inputs cover a partition that has no test yet? Select TWO options.
+
+Partitions of the phone number field
+Input property | Valid partition | Invalid partitions
+Length | Exactly 10 characters | Fewer than 10 characters; more than 10 characters
+Characters | Only digits | At least one character that is not a digit","A) 9876543210
 B) 123
 C) 5550000000
 D) 555123456789
-E) 55512A4567","D, E","There are two questions for each input: is the length right, and are there only digits? Invalid partitions need tests too.
-1. Length: too short, exactly 10, too long. ""Too long"" has no test.
-2. Characters: digits only, or other characters. ""Other characters"" has no test.
-3. Find one input for each open partition.
-A) Wrong. It has 10 digits. This valid partition is already covered.
-B) Wrong. It has 3 digits. The partition ""too short"" is already covered.
-C) Wrong. It has 10 digits. This valid partition is already covered.
-D) Correct. It has 12 digits, so it is in the partition ""too long"".
-E) Correct. It has the right length, but it contains a letter.","","","539b1786a9"
+E) 55512A4567","D, E","Each input property has its own partitions. Check both properties for each input.
+1. ""5551234567"" covers ""exactly 10 characters"" and ""only digits"".
+2. ""55512"" covers ""fewer than 10 characters"" and ""only digits"".
+3. Still open: ""more than 10 characters"" and ""at least one character that is not a digit"".
+4. Find the inputs that belong to one of these two partitions.
+A) Wrong. 10 characters, only digits. Both partitions already have a test.
+B) Wrong. 3 characters, only digits. Both partitions already have a test.
+C) Wrong. 10 characters, only digits. Both partitions already have a test.
+D) Correct. 12 characters, so it covers ""more than 10 characters"".
+E) Correct. 10 characters, and one of them is a letter. It covers ""at least one character that is not a digit"".","","","b1135fab5d"
 "M3-Q20","A","mock-3","FL-4.2.2","K3","4.2.2","40","New draft, not published","Orders of 10 to 100 items get a discount. The developer wrote: if items >= 10 and items < 100. Which test value of the 2-value boundary value analysis shows the defect?","A) 9
 B) 10
 C) 100
@@ -3074,7 +3080,7 @@ A) Wrong. These are only the rules for accounts that are not blocked.
 B) Correct. Four rules for accounts that are not blocked, and one merged rule.
 C) Wrong. This removes only one rule. Four rules are merged into one.
 D) Wrong. This is the full table before merging.","","","093adb7c41"
-"M3-Q22","A","mock-3","FL-4.2.4","K3","4.2.4","41–42","New draft, not published","Each test of the cash machine starts in the state Waiting. A tester has run one test: insert, wrong, correct, eject. Which additional test completes 100% valid transitions coverage?
+"M3-Q22","A","mock-3","FL-4.2.4","K3","4.2.4","41–42","New draft, not published","A cash machine counts wrong PINs. When a card is inserted, the counter starts at 0. The first and the second wrong PIN are the event ""wrong"". The third wrong PIN is the event ""third wrong"". Each test starts in the state Waiting. A tester has run one test: insert, wrong, correct, eject. Which additional test completes 100% valid transitions coverage?
 
 State transition diagram of a cash machine. Start: Waiting
 From | Event | To
@@ -3083,17 +3089,17 @@ PIN | wrong | PIN
 PIN | correct | Menu
 PIN | third wrong | Blocked
 Menu | eject | Waiting","A) insert, correct, eject
-B) insert, third wrong
+B) insert, wrong, wrong, third wrong
 C) insert, wrong, wrong, correct
-D) third wrong","B","First find the arrows that no test has used. Then find a way from the start state to them.
+D) insert, third wrong","B","First find the arrow that no test has used. Then find a possible way to it. Here the counter decides when ""third wrong"" can happen.
 1. The diagram has 5 valid transitions.
 2. The first test covers 4: insert, wrong, correct and eject.
-3. Open: third wrong, from PIN to Blocked.
-4. The shortest way there is: insert, third wrong.
+3. Open: ""third wrong"", from PIN to Blocked.
+4. The counter starts at 0, so two ""wrong"" events must come first: insert, wrong, wrong, third wrong.
 A) Wrong. These transitions are covered. The way to Blocked is still missing.
-B) Correct. ""third wrong"" from PIN to Blocked is the only transition that is still open.
-C) Wrong. ""wrong"" from PIN to PIN is covered. The way to Blocked is still missing.
-D) Wrong. This event is not possible in the state Waiting. The test must insert a card first.","","","4c2e2afad7"
+B) Correct. After two wrong PINs, the third one uses the last open transition, from PIN to Blocked.
+C) Wrong. The third PIN is correct, so the machine opens the menu. The way to Blocked is still missing.
+D) Wrong. This is not possible. After ""insert"" the counter is 0, so the first wrong PIN is the event ""wrong"".","","","3b3d5f8bb5"
 "M3-Q23","A","mock-3","FL-4.3.1","K2","4.3.1","42","New draft, not published","The tests use the values 40 and 90 for ""points"". What is the statement coverage?
 
 Code (only executable statements have a number)

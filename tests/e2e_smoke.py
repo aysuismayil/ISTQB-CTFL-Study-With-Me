@@ -315,6 +315,11 @@ with sync_playwright() as p:
     ph = browser.new_context(**phone()).new_page()
     ph.goto(BASE + "#/coverage")
     ph.wait_for_selector(".coverage-table")
+    rows = ph.eval_on_selector_all(".coverage-table tbody tr", "rs => rs.map(r => [...r.cells].map(c => c.textContent))")
+    no_practice = [r[0] for r in rows if int(r[5]) + int(r[6]) == 0]
+    plan = [r for r in rows if r[0] == "FL-5.1.2"][0]
+    check("TC-CNT-010", "Coverage page: each of the 64 learning objectives has a practice question", len(rows) == 64 and not no_practice, str(no_practice))
+    check("TC-CNT-010", "Coverage page: FL-5.1.2 has 2 practice questions and study notes", plan[6 if 5 in CLOSED else 5] == "2" and plan[3] != "Not yet", str(plan))
     boxes = ph.eval_on_selector_all(".table-wrap", "bs => bs.map(b => [b.scrollWidth > b.clientWidth, b.tabIndex === 0])")
     check("TC-A11Y-004", "Phone: every wide table can be scrolled with the keyboard", any(w for w, _ in boxes) and all(w == t for w, t in boxes), str(boxes))
 

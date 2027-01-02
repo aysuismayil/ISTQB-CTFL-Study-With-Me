@@ -43,7 +43,9 @@ const SOLVERS = {
   'CH04-Q004': (q) => { const possible = row(q, 'Checkout is open').filter((c) => c !== 'N/A').length; row(q, 'Has an account').forEach((a, i) => assert.strictEqual(a === 'F' && row(q, 'Is logged in')[i] === 'T', row(q, 'Checkout is open')[i] === 'N/A')); return number(3 / possible * 100)(q); },
   'CH04-Q005': (q) => { const f = q.figure, go = (s) => { const out = f.transitions.filter((t) => t[0] === s); return out.length ? out.flatMap((t) => go(t[2]).map((p) => [t.join(), ...p])) : [[]]; }; return number(smallest(go(f.start), f.transitions.map((t) => t.join())))(q); },
   'CH05-Q011': (q) => { const sd = q.figure.rows.map((r) => [r[0], three(...r.slice(1).map(Number))[1]]).sort((a, b) => b[1] - a[1]); assert.ok(sd[0][1] > sd[1][1]); return pick(q, (t) => t === sd[0][0]); },
-  'CH04-Q006': (q) => number(q.figure.states.length * uniq(q.figure.transitions.map((t) => t[1])).length - q.figure.transitions.length)(q),
+  'CH04-Q006': (q) => { /* every event in every state, also in Ended: count the cells without an arrow */
+    const f = q.figure, events = uniq(f.transitions.map((t) => t[1])); assert.match(q.question, /in every state, also in the final state Ended/);
+    return number(product([f.states.map((x) => x.name), events]).filter(([s, e]) => !f.transitions.some((t) => t[0] === s && t[1] === e)).length)(q); },
   'CH04-Q009': (q) => { const done = uniq([3, 5, 12, 40].map(weight)); const fits = pick(q, (t) => !done.includes(weight(nums(t)[0]))); assert.strictEqual(uniq([...done, ...fits.map((id) => weight(nums(q.options.find((o) => o.id === id).text)[0]))]).length, 5); return fits; },
   'CH04-Q010': (q) => { const fields = q.figure.rows.map((r) => r[1].split(', ').map((v) => r[0] + ':' + v)); return number(smallest(product(fields), fields.flat()))(q); },
   'CH04-Q011': (q) => number(uniq([5, 9, 15, 17, 30, 64].map(age)).length / uniq(range(-5, 130).map(age)).length * 100)(q),
@@ -93,12 +95,13 @@ const MOCK_SOLVERS = {
     return number(smallest(go(f.start, []), f.transitions.map((t) => t.join())))(q); },
   'M2 5.1.4': (q) => { const share = uniq(q.figure.rows.map((r) => r[2] / r[1])); assert.strictEqual(share.length, 1); return number(Math.round(520 / (1 - share[0]) * share[0]))(q); },
   'M2 5.1.5': (q) => { const o = gainOrder(Object.fromEntries(q.figure.rows.map((r) => [r[0], r.slice(1).map((x, i) => x && 'B' + (i + 1)).filter(Boolean)]))); return pick(q, (t) => t === o[2]); },
-  'M3 4.2.1': (q) => { const parts = (t) => [/^\d+$/.test(t) ? 'digits' : 'other', t.length < 10 ? 'short' : t.length > 10 ? 'long' : 'ten']; const done = ['5551234567', '55512'].flatMap(parts); return pick(q, (t) => parts(t).some((p) => !done.includes(p))); },
+  'M3 4.2.1': (q) => { const parts = (t) => [/^\d+$/.test(t) ? 'only digits' : 'not only digits', t.length < 10 ? 'fewer' : t.length > 10 ? 'more' : 'exactly 10']; const done = ['5551234567', '55512'].flatMap(parts); return pick(q, (t) => parts(t).some((p) => !done.includes(p))); },
   'M3 4.2.2': (q) => pick(q, (t) => { const n = nums(t)[0]; return (n >= 10 && n <= 100) !== (n >= 10 && n < 100); }),
   'M3 4.2.3': (q) => { const rules = uniq(product([[true, false], [true, false], [true, false]]).map(([blocked, a, b]) => (blocked ? 'blocked' : a + '/' + b))); return number(rules.length)(q); },
-  'M3 4.2.4': (q) => { /* a test with an event that is not possible does not count */
-    const f = q.figure, first = walk(f, ['insert', 'wrong', 'correct', 'eject']).used;
-    return pick(q, (t) => { let w; try { w = walk(f, list(t)); } catch { return false; } return uniq([...first, ...w.used]).length === f.transitions.length; }); },
+  'M3 4.2.4': (q) => { /* the machine counts wrong PINs: 1 and 2 are "wrong", 3 is "third wrong" */
+    const possible = (ev) => { let n = 0; return ev.every((e) => { if (e === 'insert') n = 0; if (/wrong/.test(e)) { n++; return (e === 'third wrong') === (n === 3); } return true; }); };
+    const f = q.figure, first = ['insert', 'wrong', 'correct', 'eject']; assert.ok(possible(first));
+    return pick(q, (t) => possible(list(t)) && uniq([...walk(f, first).used, ...walk(f, list(t)).used]).length === f.transitions.length); },
   'M3 4.5.3': (q) => pick(q, (t) => { const [from, to, at] = t.match(/\d+:\d\d/g); const length = minutes(to) - minutes(from); const right = /reminder on/.test(t) && length >= 15 ? minutes(to) - 10 : null; return right === (at ? minutes(at) : null); }),
   'M3 5.1.4': (q) => { const perPoint = uniq(q.figure.rows.map((r) => r[2] / r[1])); assert.strictEqual(perPoint.length, 1); return number(perPoint[0] * 30)(q); },
   'M3 5.1.5': (q) => dependencyOrder(q),
