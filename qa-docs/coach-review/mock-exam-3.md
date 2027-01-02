@@ -67,20 +67,20 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 ### M3-Q04 · priority A
 
-**FL-1.2.1 (K2)** Exemplify why testing is necessary  
-**Syllabus v4.0.1:** section 1.2.1, page 17  
+**FL-1.3.1 (K2)** Explain the seven testing principles  
+**Syllabus v4.0.1:** section 1.3, page 17  
 **Why review:** New draft, not published
 
-**Question:** A start-up has little money for testing. A tester reviews the sign-up story and finds a missing rule for users under 18. How does this contribute to success?
+**Question:** A team wants to follow the principle "Early testing saves time and money". Which decision fits BEST?
 
 | | Option | Explanation |
 |---|---|---|
-| A | The product is now free of defects, so the release can be earlier | Wrong. One found problem does not mean that there are no others. |
-| B | The developers do not need to test their components anymore | Wrong. Component testing is still needed. |
-| C | The start-up has now fulfilled all the laws about young users | Wrong. One rule in a story does not prove this. |
-| ✅ D | The problem is removed before money is spent on building the wrong feature | Correct. Testing finds defects at a reasonable cost, and early fixes are cheap. |
+| A | Write the test cases when all the code is finished | Wrong. This starts the test work late. Test design can begin earlier. |
+| B | Start dynamic tests only when every document is approved | Wrong. This delays the tests. Static and dynamic testing should start as early as possible. |
+| C | Run the whole regression suite on the last day | Wrong. This is at the end of the work, so a fix is expensive. |
+| ✅ D | Review the requirements before the design starts | Correct. Defects that are removed early do not cause more defects in later work products. |
 
-**Main explanation:** Testing provides a cost-effective means of detecting defects. These can then be removed, so testing contributes indirectly to a higher quality.
+**Main explanation:** Static testing and dynamic testing should both start as early as possible.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -130,20 +130,20 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 ### M3-Q07 · priority A
 
-**FL-1.5.1 (K2)** Give examples of the generic skills required for testing  
-**Syllabus v4.0.1:** section 1.5.1, page 21  
+**FL-1.4.5 (K2)** Compare the different roles in testing  
+**Syllabus v4.0.1:** section 1.4.5, page 21  
 **Why review:** New draft, not published
 
-**Question:** A tester has to tell a developer about a defect shortly before the release. Which behavior shows a good communication skill?
+**Question:** An Agile team has no test manager of its own. What happens with the tasks of the test management role?
 
 | | Option | Explanation |
 |---|---|---|
-| A | She sends the report to the manager first, to have support | Wrong. This can damage the cooperation in the team. |
-| B | She explains what the developer should have done better | Wrong. This sounds like criticism of the person. |
-| C | She waits until after the release, to avoid a conflict | Wrong. The stakeholders need the information before the release. |
-| ✅ D | She describes the facts and the effect in a neutral way | Correct. Constructive communication helps, because people may see bad news as criticism. |
+| A | They are not needed, because Agile teams work without a plan | Wrong. Agile teams plan too, for example for each iteration. |
+| B | They go to the developers, because testers only run the tests | Wrong. The roles do not depend on the job title, and testers do more than running tests. |
+| C | They wait until the company has found a person for the role | Wrong. The tasks are needed now, and the team can take them over. |
+| ✅ D | The team can do some of them, and others can be done outside the team | Correct. Tasks for several teams or the whole organization may be done by test managers outside the team. |
 
-**Main explanation:** Testers are often the bearers of bad news. Information about defects should be communicated in a constructive way.
+**Main explanation:** The way the test management role is carried out depends on the context. In Agile software development, the team may handle some of the tasks.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -214,20 +214,20 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 ### M3-Q11 · priority A
 
-**FL-2.1.4 (K2)** Summarize how DevOps might have an impact on testing  
-**Syllabus v4.0.1:** section 2.1.4, page 26–27  
+**FL-2.1.6 (K2)** Explain how retrospectives can be used as a mechanism for process improvement  
+**Syllabus v4.0.1:** section 2.1.6, page 28  
 **Why review:** New draft, not published
 
-**Question:** Which of these is a CHALLENGE of DevOps, from a testing point of view?
+**Question:** A team has no retrospectives, because it "needs the time for testing". Which benefit for the testing does it miss?
 
 | | Option | Explanation |
 |---|---|---|
-| A | The feedback about the code quality comes too fast | Wrong. Fast feedback is a benefit. |
-| ✅ B | The automated tests need resources, and they must be maintained | Correct. Test automation needs effort to build and to keep. |
-| C | The test environments become more stable | Wrong. This is a benefit of automated processes. |
-| D | The risk of regression defects becomes higher with automated tests | Wrong. Automated regression tests lower this risk. |
+| A | A formal approval of the next release by the customer | Wrong. A retrospective does not approve a release. |
+| ✅ B | Ideas that make the next tests more effective and efficient | Correct. The team learns from its work and can use process improvements. |
+| C | A replacement for the regression tests of the next release | Wrong. Regression tests are still needed. |
+| D | A list of the people who have caused the most defects | Wrong. A retrospective looks for improvements, not for guilty people. |
 
-**Main explanation:** Other challenges: the delivery pipeline must be defined, and the CI/CD tools must be introduced and maintained.
+**Main explanation:** Benefits of retrospectives for testing include more effective and efficient tests, better testware, team learning, a better test basis and better cooperation.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -573,20 +573,20 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 ### M3-Q25 · priority A
 
-**FL-4.4.1 (K2)** Explain error guessing  
-**Syllabus v4.0.1:** section 4.4.1, page 43–44  
+**FL-4.1.1 (K2)** Distinguish black-box test techniques, white-box test techniques and experience-based test techniques  
+**Syllabus v4.0.1:** section 4.1.1, page 39  
 **Why review:** New draft, not published
 
-**Question:** A team collects possible errors for a file upload: wrong type, 0 KB, lost connection, full disk. Then it designs a test for each item. What is this?
+**Question:** A team gets an old travel app without any documents, and it has no access to the code. One tester has tested similar apps for years. Which test techniques can she use at once?
 
 | | Option | Explanation |
 |---|---|---|
-| A | Session-based testing | Wrong. This uses time-boxed sessions and a charter. |
-| ✅ B | A fault attack | Correct. It is a methodical way of error guessing, with a list of possible errors, defects and failures. |
-| C | A walkthrough | Wrong. This is a review that the author leads. |
-| D | Equivalence partitioning | Wrong. This divides data into groups that are treated in the same way. |
+| A | White-box techniques, because they do not need the code | Wrong. White-box techniques are based on the internal structure, so they need it. |
+| ✅ B | Experience-based techniques, because they use what testers know | Correct. The knowledge and experience of the tester are the basis for the tests. |
+| C | Black-box techniques, because they show the structure of the code | Wrong. Black-box techniques are based on the specified behavior, not on the structure. |
+| D | No techniques, because each one needs a written specification | Wrong. Experience-based techniques can be used without a written specification. |
 
-**Main explanation:** The list for fault attacks can be built from experience, defect and failure data, or common knowledge about why software fails.
+**Main explanation:** Experience-based test techniques use the knowledge and experience of testers. How well they work depends on the skills of the tester.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -735,20 +735,20 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 ### M3-Q32 · priority A
 
-**FL-5.2.2 (K2)** Distinguish between project risks and product risks  
-**Syllabus v4.0.1:** section 5.2.2, page 52  
+**FL-5.1.7 (K2)** Summarize the testing quadrants and their relationships with test levels and test types  
+**Syllabus v4.0.1:** section 5.1.7, page 51  
 **Why review:** New draft, not published
 
-**Question:** A team builds an online exam system. Which one is a PROJECT risk?
+**Question:** A team measures the response time of its app with a tool and looks for security problems. Which testing quadrant do these tests belong to?
 
 | | Option | Explanation |
 |---|---|---|
-| A | The timer may stop too early for some students | Wrong. This is about the quality of the product. |
-| B | The page may be too slow when 2,000 students start at once | Wrong. This is a performance problem of the product. |
-| ✅ C | The two testers also work for another project, which may need them longer | Correct. Staff shortage is a people issue in the project. |
-| D | The results of a student may be visible to other students | Wrong. This is a security problem of the product. |
+| A | Q1 | Wrong. Technology facing, but it supports the team, for example component tests. |
+| B | Q2 | Wrong. Business facing and supports the team, for example tests of user stories. |
+| C | Q3 | Wrong. Business facing and critiques the product, for example usability tests. |
+| ✅ D | Q4 | Correct. Technology facing, and the tests critique the product. Most non-functional tests are here. |
 
-**Main explanation:** Project risks are related to the management and control of the project. Product risks are related to the quality characteristics of the product.
+**Main explanation:** Q4 contains smoke tests and non-functional tests, except usability tests. They are often automated.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -756,20 +756,20 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 ### M3-Q33 · priority A
 
-**FL-5.2.4 (K2)** Explain what measures can be taken in response to analyzed product risks  
-**Syllabus v4.0.1:** section 5.2.4, page 53  
+**FL-5.2.3 (K2)** Explain how product risk analysis may influence thoroughness and test scope  
+**Syllabus v4.0.1:** section 5.2.3, page 52–53  
 **Why review:** New draft, not published
 
-**Question:** A team knows that an old printer model may print the logo in the wrong color. Only three customers use it. The team decides to do nothing and writes the decision down. Which response to the risk is this?
+**Question:** A product risk analysis says: a wrong medicine dose is unlikely, but its impact is very high. How should this influence the testing?
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Risk acceptance | Correct. The team knows the risk and lives with it. |
-| B | Risk mitigation | Wrong. The team would do something to lower the risk. |
-| C | Risk transfer | Wrong. Another party would carry the risk. |
-| D | Contingency plan | Wrong. The team would prepare actions for the case that the risk happens. |
+| ✅ A | Use thorough techniques and a high coverage for the dose calculation | Correct. The risk level depends on both factors, and the impact is very high. |
+| B | Use the same coverage for each part of the product | Wrong. The results should influence the thoroughness and the scope. |
+| C | Test the dose calculation last, because a problem is unlikely | Wrong. High-risk areas should be tested early. |
+| D | Leave out the dose calculation, because a problem is unlikely | Wrong. The impact is too high for this. |
 
-**Main explanation:** Possible responses to a risk are mitigation by testing, acceptance, transfer and a contingency plan.
+**Main explanation:** The results of the risk analysis influence the scope, the levels and types, the techniques and coverage, the effort and the order of the tests.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 

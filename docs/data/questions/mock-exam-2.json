@@ -99,38 +99,38 @@
     {
       "id": "M2-Q03",
       "chapter": 1,
-      "section": "1.2.3",
-      "learningObjective": "FL-1.2.3",
+      "section": "1.2.1",
+      "learningObjective": "FL-1.2.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A developer forgets to handle leap years. The code has been live for a year, and nobody has used the date February 29. Which statement is correct?",
+      "question": "A company must show an auditor that its medical app was tested as a law requires. How does testing contribute to success here?",
       "options": [
         {
           "id": "a",
-          "text": "There is a failure, but no defect yet"
+          "text": "It makes an independent review of the app unnecessary"
         },
         {
           "id": "b",
-          "text": "There is no defect, because the software works for users"
+          "text": "It proves that patients can never be harmed by the app"
         },
         {
           "id": "c",
-          "text": "There is no error, because no user has noticed a problem"
+          "text": "It moves the legal responsibility from the company to the testers"
         },
         {
           "id": "d",
-          "text": "There is a defect, but no failure yet"
+          "text": "It helps the company to meet a legal requirement"
         }
       ],
       "correctAnswers": [
         "d"
       ],
-      "explanation": "A defect in the code can stay hidden. A failure happens only when the code with the defect is executed under certain conditions.",
+      "explanation": "Testing may be required to meet contractual or legal requirements, or to follow regulatory standards.",
       "optionExplanations": {
-        "a": "Wrong. The defect is already in the code. Nobody has seen wrong behavior.",
-        "b": "Wrong. The defect exists although it is hidden.",
-        "c": "Wrong. The developer made an error when writing the code.",
-        "d": "Correct. The wrong code exists. It has not been executed with this date."
+        "a": "Wrong. Testing does not replace other checks that a law asks for.",
+        "b": "Wrong. Testing lowers the risk. It cannot prove that no harm is possible.",
+        "c": "Wrong. The company stays responsible.",
+        "d": "Correct. Testing can be needed for contracts, laws or standards."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "17",
@@ -1428,41 +1428,41 @@
     {
       "id": "M2-Q28",
       "chapter": 4,
-      "section": "4.5.2",
-      "learningObjective": "FL-4.5.2",
+      "section": "4.4.1",
+      "learningObjective": "FL-4.4.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "Before the sprint starts, a team writes acceptance criteria for a story about refunds. Which statement about these criteria is correct?",
+      "question": "A team collects possible errors for a file upload: wrong type, 0 KB, lost connection, full disk. Then it designs a test for each item. What is this?",
       "options": [
         {
           "id": "a",
-          "text": "They replace the conversation about the user story"
+          "text": "Session-based testing"
         },
         {
           "id": "b",
-          "text": "They must be written in the form Given/When/Then"
+          "text": "A walkthrough"
         },
         {
           "id": "c",
-          "text": "They can describe positive and negative scenarios"
+          "text": "A fault attack"
         },
         {
           "id": "d",
-          "text": "They are written after the story has been accepted"
+          "text": "Equivalence partitioning"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Acceptance criteria define the scope of a story, create consensus, describe positive and negative scenarios, and are a basis for acceptance tests and planning.",
+      "explanation": "The list for fault attacks can be built from experience, defect and failure data, or common knowledge about why software fails.",
       "optionExplanations": {
-        "a": "Wrong. They are the result of the conversation.",
-        "b": "Wrong. The team can also use the rule-oriented format or its own clear format.",
-        "c": "Correct. They define what must happen, also in cases of errors.",
-        "d": "Wrong. The team needs them before, to decide if the story can be accepted."
+        "a": "Wrong. This uses time-boxed sessions and a charter.",
+        "b": "Wrong. This is a review that the author leads.",
+        "c": "Correct. It is a methodical way of error guessing, with a list of possible errors, defects and failures.",
+        "d": "Wrong. This divides data into groups that are treated in the same way."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": "45–46",
+      "syllabusPage": "43–44",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
@@ -1643,41 +1643,41 @@
     {
       "id": "M2-Q32",
       "chapter": 5,
-      "section": "5.2.3",
-      "learningObjective": "FL-5.2.3",
+      "section": "5.4.1",
+      "learningObjective": "FL-5.4.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A product risk analysis says: a wrong medicine dose is unlikely, but its impact is very high. How should this influence the testing?",
+      "question": "After an update, a team wants to go back to exactly the version of the app, the test cases and the test environment that it approved last month. What does the team need?",
       "options": [
         {
           "id": "a",
-          "text": "Use thorough techniques and a high coverage for the dose calculation"
+          "text": "An earlier baseline from configuration management"
         },
         {
           "id": "b",
-          "text": "Use the same coverage for each part of the product"
+          "text": "The test completion report of the last release"
         },
         {
           "id": "c",
-          "text": "Test the dose calculation last, because a problem is unlikely"
+          "text": "An exit criterion with the date of the update"
         },
         {
           "id": "d",
-          "text": "Leave out the dose calculation, because a problem is unlikely"
+          "text": "A risk register with the risks of last month"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "The results of the risk analysis influence the scope, the levels and types, the techniques and coverage, the effort and the order of the tests.",
+      "explanation": "Configuration management identifies, controls and tracks work products. An approved configuration item becomes a baseline, and it can only be changed through a formal process.",
       "optionExplanations": {
-        "a": "Correct. The risk level depends on both factors, and the impact is very high.",
-        "b": "Wrong. The results should influence the thoroughness and the scope.",
-        "c": "Wrong. High-risk areas should be tested early.",
-        "d": "Wrong. The impact is too high for this."
+        "a": "Correct. It is possible to return to an earlier baseline, for example to repeat earlier test results.",
+        "b": "Wrong. A report describes the results. It does not keep the versions of the items.",
+        "c": "Wrong. Exit criteria define when an activity is completed.",
+        "d": "Wrong. It lists risks, but it does not keep versions of the app."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": "52–53",
+      "syllabusPage": "56",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",

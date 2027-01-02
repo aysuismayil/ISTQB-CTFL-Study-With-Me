@@ -32,7 +32,11 @@ Score, pass or not, time used, open questions, result per chapter and per K-leve
 
 ## Learning objectives
 
-The three exams use 63 of the 64 learning objectives. FL-5.1.2 is missing: the real structure has only one K1 question for Chapter 05 in each exam, but there are four K1 objectives. The practice quiz of Chapter 05 covers FL-5.1.2.
+The official table (Exam Structures & Rules Tables v1.21, November 9, 2026, pp. 5–6) puts the 64 learning objectives in 29 groups. Each exam takes a fixed number of questions from each group. The groups are in `tests/fixtures/ctfl-exam-groups.json`, and the test TC-MOCK-016 checks all three exams.
+
+- **Required in each exam** (a group with one objective, or as many questions as objectives): FL-1.3.1, 1.5.2, 2.1.2, 2.1.3, 4.1.1, 4.2.1, 4.2.2, 4.2.3, 4.2.4, 4.5.3, 5.1.4, 5.1.5, 5.1.7, 5.4.1, 5.5.1, 6.1.1 and 6.2.1. All three exams have them.
+- **FL-5.1.2 is not required.** It is in one group with FL-5.1.6, FL-5.2.1 and FL-5.3.1, and an exam gets only one question from this group. Three exams can use three of the four objectives. The practice quiz of Chapter 05 covers FL-5.1.2.
+- The three exams together use 63 of the 64 objectives.
 
 ## Saving results
 

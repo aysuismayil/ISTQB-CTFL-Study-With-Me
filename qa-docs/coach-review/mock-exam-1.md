@@ -25,20 +25,20 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 ### M1-Q02 · priority A
 
-**FL-1.1.2 (K2)** Differentiate testing from debugging  
-**Syllabus v4.0.1:** section 1.1.2, page 16  
+**FL-1.5.1 (K2)** Give examples of the generic skills required for testing  
+**Syllabus v4.0.1:** section 1.5.1, page 21  
 **Why review:** New draft, not published
 
-**Question:** A test of a calendar fails. What happens in the typical order?
+**Question:** A tester has to tell a developer about a defect shortly before the release. Which behavior shows a good communication skill?
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Debugging finds and fixes the cause, and then confirmation testing checks the fix | Correct. Testing triggers the failure, debugging removes the cause, and testing checks the result. |
-| B | Debugging repeats the failed test, and then confirmation testing finds its cause | Wrong. Finding the cause is part of debugging. |
-| C | Regression testing finds the cause in the code, and then debugging checks the other features | Wrong. Regression testing looks for side effects after a change. |
-| D | Confirmation testing fixes the cause, and then debugging checks the fix | Wrong. The two activities are mixed up. |
+| ✅ A | She describes the facts and the effect in a neutral way | Correct. Constructive communication helps, because people may see bad news as criticism. |
+| B | She sends the report to the manager first, to have support | Wrong. This can damage the cooperation in the team. |
+| C | She explains what the developer should have done better | Wrong. This sounds like criticism of the person. |
+| D | She waits until after the release, to avoid a conflict | Wrong. The stakeholders need the information before the release. |
 
-**Main explanation:** Typical debugging steps are: reproduce the failure, find the cause (diagnosis) and fix it. After that, confirmation testing checks the fix, and regression testing looks for side effects.
+**Main explanation:** Testers are often the bearers of bad news. Information about defects should be communicated in a constructive way.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -46,20 +46,20 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 ### M1-Q03 · priority A
 
-**FL-1.2.1 (K2)** Exemplify why testing is necessary  
-**Syllabus v4.0.1:** section 1.2.1, page 17  
+**FL-1.4.4 (K2)** Explain the value of maintaining traceability  
+**Syllabus v4.0.1:** section 1.4.4, page 20  
 **Why review:** New draft, not published
 
-**Question:** A company must show an auditor that its medical app was tested as a law requires. How does testing contribute to success here?
+**Question:** All test cases of a travel app are linked to product risks. Some of the tests failed in the last run. What can the team see with the help of these links?
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | It helps the company to meet a legal requirement | Correct. Testing can be needed for contracts, laws or standards. |
-| B | It makes an independent review of the app unnecessary | Wrong. Testing does not replace other checks that a law asks for. |
-| C | It proves that patients can never be harmed by the app | Wrong. Testing lowers the risk. It cannot prove that no harm is possible. |
-| D | It moves the legal responsibility from the company to the testers | Wrong. The company stays responsible. |
+| ✅ A | Which risks are still open, and how high the residual risk is | Correct. Links between test results and risks help to evaluate the residual risk. |
+| B | Which person wrote the code that made the tests fail | Wrong. Traceability is about work products, not about blaming people. |
+| C | How much time the failed tests will need in the next run | Wrong. The links do not say anything about the time. |
+| D | Which defects the customers will find after the release | Wrong. Nobody can read future failures from these links. |
 
-**Main explanation:** Testing may be required to meet contractual or legal requirements, or to follow regulatory standards.
+**Main explanation:** Traceability between the test basis, the testware, the test results and the defects helps to evaluate coverage and residual risk, and to see the impact of changes.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -67,20 +67,20 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 ### M1-Q04 · priority A
 
-**FL-1.2.2 (K1)** Recall the relation between testing and quality assurance  
-**Syllabus v4.0.1:** section 1.2.2, page 17  
+**FL-1.5.2 (K1)** Recall the advantages of the whole team approach  
+**Syllabus v4.0.1:** section 1.5.2, page 22  
 **Why review:** New draft, not published
 
-**Question:** How are testing and quality assurance (QA) related?
+**Question:** Which of these is typical for the whole team approach?
 
 | | Option | Explanation |
 |---|---|---|
-| A | Testing prevents defects, and QA corrects them in the product | Wrong. Correcting the product is not the task of QA. |
-| B | Testing is done by testers, and QA is done by developers only | Wrong. QA is a responsibility of everyone in a project. |
-| ✅ C | Testing looks at the product, and QA looks at the processes behind it | Correct. Testing is a form of quality control. QA improves and checks how people work. |
-| D | Testing and QA are two names for the same group of activities | Wrong. They are different, although both help quality. |
+| A | The testers sit away from the developers, to stay independent | Wrong. The approach brings the roles together. High independence is a different goal. |
+| B | Each person does only the tasks that fit their job title | Wrong. Any team member with the needed skills can do any task. |
+| ✅ C | The team members share the same workspace, on site or virtual | Correct. Being together helps communication and interaction. |
+| D | The testers decide alone about the tools for test automation | Wrong. Testers and developers agree on the test automation approach together. |
 
-**Main explanation:** Quality control, for example testing, is product-oriented and corrective. Quality assurance is process-oriented and preventive.
+**Main explanation:** In the whole team approach, everyone is responsible for quality, and any team member with the needed knowledge and skills can do any task.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -121,16 +121,16 @@ D. Defect
 **Syllabus v4.0.1:** section 1.3, page 17  
 **Why review:** New draft, not published
 
-**Question:** A sales manager wants to write on the website: "All 900 tests passed. Our product has no defects." Which principle does this sentence ignore?
+**Question:** The regression tests of a team have been the same for two years. What should the team do, according to the principle "Tests wear out"?
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Testing shows the presence, not the absence of defects | Correct. Passed tests lower the chance that defects stay hidden, but they cannot prove that there are none. |
-| B | Defects cluster together, and a few components have most of them | Wrong. This is about where the defects are. |
-| C | Tests wear out when a team repeats them without changes | Wrong. This is about tests that find fewer new defects over time. |
-| D | Testing is context dependent, so each product needs its own approach | Wrong. This is about choosing a fitting test approach. |
+| ✅ A | Change some of the tests and the test data, and add new tests | Correct. The same tests find fewer and fewer new defects. |
+| B | Delete all the old tests, because they have no value anymore | Wrong. Repeated tests can still be useful, for example to find regression defects. |
+| C | Run the same tests less often, so that they stay effective for longer | Wrong. Tests do not become weak because of the number of runs. They need changes. |
+| D | Buy a new tool that runs the same tests faster than before | Wrong. The speed does not change what the tests can find. |
 
-**Main explanation:** Testing can show that defects are present in the test object, but it cannot prove that there are no defects.
+**Main explanation:** Repeated tests become less effective in finding new defects. To avoid this, existing tests and test data may need changes, and new tests may be needed.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 

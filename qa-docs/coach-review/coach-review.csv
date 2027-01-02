@@ -2071,30 +2071,30 @@ A) Wrong. This is a typical test objective.
 B) Wrong. This is a typical test objective.
 C) Correct. Testing looks at the product, not at the blame of a person.
 D) Wrong. This is a typical test objective.","","","a2fd7fcc9f"
-"M1-Q02","A","mock-1","FL-1.1.2","K2","1.1.2","16","New draft, not published","A test of a calendar fails. What happens in the typical order?","A) Debugging finds and fixes the cause, and then confirmation testing checks the fix
-B) Debugging repeats the failed test, and then confirmation testing finds its cause
-C) Regression testing finds the cause in the code, and then debugging checks the other features
-D) Confirmation testing fixes the cause, and then debugging checks the fix","A","Typical debugging steps are: reproduce the failure, find the cause (diagnosis) and fix it. After that, confirmation testing checks the fix, and regression testing looks for side effects.
-A) Correct. Testing triggers the failure, debugging removes the cause, and testing checks the result.
-B) Wrong. Finding the cause is part of debugging.
-C) Wrong. Regression testing looks for side effects after a change.
-D) Wrong. The two activities are mixed up.","","","60421daa62"
-"M1-Q03","A","mock-1","FL-1.2.1","K2","1.2.1","17","New draft, not published","A company must show an auditor that its medical app was tested as a law requires. How does testing contribute to success here?","A) It helps the company to meet a legal requirement
-B) It makes an independent review of the app unnecessary
-C) It proves that patients can never be harmed by the app
-D) It moves the legal responsibility from the company to the testers","A","Testing may be required to meet contractual or legal requirements, or to follow regulatory standards.
-A) Correct. Testing can be needed for contracts, laws or standards.
-B) Wrong. Testing does not replace other checks that a law asks for.
-C) Wrong. Testing lowers the risk. It cannot prove that no harm is possible.
-D) Wrong. The company stays responsible.","","","93abddeb40"
-"M1-Q04","A","mock-1","FL-1.2.2","K1","1.2.2","17","New draft, not published","How are testing and quality assurance (QA) related?","A) Testing prevents defects, and QA corrects them in the product
-B) Testing is done by testers, and QA is done by developers only
-C) Testing looks at the product, and QA looks at the processes behind it
-D) Testing and QA are two names for the same group of activities","C","Quality control, for example testing, is product-oriented and corrective. Quality assurance is process-oriented and preventive.
-A) Wrong. Correcting the product is not the task of QA.
-B) Wrong. QA is a responsibility of everyone in a project.
-C) Correct. Testing is a form of quality control. QA improves and checks how people work.
-D) Wrong. They are different, although both help quality.","","","6d3416eac5"
+"M1-Q02","A","mock-1","FL-1.5.1","K2","1.5.1","21","New draft, not published","A tester has to tell a developer about a defect shortly before the release. Which behavior shows a good communication skill?","A) She describes the facts and the effect in a neutral way
+B) She sends the report to the manager first, to have support
+C) She explains what the developer should have done better
+D) She waits until after the release, to avoid a conflict","A","Testers are often the bearers of bad news. Information about defects should be communicated in a constructive way.
+A) Correct. Constructive communication helps, because people may see bad news as criticism.
+B) Wrong. This can damage the cooperation in the team.
+C) Wrong. This sounds like criticism of the person.
+D) Wrong. The stakeholders need the information before the release.","","","b7ade369a4"
+"M1-Q03","A","mock-1","FL-1.4.4","K2","1.4.4","20","New draft, not published","All test cases of a travel app are linked to product risks. Some of the tests failed in the last run. What can the team see with the help of these links?","A) Which risks are still open, and how high the residual risk is
+B) Which person wrote the code that made the tests fail
+C) How much time the failed tests will need in the next run
+D) Which defects the customers will find after the release","A","Traceability between the test basis, the testware, the test results and the defects helps to evaluate coverage and residual risk, and to see the impact of changes.
+A) Correct. Links between test results and risks help to evaluate the residual risk.
+B) Wrong. Traceability is about work products, not about blaming people.
+C) Wrong. The links do not say anything about the time.
+D) Wrong. Nobody can read future failures from these links.","","","f84d71d935"
+"M1-Q04","A","mock-1","FL-1.5.2","K1","1.5.2","22","New draft, not published","Which of these is typical for the whole team approach?","A) The testers sit away from the developers, to stay independent
+B) Each person does only the tasks that fit their job title
+C) The team members share the same workspace, on site or virtual
+D) The testers decide alone about the tools for test automation","C","In the whole team approach, everyone is responsible for quality, and any team member with the needed knowledge and skills can do any task.
+A) Wrong. The approach brings the roles together. High independence is a different goal.
+B) Wrong. Any team member with the needed skills can do any task.
+C) Correct. Being together helps communication and interaction.
+D) Wrong. Testers and developers agree on the test automation approach together.","","","7d3a524b72"
 "M1-Q05","A","mock-1","FL-1.2.3","K2","1.2.3","17","New draft, not published","Match each situation (1–4) with a term (A–D).
 1. A tired analyst writes ""12 months"" instead of ""12 weeks""
 2. The requirement contains the wrong time
@@ -2111,14 +2111,14 @@ A) Correct. A person makes an error, it puts a defect into a work product, and t
 B) Wrong. The mistake of a person is the error (1). The wrong text is the defect (2).
 C) Wrong. The wrong text is a defect (2). What the user sees is a failure (3).
 D) Wrong. The long hours are the deeper reason (4). The mistake itself is the error (1).","","","e850d5f528"
-"M1-Q06","A","mock-1","FL-1.3.1","K2","1.3","17","New draft, not published","A sales manager wants to write on the website: ""All 900 tests passed. Our product has no defects."" Which principle does this sentence ignore?","A) Testing shows the presence, not the absence of defects
-B) Defects cluster together, and a few components have most of them
-C) Tests wear out when a team repeats them without changes
-D) Testing is context dependent, so each product needs its own approach","A","Testing can show that defects are present in the test object, but it cannot prove that there are no defects.
-A) Correct. Passed tests lower the chance that defects stay hidden, but they cannot prove that there are none.
-B) Wrong. This is about where the defects are.
-C) Wrong. This is about tests that find fewer new defects over time.
-D) Wrong. This is about choosing a fitting test approach.","","","1e795217d5"
+"M1-Q06","A","mock-1","FL-1.3.1","K2","1.3","17","New draft, not published","The regression tests of a team have been the same for two years. What should the team do, according to the principle ""Tests wear out""?","A) Change some of the tests and the test data, and add new tests
+B) Delete all the old tests, because they have no value anymore
+C) Run the same tests less often, so that they stay effective for longer
+D) Buy a new tool that runs the same tests faster than before","A","Repeated tests become less effective in finding new defects. To avoid this, existing tests and test data may need changes, and new tests may be needed.
+A) Correct. The same tests find fewer and fewer new defects.
+B) Wrong. Repeated tests can still be useful, for example to find regression defects.
+C) Wrong. Tests do not become weak because of the number of runs. They need changes.
+D) Wrong. The speed does not change what the tests can find.","","","497482d287"
 "M1-Q07","A","mock-1","FL-1.4.1","K2","1.4.1","19","New draft, not published","On Tuesday, a tester does four tasks for a chat app. Which one belongs to test EXECUTION?","A) Installing the test environment and checking it
 B) Comparing the actual results with the expected results
 C) Giving each test condition a priority
@@ -2489,14 +2489,14 @@ A) Correct. This improves communication and the cooperation in the team.
 B) Wrong. The approach needs close contact.
 C) Wrong. The whole team is responsible for quality.
 D) Wrong. Testers and developers choose the approach together with the team.","","","c5ffbccefb"
-"M2-Q03","A","mock-2","FL-1.2.3","K2","1.2.3","17","New draft, not published","A developer forgets to handle leap years. The code has been live for a year, and nobody has used the date February 29. Which statement is correct?","A) There is a failure, but no defect yet
-B) There is no defect, because the software works for users
-C) There is no error, because no user has noticed a problem
-D) There is a defect, but no failure yet","D","A defect in the code can stay hidden. A failure happens only when the code with the defect is executed under certain conditions.
-A) Wrong. The defect is already in the code. Nobody has seen wrong behavior.
-B) Wrong. The defect exists although it is hidden.
-C) Wrong. The developer made an error when writing the code.
-D) Correct. The wrong code exists. It has not been executed with this date.","","","a5215e48f3"
+"M2-Q03","A","mock-2","FL-1.2.1","K2","1.2.1","17","New draft, not published","A company must show an auditor that its medical app was tested as a law requires. How does testing contribute to success here?","A) It makes an independent review of the app unnecessary
+B) It proves that patients can never be harmed by the app
+C) It moves the legal responsibility from the company to the testers
+D) It helps the company to meet a legal requirement","D","Testing may be required to meet contractual or legal requirements, or to follow regulatory standards.
+A) Wrong. Testing does not replace other checks that a law asks for.
+B) Wrong. Testing lowers the risk. It cannot prove that no harm is possible.
+C) Wrong. The company stays responsible.
+D) Correct. Testing can be needed for contracts, laws or standards.","","","7f26022a39"
 "M2-Q04","A","mock-2","FL-1.3.1","K2","1.3","17","New draft, not published","Of the 80 defects in a shop, 60 are in the discount module. The team plans more tests for this module. Which principle supports this decision?","A) Exhaustive testing is impossible
 B) Defects cluster together
 C) Absence-of-defects fallacy
@@ -2747,14 +2747,14 @@ A) Wrong. Test scripts come later. The conversation comes first.
 B) Wrong. This is not the task of the testers.
 C) Wrong. Writing together is the idea of this approach.
 D) Correct. Together they reach a shared vision of what will be delivered.","","","f7ff875dab"
-"M2-Q28","A","mock-2","FL-4.5.2","K2","4.5.2","45–46","New draft, not published","Before the sprint starts, a team writes acceptance criteria for a story about refunds. Which statement about these criteria is correct?","A) They replace the conversation about the user story
-B) They must be written in the form Given/When/Then
-C) They can describe positive and negative scenarios
-D) They are written after the story has been accepted","C","Acceptance criteria define the scope of a story, create consensus, describe positive and negative scenarios, and are a basis for acceptance tests and planning.
-A) Wrong. They are the result of the conversation.
-B) Wrong. The team can also use the rule-oriented format or its own clear format.
-C) Correct. They define what must happen, also in cases of errors.
-D) Wrong. The team needs them before, to decide if the story can be accepted.","","","9d078d2c56"
+"M2-Q28","A","mock-2","FL-4.4.1","K2","4.4.1","43–44","New draft, not published","A team collects possible errors for a file upload: wrong type, 0 KB, lost connection, full disk. Then it designs a test for each item. What is this?","A) Session-based testing
+B) A walkthrough
+C) A fault attack
+D) Equivalence partitioning","C","The list for fault attacks can be built from experience, defect and failure data, or common knowledge about why software fails.
+A) Wrong. This uses time-boxed sessions and a charter.
+B) Wrong. This is a review that the author leads.
+C) Correct. It is a methodical way of error guessing, with a list of possible errors, defects and failures.
+D) Wrong. This divides data into groups that are treated in the same way.","","","f665d5daf9"
 "M2-Q29","A","mock-2","FL-4.5.3","K3","4.5.3","46","New draft, not published","A team uses ATDD for the story in the table. It already has these tests: book a third class this week, book a full class, cancel 5 hours before the start. Which test should it add to check the limit in AC1 with a negative example?
 
 Story: As a member, I want to book gym classes, so that I can plan my week
@@ -2788,14 +2788,14 @@ A) Correct. This is why entry criteria are defined.
 B) Wrong. Without data and environment, it is harder to reach them.
 C) Wrong. They belong to the conditions for the start.
 D) Wrong. Missing data does not change the type of testing.","","","35b33fc799"
-"M2-Q32","A","mock-2","FL-5.2.3","K2","5.2.3","52–53","New draft, not published","A product risk analysis says: a wrong medicine dose is unlikely, but its impact is very high. How should this influence the testing?","A) Use thorough techniques and a high coverage for the dose calculation
-B) Use the same coverage for each part of the product
-C) Test the dose calculation last, because a problem is unlikely
-D) Leave out the dose calculation, because a problem is unlikely","A","The results of the risk analysis influence the scope, the levels and types, the techniques and coverage, the effort and the order of the tests.
-A) Correct. The risk level depends on both factors, and the impact is very high.
-B) Wrong. The results should influence the thoroughness and the scope.
-C) Wrong. High-risk areas should be tested early.
-D) Wrong. The impact is too high for this.","","","d8161840a2"
+"M2-Q32","A","mock-2","FL-5.4.1","K2","5.4.1","56","New draft, not published","After an update, a team wants to go back to exactly the version of the app, the test cases and the test environment that it approved last month. What does the team need?","A) An earlier baseline from configuration management
+B) The test completion report of the last release
+C) An exit criterion with the date of the update
+D) A risk register with the risks of last month","A","Configuration management identifies, controls and tracks work products. An approved configuration item becomes a baseline, and it can only be changed through a formal process.
+A) Correct. It is possible to return to an earlier baseline, for example to repeat earlier test results.
+B) Wrong. A report describes the results. It does not keep the versions of the items.
+C) Wrong. Exit criteria define when an activity is completed.
+D) Wrong. It lists risks, but it does not keep versions of the app.","","","cb7a171cba"
 "M2-Q33","A","mock-2","FL-5.2.4","K2","5.2.4","53","New draft, not published","A new payment service has a high risk of wrong amounts. Which TWO actions are risk MITIGATION by testing? Select TWO options.","A) Prepare a plan to switch back to the old service
 B) Ask an independent team to test the calculation of the amounts
 C) Buy insurance that pays for wrong amounts
@@ -2909,14 +2909,14 @@ A) Wrong. This is part of testing and defect management.
 B) Wrong. This is test execution.
 C) Correct. Debugging means finding, analyzing and fixing the cause.
 D) Wrong. This is confirmation testing.","","","3b964509c5"
-"M3-Q04","A","mock-3","FL-1.2.1","K2","1.2.1","17","New draft, not published","A start-up has little money for testing. A tester reviews the sign-up story and finds a missing rule for users under 18. How does this contribute to success?","A) The product is now free of defects, so the release can be earlier
-B) The developers do not need to test their components anymore
-C) The start-up has now fulfilled all the laws about young users
-D) The problem is removed before money is spent on building the wrong feature","D","Testing provides a cost-effective means of detecting defects. These can then be removed, so testing contributes indirectly to a higher quality.
-A) Wrong. One found problem does not mean that there are no others.
-B) Wrong. Component testing is still needed.
-C) Wrong. One rule in a story does not prove this.
-D) Correct. Testing finds defects at a reasonable cost, and early fixes are cheap.","","","9db0cdcf9b"
+"M3-Q04","A","mock-3","FL-1.3.1","K2","1.3","17","New draft, not published","A team wants to follow the principle ""Early testing saves time and money"". Which decision fits BEST?","A) Write the test cases when all the code is finished
+B) Start dynamic tests only when every document is approved
+C) Run the whole regression suite on the last day
+D) Review the requirements before the design starts","D","Static testing and dynamic testing should both start as early as possible.
+A) Wrong. This starts the test work late. Test design can begin earlier.
+B) Wrong. This delays the tests. Static and dynamic testing should start as early as possible.
+C) Wrong. This is at the end of the work, so a fix is expensive.
+D) Correct. Defects that are removed early do not cause more defects in later work products.","","","4c753badc4"
 "M3-Q05","A","mock-3","FL-1.4.1","K2","1.4.1","19","New draft, not published","A tester reads the story ""Change my address"" and writes: ""To test: valid address, missing postal code, address in another country"". Which activity is this?","A) Test analysis
 B) Test implementation
 C) Test design
@@ -2933,14 +2933,14 @@ A) Wrong. It is created during test design.
 B) Wrong. It is created during test planning.
 C) Correct. It is created while the tests run.
 D) Wrong. It is created during test implementation.","","","cafc0caee3"
-"M3-Q07","A","mock-3","FL-1.5.1","K2","1.5.1","21","New draft, not published","A tester has to tell a developer about a defect shortly before the release. Which behavior shows a good communication skill?","A) She sends the report to the manager first, to have support
-B) She explains what the developer should have done better
-C) She waits until after the release, to avoid a conflict
-D) She describes the facts and the effect in a neutral way","D","Testers are often the bearers of bad news. Information about defects should be communicated in a constructive way.
-A) Wrong. This can damage the cooperation in the team.
-B) Wrong. This sounds like criticism of the person.
-C) Wrong. The stakeholders need the information before the release.
-D) Correct. Constructive communication helps, because people may see bad news as criticism.","","","ffb1ffd762"
+"M3-Q07","A","mock-3","FL-1.4.5","K2","1.4.5","21","New draft, not published","An Agile team has no test manager of its own. What happens with the tasks of the test management role?","A) They are not needed, because Agile teams work without a plan
+B) They go to the developers, because testers only run the tests
+C) They wait until the company has found a person for the role
+D) The team can do some of them, and others can be done outside the team","D","The way the test management role is carried out depends on the context. In Agile software development, the team may handle some of the tasks.
+A) Wrong. Agile teams plan too, for example for each iteration.
+B) Wrong. The roles do not depend on the job title, and testers do more than running tests.
+C) Wrong. The tasks are needed now, and the team can take them over.
+D) Correct. Tasks for several teams or the whole organization may be done by test managers outside the team.","","","55023f3997"
 "M3-Q08","A","mock-3","FL-1.5.3","K2","1.5.3","22–23","New draft, not published","The testers of a company work in a separate department. The developers say: ""We do not need to check our code, the testers will find everything."" Which drawback of independent testing is this?","A) The developers lose the feeling of responsibility for quality
 B) The developers find the same defects as the testers
 C) The testers cannot question the assumptions in the code
@@ -2965,14 +2965,14 @@ A) Correct. Often the form Given/When/Then is used.
 B) Wrong. BDD writes the behavior before the code.
 C) Wrong. This is not a test-first approach.
 D) Wrong. This is closer to TDD.","","","28dee90653"
-"M3-Q11","A","mock-3","FL-2.1.4","K2","2.1.4","26–27","New draft, not published","Which of these is a CHALLENGE of DevOps, from a testing point of view?","A) The feedback about the code quality comes too fast
-B) The automated tests need resources, and they must be maintained
-C) The test environments become more stable
-D) The risk of regression defects becomes higher with automated tests","B","Other challenges: the delivery pipeline must be defined, and the CI/CD tools must be introduced and maintained.
-A) Wrong. Fast feedback is a benefit.
-B) Correct. Test automation needs effort to build and to keep.
-C) Wrong. This is a benefit of automated processes.
-D) Wrong. Automated regression tests lower this risk.","","","f786667ff5"
+"M3-Q11","A","mock-3","FL-2.1.6","K2","2.1.6","28","New draft, not published","A team has no retrospectives, because it ""needs the time for testing"". Which benefit for the testing does it miss?","A) A formal approval of the next release by the customer
+B) Ideas that make the next tests more effective and efficient
+C) A replacement for the regression tests of the next release
+D) A list of the people who have caused the most defects","B","Benefits of retrospectives for testing include more effective and efficient tests, better testware, team learning, a better test basis and better cooperation.
+A) Wrong. A retrospective does not approve a release.
+B) Correct. The team learns from its work and can use process improvements.
+C) Wrong. Regression tests are still needed.
+D) Wrong. A retrospective looks for improvements, not for guilty people.","","","8e98e75937"
 "M3-Q12","A","mock-3","FL-2.1.5","K2","2.1.5","27","New draft, not published","A team wants to apply shift left. Which statement is correct?","A) It can need more effort at the beginning, but it can save effort later
 B) It means that developers do the work of the testers
 C) It works only if the whole test set is automated
@@ -3123,14 +3123,14 @@ A) Wrong. Both have executed all statements.
 B) Wrong. No coverage can guarantee this.
 C) Wrong. A false branch without statements could be missing.
 D) Correct. Branch coverage subsumes statement coverage.","","","b0c4124b57"
-"M3-Q25","A","mock-3","FL-4.4.1","K2","4.4.1","43–44","New draft, not published","A team collects possible errors for a file upload: wrong type, 0 KB, lost connection, full disk. Then it designs a test for each item. What is this?","A) Session-based testing
-B) A fault attack
-C) A walkthrough
-D) Equivalence partitioning","B","The list for fault attacks can be built from experience, defect and failure data, or common knowledge about why software fails.
-A) Wrong. This uses time-boxed sessions and a charter.
-B) Correct. It is a methodical way of error guessing, with a list of possible errors, defects and failures.
-C) Wrong. This is a review that the author leads.
-D) Wrong. This divides data into groups that are treated in the same way.","","","9a2ba97a0a"
+"M3-Q25","A","mock-3","FL-4.1.1","K2","4.1.1","39","New draft, not published","A team gets an old travel app without any documents, and it has no access to the code. One tester has tested similar apps for years. Which test techniques can she use at once?","A) White-box techniques, because they do not need the code
+B) Experience-based techniques, because they use what testers know
+C) Black-box techniques, because they show the structure of the code
+D) No techniques, because each one needs a written specification","B","Experience-based test techniques use the knowledge and experience of testers. How well they work depends on the skills of the tester.
+A) Wrong. White-box techniques are based on the internal structure, so they need it.
+B) Correct. The knowledge and experience of the tester are the basis for the tests.
+C) Wrong. Black-box techniques are based on the specified behavior, not on the structure.
+D) Wrong. Experience-based techniques can be used without a written specification.","","","d058338879"
 "M3-Q26","A","mock-3","FL-4.4.2","K2","4.4.2","44","New draft, not published","A new team member asks how exploratory testing differs from tests with a script. What is typical for exploratory testing?","A) Each step and expected result is written down before the test
 B) The tests are created from the structure of the code
 C) The same steps are repeated in each session for comparison
@@ -3190,22 +3190,22 @@ B) Wrong. This is a typical entry criterion.
 C) Wrong. This is a typical entry criterion for test execution.
 D) Wrong. This is needed before the testing starts.
 E) Correct. This is a typical measure for the end of a test level.","","","aba0f751fb"
-"M3-Q32","A","mock-3","FL-5.2.2","K2","5.2.2","52","New draft, not published","A team builds an online exam system. Which one is a PROJECT risk?","A) The timer may stop too early for some students
-B) The page may be too slow when 2,000 students start at once
-C) The two testers also work for another project, which may need them longer
-D) The results of a student may be visible to other students","C","Project risks are related to the management and control of the project. Product risks are related to the quality characteristics of the product.
-A) Wrong. This is about the quality of the product.
-B) Wrong. This is a performance problem of the product.
-C) Correct. Staff shortage is a people issue in the project.
-D) Wrong. This is a security problem of the product.","","","215e9db17a"
-"M3-Q33","A","mock-3","FL-5.2.4","K2","5.2.4","53","New draft, not published","A team knows that an old printer model may print the logo in the wrong color. Only three customers use it. The team decides to do nothing and writes the decision down. Which response to the risk is this?","A) Risk acceptance
-B) Risk mitigation
-C) Risk transfer
-D) Contingency plan","A","Possible responses to a risk are mitigation by testing, acceptance, transfer and a contingency plan.
-A) Correct. The team knows the risk and lives with it.
-B) Wrong. The team would do something to lower the risk.
-C) Wrong. Another party would carry the risk.
-D) Wrong. The team would prepare actions for the case that the risk happens.","","","8034d2c4f4"
+"M3-Q32","A","mock-3","FL-5.1.7","K2","5.1.7","51","New draft, not published","A team measures the response time of its app with a tool and looks for security problems. Which testing quadrant do these tests belong to?","A) Q1
+B) Q2
+C) Q3
+D) Q4","D","Q4 contains smoke tests and non-functional tests, except usability tests. They are often automated.
+A) Wrong. Technology facing, but it supports the team, for example component tests.
+B) Wrong. Business facing and supports the team, for example tests of user stories.
+C) Wrong. Business facing and critiques the product, for example usability tests.
+D) Correct. Technology facing, and the tests critique the product. Most non-functional tests are here.","","","2431e4a6e3"
+"M3-Q33","A","mock-3","FL-5.2.3","K2","5.2.3","52–53","New draft, not published","A product risk analysis says: a wrong medicine dose is unlikely, but its impact is very high. How should this influence the testing?","A) Use thorough techniques and a high coverage for the dose calculation
+B) Use the same coverage for each part of the product
+C) Test the dose calculation last, because a problem is unlikely
+D) Leave out the dose calculation, because a problem is unlikely","A","The results of the risk analysis influence the scope, the levels and types, the techniques and coverage, the effort and the order of the tests.
+A) Correct. The risk level depends on both factors, and the impact is very high.
+B) Wrong. The results should influence the thoroughness and the scope.
+C) Wrong. High-risk areas should be tested early.
+D) Wrong. The impact is too high for this.","","","7ae23daeda"
 "M3-Q34","A","mock-3","FL-5.3.2","K2","5.3.2","54–55","New draft, not published","Two reports are on the table. Report 1 was written on Friday and lists this week's progress, one problem with the environment and the plan for next week. Report 2 was written after system testing and lists the remaining risks and the lessons learned. Which statement is correct?","A) Both are test completion reports, because both describe results
 B) Report 1 is a test completion report, and Report 2 is a test progress report
 C) Both are test progress reports, because both contain risks

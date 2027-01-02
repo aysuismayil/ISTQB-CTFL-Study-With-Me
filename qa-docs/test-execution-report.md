@@ -4,7 +4,20 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 14 — 2027-01-01 (current) — release candidate: six chapters and three mock exams
+## Run 15 — 2027-01-01 (current) — official exam rules and the live site
+
+| # | Check | Result |
+|---|---|---|
+| 1 | Newest official documents on the ISTQB page | Syllabus v4.0.1, Exam Structures and Rules v1.2, Tables v1.21 |
+| 2 | Mock exams compared with the groups of learning objectives in Tables v1.21 | **Failed.** The numbers per chapter and K-level were right, but 18 group rules were not met. Missing required objectives: FL-1.5.2 in Mock Exam 1, FL-5.4.1 in Mock Exam 2, FL-1.3.1, FL-4.1.1 and FL-5.1.7 in Mock Exam 3 |
+| 3 | Correction: 13 questions replaced or moved to another exam. The other 107 did not change | All 29 groups are right in all three exams. The new test TC-MOCK-016 checks this |
+| 4 | FL-5.1.2 | Not required in each exam, see the [mock exam plan](mock-exam-plan.md) |
+| 5 | M1-Q06 was too close to CH01-Q023 | Replaced |
+| 6 | Pull request #24 on the live site | The slow page does not replace the next page. Older progress and sync still work in a real account |
+
+**Why Run 14 missed it:** the test checked only the numbers per chapter and K-level.
+
+## Run 14 — 2027-01-01 — release candidate: six chapters and three mock exams
 
 **Scope:** draft branch only. Nothing in this run is published.
 

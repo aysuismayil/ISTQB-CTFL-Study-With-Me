@@ -46,20 +46,20 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 ### M2-Q03 · priority A
 
-**FL-1.2.3 (K2)** Distinguish between root cause, error, defect, and failure  
-**Syllabus v4.0.1:** section 1.2.3, page 17  
+**FL-1.2.1 (K2)** Exemplify why testing is necessary  
+**Syllabus v4.0.1:** section 1.2.1, page 17  
 **Why review:** New draft, not published
 
-**Question:** A developer forgets to handle leap years. The code has been live for a year, and nobody has used the date February 29. Which statement is correct?
+**Question:** A company must show an auditor that its medical app was tested as a law requires. How does testing contribute to success here?
 
 | | Option | Explanation |
 |---|---|---|
-| A | There is a failure, but no defect yet | Wrong. The defect is already in the code. Nobody has seen wrong behavior. |
-| B | There is no defect, because the software works for users | Wrong. The defect exists although it is hidden. |
-| C | There is no error, because no user has noticed a problem | Wrong. The developer made an error when writing the code. |
-| ✅ D | There is a defect, but no failure yet | Correct. The wrong code exists. It has not been executed with this date. |
+| A | It makes an independent review of the app unnecessary | Wrong. Testing does not replace other checks that a law asks for. |
+| B | It proves that patients can never be harmed by the app | Wrong. Testing lowers the risk. It cannot prove that no harm is possible. |
+| C | It moves the legal responsibility from the company to the testers | Wrong. The company stays responsible. |
+| ✅ D | It helps the company to meet a legal requirement | Correct. Testing can be needed for contracts, laws or standards. |
 
-**Main explanation:** A defect in the code can stay hidden. A failure happens only when the code with the defect is executed under certain conditions.
+**Main explanation:** Testing may be required to meet contractual or legal requirements, or to follow regulatory standards.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -648,20 +648,20 @@ Calculation: 2 ÷ 4 × 100 = 50
 
 ### M2-Q28 · priority A
 
-**FL-4.5.2 (K2)** Classify the different options for writing acceptance criteria  
-**Syllabus v4.0.1:** section 4.5.2, page 45–46  
+**FL-4.4.1 (K2)** Explain error guessing  
+**Syllabus v4.0.1:** section 4.4.1, page 43–44  
 **Why review:** New draft, not published
 
-**Question:** Before the sprint starts, a team writes acceptance criteria for a story about refunds. Which statement about these criteria is correct?
+**Question:** A team collects possible errors for a file upload: wrong type, 0 KB, lost connection, full disk. Then it designs a test for each item. What is this?
 
 | | Option | Explanation |
 |---|---|---|
-| A | They replace the conversation about the user story | Wrong. They are the result of the conversation. |
-| B | They must be written in the form Given/When/Then | Wrong. The team can also use the rule-oriented format or its own clear format. |
-| ✅ C | They can describe positive and negative scenarios | Correct. They define what must happen, also in cases of errors. |
-| D | They are written after the story has been accepted | Wrong. The team needs them before, to decide if the story can be accepted. |
+| A | Session-based testing | Wrong. This uses time-boxed sessions and a charter. |
+| B | A walkthrough | Wrong. This is a review that the author leads. |
+| ✅ C | A fault attack | Correct. It is a methodical way of error guessing, with a list of possible errors, defects and failures. |
+| D | Equivalence partitioning | Wrong. This divides data into groups that are treated in the same way. |
 
-**Main explanation:** Acceptance criteria define the scope of a story, create consensus, describe positive and negative scenarios, and are a basis for acceptance tests and planning.
+**Main explanation:** The list for fault attacks can be built from experience, defect and failure data, or common knowledge about why software fails.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -746,20 +746,20 @@ Calculation: 2 ÷ 4 × 100 = 50
 
 ### M2-Q32 · priority A
 
-**FL-5.2.3 (K2)** Explain how product risk analysis may influence thoroughness and test scope  
-**Syllabus v4.0.1:** section 5.2.3, page 52–53  
+**FL-5.4.1 (K2)** Summarize how configuration management supports testing  
+**Syllabus v4.0.1:** section 5.4.1, page 56  
 **Why review:** New draft, not published
 
-**Question:** A product risk analysis says: a wrong medicine dose is unlikely, but its impact is very high. How should this influence the testing?
+**Question:** After an update, a team wants to go back to exactly the version of the app, the test cases and the test environment that it approved last month. What does the team need?
 
 | | Option | Explanation |
 |---|---|---|
-| ✅ A | Use thorough techniques and a high coverage for the dose calculation | Correct. The risk level depends on both factors, and the impact is very high. |
-| B | Use the same coverage for each part of the product | Wrong. The results should influence the thoroughness and the scope. |
-| C | Test the dose calculation last, because a problem is unlikely | Wrong. High-risk areas should be tested early. |
-| D | Leave out the dose calculation, because a problem is unlikely | Wrong. The impact is too high for this. |
+| ✅ A | An earlier baseline from configuration management | Correct. It is possible to return to an earlier baseline, for example to repeat earlier test results. |
+| B | The test completion report of the last release | Wrong. A report describes the results. It does not keep the versions of the items. |
+| C | An exit criterion with the date of the update | Wrong. Exit criteria define when an activity is completed. |
+| D | A risk register with the risks of last month | Wrong. It lists risks, but it does not keep versions of the app. |
 
-**Main explanation:** The results of the risk analysis influence the scope, the levels and types, the techniques and coverage, the effort and the order of the tests.
+**Main explanation:** Configuration management identifies, controls and tracks work products. An approved configuration item becomes a baseline, and it can only be changed through a formal process.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 

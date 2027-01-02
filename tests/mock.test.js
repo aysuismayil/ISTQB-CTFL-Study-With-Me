@@ -48,3 +48,17 @@ test('TC-MOCK-004 practice questions cover all 64 learning objectives', () => {
   assert.strictEqual(codes.length, 64);
   codes.forEach((c) => assert.ok(practice.filter((q) => q.learningObjective === c).length >= 2, c));
 });
+
+test('TC-MOCK-016 each mock exam follows the official groups of learning objectives', () => {
+  const { groups } = require('./fixtures/ctfl-exam-groups.json');
+  const codes = groups.flatMap((g) => g[1]);
+  assert.deepStrictEqual(codes.map((c) => 'FL-' + c).sort(), syllabus.chapters.flatMap((c) => c.learningObjectives.map((l) => l.code)).sort(), 'every learning objective is in one group');
+  assert.strictEqual(groups.reduce((n, g) => n + g[0], 0), 40);
+  exams.forEach(({ id, questions }) => groups.forEach(([count, los]) => {
+    const found = questions.map((q) => q.learningObjective.slice(3)).filter((c) => los.includes(c));
+    assert.strictEqual(found.length, count, id + ': group ' + los.join(', ') + ' has ' + found.join(', '));
+  }));
+  // Three exams can use only three of the four objectives in this group, all others are used
+  const used = new Set(exams.flatMap((e) => e.questions.map((q) => q.learningObjective.slice(3))));
+  assert.deepStrictEqual(codes.filter((c) => !used.has(c)), ['5.1.2']);
+});

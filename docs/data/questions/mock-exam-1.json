@@ -52,41 +52,41 @@
     {
       "id": "M1-Q02",
       "chapter": 1,
-      "section": "1.1.2",
-      "learningObjective": "FL-1.1.2",
+      "section": "1.5.1",
+      "learningObjective": "FL-1.5.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A test of a calendar fails. What happens in the typical order?",
+      "question": "A tester has to tell a developer about a defect shortly before the release. Which behavior shows a good communication skill?",
       "options": [
         {
           "id": "a",
-          "text": "Debugging finds and fixes the cause, and then confirmation testing checks the fix"
+          "text": "She describes the facts and the effect in a neutral way"
         },
         {
           "id": "b",
-          "text": "Debugging repeats the failed test, and then confirmation testing finds its cause"
+          "text": "She sends the report to the manager first, to have support"
         },
         {
           "id": "c",
-          "text": "Regression testing finds the cause in the code, and then debugging checks the other features"
+          "text": "She explains what the developer should have done better"
         },
         {
           "id": "d",
-          "text": "Confirmation testing fixes the cause, and then debugging checks the fix"
+          "text": "She waits until after the release, to avoid a conflict"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Typical debugging steps are: reproduce the failure, find the cause (diagnosis) and fix it. After that, confirmation testing checks the fix, and regression testing looks for side effects.",
+      "explanation": "Testers are often the bearers of bad news. Information about defects should be communicated in a constructive way.",
       "optionExplanations": {
-        "a": "Correct. Testing triggers the failure, debugging removes the cause, and testing checks the result.",
-        "b": "Wrong. Finding the cause is part of debugging.",
-        "c": "Wrong. Regression testing looks for side effects after a change.",
-        "d": "Wrong. The two activities are mixed up."
+        "a": "Correct. Constructive communication helps, because people may see bad news as criticism.",
+        "b": "Wrong. This can damage the cooperation in the team.",
+        "c": "Wrong. This sounds like criticism of the person.",
+        "d": "Wrong. The stakeholders need the information before the release."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": "16",
+      "syllabusPage": "21",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
@@ -99,41 +99,41 @@
     {
       "id": "M1-Q03",
       "chapter": 1,
-      "section": "1.2.1",
-      "learningObjective": "FL-1.2.1",
+      "section": "1.4.4",
+      "learningObjective": "FL-1.4.4",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A company must show an auditor that its medical app was tested as a law requires. How does testing contribute to success here?",
+      "question": "All test cases of a travel app are linked to product risks. Some of the tests failed in the last run. What can the team see with the help of these links?",
       "options": [
         {
           "id": "a",
-          "text": "It helps the company to meet a legal requirement"
+          "text": "Which risks are still open, and how high the residual risk is"
         },
         {
           "id": "b",
-          "text": "It makes an independent review of the app unnecessary"
+          "text": "Which person wrote the code that made the tests fail"
         },
         {
           "id": "c",
-          "text": "It proves that patients can never be harmed by the app"
+          "text": "How much time the failed tests will need in the next run"
         },
         {
           "id": "d",
-          "text": "It moves the legal responsibility from the company to the testers"
+          "text": "Which defects the customers will find after the release"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Testing may be required to meet contractual or legal requirements, or to follow regulatory standards.",
+      "explanation": "Traceability between the test basis, the testware, the test results and the defects helps to evaluate coverage and residual risk, and to see the impact of changes.",
       "optionExplanations": {
-        "a": "Correct. Testing can be needed for contracts, laws or standards.",
-        "b": "Wrong. Testing does not replace other checks that a law asks for.",
-        "c": "Wrong. Testing lowers the risk. It cannot prove that no harm is possible.",
-        "d": "Wrong. The company stays responsible."
+        "a": "Correct. Links between test results and risks help to evaluate the residual risk.",
+        "b": "Wrong. Traceability is about work products, not about blaming people.",
+        "c": "Wrong. The links do not say anything about the time.",
+        "d": "Wrong. Nobody can read future failures from these links."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": "17",
+      "syllabusPage": "20",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
@@ -146,41 +146,41 @@
     {
       "id": "M1-Q04",
       "chapter": 1,
-      "section": "1.2.2",
-      "learningObjective": "FL-1.2.2",
+      "section": "1.5.2",
+      "learningObjective": "FL-1.5.2",
       "kLevel": "K1",
       "kLevelVerified": true,
-      "question": "How are testing and quality assurance (QA) related?",
+      "question": "Which of these is typical for the whole team approach?",
       "options": [
         {
           "id": "a",
-          "text": "Testing prevents defects, and QA corrects them in the product"
+          "text": "The testers sit away from the developers, to stay independent"
         },
         {
           "id": "b",
-          "text": "Testing is done by testers, and QA is done by developers only"
+          "text": "Each person does only the tasks that fit their job title"
         },
         {
           "id": "c",
-          "text": "Testing looks at the product, and QA looks at the processes behind it"
+          "text": "The team members share the same workspace, on site or virtual"
         },
         {
           "id": "d",
-          "text": "Testing and QA are two names for the same group of activities"
+          "text": "The testers decide alone about the tools for test automation"
         }
       ],
       "correctAnswers": [
         "c"
       ],
-      "explanation": "Quality control, for example testing, is product-oriented and corrective. Quality assurance is process-oriented and preventive.",
+      "explanation": "In the whole team approach, everyone is responsible for quality, and any team member with the needed knowledge and skills can do any task.",
       "optionExplanations": {
-        "a": "Wrong. Correcting the product is not the task of QA.",
-        "b": "Wrong. QA is a responsibility of everyone in a project.",
-        "c": "Correct. Testing is a form of quality control. QA improves and checks how people work.",
-        "d": "Wrong. They are different, although both help quality."
+        "a": "Wrong. The approach brings the roles together. High independence is a different goal.",
+        "b": "Wrong. Any team member with the needed skills can do any task.",
+        "c": "Correct. Being together helps communication and interaction.",
+        "d": "Wrong. Testers and developers agree on the test automation approach together."
       },
       "syllabusVersion": "4.0.1",
-      "syllabusPage": "17",
+      "syllabusPage": "22",
       "sourceType": "Original (unofficial)",
       "reviewStatus": "Draft",
       "author": "Study With Me project",
@@ -244,34 +244,34 @@
       "learningObjective": "FL-1.3.1",
       "kLevel": "K2",
       "kLevelVerified": true,
-      "question": "A sales manager wants to write on the website: \"All 900 tests passed. Our product has no defects.\" Which principle does this sentence ignore?",
+      "question": "The regression tests of a team have been the same for two years. What should the team do, according to the principle \"Tests wear out\"?",
       "options": [
         {
           "id": "a",
-          "text": "Testing shows the presence, not the absence of defects"
+          "text": "Change some of the tests and the test data, and add new tests"
         },
         {
           "id": "b",
-          "text": "Defects cluster together, and a few components have most of them"
+          "text": "Delete all the old tests, because they have no value anymore"
         },
         {
           "id": "c",
-          "text": "Tests wear out when a team repeats them without changes"
+          "text": "Run the same tests less often, so that they stay effective for longer"
         },
         {
           "id": "d",
-          "text": "Testing is context dependent, so each product needs its own approach"
+          "text": "Buy a new tool that runs the same tests faster than before"
         }
       ],
       "correctAnswers": [
         "a"
       ],
-      "explanation": "Testing can show that defects are present in the test object, but it cannot prove that there are no defects.",
+      "explanation": "Repeated tests become less effective in finding new defects. To avoid this, existing tests and test data may need changes, and new tests may be needed.",
       "optionExplanations": {
-        "a": "Correct. Passed tests lower the chance that defects stay hidden, but they cannot prove that there are none.",
-        "b": "Wrong. This is about where the defects are.",
-        "c": "Wrong. This is about tests that find fewer new defects over time.",
-        "d": "Wrong. This is about choosing a fitting test approach."
+        "a": "Correct. The same tests find fewer and fewer new defects.",
+        "b": "Wrong. Repeated tests can still be useful, for example to find regression defects.",
+        "c": "Wrong. Tests do not become weak because of the number of runs. They need changes.",
+        "d": "Wrong. The speed does not change what the tests can find."
       },
       "syllabusVersion": "4.0.1",
       "syllabusPage": "17",
