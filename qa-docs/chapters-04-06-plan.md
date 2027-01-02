@@ -1,6 +1,6 @@
 # Development plan: Chapters 04, 05 and 06
 
-**Status:** plan only. Nothing here is published on the site yet. Numbers of exam questions and K-levels come from the ISTQB Exam Structures & Rules Tables (CTFL v4.0).
+**Status:** released on January 1, 2027 as unofficial, AI-assisted study material: Chapter 04 (5 lessons, 40 questions), Chapter 05 (5 lessons, 40 questions) and Chapter 06 (2 lessons, 10 questions). The project owner approved the release. No independent coach has approved the content yet, and the site says so. Numbers of exam questions and K-levels come from the ISTQB Exam Structures & Rules Tables (CTFL v4.0). Next: coach review, see the [release guide](release-guide.md).
 
 ## Size
 
@@ -14,7 +14,9 @@ Chapter 06 has only two learning objectives. Forty questions would repeat the sa
 
 All 8 K3 questions of the exam come from Chapters 04 and 05. K3 means that the student has to use a technique, not only recognize it.
 
-## Before writing: what the site needs
+## What the site needs (ready)
+
+The format is described at the top of `docs/assets/js/figures.js`. Reviewers can see the drafts with `?review=1`.
 
 1. **Tables in questions.** Decision tables, state tables, test schedules and defect reports need a real table that works on a phone and with a screen reader.
 2. **Simple diagrams.** State diagrams need a picture and a text version with the same information.
@@ -112,4 +114,4 @@ Every part goes through the same steps:
 
 draft lesson → draft questions → automatic check → coach review → publish
 
-Drafts stay hidden from visitors. A part is published only when the checker shows no errors and the coach has approved the questions. See the [quality standard](question-quality-standard.md).
+New drafts stay hidden from visitors. A part is published only when the checker shows no errors, and a coach has approved it or the owner has approved it as AI-assisted material. See the [release guide](release-guide.md) and the [quality standard](question-quality-standard.md).

@@ -26,7 +26,59 @@
       "file": "questions/chapter-03-practice.json",
       "defaultMinutes": 20,
       "label": "Unofficial original practice questions"
+    },
+    {
+      "id": "ch04-practice",
+      "title": "Chapter 04 — Test Analysis and Design: Practice",
+      "chapter": 4,
+      "type": "chapter-practice",
+      "file": "questions/chapter-04-practice.json",
+      "defaultMinutes": 60,
+      "label": "Unofficial original practice questions"
+    },
+    {
+      "id": "ch05-practice",
+      "title": "Chapter 05 — Managing the Test Activities: Practice",
+      "chapter": 5,
+      "type": "chapter-practice",
+      "file": "questions/chapter-05-practice.json",
+      "defaultMinutes": 60,
+      "label": "Unofficial original practice questions"
+    },
+    {
+      "id": "ch06-practice",
+      "title": "Chapter 06 — Test Tools: Practice",
+      "chapter": 6,
+      "type": "chapter-practice",
+      "file": "questions/chapter-06-practice.json",
+      "defaultMinutes": 10,
+      "label": "Unofficial original practice questions"
     }
   ],
-  "mockExams": []
+  "mockExams": [
+    {
+      "id": "mock-1",
+      "title": "Mock Exam 1",
+      "type": "mock-exam",
+      "status": "Available",
+      "file": "questions/mock-exam-1.json",
+      "label": "Unofficial original mock exam"
+    },
+    {
+      "id": "mock-2",
+      "title": "Mock Exam 2",
+      "type": "mock-exam",
+      "status": "Available",
+      "file": "questions/mock-exam-2.json",
+      "label": "Unofficial original mock exam"
+    },
+    {
+      "id": "mock-3",
+      "title": "Mock Exam 3",
+      "type": "mock-exam",
+      "status": "Available",
+      "file": "questions/mock-exam-3.json",
+      "label": "Unofficial original mock exam"
+    }
+  ]
 }

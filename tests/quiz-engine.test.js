@@ -6,6 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const E = require('../docs/assets/js/quiz-engine.js');
 const P = require('../docs/assets/js/storage.js');
+const { isApproved, reviewItems } = require('../tools/review-items.js');
 
 const DATA = path.join(__dirname, '..', 'docs', 'data');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8'));
@@ -124,7 +125,11 @@ test('TC-DATA-001 data files: valid questions, LO links, exam split totals 40', 
   syl.chapters.forEach((c) => {
     assert.ok(['Available', 'Coming Soon'].includes(c.status));
     if (c.complete) assert.strictEqual(c.contentReview, 'Verified', 'a chapter is complete only after review');
-    if (c.number > 3) { assert.strictEqual(c.status, 'Coming Soon'); assert.strictEqual(c.complete, false); }
+    assert.strictEqual(c.complete, c.status === 'Available');
+    if (c.number > 3 && c.status === 'Available' && !(syl.release && syl.release.type === 'AI-assisted' && syl.release.ownerApproval.name)) {
+      const items = reviewItems(path.join(__dirname, '..')).items.filter((x) => x.unit === 'chapter-' + c.number);
+      assert.deepStrictEqual(items.filter((x) => !isApproved(x.item)).map((x) => x.id), [], 'open only after coach approval');
+    }
   });
   const sets = read('question-sets.json');
   sets.sets.forEach((s) => {
@@ -356,7 +361,7 @@ test('TC-BANK-003 question numbers in the README match the question bank', () =>
   const sets = allSets();
   const total = sets.reduce((n, s) => n + s.public.length, 0);
   assert.ok(readme.includes(total + ' original interactive questions'), 'total should be ' + total);
-  sets.forEach((s) => {
+  sets.filter((s) => s.public.length).forEach((s) => { // draft chapters have no public questions
     const row = readme.split('\n').find((l) => l.startsWith('| 0' + s.chapter + ' '));
     assert.ok(row && row.includes(s.public.length + ' practice questions'), 'chapter ' + s.chapter);
   });

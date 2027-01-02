@@ -4,7 +4,133 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 11 — 2026-12-28 (current) — weekly live-site check failed
+## Run 18 — 2027-01-01 (current) — AI-assisted release of all six chapters and three mock exams
+
+**Approved by:** Aysu Ismayilzada, project owner (not as an independent content reviewer). **Independent coach approval:** 0 of 352 items.
+
+| # | Check before the merge | Result |
+|---|---|---|
+| 1 | Release check | Ready: 6 chapters, 210 practice questions, 3 mock exams |
+| 2 | Unit tests | 104 passed |
+| 3 | Question checker, 330 questions | 0 errors |
+| 4 | Browser tests in Chromium, Firefox and WebKit, and two release rehearsals | All have to pass in the pull request before it is merged |
+
+The check of the live site after the deployment is in the GitHub Actions run of the workflow.
+
+## Run 17 — 2027-01-01 — content corrections from the coach
+
+| # | Check | Result |
+|---|---|---|
+| 1 | Lesson 2.2, acceptance testing | Only the level was explained. Now all six main forms are there (syllabus p. 29) |
+| 2 | Lesson 2.2, non-functional testing | Only three examples were there. Now all eight characteristics, with the official names (pp. 29–30) |
+| 3 | Lesson 3.2, walkthrough | Individual preparation before it is optional (p. 36) |
+| 4 | Lesson 4.2, equivalence partitioning | One test per partition gives partition coverage, not complete testing. The smallest number of Each Choice tests needs possible combinations (p. 40) |
+| 5 | Lesson 5.1, additional coverage | **A mistake was fixed.** T1 (2 requirements) was before T3 (3 requirements). The order is now T3, T1, T2 (p. 50). New test TC-CALC-005 calculates the table |
+| 6 | Related questions | CH02-Q013 is now about the forms of acceptance testing. Clearer wording in CH02-Q036, CH03-Q032, CH05-Q014, M1-Q20, M2-Q20 and M2-Q37. No answer letter changed |
+| 7 | All lessons of Chapters 04–06 read again | No other mistake found |
+| 8 | Review status on the site | Each open chapter, lesson and mock exam says that it is unofficial and AI-assisted, and that no independent reviewer has approved it. Each answer has a link to report a mistake |
+| 9 | Release option "AI-assisted" | Rehearsed on a copy. All tests passed. It does not add a coach approval |
+
+**Why the earlier checks missed item 5:** the tests calculated the numbers in the lessons, but not this table. The reading with AI support did not find it. A reading by a person is still important.
+
+Independent approval: still **0 of 352 items**.
+
+## Run 16 — 2027-01-01 — clarifications after the coach check
+
+| # | Check | Result |
+|---|---|---|
+| 1 | CH04-Q006 | Now says that all four events can be attempted in each state, also in Ended. The answer is the same: 10 |
+| 2 | CH04-Q011 | Now names the two invalid partitions. The answer is the same: 50% |
+| 3 | M3-Q19 | Now has a table with the partitions for the length and for the characters. The answers are the same |
+| 4 | M3-Q22 | **A mistake was fixed.** The old answer "insert, third wrong" was not possible with a PIN counter. The question now explains the counter, and the right answer is "insert, wrong, wrong, third wrong". The test counts the PINs too |
+| 5 | Page reference of FL-4.2.4 questions | 41–42 in all of them. The coverage criteria are on page 42 |
+| 6 | FL-5.1.2 on the Learning Objective Coverage page | 2 practice questions and study notes. New test TC-CNT-010 |
+| 7 | Answers of the mock exams before submitting | Not on the page: no marks, no explanations, no steps. The test now reads the whole page for each of the 120 questions. The data files of a public static site can still be opened by someone who looks for them |
+| 8 | Document with all 22 lessons | Made from the data files of the site. All lesson texts are in it |
+
+Independent approval: still **0 of 352 items**. The coach confirmed the structure of the mock exams, not the content.
+
+## Run 15 — 2027-01-01 — official exam rules and the live site
+
+| # | Check | Result |
+|---|---|---|
+| 1 | Newest official documents on the ISTQB page | Syllabus v4.0.1, Exam Structures and Rules v1.2, Tables v1.21 |
+| 2 | Mock exams compared with the groups of learning objectives in Tables v1.21 | **Failed.** The numbers per chapter and K-level were right, but 18 group rules were not met. Missing required objectives: FL-1.5.2 in Mock Exam 1, FL-5.4.1 in Mock Exam 2, FL-1.3.1, FL-4.1.1 and FL-5.1.7 in Mock Exam 3 |
+| 3 | Correction: 13 questions replaced or moved to another exam. The other 107 did not change | All 29 groups are right in all three exams. The new test TC-MOCK-016 checks this |
+| 4 | FL-5.1.2 | Not required in each exam, see the [mock exam plan](mock-exam-plan.md) |
+| 5 | M1-Q06 was too close to CH01-Q023 | Replaced |
+| 6 | Pull request #24 on the live site | The slow page does not replace the next page. Older progress and sync still work in a real account |
+
+**Why Run 14 missed it:** the test checked only the numbers per chapter and K-level.
+
+## Run 14 — 2027-01-01 — release candidate: six chapters and three mock exams
+
+**Scope:** draft branch only. Nothing in this run is published.
+
+| # | Check | Result |
+|---|---|---|
+| 1 | All 210 practice questions, 22 lessons and 120 mock exam questions read and compared with Syllabus v4.0.1, with AI support | Done. This is not an independent approval |
+| 2 | Independent coach approval | **0 of 352 items** |
+| 3 | K3 questions with numbers, tables or diagrams | 29 practice and 19 mock exam questions are solved again by a test, all options checked. The others (4 and 5) need judgment and a coach |
+| 4 | Question checker, 330 questions | 0 errors. Open flags: only "a coach has not approved this question yet" |
+| 5 | Mock Exams 1–3 | 40 questions each, 8/6/4/11/9/2, 8 K1, 24 K2, 8 K3. 63 of 64 learning objectives. The practice questions cover all 64 |
+| 6 | Unit tests | 100 passed |
+| 7 | Browser tests in Chromium, Firefox and WebKit: smoke 72, release 29, answer saving 26, question bank 43, figures 512, mock exams 79, navigation 8, design, accounts and sync | Passed |
+| 8 | Release rehearsal: everything released in a copy, all tests run there | Passed |
+| 9 | Progress saved with the published version, then opened with the release candidate | The saved data is the same |
+| 10 | Accessibility scan (axe-core, WCAG 2.1 A and AA), 132 page views, light and dark, desktop and phone size | 0 violations after one fix: wide tables on a phone can now be scrolled with the keyboard |
+| 11 | 14 public pages compared with the live version, light and dark, desktop and phone size | 13 are the same. The coverage page now shows the draft numbers of Chapters 04–06 |
+
+**WebKit sometimes does not report the end of loading.** Three WebKit runs stopped for 30 seconds while a page was reloaded, each time in a different place. In 1,500 reloads, the "load" event was missing 11 times. The page was shown each time, and a quiz and the glossary worked each time. So visitors are not blocked. The WebKit tests now wait for the content of the page and not for this event. The reason inside WebKit is not known. A plain page without the code of the site did not show it in 320 reloads.
+
+**Test server.** The standard Python server has only 5 places in its queue and dropped connections in a load test. `tests/serve.py` has a longer queue. This was a different problem, it did not solve the one above.
+
+**Firefox and the accounts test.** Firefox reports a message about a busy lock that supabase-js handles itself. The test ignores only this message, and a new check in all browsers finds errors that nobody handles.
+
+**Not tested**
+- Real Google sign-in, real emails and the real database. The accounts test uses simulated answers, and no real user data was touched.
+- Real phones, the real Safari app and Edge. WebKit is the engine of Safari, but not the same program.
+- A real screen reader.
+- The real difficulty of the mock exams. Nobody has taken them with a timer yet.
+
+**Still needed:** the independent coach review. See the [release guide](release-guide.md).
+
+## Run 13 — 2027-01-01 — content audit and drafts for Chapters 04 to 06
+
+**Scope:** draft branch only. Nothing in this run is published.
+
+| # | Check | Result |
+|---|---|---|
+| 1 | All 120 questions of Chapters 01–03 read again and compared with Syllabus v4.0.1 | 30 questions rewritten (stem, options or both). 38 questions got a better explanation. IDs, learning objectives and answer letters did not change |
+| 2 | Flags from Run 10 (9 left for the coach) | 0 left. Only the "human review" notes are open |
+| 3 | Chapter 06 | 7 of 10 questions changed. All tool types, benefits and risks are in the lessons |
+| 4 | Chapters 04 and 05 | 40 questions and 5 lessons each |
+| 5 | 32 K3 questions | 27 solved again by a test from the raw data, all options checked. 5 need judgment and a coach |
+| 6 | Unit tests | 70 passed |
+| 7 | Browser tests: smoke 69, release 30, answer saving 26, question bank 43, figures 482, mock exam 27, design, accounts and sync | Passed |
+| 8 | Accessibility scan (axe-core, WCAG 2.1 A and AA), 12 pages in light and dark mode | 0 violations. This does not replace a test with a real screen reader |
+| 9 | Official Sample Exams A–D | Used for structure and difficulty only |
+| 10 | 32 terms compared with the ISTQB Glossary V4.8.2, for example boundary value, test charter, risk level, severity, test control, ATDD | They agree. "Configuration management" and "baseline" could not be opened there, so they were compared with the syllabus only |
+
+**Not tested**
+- Real Google sign-in and real emails. The accounts test uses simulated answers, and no real user data was touched.
+- Safari, Firefox, Edge and real phones. The phone tests use a phone-sized window in Chromium.
+- A real screen reader.
+
+**Still needed:** an independent coach review of 114 questions in Chapters 01–03 with new wording or explanations, and of all 90 drafts.
+
+## Run 12 — 2026-12-28 — tables, diagrams and draft questions
+
+| # | Check | Result |
+|---|---|---|
+| 1 | Unit 37, smoke 69, release 30, answer saving 26, question bank 43, figures 85, design, accounts and sync | Passed |
+| 2 | Question checker, 136 questions (120 public, 16 drafts) | 0 errors |
+| 3 | Ten public pages compared with the published version, desktop and phone | Nine are the same. The coverage page now shows the draft numbers |
+| 4 | Problem found on the phone: the diagram and the names of the rules were cut off | Fixed. The diagram fits the screen, and the first column stays in view |
+
+**Still needed:** a coach review of all 16 drafts.
+
+## Run 11 — 2026-12-28 — weekly live-site check failed
 
 The first weekly check of the live site failed in one test, TC-ACC-007 ([run 5](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me/actions/runs/52390714885)). All local browser tests in the same run passed. The website was correct. The test had a timing mistake, see BUG-006.
 

@@ -1,0 +1,2182 @@
+{
+  "setId": "mock-3",
+  "syllabusVersion": "4.0.1",
+  "questions": [
+    {
+      "id": "M3-Q01",
+      "chapter": 1,
+      "section": "1.1.1",
+      "learningObjective": "FL-1.1.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Before a release, a team runs tests to see if the product works as its users expect. Which test objective is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Validating that the product works as the stakeholders expect"
+        },
+        {
+          "id": "b",
+          "text": "Improving the test process of the whole company"
+        },
+        {
+          "id": "c",
+          "text": "Finding the line in the code that causes a failure"
+        },
+        {
+          "id": "d",
+          "text": "Verifying that the code follows the coding rules of the team"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Verification checks if the specified requirements are fulfilled. Validation checks if the product works as the users and stakeholders expect.",
+      "optionExplanations": {
+        "a": "Correct. Validation asks if the product meets the needs of the users.",
+        "b": "Wrong. This is a topic for test completion and retrospectives.",
+        "c": "Wrong. This is part of debugging.",
+        "d": "Wrong. This would be a check against a rule, not against the expectations."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "15",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q02",
+      "chapter": 1,
+      "section": "1.5.2",
+      "learningObjective": "FL-1.5.2",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Why is the whole team approach not the best choice for each project?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Some projects have testers with good communication skills"
+        },
+        {
+          "id": "b",
+          "text": "Some projects need fast feedback from the business"
+        },
+        {
+          "id": "c",
+          "text": "Some projects use Agile development and short iterations"
+        },
+        {
+          "id": "d",
+          "text": "Some projects, such as medical devices, need more test independence"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "The whole team approach improves the team dynamics and the communication. In some contexts, such as safety-critical systems, a high level of test independence may be necessary.",
+      "optionExplanations": {
+        "a": "Wrong. Good communication is an advantage for this approach.",
+        "b": "Wrong. The approach supports fast communication.",
+        "c": "Wrong. The approach fits well to Agile development.",
+        "d": "Correct. Close cooperation with the developers lowers the independence."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "22",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q03",
+      "chapter": 1,
+      "section": "1.1.2",
+      "learningObjective": "FL-1.1.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The total in a shopping cart is wrong. Four things happen after that. Which one is debugging?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A tester writes a report about the wrong total"
+        },
+        {
+          "id": "b",
+          "text": "A tester compares the displayed total with the expected total"
+        },
+        {
+          "id": "c",
+          "text": "A developer finds out why the total is wrong and changes the code"
+        },
+        {
+          "id": "d",
+          "text": "A tester checks the total again after the change"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Testing can trigger failures or find defects directly. Debugging is concerned with finding the causes of the failure, analyzing them and eliminating them.",
+      "optionExplanations": {
+        "a": "Wrong. This is part of testing and defect management.",
+        "b": "Wrong. This is test execution.",
+        "c": "Correct. Debugging means finding, analyzing and fixing the cause.",
+        "d": "Wrong. This is confirmation testing."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "16",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q04",
+      "chapter": 1,
+      "section": "1.3",
+      "learningObjective": "FL-1.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team wants to follow the principle \"Early testing saves time and money\". Which decision fits BEST?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Write the test cases when all the code is finished"
+        },
+        {
+          "id": "b",
+          "text": "Start dynamic tests only when every document is approved"
+        },
+        {
+          "id": "c",
+          "text": "Run the whole regression suite on the last day"
+        },
+        {
+          "id": "d",
+          "text": "Review the requirements before the design starts"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Static testing and dynamic testing should both start as early as possible.",
+      "optionExplanations": {
+        "a": "Wrong. This starts the test work late. Test design can begin earlier.",
+        "b": "Wrong. This delays the tests. Static and dynamic testing should start as early as possible.",
+        "c": "Wrong. This is at the end of the work, so a fix is expensive.",
+        "d": "Correct. Defects that are removed early do not cause more defects in later work products."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "17",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q05",
+      "chapter": 1,
+      "section": "1.4.1",
+      "learningObjective": "FL-1.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester reads the story \"Change my address\" and writes: \"To test: valid address, missing postal code, address in another country\". Which activity is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test analysis"
+        },
+        {
+          "id": "b",
+          "text": "Test implementation"
+        },
+        {
+          "id": "c",
+          "text": "Test design"
+        },
+        {
+          "id": "d",
+          "text": "Test completion"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Test analysis examines the test basis, identifies testable features, and defines and prioritizes the test conditions.",
+      "optionExplanations": {
+        "a": "Correct. It answers the question: what should be tested?",
+        "b": "Wrong. It creates the testware that is needed for the execution.",
+        "c": "Wrong. It answers the question: how should it be tested? It creates the test cases.",
+        "d": "Wrong. It collects results and experience at milestones."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "19",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q06",
+      "chapter": 1,
+      "section": "1.4.3",
+      "learningObjective": "FL-1.4.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "At the end of the day, a tester saves four files. Which work product belongs to test EXECUTION?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A list of coverage items for the address field"
+        },
+        {
+          "id": "b",
+          "text": "A risk register with likelihood and impact"
+        },
+        {
+          "id": "c",
+          "text": "A test log with the date, the tester and the result of each test"
+        },
+        {
+          "id": "d",
+          "text": "A test execution schedule with the order of the tests"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Test execution work products include test logs and defect reports.",
+      "optionExplanations": {
+        "a": "Wrong. It is created during test design.",
+        "b": "Wrong. It is created during test planning.",
+        "c": "Correct. It is created while the tests run.",
+        "d": "Wrong. It is created during test implementation."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "20",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q07",
+      "chapter": 1,
+      "section": "1.4.5",
+      "learningObjective": "FL-1.4.5",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "An Agile team has no test manager of its own. What happens with the tasks of the test management role?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are not needed, because Agile teams work without a plan"
+        },
+        {
+          "id": "b",
+          "text": "They go to the developers, because testers only run the tests"
+        },
+        {
+          "id": "c",
+          "text": "They wait until the company has found a person for the role"
+        },
+        {
+          "id": "d",
+          "text": "The team can do some of them, and others can be done outside the team"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "The way the test management role is carried out depends on the context. In Agile software development, the team may handle some of the tasks.",
+      "optionExplanations": {
+        "a": "Wrong. Agile teams plan too, for example for each iteration.",
+        "b": "Wrong. The roles do not depend on the job title, and testers do more than running tests.",
+        "c": "Wrong. The tasks are needed now, and the team can take them over.",
+        "d": "Correct. Tasks for several teams or the whole organization may be done by test managers outside the team."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "21",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q08",
+      "chapter": 1,
+      "section": "1.5.3",
+      "learningObjective": "FL-1.5.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The testers of a company work in a separate department. The developers say: \"We do not need to check our code, the testers will find everything.\" Which drawback of independent testing is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The developers lose the feeling of responsibility for quality"
+        },
+        {
+          "id": "b",
+          "text": "The developers find the same defects as the testers"
+        },
+        {
+          "id": "c",
+          "text": "The testers cannot question the assumptions in the code"
+        },
+        {
+          "id": "d",
+          "text": "The testers have the same biases as the developers"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Possible drawbacks: isolation from the developers, a lack of cooperation, blame for delays, and developers who lose the sense of responsibility for quality.",
+      "optionExplanations": {
+        "a": "Correct. They rely on the testers.",
+        "b": "Wrong. The problem here is that the developers do not look for defects.",
+        "c": "Wrong. Independent testers can do this well. This is a benefit.",
+        "d": "Wrong. Independent testers usually have other biases. This is a benefit."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "22–23",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q09",
+      "chapter": 2,
+      "section": "2.1.2",
+      "learningObjective": "FL-2.1.2",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "A specification will be ready in two weeks. A first draft exists today. What should the testers do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Run the system tests"
+        },
+        {
+          "id": "b",
+          "text": "Wait for the final specification"
+        },
+        {
+          "id": "c",
+          "text": "Write the test completion report"
+        },
+        {
+          "id": "d",
+          "text": "Review the draft now"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Early reviews of drafts support shift left. They make it possible to find defects early and to start the test analysis sooner.",
+      "optionExplanations": {
+        "a": "Wrong. There is no system to run yet.",
+        "b": "Wrong. Defects in the draft would be found later, and fixing them would cost more.",
+        "c": "Wrong. It is written when a stage is finished.",
+        "d": "Correct. Testers should take part in reviews as soon as drafts are available."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "25–26",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q10",
+      "chapter": 2,
+      "section": "2.1.3",
+      "learningObjective": "FL-2.1.3",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which statement about behavior-driven development (BDD) is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The desired behavior is written in simple language that stakeholders understand"
+        },
+        {
+          "id": "b",
+          "text": "The tests are written by users after they have worked with the product"
+        },
+        {
+          "id": "c",
+          "text": "The behavior of users is recorded with a tool in production"
+        },
+        {
+          "id": "d",
+          "text": "The tests are written by developers only and cover single functions"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "In BDD, test cases are written in a simple form of natural language. They are then translated automatically into executable tests.",
+      "optionExplanations": {
+        "a": "Correct. Often the form Given/When/Then is used.",
+        "b": "Wrong. BDD writes the behavior before the code.",
+        "c": "Wrong. This is not a test-first approach.",
+        "d": "Wrong. This is closer to TDD."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "26",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q11",
+      "chapter": 2,
+      "section": "2.1.6",
+      "learningObjective": "FL-2.1.6",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team has no retrospectives, because it \"needs the time for testing\". Which benefit for the testing does it miss?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A formal approval of the next release by the customer"
+        },
+        {
+          "id": "b",
+          "text": "Ideas that make the next tests more effective and efficient"
+        },
+        {
+          "id": "c",
+          "text": "A replacement for the regression tests of the next release"
+        },
+        {
+          "id": "d",
+          "text": "A list of the people who have caused the most defects"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Benefits of retrospectives for testing include more effective and efficient tests, better testware, team learning, a better test basis and better cooperation.",
+      "optionExplanations": {
+        "a": "Wrong. A retrospective does not approve a release.",
+        "b": "Correct. The team learns from its work and can use process improvements.",
+        "c": "Wrong. Regression tests are still needed.",
+        "d": "Wrong. A retrospective looks for improvements, not for guilty people."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "28",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q12",
+      "chapter": 2,
+      "section": "2.1.5",
+      "learningObjective": "FL-2.1.5",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team wants to apply shift left. Which statement is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It can need more effort at the beginning, but it can save effort later"
+        },
+        {
+          "id": "b",
+          "text": "It means that developers do the work of the testers"
+        },
+        {
+          "id": "c",
+          "text": "It works only if the whole test set is automated"
+        },
+        {
+          "id": "d",
+          "text": "It means that the testing at the end of the lifecycle is left out"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Shift left means doing testing earlier. Testing later in the lifecycle should not be neglected.",
+      "optionExplanations": {
+        "a": "Correct. Training, time and cost may be higher in early phases.",
+        "b": "Wrong. Shift left is about time, not about roles.",
+        "c": "Wrong. Reviews of specifications need no automation.",
+        "d": "Wrong. Later testing is still needed."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "27",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q13",
+      "chapter": 2,
+      "section": "2.2.2",
+      "learningObjective": "FL-2.2.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team tests a delivery app. Which test checks a NON-functional characteristic?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The app shows an error when the postal code is missing"
+        },
+        {
+          "id": "b",
+          "text": "The app still works after it has been open for 48 hours"
+        },
+        {
+          "id": "c",
+          "text": "The app sends an email after an order"
+        },
+        {
+          "id": "d",
+          "text": "The app calculates the delivery price for three countries"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Functional testing checks \"what\" the test object should do. Non-functional testing checks \"how well\" it behaves, for example performance, security, usability and reliability.",
+      "optionExplanations": {
+        "a": "Wrong. This is about what the app does.",
+        "b": "Correct. This is about reliability: how well the system behaves over time.",
+        "c": "Wrong. This is about what the app does.",
+        "d": "Wrong. This is about what the app does."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "29–30",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q14",
+      "chapter": 2,
+      "section": "2.3.1",
+      "learningObjective": "FL-2.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A company plans a small change in a large, old system that handles salaries. What should influence the scope of the maintenance testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The number of testers who know the system from the beginning"
+        },
+        {
+          "id": "b",
+          "text": "The risk of the change, the size of the system and the size of the change"
+        },
+        {
+          "id": "c",
+          "text": "The size of the change only, because the change is small"
+        },
+        {
+          "id": "d",
+          "text": "The age of the system only, because old systems are stable"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "The scope of maintenance testing typically depends on the degree of risk of the change, the size of the existing system and the size of the change.",
+      "optionExplanations": {
+        "a": "Wrong. This can be a constraint, but it does not define the needed scope.",
+        "b": "Correct. These three factors decide how much testing is needed.",
+        "c": "Wrong. A small change can have a large effect in a large system.",
+        "d": "Wrong. Age alone does not decide the scope."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "31",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q15",
+      "chapter": 3,
+      "section": "3.2.3",
+      "learningObjective": "FL-3.2.3",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which task belongs to the AUTHOR in a review?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Write down the anomalies and the decisions in the meeting"
+        },
+        {
+          "id": "b",
+          "text": "Decide which work products of the project will be reviewed"
+        },
+        {
+          "id": "c",
+          "text": "Take the overall responsibility and organize the review"
+        },
+        {
+          "id": "d",
+          "text": "Create the work product and fix the defects that were found"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "The author creates and fixes the work product under review.",
+      "optionExplanations": {
+        "a": "Wrong. This is the task of the scribe.",
+        "b": "Wrong. This is the task of the manager.",
+        "c": "Wrong. This is the task of the review leader.",
+        "d": "Correct. The author makes the corrections."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "36",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q16",
+      "chapter": 3,
+      "section": "3.2.5",
+      "learningObjective": "FL-3.2.5",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which of these is a success factor for reviews?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The reviewers see the work product for the first time in the meeting"
+        },
+        {
+          "id": "b",
+          "text": "Reviews are a normal part of the culture of the organization"
+        },
+        {
+          "id": "c",
+          "text": "Reviews are done only when there is time left at the end"
+        },
+        {
+          "id": "d",
+          "text": "Each review uses the same type for a fair comparison"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Making reviews part of the organization's culture promotes learning and process improvement.",
+      "optionExplanations": {
+        "a": "Wrong. They need enough time to prepare.",
+        "b": "Correct. This supports learning and process improvement.",
+        "c": "Wrong. Early reviews are more useful.",
+        "d": "Wrong. The type should fit the objectives and the work product."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "37",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q17",
+      "chapter": 3,
+      "section": "3.1.2",
+      "learningObjective": "FL-3.1.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team reviews its user stories with the product owner. Besides the defects that they find, what is a benefit of this static testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The participants agree on what the requirements really mean"
+        },
+        {
+          "id": "b",
+          "text": "The participants can skip the acceptance tests of the stories"
+        },
+        {
+          "id": "c",
+          "text": "The participants get a measure of the branch coverage"
+        },
+        {
+          "id": "d",
+          "text": "The participants see how fast the stories run on a phone"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Static testing can verify the documented requirements, make sure that they describe the actual needs, create a shared understanding and improve communication.",
+      "optionExplanations": {
+        "a": "Correct. Communication between the stakeholders improves.",
+        "b": "Wrong. Acceptance testing is still needed.",
+        "c": "Wrong. This needs executed code.",
+        "d": "Wrong. This needs running software."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "33–34",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q18",
+      "chapter": 3,
+      "section": "3.2.4",
+      "learningObjective": "FL-3.2.4",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Match each review (1–4) with its type (A–D).\n1. The author shows a design to new colleagues and explains it\n2. A colleague looks at ten lines of code, without a process or a report\n3. Experts with a moderator decide which technical solution is better\n4. A formal review with metrics, to find as many defects as possible\nA. Informal review\nB. Walkthrough\nC. Technical review\nD. Inspection",
+      "options": [
+        {
+          "id": "a",
+          "text": "1B, 2A, 3C, 4D"
+        },
+        {
+          "id": "b",
+          "text": "1A, 2B, 3C, 4D"
+        },
+        {
+          "id": "c",
+          "text": "1C, 2A, 3B, 4D"
+        },
+        {
+          "id": "d",
+          "text": "1B, 2A, 3D, 4C"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "The types differ in their level of formality and in their main objectives. One work product can be reviewed with more than one type.",
+      "optionExplanations": {
+        "a": "Correct. Led by the author (1), no process (2), experts decide (3), most formal (4).",
+        "b": "Wrong. A review led by the author (1) is a walkthrough. No process (2) means informal.",
+        "c": "Wrong. In (1), the author leads. In (3), qualified reviewers and a moderator work on a technical problem.",
+        "d": "Wrong. Experts who decide on a technical problem (3) are typical for a technical review."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "36–37",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q19",
+      "chapter": 4,
+      "section": "4.2.1",
+      "learningObjective": "FL-4.2.1",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A phone number field accepts exactly 10 characters, and all of them must be digits. The tester divides the input in two independent ways, as the table shows. Each input belongs to one partition for the length and to one partition for the characters. Two tests exist: \"5551234567\" and \"55512\". Which TWO inputs cover a partition that has no test yet? Select TWO options.",
+      "options": [
+        {
+          "id": "a",
+          "text": "9876543210"
+        },
+        {
+          "id": "b",
+          "text": "123"
+        },
+        {
+          "id": "c",
+          "text": "5550000000"
+        },
+        {
+          "id": "d",
+          "text": "555123456789"
+        },
+        {
+          "id": "e",
+          "text": "55512A4567"
+        }
+      ],
+      "correctAnswers": [
+        "d",
+        "e"
+      ],
+      "explanation": "Each input property has its own partitions. Check both properties for each input.",
+      "steps": [
+        "\"5551234567\" covers \"exactly 10 characters\" and \"only digits\".",
+        "\"55512\" covers \"fewer than 10 characters\" and \"only digits\".",
+        "Still open: \"more than 10 characters\" and \"at least one character that is not a digit\".",
+        "Find the inputs that belong to one of these two partitions."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. 10 characters, only digits. Both partitions already have a test.",
+        "b": "Wrong. 3 characters, only digits. Both partitions already have a test.",
+        "c": "Wrong. 10 characters, only digits. Both partitions already have a test.",
+        "d": "Correct. 12 characters, so it covers \"more than 10 characters\".",
+        "e": "Correct. 10 characters, and one of them is a letter. It covers \"at least one character that is not a digit\"."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "39–40",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      },
+      "figure": {
+        "type": "table",
+        "caption": "Partitions of the phone number field",
+        "columns": [
+          "Input property",
+          "Valid partition",
+          "Invalid partitions"
+        ],
+        "rows": [
+          [
+            "Length",
+            "Exactly 10 characters",
+            "Fewer than 10 characters; more than 10 characters"
+          ],
+          [
+            "Characters",
+            "Only digits",
+            "At least one character that is not a digit"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "M3-Q20",
+      "chapter": 4,
+      "section": "4.2.2",
+      "learningObjective": "FL-4.2.2",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "Orders of 10 to 100 items get a discount. The developer wrote: if items >= 10 and items < 100. Which test value of the 2-value boundary value analysis shows the defect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        },
+        {
+          "id": "d",
+          "text": "101"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Wrong comparison operators are typical defects at boundaries. Compare the expected result with the result of the code for each value.",
+      "steps": [
+        "The 2-value items are 9, 10, 100 and 101.",
+        "Expected: no, yes, yes, no.",
+        "Code: no, yes, no, no.",
+        "The results differ for 100."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. No discount is expected, and the code gives none.",
+        "b": "Wrong. A discount is expected, and the code gives it.",
+        "c": "Correct. A discount is expected, but the code gives none, because 100 is not smaller than 100.",
+        "d": "Wrong. No discount is expected, and the code gives none."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "40",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q21",
+      "chapter": 4,
+      "section": "4.2.3",
+      "learningObjective": "FL-4.2.3",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A decision table has three conditions. Each one is true or false. If \"Account is blocked\" is true, the other two conditions are not relevant, and these rules are merged into one. How many rules does the table have now?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Rules can be merged when some conditions have no effect on the result. A dash shows that the condition is not relevant.",
+      "steps": [
+        "Full table: 2 × 2 × 2 = 8 rules.",
+        "In half of them, 4 rules, the account is blocked.",
+        "These 4 rules become 1: 8 − 4 + 1 = 5."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. These are only the rules for accounts that are not blocked.",
+        "b": "Correct. Four rules for accounts that are not blocked, and one merged rule.",
+        "c": "Wrong. This removes only one rule. Four rules are merged into one.",
+        "d": "Wrong. This is the full table before merging."
+      },
+      "calculation": {
+        "expression": "2 * 2 * 2 - 4 + 1",
+        "result": 5
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "41",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q22",
+      "chapter": 4,
+      "section": "4.2.4",
+      "learningObjective": "FL-4.2.4",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A cash machine counts wrong PINs. When a card is inserted, the counter starts at 0. The first and the second wrong PIN are the event \"wrong\". The third wrong PIN is the event \"third wrong\". Each test starts in the state Waiting. A tester has run one test: insert, wrong, correct, eject. Which additional test completes 100% valid transitions coverage?",
+      "figure": {
+        "type": "states",
+        "caption": "State transition diagram of a cash machine",
+        "start": "Waiting",
+        "states": [
+          {
+            "name": "Waiting",
+            "col": 0,
+            "row": 0
+          },
+          {
+            "name": "PIN",
+            "col": 1,
+            "row": 0
+          },
+          {
+            "name": "Menu",
+            "col": 2,
+            "row": 0
+          },
+          {
+            "name": "Blocked",
+            "col": 1,
+            "row": 1
+          }
+        ],
+        "transitions": [
+          [
+            "Waiting",
+            "insert",
+            "PIN"
+          ],
+          [
+            "PIN",
+            "wrong",
+            "PIN"
+          ],
+          [
+            "PIN",
+            "correct",
+            "Menu"
+          ],
+          [
+            "PIN",
+            "third wrong",
+            "Blocked"
+          ],
+          [
+            "Menu",
+            "eject",
+            "Waiting"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "insert, correct, eject"
+        },
+        {
+          "id": "b",
+          "text": "insert, wrong, wrong, third wrong"
+        },
+        {
+          "id": "c",
+          "text": "insert, wrong, wrong, correct"
+        },
+        {
+          "id": "d",
+          "text": "insert, third wrong"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "First find the arrow that no test has used. Then find a possible way to it. Here the counter decides when \"third wrong\" can happen.",
+      "steps": [
+        "The diagram has 5 valid transitions.",
+        "The first test covers 4: insert, wrong, correct and eject.",
+        "Open: \"third wrong\", from PIN to Blocked.",
+        "The counter starts at 0, so two \"wrong\" events must come first: insert, wrong, wrong, third wrong."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. These transitions are covered. The way to Blocked is still missing.",
+        "b": "Correct. After two wrong PINs, the third one uses the last open transition, from PIN to Blocked.",
+        "c": "Wrong. The third PIN is correct, so the machine opens the menu. The way to Blocked is still missing.",
+        "d": "Wrong. This is not possible. After \"insert\" the counter is 0, so the first wrong PIN is the event \"wrong\"."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "41–42",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q23",
+      "chapter": 4,
+      "section": "4.3.1",
+      "learningObjective": "FL-4.3.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The tests use the values 40 and 90 for \"points\". What is the statement coverage?",
+      "figure": {
+        "type": "table",
+        "caption": "Code (only executable statements have a number)",
+        "columns": [
+          "Line",
+          "Code"
+        ],
+        "rows": [
+          [
+            "1",
+            "read points"
+          ],
+          [
+            "2",
+            "if points < 50 then"
+          ],
+          [
+            "3",
+            "    print \"Try again\""
+          ],
+          [
+            "4",
+            "else if points < 80 then"
+          ],
+          [
+            "5",
+            "    print \"Good\""
+          ],
+          [
+            "6",
+            "else print \"Very good\""
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "50%"
+        },
+        {
+          "id": "b",
+          "text": "67%"
+        },
+        {
+          "id": "c",
+          "text": "83%"
+        },
+        {
+          "id": "d",
+          "text": "100%"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Follow the code for each value and mark the lines that run. \"else\" is not an executable statement and has no line number here.",
+      "steps": [
+        "40: lines 1, 2 and 3.",
+        "90: lines 1, 2, 4 and 6.",
+        "Together: 1, 2, 3, 4 and 6. That is 5 of 6.",
+        "5 ÷ 6 × 100 = 83%."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. Two of the three print lines run, but lines 1, 2 and 4 run too.",
+        "b": "Wrong. This is 2 of 3 outcomes. Statement coverage counts executed statements.",
+        "c": "Correct. 5 of 6 statements run. Line 5 is never executed.",
+        "d": "Wrong. Line 5 needs a value from 50 to 79."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "42",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q24",
+      "chapter": 4,
+      "section": "4.3.2",
+      "learningObjective": "FL-4.3.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Two testers work on the same component. Ada's tests execute all statements. Bo's tests execute all branches. What follows from this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ada's tests execute more statements than Bo's"
+        },
+        {
+          "id": "b",
+          "text": "Bo's tests find all defects of the component"
+        },
+        {
+          "id": "c",
+          "text": "Ada's tests also execute all branches"
+        },
+        {
+          "id": "d",
+          "text": "Bo's tests also execute all statements"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Any set of test cases that reaches 100% branch coverage also reaches 100% statement coverage, but not the other way around.",
+      "optionExplanations": {
+        "a": "Wrong. Both have executed all statements.",
+        "b": "Wrong. No coverage can guarantee this.",
+        "c": "Wrong. A false branch without statements could be missing.",
+        "d": "Correct. Branch coverage subsumes statement coverage."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "43",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q25",
+      "chapter": 4,
+      "section": "4.1.1",
+      "learningObjective": "FL-4.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team gets an old travel app without any documents, and it has no access to the code. One tester has tested similar apps for years. Which test techniques can she use at once?",
+      "options": [
+        {
+          "id": "a",
+          "text": "White-box techniques, because they do not need the code"
+        },
+        {
+          "id": "b",
+          "text": "Experience-based techniques, because they use what testers know"
+        },
+        {
+          "id": "c",
+          "text": "Black-box techniques, because they show the structure of the code"
+        },
+        {
+          "id": "d",
+          "text": "No techniques, because each one needs a written specification"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Experience-based test techniques use the knowledge and experience of testers. How well they work depends on the skills of the tester.",
+      "optionExplanations": {
+        "a": "Wrong. White-box techniques are based on the internal structure, so they need it.",
+        "b": "Correct. The knowledge and experience of the tester are the basis for the tests.",
+        "c": "Wrong. Black-box techniques are based on the specified behavior, not on the structure.",
+        "d": "Wrong. Experience-based techniques can be used without a written specification."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "39",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q26",
+      "chapter": 4,
+      "section": "4.4.2",
+      "learningObjective": "FL-4.4.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A new team member asks how exploratory testing differs from tests with a script. What is typical for exploratory testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Each step and expected result is written down before the test"
+        },
+        {
+          "id": "b",
+          "text": "The tests are created from the structure of the code"
+        },
+        {
+          "id": "c",
+          "text": "The same steps are repeated in each session for comparison"
+        },
+        {
+          "id": "d",
+          "text": "Designing, running and evaluating tests happen at the same time"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Exploratory testing is used to learn more about the test object, to explore it more deeply, and to create tests for untested areas.",
+      "optionExplanations": {
+        "a": "Wrong. This is typical for scripted testing.",
+        "b": "Wrong. This is typical for white-box testing.",
+        "c": "Wrong. The tester decides on the next step during the session.",
+        "d": "Correct. The tester learns about the product during this work."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "44",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q27",
+      "chapter": 4,
+      "section": "4.4.3",
+      "learningObjective": "FL-4.4.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A tester wants to write a checklist for accessibility checks. Which item should she LEAVE OUT, because a tool can do it better?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Does each image have a description field in the HTML code?"
+        },
+        {
+          "id": "b",
+          "text": "Is the order of the page easy to follow with a screen reader?"
+        },
+        {
+          "id": "c",
+          "text": "Are the error messages easy to understand?"
+        },
+        {
+          "id": "d",
+          "text": "Is the description of each image helpful for a blind user?"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "Checklists should not contain items that can be checked automatically. They are useful for conditions that need a person.",
+      "optionExplanations": {
+        "a": "Correct. A tool can check this automatically for all pages.",
+        "b": "Wrong. This needs a person who listens and understands.",
+        "c": "Wrong. This needs human judgment.",
+        "d": "Wrong. This needs human judgment."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "44–45",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q28",
+      "chapter": 4,
+      "section": "4.5.1",
+      "learningObjective": "FL-4.5.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A story is so big that the team needs three sprints for it, and nobody can estimate it. Which INVEST properties does it break?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Negotiable and testable"
+        },
+        {
+          "id": "b",
+          "text": "Independent and valuable"
+        },
+        {
+          "id": "c",
+          "text": "Small and estimable"
+        },
+        {
+          "id": "d",
+          "text": "Valuable and testable"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "INVEST: independent, negotiable, valuable, estimable, small and testable.",
+      "optionExplanations": {
+        "a": "Wrong. The details can still be discussed and tested.",
+        "b": "Wrong. The story can still be independent and have a value.",
+        "c": "Correct. The story should be split into smaller stories that the team can estimate.",
+        "d": "Wrong. The size is the problem, not the value or the tests."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "45",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q29",
+      "chapter": 4,
+      "section": "4.5.3",
+      "learningObjective": "FL-4.5.3",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "Before the sprint, the product owner, a developer and a tester write examples for the parking app. Which example has the correct expected result?",
+      "figure": {
+        "type": "table",
+        "caption": "Story: As a driver, I want a reminder, so that I do not get a ticket",
+        "columns": [
+          "Criterion",
+          "Text"
+        ],
+        "rows": [
+          [
+            "AC1",
+            "The app sends a reminder 10 minutes before the parking time ends"
+          ],
+          [
+            "AC2",
+            "No reminder if the parking time is shorter than 15 minutes"
+          ],
+          [
+            "AC3",
+            "The driver can turn the reminder off"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Parking from 12:00 to 13:00, reminder off: a message at 12:50"
+        },
+        {
+          "id": "b",
+          "text": "Parking from 12:00 to 12:10, reminder on: a message at 12:00"
+        },
+        {
+          "id": "c",
+          "text": "Parking from 12:00 to 13:00, reminder on: a message at 12:50"
+        },
+        {
+          "id": "d",
+          "text": "Parking from 12:00 to 12:30, reminder on: no message"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Use the criteria one by one for each example. First check if a reminder is sent at all, and then the time.",
+      "steps": [
+        "Is the reminder on? If not, no message (AC3).",
+        "Is the parking time 15 minutes or more? If not, no message (AC2).",
+        "Then the message comes 10 minutes before the end (AC1)."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. The reminder is off, so AC3 says: no message.",
+        "b": "Wrong. The parking is shorter than 15 minutes, so AC2 says: no reminder.",
+        "c": "Correct. AC1: 10 minutes before the end.",
+        "d": "Wrong. 30 minutes are more than 15, so AC1 says: a message at 12:20."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "46",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q30",
+      "chapter": 5,
+      "section": "5.3.1",
+      "learningObjective": "FL-5.3.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "Which metric describes DEFECTS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Residual risk level"
+        },
+        {
+          "id": "b",
+          "text": "Test case preparation progress"
+        },
+        {
+          "id": "c",
+          "text": "Requirements coverage"
+        },
+        {
+          "id": "d",
+          "text": "Defect detection percentage"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Groups of metrics: project progress, test progress, product quality, defects, risk, coverage and cost.",
+      "optionExplanations": {
+        "a": "Wrong. This is a risk metric.",
+        "b": "Wrong. This is a test progress metric.",
+        "c": "Wrong. This is a coverage metric.",
+        "d": "Correct. It belongs to the defect metrics, together with the number, priority and density of defects."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "54",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q31",
+      "chapter": 5,
+      "section": "5.1.3",
+      "learningObjective": "FL-5.1.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Which TWO are typical EXIT criteria for a test level? Select TWO options.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The planned coverage of the requirements has been reached"
+        },
+        {
+          "id": "b",
+          "text": "The smoke tests of the new build have passed"
+        },
+        {
+          "id": "c",
+          "text": "The test cases have been written and reviewed"
+        },
+        {
+          "id": "d",
+          "text": "The testers have access to the test environment"
+        },
+        {
+          "id": "e",
+          "text": "The number of open defects is below the agreed limit"
+        }
+      ],
+      "correctAnswers": [
+        "a",
+        "e"
+      ],
+      "explanation": "Exit criteria define what must be achieved to declare an activity completed. Entry criteria define what is needed to start.",
+      "optionExplanations": {
+        "a": "Correct. This measures the thoroughness of the testing.",
+        "b": "Wrong. This is a typical entry criterion.",
+        "c": "Wrong. This is a typical entry criterion for test execution.",
+        "d": "Wrong. This is needed before the testing starts.",
+        "e": "Correct. This is a typical measure for the end of a test level."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "49",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q32",
+      "chapter": 5,
+      "section": "5.1.7",
+      "learningObjective": "FL-5.1.7",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A team measures the response time of its app with a tool and looks for security problems. Which testing quadrant do these tests belong to?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Q1"
+        },
+        {
+          "id": "b",
+          "text": "Q2"
+        },
+        {
+          "id": "c",
+          "text": "Q3"
+        },
+        {
+          "id": "d",
+          "text": "Q4"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Q4 contains smoke tests and non-functional tests, except usability tests. They are often automated.",
+      "optionExplanations": {
+        "a": "Wrong. Technology facing, but it supports the team, for example component tests.",
+        "b": "Wrong. Business facing and supports the team, for example tests of user stories.",
+        "c": "Wrong. Business facing and critiques the product, for example usability tests.",
+        "d": "Correct. Technology facing, and the tests critique the product. Most non-functional tests are here."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "51",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q33",
+      "chapter": 5,
+      "section": "5.2.3",
+      "learningObjective": "FL-5.2.3",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "A product risk analysis says: a wrong medicine dose is unlikely, but its impact is very high. How should this influence the testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use thorough techniques and a high coverage for the dose calculation"
+        },
+        {
+          "id": "b",
+          "text": "Use the same coverage for each part of the product"
+        },
+        {
+          "id": "c",
+          "text": "Test the dose calculation last, because a problem is unlikely"
+        },
+        {
+          "id": "d",
+          "text": "Leave out the dose calculation, because a problem is unlikely"
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "The results of the risk analysis influence the scope, the levels and types, the techniques and coverage, the effort and the order of the tests.",
+      "optionExplanations": {
+        "a": "Correct. The risk level depends on both factors, and the impact is very high.",
+        "b": "Wrong. The results should influence the thoroughness and the scope.",
+        "c": "Wrong. High-risk areas should be tested early.",
+        "d": "Wrong. The impact is too high for this."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "52–53",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q34",
+      "chapter": 5,
+      "section": "5.3.2",
+      "learningObjective": "FL-5.3.2",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Two reports are on the table. Report 1 was written on Friday and lists this week's progress, one problem with the environment and the plan for next week. Report 2 was written after system testing and lists the remaining risks and the lessons learned. Which statement is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both are test completion reports, because both describe results"
+        },
+        {
+          "id": "b",
+          "text": "Report 1 is a test completion report, and Report 2 is a test progress report"
+        },
+        {
+          "id": "c",
+          "text": "Both are test progress reports, because both contain risks"
+        },
+        {
+          "id": "d",
+          "text": "Report 1 is a test progress report, and Report 2 is a test completion report"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Progress reports are regular and support the control of testing. Completion reports are written when a project, a test level or a test type is complete.",
+      "optionExplanations": {
+        "a": "Wrong. Report 1 describes one week of testing that continues.",
+        "b": "Wrong. \"Next week\" shows that testing in Report 1 is still running.",
+        "c": "Wrong. Both kinds of reports can contain risks. Report 2 is about a finished level.",
+        "d": "Correct. One is for the ongoing control, the other one summarizes a finished stage."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "54–55",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q35",
+      "chapter": 5,
+      "section": "5.4.1",
+      "learningObjective": "FL-5.4.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "The tests passed yesterday and fail today. Nobody knows if the code, the test data or the environment has changed. Which support is missing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test estimation"
+        },
+        {
+          "id": "b",
+          "text": "Defect management"
+        },
+        {
+          "id": "c",
+          "text": "Risk management"
+        },
+        {
+          "id": "d",
+          "text": "Configuration management"
+        }
+      ],
+      "correctAnswers": [
+        "d"
+      ],
+      "explanation": "Configuration management keeps a record of changed configuration items. It is possible to go back to a previous baseline to reproduce earlier test results.",
+      "optionExplanations": {
+        "a": "Wrong. It calculates the effort for testing.",
+        "b": "Wrong. It handles problems after they are reported. It does not track versions of test data.",
+        "c": "Wrong. It identifies and controls risks. It does not record versions.",
+        "d": "Correct. It would show the versions of all these items and the changes between them."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "56",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q36",
+      "chapter": 5,
+      "section": "5.1.4",
+      "learningObjective": "FL-5.1.4",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A team uses the average test effort per story point from its finished sprints. The next sprint has 30 story points. What is the estimated test effort?",
+      "figure": {
+        "type": "table",
+        "caption": "Finished sprints",
+        "columns": [
+          "Sprint",
+          "Story points",
+          "Test effort (hours)"
+        ],
+        "rows": [
+          [
+            "1",
+            "20",
+            "30"
+          ],
+          [
+            "2",
+            "24",
+            "36"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "33 hours"
+        },
+        {
+          "id": "b",
+          "text": "42 hours"
+        },
+        {
+          "id": "c",
+          "text": "45 hours"
+        },
+        {
+          "id": "d",
+          "text": "60 hours"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Extrapolation uses measurements from the current project to predict the remaining work.",
+      "steps": [
+        "Sprint 1: 30 ÷ 20 = 1.5 hours per point.",
+        "Sprint 2: 36 ÷ 24 = 1.5 hours per point.",
+        "Next sprint: 30 × 1.5 = 45 hours."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. This is the average of 30 and 36 hours. The next sprint is larger.",
+        "b": "Wrong. This adds 6 hours to the last sprint, but the number of points also grows more.",
+        "c": "Correct. 1.5 hours per point × 30 points.",
+        "d": "Wrong. This uses 2 hours per point. The data shows 1.5."
+      },
+      "calculation": {
+        "expression": "(30 + 36) / (20 + 24) * 30",
+        "result": 45
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "49–50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q37",
+      "chapter": 5,
+      "section": "5.1.5",
+      "learningObjective": "FL-5.1.5",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "Tests for more important requirements should run as early as possible. T1 can run only after T3. Which order is correct?",
+      "figure": {
+        "type": "table",
+        "caption": "Test cases (1 = most important requirement)",
+        "columns": [
+          "Test case",
+          "Importance",
+          "Can run only after"
+        ],
+        "rows": [
+          [
+            "T1",
+            "2",
+            "T3"
+          ],
+          [
+            "T2",
+            "1",
+            ""
+          ],
+          [
+            "T3",
+            "4",
+            ""
+          ],
+          [
+            "T4",
+            "3",
+            ""
+          ],
+          [
+            "T5",
+            "5",
+            ""
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "T2, T1, T4, T3, T5"
+        },
+        {
+          "id": "b",
+          "text": "T2, T4, T3, T1, T5"
+        },
+        {
+          "id": "c",
+          "text": "T2, T3, T1, T4, T5"
+        },
+        {
+          "id": "d",
+          "text": "T3, T1, T2, T4, T5"
+        }
+      ],
+      "correctAnswers": [
+        "c"
+      ],
+      "explanation": "Requirements-based prioritization starts with the most important requirements. A dependency can move a less important test forward.",
+      "steps": [
+        "T2 is the most important one and can run at once.",
+        "Next is T1, but it needs T3. So T3, then T1.",
+        "Then T4 (3) and T5 (5)."
+      ],
+      "optionExplanations": {
+        "a": "Wrong. T1 cannot run before T3.",
+        "b": "Wrong. T1 is more important than T4. So T3 and T1 should run before T4.",
+        "c": "Correct. T3 runs before its turn, because the more important test T1 needs it.",
+        "d": "Wrong. T2 is the most important test, and it has no dependency. It runs first."
+      },
+      "recalculated": "TC-CALC-001",
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "50",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q38",
+      "chapter": 5,
+      "section": "5.5.1",
+      "learningObjective": "FL-5.5.1",
+      "kLevel": "K3",
+      "kLevelVerified": true,
+      "question": "A test lead checks the defect report in the table before it goes to the developers. Which sentence should be REMOVED?",
+      "figure": {
+        "type": "table",
+        "caption": "Defect report BUG-58",
+        "columns": [
+          "Field",
+          "Content"
+        ],
+        "rows": [
+          [
+            "Title",
+            "Total is wrong after an item is removed from the cart"
+          ],
+          [
+            "Environment",
+            "Chrome 130, Windows 11, test server 2"
+          ],
+          [
+            "Steps",
+            "Cart with 2 items, item A removed"
+          ],
+          [
+            "Expected result",
+            "The total contains only the price of item B"
+          ],
+          [
+            "Actual result",
+            "The total still contains the price of item A"
+          ],
+          [
+            "Comment",
+            "The developer of the cart did not test the code"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "\"The developer of the cart did not test the code\""
+        },
+        {
+          "id": "b",
+          "text": "\"The total still contains the price of item A\""
+        },
+        {
+          "id": "c",
+          "text": "\"The total contains only the price of item B\""
+        },
+        {
+          "id": "d",
+          "text": "\"Cart with 2 items, item A removed\""
+        }
+      ],
+      "correctAnswers": [
+        "a"
+      ],
+      "explanation": "A defect report should contain facts that help to reproduce and solve the problem. It should be neutral.",
+      "steps": [
+        "Check each field: does it help to understand or reproduce the problem?",
+        "Steps, expected result and actual result are needed.",
+        "The comment is an opinion about a person."
+      ],
+      "optionExplanations": {
+        "a": "Correct. It blames a person and does not help to solve the problem.",
+        "b": "Wrong. It is the actual result.",
+        "c": "Wrong. It is the expected result.",
+        "d": "Wrong. It describes the action that leads to the problem."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "56–57",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q39",
+      "chapter": 6,
+      "section": "6.1.1",
+      "learningObjective": "FL-6.1.1",
+      "kLevel": "K2",
+      "kLevelVerified": true,
+      "question": "Testers in three cities want to discuss test results and share notes during the day. Which type of tool supports this MOST directly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test design tool"
+        },
+        {
+          "id": "b",
+          "text": "Collaboration tool"
+        },
+        {
+          "id": "c",
+          "text": "Static testing tool"
+        },
+        {
+          "id": "d",
+          "text": "Test execution tool"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Collaboration tools facilitate communication. They are part of the test tools, although they do not run tests.",
+      "optionExplanations": {
+        "a": "Wrong. It helps to create test cases and test data.",
+        "b": "Correct. It supports the communication between people.",
+        "c": "Wrong. It supports reviews and static analysis of work products.",
+        "d": "Wrong. It runs tests and compares results."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "59",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "M3-Q40",
+      "chapter": 6,
+      "section": "6.2.1",
+      "learningObjective": "FL-6.2.1",
+      "kLevel": "K1",
+      "kLevelVerified": true,
+      "question": "A team expects that a new tool will find all defects after one day of training. Which risk of test automation is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Failure to follow safety standards"
+        },
+        {
+          "id": "b",
+          "text": "Unrealistic expectations about the benefits of the tool"
+        },
+        {
+          "id": "c",
+          "text": "Poor compatibility with the development platform"
+        },
+        {
+          "id": "d",
+          "text": "Dependence on the vendor of the tool"
+        }
+      ],
+      "correctAnswers": [
+        "b"
+      ],
+      "explanation": "Unrealistic expectations about the benefits of a tool, including functionality and ease of use, are a typical risk.",
+      "optionExplanations": {
+        "a": "Wrong. The scenario does not say anything about standards.",
+        "b": "Correct. This includes its functions and how easy it is to use.",
+        "c": "Wrong. The scenario does not say anything about the platform.",
+        "d": "Wrong. The scenario does not say anything about the vendor."
+      },
+      "syllabusVersion": "4.0.1",
+      "syllabusPage": "60",
+      "sourceType": "Original (unofficial)",
+      "reviewStatus": "Verified",
+      "author": "Study With Me project",
+      "humanReview": "Published as AI-assisted material. No independent coach has approved it yet.",
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    }
+  ]
+}

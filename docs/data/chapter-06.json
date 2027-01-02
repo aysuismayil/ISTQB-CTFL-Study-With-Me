@@ -1,0 +1,266 @@
+{
+  "chapter": 6,
+  "title": "Test Tools",
+  "syllabusVersion": "4.0.1",
+  "verification": {
+    "learningObjectives": "verified",
+    "pageNumbers": "verified",
+    "source": "ISTQB CTFL Syllabus v4.0.1 (2024-09-15)",
+    "note": "Draft lessons. A coach must approve them before they are published."
+  },
+  "topics": [
+    {
+      "id": "6.1",
+      "title": "Tool Support for Testing",
+      "syllabusSection": "6.1",
+      "syllabusPage": "59",
+      "subsections": [],
+      "explanation": [
+        {
+          "heading": "Why do testers use tools?",
+          "paragraphs": [
+            "Test tools support many test activities. Some run tests. Others help to plan, design, check or communicate.",
+            "For the exam, learn which type of tool supports which activity. The syllabus does not ask about products."
+          ]
+        },
+        {
+          "heading": "Types of tools",
+          "paragraphs": [
+            "The product names below are examples to help you remember. One product can belong to more than one type. For example, Postman can store test requests and also run them."
+          ],
+          "figure": {
+            "type": "table",
+            "caption": "Types of test tools",
+            "columns": [
+              "Type",
+              "How it helps",
+              "Example from daily QA work"
+            ],
+            "rows": [
+              [
+                "Test management",
+                "Manages requirements, tests, defects and configuration",
+                "TestRail: link a test case to a story. Jira: manage the defect"
+              ],
+              [
+                "Static testing",
+                "Supports reviews and static analysis",
+                "SonarQube or ESLint: find a broken coding rule"
+              ],
+              [
+                "Test design and test implementation",
+                "Helps to create test cases, test data and test procedures",
+                "A data generator: create 200 test users"
+              ],
+              [
+                "Test execution and test coverage",
+                "Supports automated test execution and measures coverage",
+                "Playwright or Postman: run the regression tests"
+              ],
+              [
+                "Non-functional testing",
+                "Supports tests that are difficult or impossible by hand",
+                "JMeter: simulate 5,000 users"
+              ],
+              [
+                "DevOps",
+                "Supports the delivery pipeline, workflow tracking, automated builds and CI/CD",
+                "GitHub Actions: build and test each code change"
+              ],
+              [
+                "Collaboration",
+                "Supports communication",
+                "Slack or Confluence: discuss and document a decision"
+              ],
+              [
+                "Scalability and deployment standardization",
+                "Gives the same environment again and again",
+                "Docker or a virtual machine: start a clean test environment"
+              ],
+              [
+                "Any other tool that assists in testing",
+                "Depends on how the team uses it",
+                "A spreadsheet: compare the results of two builds"
+              ]
+            ]
+          }
+        }
+      ],
+      "example": {
+        "title": "One login story, many tools",
+        "steps": [
+          "I write the test cases in TestRail and link them to the Jira story.",
+          "A static analysis tool checks the new code before we run it.",
+          "I send valid and wrong logins to the API with Postman and save the requests as a collection.",
+          "GitHub Actions runs this collection after each code change.",
+          "One check fails. I report the defect in Jira with the request, the expected result and the actual result.",
+          "Before the release, a load testing tool simulates many logins at the same moment."
+        ]
+      },
+      "terms": [
+        {
+          "term": "Test management tool",
+          "meaning": "A tool to manage requirements, tests, defects and versions."
+        },
+        {
+          "term": "Static analysis",
+          "meaning": "A tool checks code or a model without running it."
+        },
+        {
+          "term": "CI/CD",
+          "meaning": "A pipeline that builds, tests and delivers changes automatically."
+        }
+      ],
+      "mistakes": [
+        "Thinking that a test tool must run tests.",
+        "Mixing up static testing tools and test execution tools.",
+        "Learning product names instead of the types of tools."
+      ],
+      "examTips": [
+        "Look for the activity in the question: manage, check, design, run, measure or talk.",
+        "“Without running the code” points to a static testing tool.",
+        "“Impossible by hand” points to a non-functional testing tool."
+      ],
+      "quizSection": "6.1",
+      "reviewStatus": "Verified",
+      "resources": [
+        {
+          "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 58–60)",
+          "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=58"
+        }
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    },
+    {
+      "id": "6.2",
+      "title": "Benefits and Risks of Test Automation",
+      "syllabusSection": "6.2",
+      "syllabusPage": "59–60",
+      "subsections": [],
+      "explanation": [
+        {
+          "heading": "A tool alone is not enough",
+          "paragraphs": [
+            "Buying a tool does not bring success by itself. The team needs effort to introduce it, to learn it and to maintain it. The benefits below are possible, not promised."
+          ]
+        },
+        {
+          "heading": "Potential benefits",
+          "paragraphs": [
+            "Time is saved on repeated work, such as regression tests, entering the same test data again, comparing results and checking coding standards.",
+            "Consistent and repeatable tests help to prevent simple human errors.",
+            "Measures such as coverage are more objective, and some are too complex to calculate by hand.",
+            "Information for test reports is easier to get: statistics, graphs, test progress, failure rates and execution times.",
+            "Shorter test runs can find defects earlier, give faster feedback and help the team to release sooner.",
+            "Testers get more time to design new, deeper and more effective tests."
+          ]
+        },
+        {
+          "heading": "Potential risks",
+          "paragraphs": [
+            "Expectations about the tool can be unrealistic.",
+            "Estimates of time, cost and effort can be wrong: for introducing the tool, maintaining the scripts and changing the manual process.",
+            "A tool may be used when manual testing fits better.",
+            "People may rely on the tool too much and stop thinking critically.",
+            "The team depends on the vendor. The vendor can close, retire or sell the tool, or give poor support.",
+            "Open-source software can be abandoned, or its parts may need frequent updates.",
+            "The tool may not be compatible with the development platform.",
+            "A tool may not meet the regulatory requirements or safety standards."
+          ]
+        },
+        {
+          "heading": "Benefit or risk?",
+          "paragraphs": [
+            "The exam can describe a short situation. First ask: does it help the team, or can it hurt the team?"
+          ],
+          "figure": {
+            "type": "table",
+            "caption": "Examples from a QA team",
+            "columns": [
+              "Situation",
+              "Benefit or risk",
+              "Why"
+            ],
+            "rows": [
+              [
+                "Postman checks run after each build and need two minutes",
+                "Benefit",
+                "Faster feedback"
+              ],
+              [
+                "The UI scripts break each sprint, and nobody planned the repair time",
+                "Risk",
+                "Maintenance effort was underestimated"
+              ],
+              [
+                "The dashboard shows passed and failed tests for each build",
+                "Benefit",
+                "Easier access to test information"
+              ],
+              [
+                "A green pipeline is accepted without looking at what it tests",
+                "Risk",
+                "Too much trust in the tool"
+              ],
+              [
+                "A tool checks if a page looks nice",
+                "Risk",
+                "Manual testing fits better"
+              ]
+            ]
+          }
+        }
+      ],
+      "example": {
+        "title": "Is it worth automating?",
+        "steps": [
+          "Our API regression tests take one day by hand before each release.",
+          "I automate the stable requests that we repeat most often in Postman.",
+          "GitHub Actions runs them after each code change and keeps the results.",
+          "I plan time in each sprint to update the collection.",
+          "A person still checks the look and feel of new pages.",
+          "Now we get feedback on the same day, and I have more time for exploratory testing."
+        ]
+      },
+      "terms": [
+        {
+          "term": "Test automation",
+          "meaning": "Using software to run or support tests."
+        },
+        {
+          "term": "Regression testing",
+          "meaning": "Testing to check that a change did not break something else."
+        },
+        {
+          "term": "Vendor",
+          "meaning": "The company that sells or supports the tool."
+        }
+      ],
+      "mistakes": [
+        "Thinking that automation replaces testers.",
+        "Forgetting the cost of maintenance.",
+        "Reading a potential benefit as a guaranteed result."
+      ],
+      "examTips": [
+        "These questions are K1: you need to recall the lists.",
+        "Read if the question asks for a benefit or for a risk.",
+        "Be careful with options that promise too much about a tool."
+      ],
+      "quizSection": "6.2",
+      "reviewStatus": "Verified",
+      "resources": [
+        {
+          "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 58–60)",
+          "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=58"
+        }
+      ],
+      "review": {
+        "ai": "2027-01-01",
+        "coach": null
+      }
+    }
+  ]
+}

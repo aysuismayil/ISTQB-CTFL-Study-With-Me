@@ -28,9 +28,15 @@
     return 'Syllabus v' + q.syllabusVersion + ', section ' + q.section + ' — ' + page;
   }
 
-  /* Changed questions stay marked until a person confirms them (humanReview in the question file). */
+  /* Says who checked the question. An AI check is never shown as an independent approval. */
   function pendingNote(q) {
-    return q.humanReview ? h('p', { class: 'pending-note', text: 'New wording. Coach review pending.' }) : null;
+    if (!q.review) return null;
+    return h('p', { class: 'pending-note' }, [(q.review.coach ? 'Approved by an independent reviewer.' : 'Checked against the syllabus with AI support. Independent coach approval: pending.') + ' ', reportLink(q.id)]);
+  }
+
+  /* Opens the form for content mistakes on GitHub, with the question or lesson in the title. */
+  function reportLink(id) {
+    return h('a', { href: 'https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me/issues/new?template=content_correction.md&title=' + encodeURIComponent('[Content] ' + id + ': '), target: '_blank', rel: 'noopener' }, ['Report a mistake in ' + id]);
   }
 
   function stopTimer() {
@@ -76,6 +82,7 @@
   function finishQuiz() {
     stopTimer();
     var res = E.finish(ctx.session);
+    ctx.endedAt = Date.now();
     ctx.view = 'results';
     ctx.confirmSubmit = false;
     if (!ctx.recorded && ctx.onDone) {
@@ -169,11 +176,18 @@
     return fs;
   }
 
+  function figure(q) {
+    if (!q.figure) return null;
+    ctx.figures = ctx.figures || {};
+    return root.Figures.render(q.figure, ctx.figures[q.id] = ctx.figures[q.id] || {});
+  }
+
   function renderQuestionBody(q, reveal, interactive) {
     var multi = E.isMultiple(q);
     var need = E.requiredCount(q);
     var nodes = [
       h('p', { class: 'question-text', id: 'q-text', tabindex: '-1', 'data-focus': '' , text: q.question }),
+      figure(q),
       h('p', { class: 'select-hint', text: multi ? 'Select ' + (NUM_WORDS[need] || need).toUpperCase() + ' answers.' : 'Select ONE answer.' }),
       renderOptions(q, reveal, interactive)
     ];
@@ -182,11 +196,14 @@
       nodes.push(h('div', { class: 'feedback ' + (ok ? 'ok' : 'bad'), role: 'status' }, [
         h('strong', { text: ok ? 'Correct!' : 'Not quite.' }),
         h('p', { text: q.explanation }),
+        q.steps ? h('p', {}, [h('strong', { text: 'Step by step' })]) : null,
+        q.steps ? h('ol', { class: 'steps' }, q.steps.map(function (s) { return h('li', { text: s }); })) : null,
+        q.calculation ? h('p', { class: 'calculation', text: root.Figures.calculationText(q.calculation) }) : null,
         h('p', { class: 'ref', text: refText(q) + (q.learningObjective ? ' · ' + q.learningObjective : '') }),
         pendingNote(q)
       ]));
     }
-    return nodes;
+    return nodes.filter(Boolean);
   }
 
   function renderQuestionScreen() {
@@ -291,6 +308,8 @@
     }
     wrap.appendChild(card);
 
+    if (ctx.set && ctx.set.type === 'mock-exam') wrap.appendChild(mockReport(s, res));
+
     wrap.appendChild(h('h3', { text: 'Answers at a glance' }));
     wrap.appendChild(h('p', { text: 'Green = correct, red = incorrect. Select a number to review that question.' }));
     wrap.appendChild(renderGrid(true));
@@ -302,6 +321,29 @@
     ]);
     wrap.appendChild(row);
     return wrap;
+  }
+
+  /* Mock exam report: result per chapter and K-level, and what to study next. */
+  function mockReport(s, res) {
+    function group(title, key) {
+      var rows = {};
+      s.questions.forEach(function (q, i) {
+        var r = rows[q[key]] = rows[q[key]] || [0, 0];
+        r[1]++;
+        if (res.items[i].correct) r[0]++;
+      });
+      return root.Figures.render({ type: 'table', caption: 'Result per ' + title, columns: [title.charAt(0).toUpperCase() + title.slice(1), 'Correct', 'Percent'],
+        rows: Object.keys(rows).sort().map(function (k) { return [(key === 'chapter' ? 'Chapter 0' : '') + k, rows[k][0] + ' / ' + rows[k][1], Math.round(100 * rows[k][0] / rows[k][1]) + '%']; }) });
+    }
+    var used = Math.min(s.timeLimitSec, Math.max(0, Math.round((ctx.endedAt - s.startedAt) / 1000)));
+    var skipped = res.items.filter(function (i) { return !i.selected.length; }).length;
+    var wrong = s.questions.filter(function (q, i) { return !res.items[i].correct; }).map(function (q) { return q.learningObjective; }).sort();
+    return h('div', { class: 'card', id: 'mock-report' }, [
+      h('h3', { text: 'Detailed report' }),
+      h('p', { text: 'Time used: ' + formatTime(used) + ' of ' + formatTime(s.timeLimitSec) + '. Not answered: ' + skipped + '.' }),
+      group('chapter', 'chapter'), group('K-level', 'kLevel'),
+      h('p', { id: 'mock-study', text: wrong.length ? 'Learning objectives to study again: ' + wrong.join(', ') : 'No learning objective to repeat.' })
+    ]);
   }
 
   function renderReview() {
@@ -341,5 +383,5 @@
     return wrap;
   }
 
-  root.QuizUI = { start: start, stop: stop, formatTime: formatTime };
+  root.QuizUI = { start: start, stop: stop, formatTime: formatTime, reportLink: reportLink };
 })(window);

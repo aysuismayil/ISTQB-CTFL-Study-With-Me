@@ -28,7 +28,7 @@ Status comes from the [test execution report](test-execution-report.md).
 | REQ-QZ-08 | Only Verified questions in public quizzes | TC-QZ-006 | Passed |
 | REQ-QZ-09 | Invalid question data handled | TC-QZ-012, TC-QZ-013 | Partly tested (unit only) |
 | REQ-QZ-11 | Reviewers can preview Draft questions; public visitors cannot | TC-QZ-006, TC-QZ-014 | Passed |
-| REQ-QZ-10 | Mock exam settings: 40 q / 60 min / pass 26, target 34 shown separately | TC-DATA-001 (config only) | Config present. Full mock exam is Coming Soon |
+| REQ-QZ-10 | Mock exam settings: 40 q / 60 min / pass 26, target 34 shown separately | TC-DATA-001, TC-MOCK-001 to 016 | Passed |
 | REQ-PR-01 | Progress dashboard with all 7 items | TC-PR-001 | Passed |
 | REQ-PR-02 | Reset with confirmation | TC-PR-002 | Passed |
 | REQ-PR-03 | Bad saved data does not break the site | TC-PR-003 | Passed (unit) |

@@ -9,8 +9,10 @@ Each check prints PASS or FAIL with the test case ID from qa-docs/test-cases.md.
 import json
 import os
 import sys
-import shutil
 from playwright.sync_api import sync_playwright
+from site_data import CHAPTERS, CLOSED, OPEN, launch, phone
+
+TOPICS = sum(len(c["sections"]) for c in CHAPTERS if c["number"] in OPEN)  # lessons of the open chapters
 
 BASE = os.environ.get("BASE_URL", "http://localhost:8000/")
 SHOTS = os.environ.get("SHOTS_DIR", "")
@@ -38,10 +40,7 @@ def shot(page, name):
 
 
 with sync_playwright() as p:
-    kw = {}
-    if shutil.which("google-chrome") or shutil.which("chromium"):
-        kw["executable_path"] = shutil.which("google-chrome") or shutil.which("chromium")
-    browser = p.chromium.launch(**kw)
+    browser = launch(p)
     ctx = browser.new_context(viewport={"width": 1280, "height": 900})
     page = ctx.new_page()
     errors = []
@@ -67,7 +66,7 @@ with sync_playwright() as p:
           all(all(k in t for k in ["40 questions", "60 minutes", "Official passing score: 26/40 (65%)", "Recommended readiness target: 34/40 (85%)", "Questions PDF", "Answers PDF"]) for t in texts))
     check("TC-CNT-006", "Home: total 160 official practice questions", "160 official practice questions" in page.inner_text("#sample-exam-total"))
     check("TC-CNT-006", "Home: official vs original quizzes explained", "Unofficial" in page.inner_text("#final-exam-prep #official-vs-original") and "Written and published by ISTQB" in sec)
-    check("TC-CNT-006", "Home: chapters 01 to 03 available", "Chapters 01, 02 and 03 are available" in page.inner_text("#release-plan") and "Chapters 04–06 are Coming Soon" in page.inner_text("#release-plan"))
+    check("TC-CNT-006", "Home: text about available chapters fits the data", ("Coming Soon" in page.inner_text("#release-plan")) == bool(CLOSED) and ("All six chapters are available" in page.inner_text("#release-plan")) == (not CLOSED))
     shot(page, "01-home-desktop.png")
 
     # Navigation through every menu item
@@ -90,9 +89,10 @@ with sync_playwright() as p:
     check("TC-CNT-007", "Practice Exams: official vs original explained", page.locator("#official-vs-original").count() == 1)
     shot(page, "08-practice-exams.png")
 
-    page.goto(BASE + "#/chapter/4")
-    page.wait_for_selector("main h1")
-    check("TC-CNT-001", "Unfinished chapter says Coming Soon", "Coming Soon" in page.inner_text("main"))
+    for n in CLOSED:
+        page.goto(BASE + "#/chapter/%d" % n)
+        page.wait_for_selector("h1:has-text('Chapter 0%d')" % n)
+        check("TC-CNT-001", "Unfinished chapter %d says Coming Soon" % n, "Coming Soon" in page.inner_text("main"))
     page.goto(BASE + "#/chapter/1")
     page.wait_for_selector("text=Lessons")
     check("TC-CNT-001", "Chapter 01 is Available", "Available" in page.inner_text("main"))
@@ -152,7 +152,7 @@ with sync_playwright() as p:
     check("TC-QZ-001", "Submit disabled until an answer is selected", page.is_disabled("#btn-submit"))
     page.click("label[for='opt-CH01-Q001-c']")
     page.click("#btn-submit")
-    check("TC-QZ-001", "Correct answer turns green", page.locator(".option.is-correct").count() == 1 and page.locator(".feedback.ok").count() == 1)
+    check("TC-QZ-001", "Correct answer turns green, with a report link", page.locator(".pending-note a[href*='CH01-Q001']").count() == 1 and page.locator(".option.is-correct").count() == 1 and page.locator(".feedback.ok").count() == 1)
     check("TC-QZ-003", "Score 1 / 1 after one correct", "Score: 1 / 1" in page.inner_text("#quiz-score"))
     check("TC-QZ-001", "Feedback shows section and page status", "section 1.1.1" in page.inner_text(".feedback") and "page 15" in page.inner_text(".feedback"))
     shot(page, "03-study-correct.png")
@@ -209,17 +209,17 @@ with sync_playwright() as p:
     page.goto(BASE + "#/progress")
     page.wait_for_selector("#progress-table")
     pt = page.inner_text("#progress-table")
-    check("TC-PR-001", "Progress shows completed lesson and attempts", "1 / 10" in pt and "Number of attempts\t2" in pt, pt.replace("\n", " | "))
+    check("TC-PR-001", "Progress shows completed lesson and attempts", "1 / %d" % TOPICS in pt and "Number of attempts\t2" in pt, pt.replace("\n", " | "))
     page.reload()
     page.wait_for_selector("#progress-table")
-    check("TC-PR-001", "Progress survives reload", "1 / 10" in page.inner_text("#progress-table"))
+    check("TC-PR-001", "Progress survives reload", "1 / %d" % TOPICS in page.inner_text("#progress-table"))
     page.click("#btn-reset")
     page.click("#btn-reset-no")
-    check("TC-PR-002", "Cancel reset keeps data", "1 / 10" in page.inner_text("#progress-table"))
+    check("TC-PR-002", "Cancel reset keeps data", "1 / %d" % TOPICS in page.inner_text("#progress-table"))
     page.click("#btn-reset")
     page.click("#btn-reset-yes")
     page.wait_for_selector("#progress-table")
-    check("TC-PR-002", "Reset clears progress", "0 / 10" in page.inner_text("#progress-table"))
+    check("TC-PR-002", "Reset clears progress", "0 / %d" % TOPICS in page.inner_text("#progress-table"))
 
     # Keyboard: skip link + Tab into menu + radio by keyboard
     fresh = ctx.new_page()
@@ -288,7 +288,7 @@ with sync_playwright() as p:
     fp.close()
 
     # Mobile
-    m = browser.new_context(viewport={"width": 375, "height": 740}, is_mobile=True, has_touch=True)
+    m = browser.new_context(**phone())
     mp = m.new_page()
     mp.goto(BASE + "#/home")
     mp.wait_for_selector("#cert-name")
@@ -312,6 +312,31 @@ with sync_playwright() as p:
     shot(mp, "07-quiz-mobile.png")
 
     check("TC-GEN-001", "No JavaScript errors in console", not errors, "; ".join(errors[:3]))
+    note = browser.new_page()
+    honest = []
+    for ch in [c for c in CHAPTERS if c["number"] in OPEN]:
+        for path in ["%d" % ch["number"]] + ["%d/%s" % (ch["number"], s["id"]) for s in ch["sections"]]:
+            note.goto(BASE + "#/chapter/" + path)
+            note.wait_for_selector("h1:has-text('%s')" % (path.split("/")[1] if "/" in path else "Chapter 0" + path))
+            text = note.inner_text("#content-note")
+            link = note.get_attribute("#content-note a", "href")
+            says_open = "No independent reviewer has approved it yet" in text
+            if "Unofficial, AI-assisted" not in text or says_open == (ch["coachReview"] == "Confirmed") or "content_correction.md&title=" not in link:
+                honest.append(path)
+    check("TC-CNT-012", "Each open chapter and lesson says who checked it and has a report link", not honest, str(honest))
+    note.close()
+
+    ph = browser.new_context(**phone()).new_page()
+    ph.goto(BASE + "#/coverage")
+    ph.wait_for_selector(".coverage-table")
+    rows = ph.eval_on_selector_all(".coverage-table tbody tr", "rs => rs.map(r => [...r.cells].map(c => c.textContent))")
+    no_practice = [r[0] for r in rows if int(r[5]) + int(r[6]) == 0]
+    plan = [r for r in rows if r[0] == "FL-5.1.2"][0]
+    check("TC-CNT-010", "Coverage page: each of the 64 learning objectives has a practice question", len(rows) == 64 and not no_practice, str(no_practice))
+    check("TC-CNT-010", "Coverage page: FL-5.1.2 has 2 practice questions and study notes", plan[6 if 5 in CLOSED else 5] == "2" and plan[3] != "Not yet", str(plan))
+    boxes = ph.eval_on_selector_all(".table-wrap", "bs => bs.map(b => [b.scrollWidth > b.clientWidth, b.tabIndex === 0])")
+    check("TC-A11Y-004", "Phone: every wide table can be scrolled with the keyboard", any(w for w, _ in boxes) and all(w == t for w, t in boxes), str(boxes))
+
     browser.close()
 
 failed = [r for r in results if not r[2]]

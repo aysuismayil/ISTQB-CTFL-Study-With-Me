@@ -7,6 +7,7 @@ import os
 import sys
 import time
 from playwright.sync_api import sync_playwright
+from site_data import launch
 
 BASE = os.environ.get("BASE_URL", "http://localhost:8000/")
 failed = []
@@ -23,7 +24,7 @@ def go(page, path):
 
 
 with sync_playwright() as p:
-    browser = getattr(p, os.environ.get("BROWSER", "chromium")).launch()
+    browser = launch(p)
     for device, size in (("desktop", (1280, 900)), ("phone", (390, 844))):
         page = browser.new_context(viewport={"width": size[0], "height": size[1]}).new_page()
         errors = []

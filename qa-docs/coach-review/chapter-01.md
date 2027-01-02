@@ -1,6 +1,6 @@
-# Coach review: Chapter 01
+# Coach review: Chapter 01 questions
 
-Made by `node tools/build-review-pack.js`. Not independently validated yet.
+Made by `node tools/build-review-pack.js`. This content was checked with AI support. An independent coach has to approve it.
 
 ### CH01-Q001 · priority A
 
@@ -39,6 +39,27 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 | D | Testing and QA are two names for the same activity | Wrong. Many companies mix them up, but ISTQB treats them as different. |
 
 **Main explanation:** Testing is product-oriented and corrective, and it is a major form of quality control. QA is process-oriented and preventive.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q006 · priority A
+
+**FL-1.3.1 (K2)** Explain the seven testing principles  
+**Syllabus v4.0.1:** section 1.3, page 18  
+**Why review:** New or changed wording
+
+**Question:** After three releases, Jira shows that most production defects came from the payment module, although it is a small part of the app. Which principle is this?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Absence-of-defects fallacy | Wrong. This fallacy is about thinking few defects means the product is good. |
+| B | Testing is context dependent | Wrong. This principle says different contexts need different testing. |
+| ✅ C | Defects cluster together | Correct. Most of the defects are in one small part of the system. |
+| D | Testing shows the presence, not the absence of defects | Wrong. This principle is about testing not being able to prove there are no defects. |
+
+**Main explanation:** A small number of components often contains most of the defects. Testers can use this to focus their testing.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -87,6 +108,27 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 ---
 
+### CH01-Q010 · priority A
+
+**FL-1.5.2 (K1)** Recall the advantages of the whole team approach  
+**Syllabus v4.0.1:** section 1.5.2, page 22  
+**Why review:** New or changed wording
+
+**Question:** A company introduces the whole team approach. What is an expected advantage?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Testers work with more independence from the developers | Wrong. The approach usually means less independence. That is why it does not fit every project. |
+| B | Testers take over the responsibility for quality | Wrong. The whole team shares this responsibility. |
+| ✅ C | Team members use their different skills together | Correct. The approach builds on shared skills, good communication and teamwork. |
+| D | Testing needs fewer test levels than before | Wrong. The approach changes how people work together, not the number of test levels. |
+
+**Main explanation:** The whole team approach improves communication and teamwork and uses the different skills in the team for the benefit of the project.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
 ### CH01-Q011 · priority A
 
 **FL-1.2.2 (K1)** Recall the relation between testing and quality assurance  
@@ -103,6 +145,27 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 | ✅ D | Improving the review process to prevent defects | Correct. QA works on the process, so that problems do not happen. |
 
 **Main explanation:** QA is process-oriented and preventive. Testing is product-oriented and corrective, and it is a form of quality control.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q012 · priority A
+
+**FL-1.1.1 (K1)** Identify typical test objectives  
+**Syllabus v4.0.1:** section 1.1.1, page 15  
+**Why review:** New or changed wording
+
+**Question:** A QA engineer reviews a new checkout user story before any code is written and finds that the rule for expired coupons is missing. Which typical test objective does this review support?
+
+| | Option | Explanation |
+|---|---|---|
+| ✅ A | Evaluating work products such as requirements and user stories | Correct. A review evaluates a work product. This is static testing. |
+| B | Causing failures so that defects can be found | Wrong. This needs running software, and no code exists yet. |
+| C | Making sure that the test object has the required coverage | Wrong. No tests have run, so there is no coverage to check. |
+| D | Checking that the product follows a contract or a law | Wrong. This is a test objective, but the review is not about legal rules. |
+
+**Main explanation:** Evaluating requirements, user stories, designs and code is a typical test objective. A review is static testing, so no code needs to run.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -175,18 +238,207 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 **FL-1.2.3 (K2)** Distinguish between root cause, error, defect, and failure  
 **Syllabus v4.0.1:** section 1.2.3, page 17  
-**Why review:** New or changed wording; Short K2 question: check that it asks for understanding, not only memory
+**Why review:** New or changed wording
 
-**Question:** Which statement about defects and failures is TRUE?
+**Question:** A heart monitor shows wrong values, but only when it is next to a strong magnet. Tests and code reviews find no defect in the software. Which statement is CORRECT?
 
 | | Option | Explanation |
 |---|---|---|
-| A | A defect always leads to a failure when the software runs | Wrong. A defect may never cause a failure, for example if that code is never run. |
-| B | A failure is a mistake made by a developer | Wrong. A human mistake is an error, not a failure. |
-| ✅ C | A failure can be caused by radiation or a magnetic field | Correct. Environmental conditions can cause failures too. |
-| D | A defect can be found only in the source code | Wrong. Requirements, designs and test cases can have defects too. |
+| A | It is not a failure, because the software has no defect | Wrong. The monitor shows wrong values, so this is a failure. |
+| B | The software has a defect, because each failure comes from one | Wrong. Most failures come from defects, but the environment can cause them too. |
+| ✅ C | It is a failure that the environment can cause | Correct. Radiation or a magnetic field can cause a failure without a software defect. |
+| D | It is an error, because the monitor shows a wrong value | Wrong. An error is a mistake made by a person. |
 
-**Main explanation:** Not all failures come from defects. Environmental conditions, like radiation or electromagnetic fields, can also cause failures.
+**Main explanation:** Failures are usually caused by defects, but conditions in the environment, such as radiation or a magnetic field, can also cause them.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q019 · priority A
+
+**FL-1.3.1 (K2)** Explain the seven testing principles  
+**Syllabus v4.0.1:** section 1.3, page 18  
+**Why review:** New or changed wording
+
+**Question:** A registration form has 10 fields, and each field accepts many different values. The project manager asks the team to test every possible combination. Which principle explains why this is not realistic?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Early testing saves time and money | Wrong. Early testing is about when we test, not how much. |
+| B | Defects cluster together | Wrong. Defect clustering is about most defects being in a few components. |
+| C | Tests wear out | Wrong. Tests wear out is about repeating the same tests. |
+| ✅ D | Exhaustive testing is impossible | Correct. Ten fields with many values give far too many combinations to test. |
+
+**Main explanation:** Testing everything is not possible, except in trivial cases. Test techniques, test case prioritization, and risk-based testing help focus the effort.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q020 · priority A
+
+**FL-1.3.1 (K2)** Explain the seven testing principles  
+**Syllabus v4.0.1:** section 1.3, page 18  
+**Why review:** New or changed wording
+
+**Question:** A defect in a requirement is found during a review and fixed in 15 minutes. The same defect found in production would need a hotfix, a new release, and customer support. Which principle does this show?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Testing is context dependent | Wrong. Context dependence means different products need different testing. |
+| ✅ B | Early testing saves time and money | Correct. The fix during the review took minutes. The same fix in production needs much more work. |
+| C | Absence-of-defects fallacy | Wrong. This fallacy is about thinking few defects means a good product. |
+| D | Testing shows the presence, not the absence of defects | Wrong. This principle is about what testing can prove. |
+
+**Main explanation:** Defects removed early don't cause more defects in later work products, and fewer failures happen later, which lowers the cost of quality.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q021 · priority A
+
+**FL-1.3.1 (K2)** Explain the seven testing principles  
+**Syllabus v4.0.1:** section 1.3, page 18  
+**Why review:** New or changed wording
+
+**Question:** A team writes formal, detailed test cases for an online banking app, but mostly uses exploratory testing for a small marketing website. Which principle does this show?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Defects cluster together | Wrong. Nothing here is about where defects are found. |
+| B | Exhaustive testing is impossible | Wrong. Nothing here is about testing every combination. |
+| ✅ C | Testing is context dependent | Correct. A bank and a small website have different risks, so the testing is different. |
+| D | Tests wear out | Wrong. Nothing here is about repeating the same tests. |
+
+**Main explanation:** There is no single right way to test. The approach depends on the context, like the risks and the type of product.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q022 · priority A
+
+**FL-1.3.1 (K2)** Explain the seven testing principles  
+**Syllabus v4.0.1:** section 1.3, page 18  
+**Why review:** New or changed wording
+
+**Question:** All test cases for a new shopping app passed, and almost no defects are open. After release, customers don't use the app because it doesn't support guest checkout, which they expected. Which principle does this show?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Early testing saves time and money | Wrong. The problem is not when testing started. |
+| B | Tests wear out | Wrong. The problem is not repeated tests. |
+| C | Defects cluster together | Wrong. The problem is not where defects are. |
+| ✅ D | Absence-of-defects fallacy | Correct. The app has few defects, but it does not meet the needs of its users. |
+
+**Main explanation:** Testing the requirements and fixing defects (verification) does not guarantee success. The system must also meet users' needs and business goals, so validation is needed too.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q023 · priority A
+
+**FL-1.3.1 (K2)** Explain the seven testing principles  
+**Syllabus v4.0.1:** section 1.3, page 17  
+**Why review:** New or changed wording
+
+**Question:** A manager says: "All 500 regression tests passed, so this release has no defects." Which testing principle shows that this conclusion is wrong?
+
+| | Option | Explanation |
+|---|---|---|
+| ✅ A | Testing can show defects, but not that there are none | Correct. Passing tests lower the risk, but they do not prove that the release has no defects. |
+| B | Tests that are repeated find fewer new defects | Wrong. This is "tests wear out". It is about old tests, not about proof. |
+| C | A few components usually contain most of the defects | Wrong. This is "defects cluster together". It is about where defects are. |
+| D | Different products need different ways of testing | Wrong. This is "testing is context dependent". It is about the approach. |
+
+**Main explanation:** Testing shows the presence of defects, not their absence. It lowers the chance that defects stay undiscovered.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q024 · priority A
+
+**FL-1.4.1 (K2)** Explain the different test activities and related tasks  
+**Syllabus v4.0.1:** section 1.4.1, page 19  
+**Why review:** New or changed wording
+
+**Question:** A QA engineer turns the test condition "password is too short" into test cases with inputs of 7 and 8 characters. Which test activity is this?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Test analysis | Wrong. Analysis identifies test conditions (the WHAT). |
+| ✅ B | Test design | Correct. The test condition becomes test cases with concrete inputs. |
+| C | Test implementation | Wrong. Implementation prepares testware to run, like test procedures and suites. |
+| D | Test execution | Wrong. Execution is running the tests. |
+
+**Main explanation:** Turning test conditions into test cases (the HOW) is test design. Test design also defines test data requirements. The actual test data is created during test implementation.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q025 · priority A
+
+**FL-1.4.1 (K2)** Explain the different test activities and related tasks  
+**Syllabus v4.0.1:** section 1.4.1, page 19  
+**Why review:** New or changed wording
+
+**Question:** Before a sprint's test run, a QA engineer groups test cases into test suites in TestRail, puts them in order, and prepares the test environment and test accounts. Which test activity is this?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Test planning | Wrong. Planning sets objectives and the approach. |
+| B | Test design | Wrong. Design creates test cases and defines test data requirements. |
+| C | Test completion | Wrong. Completion happens at the end, for example after a release. |
+| ✅ D | Test implementation | Correct. She prepares everything that is needed to run the tests. |
+
+**Main explanation:** Creating or getting test data, organizing test cases into test procedures and suites, arranging the test execution schedule, and preparing the test environment are part of test implementation.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q026 · priority A
+
+**FL-1.4.1 (K2)** Explain the different test activities and related tasks  
+**Syllabus v4.0.1:** section 1.4.1, page 19  
+**Why review:** New or changed wording
+
+**Question:** After a release, the QA lead archives useful testware, shuts down the test environment, collects lessons learned, and writes a summary report. Which test activity is this?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Test execution | Wrong. Execution is running tests and logging results. |
+| B | Test monitoring and control | Wrong. Monitoring and control happen during the project, comparing progress with the plan. |
+| ✅ C | Test completion | Correct. Archiving testware, closing the environment and collecting lessons learned happen at the end. |
+| D | Test analysis | Wrong. Analysis decides what to test. |
+
+**Main explanation:** These tasks happen at project milestones, like a release, and are part of test completion.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q027 · priority A
+
+**FL-1.4.1 (K2)** Explain the different test activities and related tasks  
+**Syllabus v4.0.1:** section 1.4.1, page 19  
+**Why review:** New or changed wording
+
+**Question:** In the middle of a sprint, the QA lead compares planned and finished tests. Only 40% are done, so she moves a second tester to the checkout feature. Which part of her work is test CONTROL?
+
+| | Option | Explanation |
+|---|---|---|
+| ✅ A | Moving a second tester to the checkout feature | Correct. Control means taking action to reach the test objectives. |
+| B | Comparing the planned and the finished tests | Wrong. This is test monitoring. |
+| C | Calculating that 40% of the tests are done | Wrong. This is a metric used for test monitoring. |
+| D | Deciding before the sprint how many tests to run | Wrong. This is test planning. |
+
+**Main explanation:** Monitoring compares the real progress with the plan. Control takes the actions that are needed to meet the objectives.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -229,6 +481,48 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 | D | A test completion report | Wrong. It summarizes testing at a milestone, during test completion. |
 
 **Main explanation:** Test execution produces test logs, and defect reports when something fails.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q030 · priority A
+
+**FL-1.4.3 (K2)** Differentiate the testware that supports the test activities  
+**Syllabus v4.0.1:** section 1.4.3, page 20  
+**Why review:** New or changed wording
+
+**Question:** Test charters for exploratory testing and coverage items are created during which test activity?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Test analysis | Wrong. Analysis produces test conditions. |
+| B | Test implementation | Wrong. Implementation produces test procedures, suites, scripts, and the execution schedule. |
+| ✅ C | Test design | Correct. Both are created when the team decides HOW to test. |
+| D | Test execution | Wrong. Execution produces test logs and defect reports. |
+
+**Main explanation:** Test design produces test cases, test charters, coverage items, and test data and environment requirements.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
+### CH01-Q031 · priority A
+
+**FL-1.4.5 (K2)** Compare the different roles in testing  
+**Syllabus v4.0.1:** section 1.4.5, page 21  
+**Why review:** New or changed wording
+
+**Question:** Which task mainly belongs to the testing role, and not to the test management role?
+
+| | Option | Explanation |
+|---|---|---|
+| A | Writing the test completion report | Wrong. Test completion is mainly a test management task. |
+| B | Writing the test plan | Wrong. Planning is mainly a test management task. |
+| C | Monitoring test progress and taking control actions | Wrong. Monitoring and control are mainly test management tasks. |
+| ✅ D | Designing test cases | Correct. Test design is technical work and belongs to the testing role. |
+
+**Main explanation:** The testing role focuses on the technical side: test analysis, design, implementation, and execution. The test management role focuses on planning, monitoring and control, and completion.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -280,18 +574,18 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 **FL-1.5.3 (K2)** Distinguish the benefits and drawbacks of independence of testing  
 **Syllabus v4.0.1:** section 1.5.3, page 23  
-**Why review:** New or changed wording; Short K2 question: check that it asks for understanding, not only memory
+**Why review:** New or changed wording
 
-**Question:** Which is a BENEFIT of independent testing?
+**Question:** A bank asks an external team to test its new payment app. Which effect of this independence is a BENEFIT?
 
 | | Option | Explanation |
 |---|---|---|
-| A | They may be isolated from the development team | Wrong. This is a drawback. |
-| B | They may make developers feel less responsible | Wrong. This is a drawback. |
-| ✅ C | They can find other kinds of failures than the author | Correct. Different backgrounds and biases help to find different failures. |
-| D | They may be seen as a bottleneck before a release | Wrong. This is a drawback. |
+| A | Developers can spend less time on the quality of their code | Wrong. Less responsibility of the developers for quality is a drawback. |
+| B | The external team needs less contact with the developers | Wrong. Isolation and poor communication are drawbacks. |
+| ✅ C | The external team can question what the developers assumed | Correct. Independent testers can check or disprove assumptions in the specification and the code. |
+| D | The release has to wait until the external team has finished | Wrong. Independent testers can become a bottleneck. This is a drawback. |
 
-**Main explanation:** Independent testers bring different backgrounds, perspectives, and biases, so they can find failures the author might miss.
+**Main explanation:** Independent testers have a different background and other biases, so they can find other kinds of failures and question assumptions.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -303,16 +597,16 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 **Syllabus v4.0.1:** section 1.5.2, page 22  
 **Why review:** New or changed wording
 
-**Question:** In the whole team approach, who is responsible for quality?
+**Question:** In a team, a developer helps to automate tests and a tester helps the product owner with acceptance criteria. What does the whole team approach say about quality here?
 
 | | Option | Explanation |
 |---|---|---|
-| A | The testers in the team | Wrong. Testers share this responsibility with the others. |
-| B | The product owner | Wrong. The product owner shares this responsibility with the others. |
-| C | The QA manager | Wrong. Quality is not the job of one manager. |
-| ✅ D | Everyone in the team | Correct. The whole team shares responsibility for quality. |
+| A | The tester is responsible, because testing is her main job | Wrong. Her skills are important, but the responsibility is shared. |
+| B | The product owner is responsible, because he accepts the work | Wrong. He shares the responsibility with the others. |
+| C | The person who did the last task is responsible | Wrong. Responsibility does not move from person to person. |
+| ✅ D | Everyone in the team shares the responsibility | Correct. Team members with the right skills can do any task, and all are responsible for quality. |
 
-**Main explanation:** In the whole team approach, everyone on the team shares responsibility for quality.
+**Main explanation:** In the whole team approach, everyone is responsible for quality. People with the needed skills can do any task.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -381,6 +675,27 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 ---
 
+### CH01-Q039 · priority A
+
+**FL-1.4.4 (K2)** Explain the value of maintaining traceability  
+**Syllabus v4.0.1:** section 1.4.4, page 20  
+**Why review:** New or changed wording
+
+**Question:** A new requirement changes the maximum transfer amount. The QA engineer needs to find which cases and results are affected. What helps MOST?
+
+| | Option | Explanation |
+|---|---|---|
+| ✅ A | A link from the requirement to its test cases and results | Correct. Traceability shows the related cases and results for impact analysis. |
+| B | A list of test cases with no requirement references | Wrong. Without links, affected tests are harder to find. |
+| C | Only the date when the build was deployed | Wrong. A build date does not identify coverage of this requirement. |
+| D | A count of all open bugs across the product | Wrong. A global bug count does not show which tests cover the changed rule. |
+
+**Main explanation:** Traceability connects requirements, test cases, results and defects. When a requirement changes, these links show what the change affects.
+
+**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
+
+---
+
 ### CH01-Q040 · priority A
 
 **FL-1.5.3 (K2)** Distinguish the benefits and drawbacks of independence of testing  
@@ -398,48 +713,6 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 | E | The developers can stop testing their own code | Wrong. Developer testing is still useful and finds other defects. |
 
 **Main explanation:** A fresh perspective can uncover different defects. Separation can make communication and collaboration harder.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q023 · priority B
-
-**FL-1.3.1 (K2)** Explain the seven testing principles  
-**Syllabus v4.0.1:** section 1.3, page 17  
-**Why review:** Clue: the right answer is much longer than the others
-
-**Question:** A manager says: "All 500 regression tests passed, so we can guarantee there are no defects in this release." Which principle shows that this statement is wrong?
-
-| | Option | Explanation |
-|---|---|---|
-| ✅ A | Testing shows the presence, not the absence of defects | Correct. |
-| B | Defects cluster together | Wrong. Clustering is about where defects are. |
-| C | Testing is context dependent | Wrong. Context is about choosing the right testing approach. |
-| D | Exhaustive testing is impossible | Close, but not the best answer. This principle is about not testing everything. The statement is about proving zero defects. |
-
-**Main explanation:** Testing can show that defects exist, but it can't prove there are none. Passing tests reduce the risk of undetected defects, but they don't remove it.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q027 · priority B
-
-**FL-1.4.1 (K2)** Explain the different test activities and related tasks  
-**Syllabus v4.0.1:** section 1.4.1, page 19  
-**Why review:** Clue: the right answer is much longer than the others
-
-**Question:** Mid-sprint, the QA lead sees that only 40% of planned tests are done, so she moves a second tester to the checkout feature. Which test activity is this?
-
-| | Option | Explanation |
-|---|---|---|
-| ✅ A | Test monitoring and control | Correct. |
-| B | Test planning | Wrong. Planning happens before, when objectives and the approach are set. |
-| C | Test implementation | Wrong. Implementation prepares testware for running. |
-| D | Test design | Wrong. Design creates test cases. |
-
-**Main explanation:** Monitoring checks progress against the plan. Control takes action to meet the test objectives, like moving people.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -508,27 +781,6 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 
 ---
 
-### CH01-Q006 · priority C
-
-**FL-1.3.1 (K2)** Explain the seven testing principles  
-**Syllabus v4.0.1:** section 1.3, page 18  
-**Why review:** Normal check
-
-**Question:** After three releases, Jira shows that most production defects came from the payment module, although it is a small part of the app. Which principle is this?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Absence-of-defects fallacy | Wrong. This fallacy is about thinking few defects means the product is good. |
-| B | Testing is context dependent | Wrong. This principle says different contexts need different testing. |
-| ✅ C | Defects cluster together | Correct. |
-| D | Testing shows the presence, not the absence of defects | Wrong. This principle is about testing not being able to prove there are no defects. |
-
-**Main explanation:** A small number of components often contains most of the defects. Testers can use this to focus their testing.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
 ### CH01-Q007 · priority C
 
 **FL-1.4.1 (K2)** Explain the different test activities and related tasks  
@@ -545,48 +797,6 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 | D | Test execution | Wrong. Execution is running the tests. |
 
 **Main explanation:** Deciding WHAT to test (identifying test conditions from the test basis) is test analysis.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q010 · priority C
-
-**FL-1.5.2 (K1)** Recall the advantages of the whole team approach  
-**Syllabus v4.0.1:** section 1.5.2, page 22  
-**Why review:** Normal check
-
-**Question:** What is an advantage of the whole team approach?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Testers no longer need to be involved | Wrong. Testers are still important team members. |
-| B | Only the test team is responsible for quality | Wrong. In this approach everyone is responsible for quality. |
-| ✅ C | Better communication and collaboration in the team | Correct. |
-| D | It always gives the highest level of test independence | Wrong. It usually means less independence, which is why it isn't right for every context. |
-
-**Main explanation:** The whole team approach improves communication and collaboration, uses everyone's skills, and makes quality everyone's job.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q012 · priority C
-
-**FL-1.1.1 (K1)** Identify typical test objectives  
-**Syllabus v4.0.1:** section 1.1.1, page 15  
-**Why review:** Normal check
-
-**Question:** A QA engineer reviews a new checkout user story before any code is written and finds that the rule for expired coupons is missing. Which typical test objective does this review support?
-
-| | Option | Explanation |
-|---|---|---|
-| ✅ A | Evaluating work products such as requirements and user stories | Correct. Reviewing a user story evaluates a work product. This is static testing, and it is still testing. |
-| B | Verifying that the test object complies with legal requirements | Wrong. Nothing in this review is about legal requirements. |
-| C | Fixing the defects in the code | Wrong. Fixing defects is debugging, not a test objective. Also, no code exists yet. |
-| D | Proving that the checkout has no defects | Wrong. Testing can never prove that there are no defects. |
-
-**Main explanation:** Evaluating work products such as requirements, user stories, designs, and code is a typical test objective. A review is static testing, so no code needs to run.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
 
@@ -629,215 +839,5 @@ Made by `node tools/build-review-pack.js`. Not independently validated yet.
 | D | An error | Wrong. An error is the human mistake itself, like misunderstanding one tax rule. |
 
 **Main explanation:** A root cause is the basic reason a problem happened. Fixing it (giving training) helps prevent similar defects in the future.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q019 · priority C
-
-**FL-1.3.1 (K2)** Explain the seven testing principles  
-**Syllabus v4.0.1:** section 1.3, page 18  
-**Why review:** Normal check
-
-**Question:** A registration form has 10 fields, and each field accepts many different values. The project manager asks the team to test every possible combination. Which principle explains why this is not realistic?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Early testing saves time and money | Wrong. Early testing is about when we test, not how much. |
-| B | Defects cluster together | Wrong. Defect clustering is about most defects being in a few components. |
-| C | Tests wear out | Wrong. Tests wear out is about repeating the same tests. |
-| ✅ D | Exhaustive testing is impossible | Correct. |
-
-**Main explanation:** Testing everything is not possible, except in trivial cases. Test techniques, test case prioritization, and risk-based testing help focus the effort.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q020 · priority C
-
-**FL-1.3.1 (K2)** Explain the seven testing principles  
-**Syllabus v4.0.1:** section 1.3, page 18  
-**Why review:** Normal check
-
-**Question:** A defect in a requirement is found during a review and fixed in 15 minutes. The same defect found in production would need a hotfix, a new release, and customer support. Which principle does this show?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Testing is context dependent | Wrong. Context dependence means different products need different testing. |
-| ✅ B | Early testing saves time and money | Correct. |
-| C | Absence-of-defects fallacy | Wrong. This fallacy is about thinking few defects means a good product. |
-| D | Testing shows the presence, not the absence of defects | Wrong. This principle is about what testing can prove. |
-
-**Main explanation:** Defects removed early don't cause more defects in later work products, and fewer failures happen later, which lowers the cost of quality.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q021 · priority C
-
-**FL-1.3.1 (K2)** Explain the seven testing principles  
-**Syllabus v4.0.1:** section 1.3, page 18  
-**Why review:** Normal check
-
-**Question:** A team writes formal, detailed test cases for an online banking app, but mostly uses exploratory testing for a small marketing website. Which principle does this show?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Defects cluster together | Wrong. Nothing here is about where defects are found. |
-| B | Exhaustive testing is impossible | Wrong. Nothing here is about testing every combination. |
-| ✅ C | Testing is context dependent | Correct. |
-| D | Tests wear out | Wrong. Nothing here is about repeating the same tests. |
-
-**Main explanation:** There is no single right way to test. The approach depends on the context, like the risks and the type of product.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q022 · priority C
-
-**FL-1.3.1 (K2)** Explain the seven testing principles  
-**Syllabus v4.0.1:** section 1.3, page 18  
-**Why review:** Normal check
-
-**Question:** All test cases for a new shopping app passed, and almost no defects are open. After release, customers don't use the app because it doesn't support guest checkout, which they expected. Which principle does this show?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Early testing saves time and money | Wrong. The problem is not when testing started. |
-| B | Tests wear out | Wrong. The problem is not repeated tests. |
-| C | Defects cluster together | Wrong. The problem is not where defects are. |
-| ✅ D | Absence-of-defects fallacy | Correct. |
-
-**Main explanation:** Testing the requirements and fixing defects (verification) does not guarantee success. The system must also meet users' needs and business goals, so validation is needed too.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q024 · priority C
-
-**FL-1.4.1 (K2)** Explain the different test activities and related tasks  
-**Syllabus v4.0.1:** section 1.4.1, page 19  
-**Why review:** Normal check
-
-**Question:** A QA engineer turns the test condition "password is too short" into test cases with inputs of 7 and 8 characters. Which test activity is this?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Test analysis | Wrong. Analysis identifies test conditions (the WHAT). |
-| ✅ B | Test design | Correct. |
-| C | Test implementation | Wrong. Implementation prepares testware to run, like test procedures and suites. |
-| D | Test execution | Wrong. Execution is running the tests. |
-
-**Main explanation:** Turning test conditions into test cases (the HOW) is test design. Test design also defines test data requirements. The actual test data is created during test implementation.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q025 · priority C
-
-**FL-1.4.1 (K2)** Explain the different test activities and related tasks  
-**Syllabus v4.0.1:** section 1.4.1, page 19  
-**Why review:** Normal check
-
-**Question:** Before a sprint's test run, a QA engineer groups test cases into test suites in TestRail, puts them in order, and prepares the test environment and test accounts. Which test activity is this?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Test planning | Wrong. Planning sets objectives and the approach. |
-| B | Test design | Wrong. Design creates test cases and defines test data requirements. |
-| C | Test completion | Wrong. Completion happens at the end, for example after a release. |
-| ✅ D | Test implementation | Correct. |
-
-**Main explanation:** Creating or getting test data, organizing test cases into test procedures and suites, arranging the test execution schedule, and preparing the test environment are part of test implementation.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q026 · priority C
-
-**FL-1.4.1 (K2)** Explain the different test activities and related tasks  
-**Syllabus v4.0.1:** section 1.4.1, page 19  
-**Why review:** Normal check
-
-**Question:** After a release, the QA lead archives useful testware, shuts down the test environment, collects lessons learned, and writes a summary report. Which test activity is this?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Test execution | Wrong. Execution is running tests and logging results. |
-| B | Test monitoring and control | Wrong. Monitoring and control happen during the project, comparing progress with the plan. |
-| ✅ C | Test completion | Correct. |
-| D | Test analysis | Wrong. Analysis decides what to test. |
-
-**Main explanation:** These tasks happen at project milestones, like a release, and are part of test completion.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q030 · priority C
-
-**FL-1.4.3 (K2)** Differentiate the testware that supports the test activities  
-**Syllabus v4.0.1:** section 1.4.3, page 20  
-**Why review:** Normal check
-
-**Question:** Test charters for exploratory testing and coverage items are created during which test activity?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Test analysis | Wrong. Analysis produces test conditions. |
-| B | Test implementation | Wrong. Implementation produces test procedures, suites, scripts, and the execution schedule. |
-| ✅ C | Test design | Correct. |
-| D | Test execution | Wrong. Execution produces test logs and defect reports. |
-
-**Main explanation:** Test design produces test cases, test charters, coverage items, and test data and environment requirements.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q031 · priority C
-
-**FL-1.4.5 (K2)** Compare the different roles in testing  
-**Syllabus v4.0.1:** section 1.4.5, page 21  
-**Why review:** Normal check
-
-**Question:** Which task mainly belongs to the testing role, and not to the test management role?
-
-| | Option | Explanation |
-|---|---|---|
-| A | Writing the test completion report | Wrong. Test completion is mainly a test management task. |
-| B | Writing the test plan | Wrong. Planning is mainly a test management task. |
-| C | Monitoring test progress and taking control actions | Wrong. Monitoring and control are mainly test management tasks. |
-| ✅ D | Designing test cases | Correct. |
-
-**Main explanation:** The testing role focuses on the technical side: test analysis, design, implementation, and execution. The test management role focuses on planning, monitoring and control, and completion.
-
-**Coach:** ☐ OK ☐ Change ☐ Remove · Comment:
-
----
-
-### CH01-Q039 · priority C
-
-**FL-1.4.4 (K2)** Explain the value of maintaining traceability  
-**Syllabus v4.0.1:** section 1.4.4, page 20  
-**Why review:** Normal check
-
-**Question:** A new requirement changes the maximum transfer amount. The QA engineer needs to find which cases and results are affected. What helps MOST?
-
-| | Option | Explanation |
-|---|---|---|
-| ✅ A | A link from the requirement to its test cases and results | Correct. Traceability shows the related cases and results for impact analysis. |
-| B | A list of test cases with no requirement references | Wrong. Without links, affected tests are harder to find. |
-| C | Only the date when the build was deployed | Wrong. A build date does not identify coverage of this requirement. |
-| D | A count of all open bugs across the product | Wrong. A global bug count does not show which tests cover the changed rule. |
-
-**Main explanation:** Traceability shows the related cases and results for impact analysis.
 
 **Coach:** ☐ OK ☐ Change ☐ Remove · Comment:

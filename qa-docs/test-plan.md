@@ -3,7 +3,7 @@
 ## 1. Scope
 **In scope:** the static website in `docs/` — navigation, Chapter 01 lessons, quiz engine (Study and Exam Mode), question data rules, progress tracking (LocalStorage), responsive layout, keyboard accessibility, links.
 
-**Out of scope (for now):** content of Chapters 02–06 (Coming Soon), full 40-question mock exams, official ISTQB documents (only linked).
+**Out of scope:** official ISTQB documents (only linked), real emails, real Google sign-in.
 
 ## 2. Test objectives
 - Check that every feature in Phase 1 works as described in the README.

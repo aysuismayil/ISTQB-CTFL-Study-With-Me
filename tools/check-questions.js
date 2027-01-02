@@ -5,6 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 const E = require('../docs/assets/js/quiz-engine.js');
+const F = require('../docs/assets/js/figures.js');
 
 const NUMBERS = { TWO: 2, THREE: 3 };
 const ABSOLUTE = /\b(always|never|every|all|none|only|guarantees?|proves?|impossible|nothing)\b/i;
@@ -26,6 +27,7 @@ function calculate(expression) {
 function checkQuestion(q, objectives) {
   const errors = E.validateQuestion(q).slice(), flags = [];
   if (errors.length) return { errors, flags };
+  if (q.figure) errors.push(...F.validate(q.figure));
   const lo = objectives[q.learningObjective];
   if (!lo) errors.push('Learning objective ' + q.learningObjective + ' is not in the syllabus list');
   else {
@@ -59,6 +61,8 @@ function checkQuestion(q, objectives) {
   if (wrongOptions.every((o) => ABSOLUTE.test(o.text)) && !q.options.some((o) => q.correctAnswers.includes(o.id) && ABSOLUTE.test(o.text))) {
     flags.push('Clue: every wrong option uses a word like "always" or "only"');
   }
+  if (q.steps && (!Array.isArray(q.steps) || q.steps.length < 2 || q.steps.some((s) => !s))) errors.push('Steps: write at least two steps');
+  if (q.chapter > 3 && q.kLevel === 'K3' && !q.steps) errors.push('A K3 question needs step-by-step help');
   if (q.calculation) {
     try {
       const value = calculate(q.calculation.expression);
@@ -67,11 +71,12 @@ function checkQuestion(q, objectives) {
         errors.push('Calculation: the right answer does not show ' + q.calculation.result);
       }
     } catch (e) { errors.push('Calculation cannot be checked: ' + e.message); }
-  } else if (q.kLevel === 'K3' && q.options.every((o) => /\d/.test(o.text))) {
+  } else if (q.kLevel === 'K3' && !q.recalculated && q.options.every((o) => /\d/.test(o.text))) {
     flags.push('K3 question with numbers and no "calculation" field: check the numbers by hand');
   }
   if (q.kLevel !== 'K1' && q.question.length < 60 && !/\bNOT\b|BEST|MOST/.test(q.question)) flags.push('Short ' + q.kLevel + ' question: check that it asks for understanding, not only memory');
-  if (q.humanReview) flags.push('Human review: ' + q.humanReview);
+  if (q.review && !q.review.coach) flags.push('Human review: an independent coach has not approved this question yet.');
+  if (q.review && q.review.coach && !(q.review.coach.name && q.review.coach.date)) errors.push('Coach approval needs a name and a date');
   return { errors, flags };
 }
 
@@ -119,7 +124,8 @@ function toMarkdown(result) {
 
 function readBank() {
   const read = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'docs', 'data', f), 'utf8'));
-  return [read('syllabus.json'), read('question-sets.json').sets.map((s) => ({ id: s.id, questions: read(s.file).questions }))];
+  const m = read('question-sets.json');
+  return [read('syllabus.json'), m.sets.concat(m.mockExams).map((s) => ({ id: s.id, title: s.title, mock: s.type === 'mock-exam', questions: read(s.file).questions }))];
 }
 
 module.exports = { checkBank, checkQuestion, calculate, toMarkdown, readBank };
