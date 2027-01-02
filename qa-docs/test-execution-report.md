@@ -12,7 +12,7 @@
 |---|---|---|
 | 1 | All 210 practice questions, 22 lessons and 120 mock exam questions read and compared with Syllabus v4.0.1, with AI support | Done. This is not an independent approval |
 | 2 | Independent coach approval | **0 of 352 items** |
-| 3 | K3 questions with numbers, tables or diagrams | 27 practice and 19 mock exam questions are solved again by a test, all options checked. The others need judgment and a coach |
+| 3 | K3 questions with numbers, tables or diagrams | 29 practice and 19 mock exam questions are solved again by a test, all options checked. The others (4 and 5) need judgment and a coach |
 | 4 | Question checker, 330 questions | 0 errors. Open flags: only "a coach has not approved this question yet" |
 | 5 | Mock Exams 1–3 | 40 questions each, 8/6/4/11/9/2, 8 K1, 24 K2, 8 K3. 63 of 64 learning objectives. The practice questions cover all 64 |
 | 6 | Unit tests | 100 passed |
