@@ -2,10 +2,10 @@
 
 Made by `node tools/build-review-pack.js`. This content was checked with AI support. An independent coach has to approve it.
 
-## LESSON-5.1: Test Planning · priority A
+## LESSON-5.1: Test Planning · priority C
 
 **Syllabus v4.0.1:** section 5.1, page 48–51  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### 5.1.1 The test plan
 
@@ -150,10 +150,10 @@ The quadrants group tests in Agile projects. Tests face the business or the tech
 
 ---
 
-## LESSON-5.2: Risk Management · priority A
+## LESSON-5.2: Risk Management · priority C
 
 **Syllabus v4.0.1:** section 5.2, page 51–53  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### Why risk management?
 
@@ -244,10 +244,10 @@ Choose testers with the right experience and skills. Use the right level of inde
 
 ---
 
-## LESSON-5.3: Test Monitoring, Test Control and Test Completion · priority A
+## LESSON-5.3: Test Monitoring, Test Control and Test Completion · priority C
 
 **Syllabus v4.0.1:** section 5.3, page 53–55  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### Three activities
 
@@ -326,10 +326,10 @@ Teams in different places or time zones often need more formal communication. Di
 
 ---
 
-## LESSON-5.4: Configuration Management · priority A
+## LESSON-5.4: Configuration Management · priority C
 
 **Syllabus v4.0.1:** section 5.4, page 56  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### What is it for?
 
@@ -385,10 +385,10 @@ Continuous integration, delivery and deployment usually use an automated DevOps 
 
 ---
 
-## LESSON-5.5: Defect Management · priority A
+## LESSON-5.5: Defect Management · priority C
 
 **Syllabus v4.0.1:** section 5.5, page 56–57  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### Why a process?
 

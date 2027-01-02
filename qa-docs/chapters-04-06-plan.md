@@ -1,6 +1,6 @@
 # Development plan: Chapters 04, 05 and 06
 
-**Status:** all drafts are written: Chapter 04 (5 lessons, 40 questions), Chapter 05 (5 lessons, 40 questions) and Chapter 06 (2 lessons, 10 questions). Visitors cannot open them, and no coach has approved them yet. Numbers of exam questions and K-levels come from the ISTQB Exam Structures & Rules Tables (CTFL v4.0). Next: [release guide](release-guide.md).
+**Status:** released on January 1, 2027 as unofficial, AI-assisted study material: Chapter 04 (5 lessons, 40 questions), Chapter 05 (5 lessons, 40 questions) and Chapter 06 (2 lessons, 10 questions). The project owner approved the release. No independent coach has approved the content yet, and the site says so. Numbers of exam questions and K-levels come from the ISTQB Exam Structures & Rules Tables (CTFL v4.0). Next: coach review, see the [release guide](release-guide.md).
 
 ## Size
 
@@ -114,4 +114,4 @@ Every part goes through the same steps:
 
 draft lesson → draft questions → automatic check → coach review → publish
 
-Drafts stay hidden from visitors. A part is published only when the checker shows no errors and the coach has approved the questions. See the [quality standard](question-quality-standard.md).
+New drafts stay hidden from visitors. A part is published only when the checker shows no errors, and a coach has approved it or the owner has approved it as AI-assisted material. See the [release guide](release-guide.md) and the [quality standard](question-quality-standard.md).

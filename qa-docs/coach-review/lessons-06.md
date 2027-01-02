@@ -2,10 +2,10 @@
 
 Made by `node tools/build-review-pack.js`. This content was checked with AI support. An independent coach has to approve it.
 
-## LESSON-6.1: Tool Support for Testing · priority A
+## LESSON-6.1: Tool Support for Testing · priority C
 
 **Syllabus v4.0.1:** section 6.1, page 59  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### Why do testers use tools?
 
@@ -62,10 +62,10 @@ The product names below are examples to help you remember. One product can belon
 
 ---
 
-## LESSON-6.2: Benefits and Risks of Test Automation · priority A
+## LESSON-6.2: Benefits and Risks of Test Automation · priority C
 
 **Syllabus v4.0.1:** section 6.2, page 59–60  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### A tool alone is not enough
 

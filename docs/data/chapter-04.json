@@ -96,7 +96,7 @@
         "\"Knows\", \"remembers\" or \"similar apps\" points to experience-based."
       ],
       "quizSection": "4.1",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "resources": [
         {
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 39–46)",
@@ -389,7 +389,7 @@
         "These are K3 questions. Take your time and use paper."
       ],
       "quizSection": "4.2",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "resources": [
         {
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 39–42)",
@@ -535,7 +535,7 @@
         "These questions are K2, but you must be able to read short code."
       ],
       "quizSection": "4.3",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "resources": [
         {
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 42–43)",
@@ -667,7 +667,7 @@
         "Little time or a poor specification points to exploratory testing."
       ],
       "quizSection": "4.4",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "resources": [
         {
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 43–45)",
@@ -797,7 +797,7 @@
         "Check each test against each acceptance criterion."
       ],
       "quizSection": "4.5",
-      "reviewStatus": "Draft",
+      "reviewStatus": "Verified",
       "resources": [
         {
           "label": "Official ISTQB CTFL syllabus v4.0.1 (pp. 45–46)",

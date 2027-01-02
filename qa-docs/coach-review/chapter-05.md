@@ -6,7 +6,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-5.1.1 (K2)** Exemplify the purpose and content of a test plan  
 **Syllabus v4.0.1:** section 5.1.1, page 48  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A new stakeholder asks: "We already have test cases. Why do we need a test plan?" What is the BEST answer?
 
@@ -27,7 +27,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-5.1.1 (K2)** Exemplify the purpose and content of a test plan  
 **Syllabus v4.0.1:** section 5.1.1, page 48  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A QA lead writes a test plan for a new booking app. Which TWO items belong in the test plan? Select TWO options.
 
@@ -49,7 +49,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-5.1.2 (K1)** Recognize how a tester adds value to iteration and release planning  
 **Syllabus v4.0.1:** section 5.1.2, page 48–49  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which task does a tester typically do in ITERATION planning?
 
@@ -70,7 +70,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-5.1.2 (K1)** Recognize how a tester adds value to iteration and release planning  
 **Syllabus v4.0.1:** section 5.1.2, page 48–49  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team looks three months ahead to the next product release. What can a tester contribute to this planning?
 
@@ -91,7 +91,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-5.1.3 (K2)** Compare and contrast entry criteria and exit criteria  
 **Syllabus v4.0.1:** section 5.1.3, page 49  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team defines criteria for system testing. Which one is an ENTRY criterion?
 
@@ -112,7 +112,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-5.1.3 (K2)** Compare and contrast entry criteria and exit criteria  
 **Syllabus v4.0.1:** section 5.1.3, page 49  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** In a Scrum team, a story can enter a sprint only when it has acceptance criteria and an estimate. The story is finished when its tests have passed and no major defect is open. What are these two rules called?
 
@@ -133,7 +133,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-5.1.3 (K2)** Compare and contrast entry criteria and exit criteria  
 **Syllabus v4.0.1:** section 5.1.3, page 49  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The time for testing is over, but the coverage target has not been reached. Can the team stop testing?
 
@@ -154,7 +154,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-5.1.4 (K3)** Use estimation techniques to calculate the required test effort  
 **Syllabus v4.0.1:** section 5.1.4, page 49–50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Experts estimate a test task with three-point estimation. Best case: 3 hours. Most likely: 6 hours. Worst case: 15 hours. What are the estimate and the standard deviation?
 
@@ -184,7 +184,7 @@ Calculation: (3 + 4 × 6 + 15) ÷ 6 = 7
 
 **FL-5.1.4 (K3)** Use estimation techniques to calculate the required test effort  
 **Syllabus v4.0.1:** section 5.1.4, page 49–50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** In a similar project, the ratio of development effort to test effort was 5:2. The new project needs 350 person-hours of development. What is the estimated test effort?
 
@@ -213,7 +213,7 @@ Calculation: 350 ÷ 5 × 2 = 140
 
 **FL-5.1.4 (K3)** Use estimation techniques to calculate the required test effort  
 **Syllabus v4.0.1:** section 5.1.4, page 49–50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The team estimates the test effort of a sprint as the average of the three sprints before it. If a sprint is not finished yet, its estimate is used. What is the estimate for sprint 5?
 
@@ -251,7 +251,7 @@ Calculation: (36 + 42 + (30 + 36 + 42) ÷ 3) ÷ 3 = 38
 
 **FL-5.1.4 (K3)** Use estimation techniques to calculate the required test effort  
 **Syllabus v4.0.1:** section 5.1.4, page 49–50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team uses three-point estimation for the tasks in the table. It wants to talk again about the task with the most UNCERTAIN estimate. Which task is this?
 
@@ -288,7 +288,7 @@ Calculation: (36 + 42 + (30 + 36 + 42) ÷ 3) ÷ 3 = 38
 
 **FL-5.1.4 (K3)** Use estimation techniques to calculate the required test effort  
 **Syllabus v4.0.1:** section 5.1.4, page 49–50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A tester uses three-point estimation for two tasks in the table and adds the two estimates. What is the total?
 
@@ -324,7 +324,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.1.5 (K3)** Apply test case prioritization  
 **Syllabus v4.0.1:** section 5.1.5, page 50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Test cases with a higher priority should run as early as possible. Some test cases can run only after another one. Which order is correct?
 
@@ -362,7 +362,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.1.5 (K3)** Apply test case prioritization  
 **Syllabus v4.0.1:** section 5.1.5, page 50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team uses ADDITIONAL coverage to prioritize its test cases. There are no dependencies between them. The table shows which requirements each test case covers. Which order is correct?
 
@@ -399,7 +399,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.1.5 (K3)** Apply test case prioritization  
 **Syllabus v4.0.1:** section 5.1.5, page 50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team uses risk-based prioritization. The risk level is likelihood × impact, and the highest risk runs first. Which order is correct?
 
@@ -435,7 +435,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.1.5 (K3)** Apply test case prioritization  
 **Syllabus v4.0.1:** section 5.1.5, page 50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Testing starts on Monday morning. Each test takes half a day, and only one test can run at a time. The tests should follow the importance of their requirements as far as possible. In which order should they run?
 
@@ -470,7 +470,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.1.6 (K1)** Recall the concepts of the test pyramid  
 **Syllabus v4.0.1:** section 5.1.6, page 50–51  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** What is typical for the tests at the BOTTOM of the test pyramid?
 
@@ -491,7 +491,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.1.6 (K1)** Recall the concepts of the test pyramid  
 **Syllabus v4.0.1:** section 5.1.6, page 50–51  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team has 20 component tests, 50 API tests and 600 slow UI tests. What does the test pyramid suggest?
 
@@ -512,7 +512,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.1.7 (K2)** Summarize the testing quadrants and their relationships with test levels and test types  
 **Syllabus v4.0.1:** section 5.1.7, page 51  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Match each test (1–4) with its testing quadrant (Q1–Q4).  
 1. Automated component tests in the CI pipeline  
@@ -544,7 +544,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.1.7 (K2)** Summarize the testing quadrants and their relationships with test levels and test types  
 **Syllabus v4.0.1:** section 5.1.7, page 51  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Before a release, testers explore the product from the point of view of its users, mostly by hand. Which description fits this testing in the testing quadrants?
 
@@ -565,7 +565,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.2.1 (K1)** Identify risk level by using risk likelihood and risk impact  
 **Syllabus v4.0.1:** section 5.2.1, page 52  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which two factors give the level of a risk?
 
@@ -586,7 +586,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.2.1 (K1)** Identify risk level by using risk likelihood and risk impact  
 **Syllabus v4.0.1:** section 5.2.1, page 52  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team uses the risk matrix in the table. A data leak in its app is unlikely (likelihood: low), but it would be a disaster (impact: high). Which risk level does the matrix give?
 
@@ -621,7 +621,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.2.2 (K2)** Distinguish between project risks and product risks  
 **Syllabus v4.0.1:** section 5.2.2, page 52  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team builds a banking app and writes down what could go wrong. Which one is a PRODUCT risk?
 
@@ -642,7 +642,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.2.2 (K2)** Distinguish between project risks and product risks  
 **Syllabus v4.0.1:** section 5.2.2, page 52  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team builds an app for a hospital. Which TWO are PROJECT risks? Select TWO options.
 
@@ -664,7 +664,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.2.2 (K2)** Distinguish between project risks and product risks  
 **Syllabus v4.0.1:** section 5.2.2, page 52  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** In the middle of a project, the only performance tester becomes ill for two months. This was in the risk register. Which statement is correct?
 
@@ -685,7 +685,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.2.3 (K2)** Explain how product risk analysis may influence thoroughness and test scope  
 **Syllabus v4.0.1:** section 5.2.3, page 52–53  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A product risk analysis gives a high risk level for payments and a low one for the help pages. How should this influence the testing?
 
@@ -706,7 +706,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.2.3 (K2)** Explain how product risk analysis may influence thoroughness and test scope  
 **Syllabus v4.0.1:** section 5.2.3, page 52–53  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which TWO decisions can the results of a product risk analysis influence? Select TWO options.
 
@@ -728,7 +728,7 @@ Calculation: (2 + 4 × 5 + 8) ÷ 6 + (4 + 4 × 6 + 14) ÷ 6 = 12
 
 **FL-5.2.4 (K2)** Explain what measures can be taken in response to analyzed product risks  
 **Syllabus v4.0.1:** section 5.2.4, page 53  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Match each action (1–4) with a response to a product risk (A–D).  
 1. The company buys insurance for data loss  
@@ -757,7 +757,7 @@ D. Contingency plan
 
 **FL-5.2.4 (K2)** Explain what measures can be taken in response to analyzed product risks  
 **Syllabus v4.0.1:** section 5.2.4, page 53  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Security is a high product risk for a new login. Which TWO actions reduce this risk by testing? Select TWO options.
 
@@ -779,7 +779,7 @@ D. Contingency plan
 
 **FL-5.2.4 (K2)** Explain what measures can be taken in response to analyzed product risks  
 **Syllabus v4.0.1:** section 5.2.4, page 53  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The team has started its actions against the main risks. Each week it checks if the actions work and looks for new risks. What is this activity called?
 
@@ -800,7 +800,7 @@ D. Contingency plan
 
 **FL-5.3.1 (K1)** Recall metrics used for testing  
 **Syllabus v4.0.1:** section 5.3.1, page 54  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which metric belongs to TEST PROGRESS?
 
@@ -821,7 +821,7 @@ D. Contingency plan
 
 **FL-5.3.1 (K1)** Recall metrics used for testing  
 **Syllabus v4.0.1:** section 5.3.1, page 54  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A manager wants to know how good the PRODUCT itself is, not how far the testing is. Which metric helps?
 
@@ -842,7 +842,7 @@ D. Contingency plan
 
 **FL-5.3.2 (K2)** Summarize the purposes, content, and audiences for test reports  
 **Syllabus v4.0.1:** section 5.3.2, page 54–55  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Each Friday, a QA lead reports: 60% of the tests are done, the environment was down for one day, there is one new risk, and these tests are planned for next week. What is this, and why?
 
@@ -863,7 +863,7 @@ D. Contingency plan
 
 **FL-5.3.2 (K2)** Summarize the purposes, content, and audiences for test reports  
 **Syllabus v4.0.1:** section 5.3.2, page 54–55  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The system test of a release is finished. What belongs in the test COMPLETION report?
 
@@ -884,7 +884,7 @@ D. Contingency plan
 
 **FL-5.3.3 (K2)** Exemplify how to communicate the status of testing  
 **Syllabus v4.0.1:** section 5.3.3, page 55  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A test team works in three countries with different time zones. What is the BEST way to share the daily test status?
 
@@ -905,7 +905,7 @@ D. Contingency plan
 
 **FL-5.3.3 (K2)** Exemplify how to communicate the status of testing  
 **Syllabus v4.0.1:** section 5.3.3, page 55  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Before a release, managers ask if the risk is acceptable. Developers ask which checks failed. What is the BEST way to communicate the test status?
 
@@ -926,7 +926,7 @@ D. Contingency plan
 
 **FL-5.4.1 (K2)** Summarize how configuration management supports testing  
 **Syllabus v4.0.1:** section 5.4.1, page 56  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A defect was found in build 3.2 last month. A tester must repeat the same test with the same conditions. How does configuration management help?
 
@@ -947,7 +947,7 @@ D. Contingency plan
 
 **FL-5.4.1 (K2)** Summarize how configuration management supports testing  
 **Syllabus v4.0.1:** section 5.4.1, page 56  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A set of test cases is approved for the release and becomes a baseline. What does this mean?
 
@@ -968,7 +968,7 @@ D. Contingency plan
 
 **FL-5.5.1 (K3)** Prepare a defect report  
 **Syllabus v4.0.1:** section 5.5.1, page 56–57  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A developer follows the report in the table, but on his device the total goes down as it should. Which missing information would help him MOST to reproduce the problem?
 
@@ -1008,7 +1008,7 @@ D. Contingency plan
 
 **FL-5.5.1 (K3)** Prepare a defect report  
 **Syllabus v4.0.1:** section 5.5.1, page 56–57  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A tester writes a defect report for the failed test in the table. Which title is the BEST?
 

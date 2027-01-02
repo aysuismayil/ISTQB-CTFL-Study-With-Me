@@ -6,7 +6,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-4.2.2 (K3)** Use boundary value analysis to derive test cases  
 **Syllabus v4.0.1:** section 4.2.2, page 40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A shop accepts a quantity from 1 to 99. Only whole numbers are possible. The table shows the tests so far. What is the 2-value boundary value coverage?
 
@@ -45,7 +45,7 @@ Calculation: 3 ÷ 4 × 100 = 75
 
 **FL-4.2.2 (K3)** Use boundary value analysis to derive test cases  
 **Syllabus v4.0.1:** section 4.2.2, page 40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A form accepts an age from 18 to 65. Only whole numbers are possible. A tester already used the ages 17, 18, 65 and 66. Which ages are still missing for full 3-value boundary value coverage?
 
@@ -73,7 +73,7 @@ Calculation: 3 ÷ 4 × 100 = 75
 
 **FL-4.2.3 (K3)** Use decision table testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.3, page 41  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A shop uses the rules in the table. A customer who is not a member places an order for $80. What should happen?
 
@@ -109,7 +109,7 @@ Calculation: 3 ÷ 4 × 100 = 75
 
 **FL-4.2.3 (K3)** Use decision table testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.3, page 41  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The decision table has eight rules. A person without an account cannot be logged in, so two rules are not possible (N/A). The tests cover R1, R2 and R7. What is the decision table coverage?
 
@@ -149,7 +149,7 @@ Calculation: 3 ÷ (8 - 2) × 100 = 50
 
 **FL-4.2.4 (K3)** Use state transition testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.4, page 41–42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Every test case starts in the state New and ends in Shipped or Cancelled. What is the smallest number of test cases for full valid transitions coverage?
 
@@ -185,7 +185,7 @@ Calculation: 3 ÷ (8 - 2) × 100 = 50
 
 **FL-4.2.4 (K3)** Use state transition testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.4, page 41–42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A subscription knows four events: pay, pause, resume and cancel. The tests can attempt all four events in every state, also in the final state Ended. If a state has no arrow for an event, this is an invalid transition. How many invalid transitions must the tests attempt for 100% all transitions coverage?
 
@@ -225,7 +225,7 @@ Calculation: 4 × 4 - 6 = 10
 
 **FL-4.1.1 (K2)** Distinguish black-box test techniques, white-box test techniques and experience-based test techniques  
 **Syllabus v4.0.1:** section 4.1.1, page 39  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Three testers prepare tests for a flight search. Ana uses the rules in the user story. Ben looks at which code branches have not run yet. Cleo uses what she knows about defects in similar apps. Which types of techniques do they use?
 
@@ -246,7 +246,7 @@ Calculation: 4 × 4 - 6 = 10
 
 **FL-4.1.1 (K2)** Distinguish black-box test techniques, white-box test techniques and experience-based test techniques  
 **Syllabus v4.0.1:** section 4.1.1, page 39  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Developers rewrite the code of a price module. The required behavior stays the same. Which existing tests are MOST likely to stay useful without changes?
 
@@ -267,7 +267,7 @@ Calculation: 4 × 4 - 6 = 10
 
 **FL-4.2.1 (K3)** Use equivalence partitioning to derive test cases  
 **Syllabus v4.0.1:** section 4.2.1, page 39–40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A delivery service uses the weight rules in the table. The tests so far use 3, 5, 12 and 40 kg. Which TWO values complete the equivalence partitioning coverage of all partitions? Select TWO options.
 
@@ -306,7 +306,7 @@ Calculation: 4 × 4 - 6 = 10
 
 **FL-4.2.1 (K3)** Use equivalence partitioning to derive test cases  
 **Syllabus v4.0.1:** section 4.2.1, page 39–40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A booking form has three fields. Each value in the table is its own partition, and all combinations are possible. What is the smallest number of test cases for full Each Choice coverage?
 
@@ -342,7 +342,7 @@ Calculation: 4 × 4 - 6 = 10
 
 **FL-4.2.1 (K3)** Use equivalence partitioning to derive test cases  
 **Syllabus v4.0.1:** section 4.2.1, page 39–40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A museum sells tickets by age. The age is always a whole number. There are four valid partitions, one for each ticket type in the table, and two invalid partitions: ages less than 0, and ages more than 120. The tests use the ages 5, 9, 15, 17, 30 and 64. What is the equivalence partitioning coverage of all six partitions?
 
@@ -381,7 +381,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.2.1 (K3)** Use equivalence partitioning to derive test cases  
 **Syllabus v4.0.1:** section 4.2.1, page 39–40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A password must have 8 to 20 characters and at least one digit. The table shows the tests so far. Which extra test completes Each Choice coverage of all valid and invalid partitions?
 
@@ -417,7 +417,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.2.2 (K3)** Use boundary value analysis to derive test cases  
 **Syllabus v4.0.1:** section 4.2.2, page 40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** An admin can enter a discount from 10 to 50 percent, in whole numbers. A tester has tried 9, 10, 11 and 50. How much 3-value BVA coverage does she have?
 
@@ -447,7 +447,7 @@ Calculation: 4 ÷ 8 × 100 = 50
 
 **FL-4.2.2 (K3)** Use boundary value analysis to derive test cases  
 **Syllabus v4.0.1:** section 4.2.2, page 40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A heater must be on when the temperature is below 18 °C. By mistake, the developer wrote "on if temperature = 17". Only whole degrees are possible. Which test value shows this defect?
 
@@ -474,7 +474,7 @@ Calculation: 4 ÷ 8 × 100 = 50
 
 **FL-4.2.2 (K3)** Use boundary value analysis to derive test cases  
 **Syllabus v4.0.1:** section 4.2.2, page 40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A sensor can send only whole numbers from 0 to 200. The app shows no warning for 0–50, a yellow warning for 51–80 and a red warning for 81–200. Which set of values gives full 2-value boundary value coverage?
 
@@ -502,7 +502,7 @@ Calculation: 4 ÷ 8 × 100 = 50
 
 **FL-4.2.3 (K3)** Use decision table testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.3, page 41  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A library uses the decision table for returned books. Which action does the table give for a member whose book is late AND lost?
 
@@ -540,7 +540,7 @@ Calculation: 4 ÷ 8 × 100 = 50
 
 **FL-4.2.3 (K3)** Use decision table testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.3, page 41  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A shop plans the rules in the table for a free gift. For which customer do two rules give different results?
 
@@ -576,7 +576,7 @@ Calculation: 4 ÷ 8 × 100 = 50
 
 **FL-4.2.3 (K3)** Use decision table testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.3, page 41  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A decision table has four conditions. Each one is true or false. The full table has one rule for each combination, and 6 of these combinations are not possible. Tests already cover 4 possible rules, and each test covers one rule. How many more test cases are needed for 100% coverage?
 
@@ -605,7 +605,7 @@ Calculation: 2 × 2 × 2 × 2 - 6 - 4 = 6
 
 **FL-4.2.4 (K3)** Use state transition testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.4, page 41–42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** One test case starts in the state Logged out and uses these events: valid PIN, log out, wrong PIN. What is the valid transitions coverage?
 
@@ -646,7 +646,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.2.4 (K3)** Use state transition testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.4, page 41–42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Each test case starts in the state Draft. Which single test case reaches 100% all states coverage?
 
@@ -683,7 +683,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.2.4 (K3)** Use state transition testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.4, page 41–42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The table shows a music player. An empty cell is an invalid transition, and the state then stays the same. Each test starts in Stopped. Which test checks exactly ONE invalid transition?
 
@@ -719,7 +719,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.3.1 (K2)** Explain statement testing  
 **Syllabus v4.0.1:** section 4.3.1, page 42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The only test uses the quantity 12. What does this test reach?
 
@@ -756,7 +756,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.3.1 (K2)** Explain statement testing  
 **Syllabus v4.0.1:** section 4.3.1, page 42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The tests of a component reach 100% statement coverage, and all of them pass. Which conclusion is correct?
 
@@ -777,7 +777,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.3.2 (K2)** Explain branch testing  
 **Syllabus v4.0.1:** section 4.3.2, page 43  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The two conditions in the code do not depend on each other. What is the smallest number of test cases for 100% branch coverage?
 
@@ -814,7 +814,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.3.2 (K2)** Explain branch testing  
 **Syllabus v4.0.1:** section 4.3.2, page 43  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team compares statement coverage and branch coverage. Which statement is correct?
 
@@ -835,7 +835,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.3.3 (K2)** Explain the value of white-box testing  
 **Syllabus v4.0.1:** section 4.3.3, page 43  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The specification of an old module is out of date. What is an advantage of white-box testing in this situation?
 
@@ -856,7 +856,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.3.3 (K2)** Explain the value of white-box testing  
 **Syllabus v4.0.1:** section 4.3.3, page 43  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A requirement says that orders over $500 need an approval. The developer forgot to build this rule. The white-box tests reach 100% branch coverage, and all of them pass. Why did they not find the problem?
 
@@ -877,7 +877,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.4.1 (K2)** Explain error guessing  
 **Syllabus v4.0.1:** section 4.4.1, page 43–44  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A tester knows that the developers of a search page often forget empty results and special characters. She designs tests for exactly these mistakes. Which technique does she use?
 
@@ -898,7 +898,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.4.1 (K2)** Explain error guessing  
 **Syllabus v4.0.1:** section 4.4.1, page 43–44  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team wants to use error guessing in a methodical way, with fault attacks. What should it do?
 
@@ -919,7 +919,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.4.2 (K2)** Explain exploratory testing  
 **Syllabus v4.0.1:** section 4.4.2, page 44  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A feature goes live tomorrow. The specification has only two lines, and an experienced tester knows the product well. Which approach fits BEST?
 
@@ -940,7 +940,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.4.2 (K2)** Explain exploratory testing  
 **Syllabus v4.0.1:** section 4.4.2, page 44  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team runs session-based exploratory testing with sessions of 60 minutes. What does the test charter do?
 
@@ -961,7 +961,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.4.3 (K2)** Explain checklist-based testing  
 **Syllabus v4.0.1:** section 4.4.3, page 44–45  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which item fits BEST in a checklist for testing web forms?
 
@@ -982,7 +982,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.4.3 (K2)** Explain checklist-based testing  
 **Syllabus v4.0.1:** section 4.4.3, page 44–45  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team has used the same checklist for two years. It finds fewer and fewer new defects. What is the BEST solution?
 
@@ -1003,7 +1003,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.5.1 (K2)** Explain how to write user stories in collaboration with developers and business representatives  
 **Syllabus v4.0.1:** section 4.5.1, page 45  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A product owner writes a user story in Jira. Then the team talks about how the feature will be used. At the end, they agree on the acceptance criteria. Which of the "3 C's" are the acceptance criteria?
 
@@ -1024,7 +1024,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.5.1 (K2)** Explain how to write user stories in collaboration with developers and business representatives  
 **Syllabus v4.0.1:** section 4.5.1, page 45  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A story says: "As a shopper, I want the search to be good, so that I find products faster." The tester cannot decide when this story is done. Which INVEST property is clearly missing?
 
@@ -1045,7 +1045,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.5.2 (K2)** Classify the different options for writing acceptance criteria  
 **Syllabus v4.0.1:** section 4.5.2, page 45–46  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The acceptance criteria of a tax calculator are written as a table with input values and expected results. Which format is this?
 
@@ -1066,7 +1066,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.5.2 (K2)** Classify the different options for writing acceptance criteria  
 **Syllabus v4.0.1:** section 4.5.2, page 45–46  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which acceptance criterion is written in the SCENARIO-oriented format?
 
@@ -1087,7 +1087,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.5.3 (K3)** Use acceptance test-driven development (ATDD) to derive test cases  
 **Syllabus v4.0.1:** section 4.5.3, page 46  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team uses ATDD for the story in the table. It wants to start, as usual, with a test case that confirms the correct behavior. Which test case fits?
 
@@ -1122,7 +1122,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.5.3 (K3)** Use acceptance test-driven development (ATDD) to derive test cases  
 **Syllabus v4.0.1:** section 4.5.3, page 46  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team writes acceptance tests for the story in the table. Which test case goes BEYOND the story?
 
@@ -1157,7 +1157,7 @@ Calculation: 3 ÷ 6 × 100 = 50
 
 **FL-4.5.3 (K3)** Use acceptance test-driven development (ATDD) to derive test cases  
 **Syllabus v4.0.1:** section 4.5.3, page 46  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which test case has the correct expected result for the acceptance criteria in the table?
 

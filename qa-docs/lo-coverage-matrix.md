@@ -64,54 +64,54 @@ Legend: ✅ Reviewed · 📝 Draft (written, not reviewed) · ⬜ Not yet
 
 ## Chapter 4 — Test Analysis and Design
 
-**Status:** Coming Soon · **Content review:** Draft · **Complete:** No · **Exam questions:** 11
+**Status:** Available · **Content review:** Verified · **Complete:** Yes · **Exam questions:** 11
 
 | LO | K | Learning objective | Study notes | Practical example | Verified questions | Draft questions | LO checked vs syllabus |
 |---|---|---|---|---|---|---|---|
-| FL-4.1.1 | K2 | Distinguish black-box test techniques, white-box test techniques and experience-based test techniques | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-4.2.1 | K3 | Use equivalence partitioning to derive test cases | 📝 Draft | 📝 Draft (repo example) | 0 | 4 | ✅ |
-| FL-4.2.2 | K3 | Use boundary value analysis to derive test cases | 📝 Draft | 📝 Draft (repo example) | 0 | 5 | ✅ |
-| FL-4.2.3 | K3 | Use decision table testing to derive test cases | 📝 Draft | 📝 Draft (repo example) | 0 | 5 | ✅ |
-| FL-4.2.4 | K3 | Use state transition testing to derive test cases | 📝 Draft | 📝 Draft (repo example) | 0 | 5 | ✅ |
-| FL-4.3.1 | K2 | Explain statement testing | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-4.3.2 | K2 | Explain branch testing | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-4.3.3 | K2 | Explain the value of white-box testing | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-4.4.1 | K2 | Explain error guessing | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-4.4.2 | K2 | Explain exploratory testing | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-4.4.3 | K2 | Explain checklist-based testing | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-4.5.1 | K2 | Explain how to write user stories in collaboration with developers and business representatives | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-4.5.2 | K2 | Classify the different options for writing acceptance criteria | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-4.5.3 | K3 | Use acceptance test-driven development (ATDD) to derive test cases | 📝 Draft | 📝 Draft | 0 | 3 | ✅ |
+| FL-4.1.1 | K2 | Distinguish black-box test techniques, white-box test techniques and experience-based test techniques | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-4.2.1 | K3 | Use equivalence partitioning to derive test cases | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-4.2.2 | K3 | Use boundary value analysis to derive test cases | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-4.2.3 | K3 | Use decision table testing to derive test cases | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-4.2.4 | K3 | Use state transition testing to derive test cases | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-4.3.1 | K2 | Explain statement testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-4.3.2 | K2 | Explain branch testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-4.3.3 | K2 | Explain the value of white-box testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-4.4.1 | K2 | Explain error guessing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-4.4.2 | K2 | Explain exploratory testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-4.4.3 | K2 | Explain checklist-based testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-4.5.1 | K2 | Explain how to write user stories in collaboration with developers and business representatives | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-4.5.2 | K2 | Classify the different options for writing acceptance criteria | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-4.5.3 | K3 | Use acceptance test-driven development (ATDD) to derive test cases | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |
 
 ## Chapter 5 — Managing the Test Activities
 
-**Status:** Coming Soon · **Content review:** Draft · **Complete:** No · **Exam questions:** 9
+**Status:** Available · **Content review:** Verified · **Complete:** Yes · **Exam questions:** 9
 
 | LO | K | Learning objective | Study notes | Practical example | Verified questions | Draft questions | LO checked vs syllabus |
 |---|---|---|---|---|---|---|---|
-| FL-5.1.1 | K2 | Exemplify the purpose and content of a test plan | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-5.1.2 | K1 | Recognize how a tester adds value to iteration and release planning | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-5.1.3 | K2 | Compare and contrast entry criteria and exit criteria | 📝 Draft | 📝 Draft | 0 | 3 | ✅ |
-| FL-5.1.4 | K3 | Use estimation techniques to calculate the required test effort | 📝 Draft | 📝 Draft | 0 | 5 | ✅ |
-| FL-5.1.5 | K3 | Apply test case prioritization | 📝 Draft | 📝 Draft | 0 | 4 | ✅ |
-| FL-5.1.6 | K1 | Recall the concepts of the test pyramid | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-5.1.7 | K2 | Summarize the testing quadrants and their relationships with test levels and test types | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-5.2.1 | K1 | Identify risk level by using risk likelihood and risk impact | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-5.2.2 | K2 | Distinguish between project risks and product risks | 📝 Draft | 📝 Draft | 0 | 3 | ✅ |
-| FL-5.2.3 | K2 | Explain how product risk analysis may influence thoroughness and test scope | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-5.2.4 | K2 | Explain what measures can be taken in response to analyzed product risks | 📝 Draft | 📝 Draft | 0 | 3 | ✅ |
-| FL-5.3.1 | K1 | Recall metrics used for testing | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-5.3.2 | K2 | Summarize the purposes, content, and audiences for test reports | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-5.3.3 | K2 | Exemplify how to communicate the status of testing | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-5.4.1 | K2 | Summarize how configuration management supports testing | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
-| FL-5.5.1 | K3 | Prepare a defect report | 📝 Draft | 📝 Draft | 0 | 2 | ✅ |
+| FL-5.1.1 | K2 | Exemplify the purpose and content of a test plan | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-5.1.2 | K1 | Recognize how a tester adds value to iteration and release planning | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-5.1.3 | K2 | Compare and contrast entry criteria and exit criteria | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |
+| FL-5.1.4 | K3 | Use estimation techniques to calculate the required test effort | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-5.1.5 | K3 | Apply test case prioritization | ✅ Reviewed | ✅ Reviewed | 4 | 0 | ✅ |
+| FL-5.1.6 | K1 | Recall the concepts of the test pyramid | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-5.1.7 | K2 | Summarize the testing quadrants and their relationships with test levels and test types | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-5.2.1 | K1 | Identify risk level by using risk likelihood and risk impact | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-5.2.2 | K2 | Distinguish between project risks and product risks | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |
+| FL-5.2.3 | K2 | Explain how product risk analysis may influence thoroughness and test scope | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-5.2.4 | K2 | Explain what measures can be taken in response to analyzed product risks | ✅ Reviewed | ✅ Reviewed | 3 | 0 | ✅ |
+| FL-5.3.1 | K1 | Recall metrics used for testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-5.3.2 | K2 | Summarize the purposes, content, and audiences for test reports | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-5.3.3 | K2 | Exemplify how to communicate the status of testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-5.4.1 | K2 | Summarize how configuration management supports testing | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
+| FL-5.5.1 | K3 | Prepare a defect report | ✅ Reviewed | ✅ Reviewed | 2 | 0 | ✅ |
 
 ## Chapter 6 — Test Tools
 
-**Status:** Coming Soon · **Content review:** Draft · **Complete:** No · **Exam questions:** 2
+**Status:** Available · **Content review:** Verified · **Complete:** Yes · **Exam questions:** 2
 
 | LO | K | Learning objective | Study notes | Practical example | Verified questions | Draft questions | LO checked vs syllabus |
 |---|---|---|---|---|---|---|---|
-| FL-6.1.1 | K2 | Explain how different types of test tools support testing | 📝 Draft | 📝 Draft | 0 | 5 | ✅ |
-| FL-6.2.1 | K1 | Recall the benefits and risks of test automation | 📝 Draft | 📝 Draft | 0 | 5 | ✅ |
+| FL-6.1.1 | K2 | Explain how different types of test tools support testing | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
+| FL-6.2.1 | K1 | Recall the benefits and risks of test automation | ✅ Reviewed | ✅ Reviewed | 5 | 0 | ✅ |
 

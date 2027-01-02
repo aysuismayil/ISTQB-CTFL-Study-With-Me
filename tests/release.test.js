@@ -70,7 +70,7 @@ const edit = (to, file, change) => { const f = path.join(to, 'docs', 'data', fil
 test('TC-RLS-007 the release check blocks content without a coach approval', (t) => {
   const to = copy();
   t.after(() => fs.rmSync(to, { recursive: true, force: true }));
-  edit(to, 'syllabus.json', (d) => Object.assign(d.chapters[3], { status: 'Available', complete: true, contentReview: 'Verified' }));
+  edit(to, 'syllabus.json', (d) => { delete d.release; Object.assign(d.chapters[3], { status: 'Available', complete: true, contentReview: 'Verified' }); });
   edit(to, 'question-sets.json', (d) => { d.mockExams[0].status = 'Available'; });
   edit(to, 'chapter-04.json', (d) => d.topics.forEach((x) => { x.review.coach = null; }));
   const r = run(to, 'check-release.js');

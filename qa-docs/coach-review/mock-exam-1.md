@@ -6,7 +6,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.1.1 (K1)** Identify typical test objectives  
 **Syllabus v4.0.1:** section 1.1.1, page 15  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A new colleague lists why the team tests its shop. Which point on the list is NOT a typical test objective?
 
@@ -27,7 +27,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.5.1 (K2)** Give examples of the generic skills required for testing  
 **Syllabus v4.0.1:** section 1.5.1, page 21  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A tester has to tell a developer about a defect shortly before the release. Which behavior shows a good communication skill?
 
@@ -48,7 +48,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.4.4 (K2)** Explain the value of maintaining traceability  
 **Syllabus v4.0.1:** section 1.4.4, page 20  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** All test cases of a travel app are linked to product risks. Some of the tests failed in the last run. What can the team see with the help of these links?
 
@@ -69,7 +69,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.5.2 (K1)** Recall the advantages of the whole team approach  
 **Syllabus v4.0.1:** section 1.5.2, page 22  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which of these is typical for the whole team approach?
 
@@ -90,7 +90,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.2.3 (K2)** Distinguish between root cause, error, defect, and failure  
 **Syllabus v4.0.1:** section 1.2.3, page 17  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Match each situation (1–4) with a term (A–D).  
 1. A tired analyst writes "12 months" instead of "12 weeks"  
@@ -119,7 +119,7 @@ D. Defect
 
 **FL-1.3.1 (K2)** Explain the seven testing principles  
 **Syllabus v4.0.1:** section 1.3, page 17  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The regression tests of a team have been the same for two years. What should the team do, according to the principle "Tests wear out"?
 
@@ -140,7 +140,7 @@ D. Defect
 
 **FL-1.4.1 (K2)** Explain the different test activities and related tasks  
 **Syllabus v4.0.1:** section 1.4.1, page 19  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** On Tuesday, a tester does four tasks for a chat app. Which one belongs to test EXECUTION?
 
@@ -161,7 +161,7 @@ D. Defect
 
 **FL-1.4.3 (K2)** Differentiate the testware that supports the test activities  
 **Syllabus v4.0.1:** section 1.4.3, page 20  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which TWO are typical work products of test ANALYSIS? Select TWO options.
 
@@ -183,7 +183,7 @@ D. Defect
 
 **FL-2.1.1 (K2)** Explain the impact of the chosen software development lifecycle on testing  
 **Syllabus v4.0.1:** section 2.1.1, page 25  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which statement describes the effect of the chosen lifecycle on testing?
 
@@ -204,7 +204,7 @@ D. Defect
 
 **FL-2.1.2 (K1)** Recall good testing practices that apply to all software development lifecycles  
 **Syllabus v4.0.1:** section 2.1.2, page 25–26  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which good practice applies to ALL software development lifecycle models?
 
@@ -225,7 +225,7 @@ D. Defect
 
 **FL-2.1.3 (K1)** Recall the examples of test-first approaches to development  
 **Syllabus v4.0.1:** section 2.1.3, page 26  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** In which approach are tests written from acceptance criteria, as part of the system design, before the code is developed?
 
@@ -246,7 +246,7 @@ D. Defect
 
 **FL-2.1.4 (K2)** Summarize how DevOps might have an impact on testing  
 **Syllabus v4.0.1:** section 2.1.4, page 26–27  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A manager says: "We have an automated DevOps pipeline now, so we do not need manual testing." What is the BEST answer?
 
@@ -267,7 +267,7 @@ D. Defect
 
 **FL-2.2.1 (K2)** Distinguish the different test levels  
 **Syllabus v4.0.1:** section 2.2.1, page 28–29  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team tests how its weather app gets data from the service of another company. The focus is on the connection between the two systems. Which test level is this?
 
@@ -288,7 +288,7 @@ D. Defect
 
 **FL-2.2.3 (K2)** Distinguish confirmation testing from regression testing  
 **Syllabus v4.0.1:** section 2.2.3, page 30–31  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** After a fix in the login, a tester runs 20 old tests for the profile page and the settings page. All of them passed before the fix. What is the purpose?
 
@@ -309,7 +309,7 @@ D. Defect
 
 **FL-3.1.1 (K1)** Recognize types of work products that can be examined by static testing  
 **Syllabus v4.0.1:** section 3.1.1, page 33  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** For which group of work products can a team use static testing?
 
@@ -330,7 +330,7 @@ D. Defect
 
 **FL-3.1.3 (K2)** Compare and contrast static testing and dynamic testing  
 **Syllabus v4.0.1:** section 3.1.3, page 34  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A review of the code finds a part that can never run. Later, a load test shows that the shop becomes slow with 300 users. Which statement is correct?
 
@@ -351,7 +351,7 @@ D. Defect
 
 **FL-3.2.2 (K2)** Summarize the activities of the review process  
 **Syllabus v4.0.1:** section 3.2.2, page 35–36  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The author has corrected the defects from a review. The review leader checks the exit criteria and writes the review report. Which activity of the review process is this?
 
@@ -372,7 +372,7 @@ D. Defect
 
 **FL-3.2.3 (K1)** Recall which responsibilities are assigned to the principal roles when performing reviews  
 **Syllabus v4.0.1:** section 3.2.3, page 36  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Two reviewers argue for 20 minutes about one word, and the others stop listening. Which role should step in, because it makes review meetings effective?
 
@@ -393,7 +393,7 @@ D. Defect
 
 **FL-4.1.1 (K2)** Distinguish black-box test techniques, white-box test techniques and experience-based test techniques  
 **Syllabus v4.0.1:** section 4.1.1, page 39  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team wants to use white-box test techniques for its tax component. What must it know about them?
 
@@ -414,7 +414,7 @@ D. Defect
 
 **FL-4.2.1 (K3)** Use equivalence partitioning to derive test cases  
 **Syllabus v4.0.1:** section 4.2.1, page 39–40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A parking machine uses the rules in the table. It can receive only whole numbers from 1. Which set covers all equivalence partitions with the smallest number of tests?
 
@@ -451,7 +451,7 @@ D. Defect
 
 **FL-4.2.2 (K3)** Use boundary value analysis to derive test cases  
 **Syllabus v4.0.1:** section 4.2.2, page 40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** An app accepts photos from 1 to 25 MB, in whole megabytes. A tester has used 1 and 25. Which values complete the 2-value boundary value coverage?
 
@@ -478,7 +478,7 @@ D. Defect
 
 **FL-4.2.3 (K3)** Use decision table testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.3, page 41  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A shop plans the rules in the table for returned goods. Which customer is NOT covered by any rule?
 
@@ -514,7 +514,7 @@ D. Defect
 
 **FL-4.2.4 (K3)** Use state transition testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.4, page 41–42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** One test case starts in the state Open. How many events does it need at least to cover all valid transitions in the diagram?
 
@@ -550,7 +550,7 @@ D. Defect
 
 **FL-4.3.1 (K2)** Explain statement testing  
 **Syllabus v4.0.1:** section 4.3.1, page 42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A component has 40 executable statements. The tests run 30 of them. What does the result tell the team?
 
@@ -571,7 +571,7 @@ D. Defect
 
 **FL-4.3.3 (K2)** Explain the value of white-box testing  
 **Syllabus v4.0.1:** section 4.3.3, page 43  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team uses only black-box tests. What could white-box testing add?
 
@@ -592,7 +592,7 @@ D. Defect
 
 **FL-4.4.1 (K2)** Explain error guessing  
 **Syllabus v4.0.1:** section 4.4.1, page 43–44  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Before a test of a date field, a tester writes: "February 29, empty field, letters instead of numbers, a date in the past". She remembers that similar fields had these problems. Which technique is this?
 
@@ -613,7 +613,7 @@ D. Defect
 
 **FL-4.4.3 (K2)** Explain checklist-based testing  
 **Syllabus v4.0.1:** section 4.4.3, page 44–45  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which TWO statements about checklist-based testing are correct? Select TWO options.
 
@@ -635,7 +635,7 @@ D. Defect
 
 **FL-4.5.2 (K2)** Classify the different options for writing acceptance criteria  
 **Syllabus v4.0.1:** section 4.5.2, page 45–46  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team writes: "Given my cart is empty, when I open the checkout, then I see the message 'Your cart is empty'." Which statement is correct?
 
@@ -656,7 +656,7 @@ D. Defect
 
 **FL-4.5.3 (K3)** Use acceptance test-driven development (ATDD) to derive test cases  
 **Syllabus v4.0.1:** section 4.5.3, page 46  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team uses ATDD for the story in the table. The demo data has 12 hotels, and 5 of them allow pets. Which acceptance test fits the criteria?
 
@@ -692,7 +692,7 @@ D. Defect
 
 **FL-5.1.1 (K2)** Exemplify the purpose and content of a test plan  
 **Syllabus v4.0.1:** section 5.1.1, page 48  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Where should the team find the entry and exit criteria, the needed test environments and the deviations from the test strategy?
 
@@ -713,7 +713,7 @@ D. Defect
 
 **FL-5.1.4 (K3)** Use estimation techniques to calculate the required test effort  
 **Syllabus v4.0.1:** section 5.1.4, page 49–50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The team for a data migration updates its three-point estimation after a meeting. By how much does the ESTIMATE grow?
 
@@ -747,7 +747,7 @@ D. Defect
 
 **FL-5.1.5 (K3)** Apply test case prioritization  
 **Syllabus v4.0.1:** section 5.1.5, page 50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team uses RISK-BASED test case prioritization. In which order do the three tests run?
 
@@ -782,7 +782,7 @@ D. Defect
 
 **FL-5.1.7 (K2)** Summarize the testing quadrants and their relationships with test levels and test types  
 **Syllabus v4.0.1:** section 5.1.7, page 51  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team plans tests that support the development, and business people can read them: examples and functional tests for each user story. Which testing quadrant is this?
 
@@ -803,7 +803,7 @@ D. Defect
 
 **FL-5.2.1 (K1)** Identify risk level by using risk likelihood and risk impact  
 **Syllabus v4.0.1:** section 5.2.1, page 52  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** What is the difference between risk likelihood and risk impact?
 
@@ -824,7 +824,7 @@ D. Defect
 
 **FL-5.2.2 (K2)** Distinguish between project risks and product risks  
 **Syllabus v4.0.1:** section 5.2.2, page 52  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which statement about the risks of a new taxi app is correct?
 
@@ -845,7 +845,7 @@ D. Defect
 
 **FL-5.3.2 (K2)** Summarize the purposes, content, and audiences for test reports  
 **Syllabus v4.0.1:** section 5.3.2, page 54–55  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** System testing takes six weeks. Why does the QA lead write a test PROGRESS report each week?
 
@@ -866,7 +866,7 @@ D. Defect
 
 **FL-5.4.1 (K2)** Summarize how configuration management supports testing  
 **Syllabus v4.0.1:** section 5.4.1, page 56  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Look at these statements about configuration management (CM) in testing.  
 i. Each test item has a unique ID and a version  
@@ -892,7 +892,7 @@ Which statements are correct?
 
 **FL-5.5.1 (K3)** Prepare a defect report  
 **Syllabus v4.0.1:** section 5.5.1, page 56–57  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A developer cannot reproduce the defect in the table. Which field should the tester improve FIRST?
 
@@ -930,7 +930,7 @@ Which statements are correct?
 
 **FL-6.1.1 (K2)** Explain how different types of test tools support testing  
 **Syllabus v4.0.1:** section 6.1.1, page 59  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team wants to see in one place which requirements have test cases, which tests failed and which defects belong to them. Which type of tool supports this MOST?
 
@@ -951,7 +951,7 @@ Which statements are correct?
 
 **FL-6.2.1 (K1)** Recall the benefits and risks of test automation  
 **Syllabus v4.0.1:** section 6.2.1, page 60  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** All 300 automated checks are green, so a team releases without looking at the app. Customers then report a page that nobody can read. Which risk of test automation does this show?
 

@@ -4,7 +4,20 @@
 **Environment:** Linux, Node.js 22, Python `http.server`, Playwright with Google Chrome (headless). Viewports 1280 × 900 and 375 × 740.
 **Rule:** only executed test cases are marked Passed. Manual test cases that were not run stay **Not run**.
 
-## Run 17 — 2027-01-01 (current) — content corrections from the coach
+## Run 18 — 2027-01-01 (current) — AI-assisted release of all six chapters and three mock exams
+
+**Approved by:** Aysu Ismayilzada, project owner (not as an independent content reviewer). **Independent coach approval:** 0 of 352 items.
+
+| # | Check before the merge | Result |
+|---|---|---|
+| 1 | Release check | Ready: 6 chapters, 210 practice questions, 3 mock exams |
+| 2 | Unit tests | 104 passed |
+| 3 | Question checker, 330 questions | 0 errors |
+| 4 | Browser tests in Chromium, Firefox and WebKit, and two release rehearsals | All have to pass in the pull request before it is merged |
+
+The check of the live site after the deployment is in the GitHub Actions run of the workflow.
+
+## Run 17 — 2027-01-01 — content corrections from the coach
 
 | # | Check | Result |
 |---|---|---|

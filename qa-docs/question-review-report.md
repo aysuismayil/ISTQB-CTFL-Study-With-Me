@@ -2,7 +2,7 @@
 
 Made by `node tools/check-questions.js --report`. Do not edit by hand.
 
-Questions checked: 330. Errors: 0. Flags for a person: 330.
+Questions checked: 330. Errors: 0. Flags for a person: 331.
 
 ## Errors (block a release)
 
@@ -342,3 +342,4 @@ None.
 | M3-Q38 | Human review: an independent coach has not approved this question yet. |
 | M3-Q39 | Human review: an independent coach has not approved this question yet. |
 | M3-Q40 | Human review: an independent coach has not approved this question yet. |
+| Chapter 1 | The right answer is the longest in 28 of 64 questions |

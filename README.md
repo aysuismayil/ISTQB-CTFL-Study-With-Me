@@ -18,8 +18,9 @@ I'm studying for the exam right now. **I have not taken or passed it yet.** I'll
 
 What you can do there:
 <!-- status:features -->
-- 📘 Read **Chapters 01–03** in simple English, with real QA examples
-- ✅ Practice with **120 original interactive questions** in Study Mode or Exam Mode, with an explanation for every answer
+- 📘 Read **all six chapters** in simple English, with real QA examples
+- ✅ Practice with **210 original interactive questions** in Study Mode or Exam Mode, with an explanation for every answer
+- ⏱️ Take **3 original mock exams** with 40 questions, a 60-minute timer and a detailed report (unofficial)
 - 📈 Track your own progress (local for guests, synced when signed in)
 - 🎯 Follow the roadmap to the four official ISTQB sample exams
 <!-- /status -->
@@ -51,9 +52,9 @@ An interactive, beginner-friendly study site built from this repo.
 | 01 — Fundamentals of Testing | 8 | ✅ Available — lessons 1.1–1.5 and 40 practice questions |
 | 02 — Testing Throughout the Software Development Lifecycle | 6 | ✅ Available — lessons 2.1–2.3 and 40 practice questions |
 | 03 — Static Testing | 4 | ✅ Available — lessons 3.1–3.2 and 40 practice questions |
-| 04 — Test Analysis and Design | 11 | Coming Soon |
-| 05 — Managing the Test Activities | 9 | Coming Soon |
-| 06 — Test Tools | 2 | Coming Soon |
+| 04 — Test Analysis and Design | 11 | ✅ Available — lessons 4.1–4.5 and 40 practice questions |
+| 05 — Managing the Test Activities | 9 | ✅ Available — lessons 5.1–5.5 and 40 practice questions |
+| 06 — Test Tools | 2 | ✅ Available — lessons 6.1–6.2 and 10 practice questions |
 | **Total** | **40** | |
 <!-- /status -->
 
@@ -62,7 +63,7 @@ An interactive, beginner-friendly study site built from this repo.
 **Review status**
 
 <!-- status:review -->
-All questions and lessons were checked against the official Syllabus v4.0.1 with AI support. An independent coach has **not approved Chapters 01–03 yet**, so please use them as unofficial, AI-assisted study material. The website shows the review status on each lesson and after each question, with a link to report a mistake.
+All questions and lessons were checked against the official Syllabus v4.0.1 with AI support. An independent coach has **not approved the six chapters and the mock exams yet**, so please use them as unofficial, AI-assisted study material. The website shows the review status on each lesson and after each question, with a link to report a mistake.
 <!-- /status -->
 
 The goal is full syllabus coverage, tracked in the [Learning Objective Coverage Matrix](qa-docs/lo-coverage-matrix.md).
@@ -100,7 +101,7 @@ All 64 learning objectives and K-levels, the printed page numbers and the exam q
 
 ### Release Plan
 <!-- status:plan -->
-The website is released step by step. **Chapters 01–03 are available now.** Chapters 04–06 are written and stay Coming Soon until their release is approved.
+All six chapters are available. 3 original mock exams are available on the Practice Exams page.
 <!-- /status -->
 
 ### Weekly Study Updates
@@ -109,6 +110,7 @@ The website is released step by step. **Chapters 01–03 are available now.** Ch
 | Dec 8–14, 2026 | Built the study website. Chapter 01 lessons + 35 practice questions, checked against the official syllabus. Added the official sample exam roadmap. |
 | Dec 17, 2026 | Added Chapter 02 lessons, original examples and 40 interactive questions for all ten learning objectives. |
 | Dec 26, 2026 | Added Chapter 03 (Static Testing): two lessons and 40 interactive questions for all eight learning objectives. |
+| Jan 1, 2027 | Released Chapters 04–06 and three original mock exams as unofficial, AI-assisted study material. An independent coach review is still open. |
 
 ---
 

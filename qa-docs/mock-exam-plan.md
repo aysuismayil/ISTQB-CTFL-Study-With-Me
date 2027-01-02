@@ -1,6 +1,6 @@
 # Three original mock exams
 
-**Status:** Mock Exams 1, 2 and 3 are written (120 questions) and checked with AI support. An independent coach has not approved them yet, so visitors cannot open them. Reviewers can use `?review=1#/mock/mock-1` (also `mock-2` and `mock-3`).
+**Status:** Mock Exams 1, 2 and 3 (120 questions) were released on January 1, 2027 as unofficial, AI-assisted study material. An independent coach has not approved the questions yet, and the site says so.
 
 These exams are **unofficial**. The questions are original. The official ISTQB Sample Exams A–D stay separate: the site only links to them and never copies their questions or answers.
 

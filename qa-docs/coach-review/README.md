@@ -16,10 +16,10 @@
 | [Chapter 01 lessons](lessons-01.md) | 0 | 0 | 5 | 0 | 5 |
 | [Chapter 02 lessons](lessons-02.md) | 0 | 0 | 3 | 0 | 3 |
 | [Chapter 03 lessons](lessons-03.md) | 0 | 0 | 2 | 0 | 2 |
-| [Chapter 04 lessons](lessons-04.md) | 5 | 0 | 0 | 0 | 5 |
-| [Chapter 05 lessons](lessons-05.md) | 5 | 0 | 0 | 0 | 5 |
-| [Chapter 06 lessons](lessons-06.md) | 2 | 0 | 0 | 0 | 2 |
-| **All** | **336** | **0** | **16** | **0** | **352** |
+| [Chapter 04 lessons](lessons-04.md) | 0 | 0 | 5 | 0 | 5 |
+| [Chapter 05 lessons](lessons-05.md) | 0 | 0 | 5 | 0 | 5 |
+| [Chapter 06 lessons](lessons-06.md) | 0 | 0 | 2 | 0 | 2 |
+| **All** | **324** | **0** | **28** | **0** | **352** |
 
 ## How to review
 

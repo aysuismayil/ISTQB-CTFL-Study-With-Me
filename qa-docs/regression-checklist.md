@@ -14,7 +14,7 @@ Run this after every change to the website or to question files. Tick only what 
 ## Manual smoke (10 minutes)
 - [ ] Home shows CTFL name, Syllabus v4.0.1, owner name, GitHub link
 - [ ] Every menu item opens
-- [ ] Chapter 01 = "Available", Chapters 02–06 = "Coming Soon"
+- [ ] All six chapters and the three mock exams open, and each one shows its review status
 - [ ] A lesson page shows all 9 parts
 - [ ] Public quiz page does **not** show Draft questions
 - [ ] With `?review=1`: Study Mode right answer = green, wrong = red, explanations show

@@ -116,7 +116,7 @@ if (require.main === module) {
     decisions = Object.fromEntries((ai ? [] : reviewItems(root).items).map((x) => [x.id, { decision: 'OK', code: fingerprint(x.item) }]));
   } else if (ai) {
     if (!(arg('--owner') || '').trim()) { console.error('Use: node tools/release.js --ai-assisted --owner "Name" [--write]'); process.exit(2); }
-    coach = { name: arg('--owner').trim(), date: new Date().toISOString().slice(0, 10) };
+    coach = { name: arg('--owner').trim(), role: 'Project owner, not an independent content reviewer', date: new Date().toLocaleDateString('en-CA') };
     decisions = {};
   } else {
     if (!arg('--review') || !(arg('--reviewer') || '').trim()) { console.error('Use: node tools/release.js --review coach-review.csv --reviewer "Name" [--write]'); process.exit(2); }

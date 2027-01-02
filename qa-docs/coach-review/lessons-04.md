@@ -2,10 +2,10 @@
 
 Made by `node tools/build-review-pack.js`. This content was checked with AI support. An independent coach has to approve it.
 
-## LESSON-4.1: Test Techniques Overview · priority A
+## LESSON-4.1: Test Techniques Overview · priority C
 
 **Syllabus v4.0.1:** section 4.1, page 39  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### Why do we need test techniques?
 
@@ -54,10 +54,10 @@ Ask one question: where do the tests come from?
 
 ---
 
-## LESSON-4.2: Black-Box Test Techniques · priority A
+## LESSON-4.2: Black-Box Test Techniques · priority C
 
 **Syllabus v4.0.1:** section 4.2, page 39–42  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### 4.2.1 Equivalence partitioning (EP)
 
@@ -185,10 +185,10 @@ All transitions: use each valid transition and try each invalid one. Test only o
 
 ---
 
-## LESSON-4.3: White-Box Test Techniques · priority A
+## LESSON-4.3: White-Box Test Techniques · priority C
 
 **Syllabus v4.0.1:** section 4.3, page 42–43  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### 4.3.1 Statement testing
 
@@ -259,10 +259,10 @@ It can also be used in static testing, for example in a code review. It gives an
 
 ---
 
-## LESSON-4.4: Experience-based Test Techniques · priority A
+## LESSON-4.4: Experience-based Test Techniques · priority C
 
 **Syllabus v4.0.1:** section 4.4, page 43–45  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### 4.4.1 Error guessing
 
@@ -330,10 +330,10 @@ Update checklists regularly, based on defect analysis, but keep them short. High
 
 ---
 
-## LESSON-4.5: Collaboration-based Test Approaches · priority A
+## LESSON-4.5: Collaboration-based Test Approaches · priority C
 
 **Syllabus v4.0.1:** section 4.5, page 45–46  
-**Why review:** New draft, not published
+**Why review:** Normal check
 
 ### What is different here?
 

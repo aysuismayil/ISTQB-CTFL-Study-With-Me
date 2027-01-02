@@ -6,7 +6,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-6.1.1 (K2)** Explain how different types of test tools support testing  
 **Syllabus v4.0.1:** section 6.1.1, page 59  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team keeps requirements in one file, test cases in another and defects in emails. Nobody can see which defects belong to which test. Which type of tool helps MOST?
 
@@ -27,7 +27,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-6.1.1 (K2)** Explain how different types of test tools support testing  
 **Syllabus v4.0.1:** section 6.1.1, page 59  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A tester wants a tool to find broken naming rules in the code before anyone runs it. Which type of tool fits BEST?
 
@@ -48,7 +48,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-6.1.1 (K2)** Explain how different types of test tools support testing  
 **Syllabus v4.0.1:** section 6.1.1, page 59  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A tester must check how a ticket site behaves with 5,000 users at the same moment. Why is a non-functional testing tool useful here?
 
@@ -69,7 +69,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-6.1.1 (K2)** Explain how different types of test tools support testing  
 **Syllabus v4.0.1:** section 6.1.1, page 59  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Match each type of tool (1–4) with an example (A–D).  
 1. Test design and implementation  
@@ -98,7 +98,7 @@ D. Creates 200 test users with different countries and ages
 
 **FL-6.1.1 (K2)** Explain how different types of test tools support testing  
 **Syllabus v4.0.1:** section 6.1.1, page 59  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A tester uses a spreadsheet to compare the API results of two builds. Which statement about the spreadsheet is correct?
 
@@ -119,7 +119,7 @@ D. Creates 200 test users with different countries and ages
 
 **FL-6.2.1 (K1)** Recall the benefits and risks of test automation  
 **Syllabus v4.0.1:** section 6.2.1, page 59–60  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A QA engineer automates 200 API checks in Postman. After each build, they send the same requests and compare the responses in the same way. Which potential benefit does this show BEST?
 
@@ -140,7 +140,7 @@ D. Creates 200 test users with different countries and ages
 
 **FL-6.2.1 (K1)** Recall the benefits and risks of test automation  
 **Syllabus v4.0.1:** section 6.2.1, page 59–60  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team plans two days to automate its regression tests. Since then, the scripts have failed after each change of the screens, and the repairs take hours. Which risk did the team overlook?
 
@@ -161,7 +161,7 @@ D. Creates 200 test users with different countries and ages
 
 **FL-6.2.1 (K1)** Recall the benefits and risks of test automation  
 **Syllabus v4.0.1:** section 6.2.1, page 59–60  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A QA lead writes a proposal for an automation tool. Which TWO points belong in the list of potential BENEFITS?
 
@@ -183,7 +183,7 @@ D. Creates 200 test users with different countries and ages
 
 **FL-6.2.1 (K1)** Recall the benefits and risks of test automation  
 **Syllabus v4.0.1:** section 6.2.1, page 60  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team automates a check of how nice the new design looks. A person could judge it better and faster. Which risk of test automation is this?
 
@@ -204,7 +204,7 @@ D. Creates 200 test users with different countries and ages
 
 **FL-6.2.1 (K1)** Recall the benefits and risks of test automation  
 **Syllabus v4.0.1:** section 6.2.1, page 60  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The company that sells a test tool closes. Nobody can fix or update the tool now. Which risk of test automation is this?
 

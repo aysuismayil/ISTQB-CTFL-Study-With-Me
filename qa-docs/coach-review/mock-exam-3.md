@@ -6,7 +6,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.1.1 (K1)** Identify typical test objectives  
 **Syllabus v4.0.1:** section 1.1.1, page 15  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Before a release, a team runs tests to see if the product works as its users expect. Which test objective is this?
 
@@ -27,7 +27,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.5.2 (K1)** Recall the advantages of the whole team approach  
 **Syllabus v4.0.1:** section 1.5.2, page 22  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Why is the whole team approach not the best choice for each project?
 
@@ -48,7 +48,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.1.2 (K2)** Differentiate testing from debugging  
 **Syllabus v4.0.1:** section 1.1.2, page 16  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The total in a shopping cart is wrong. Four things happen after that. Which one is debugging?
 
@@ -69,7 +69,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.3.1 (K2)** Explain the seven testing principles  
 **Syllabus v4.0.1:** section 1.3, page 17  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team wants to follow the principle "Early testing saves time and money". Which decision fits BEST?
 
@@ -90,7 +90,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.4.1 (K2)** Explain the different test activities and related tasks  
 **Syllabus v4.0.1:** section 1.4.1, page 19  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A tester reads the story "Change my address" and writes: "To test: valid address, missing postal code, address in another country". Which activity is this?
 
@@ -111,7 +111,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.4.3 (K2)** Differentiate the testware that supports the test activities  
 **Syllabus v4.0.1:** section 1.4.3, page 20  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** At the end of the day, a tester saves four files. Which work product belongs to test EXECUTION?
 
@@ -132,7 +132,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.4.5 (K2)** Compare the different roles in testing  
 **Syllabus v4.0.1:** section 1.4.5, page 21  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** An Agile team has no test manager of its own. What happens with the tasks of the test management role?
 
@@ -153,7 +153,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-1.5.3 (K2)** Distinguish the benefits and drawbacks of independence of testing  
 **Syllabus v4.0.1:** section 1.5.3, page 22–23  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The testers of a company work in a separate department. The developers say: "We do not need to check our code, the testers will find everything." Which drawback of independent testing is this?
 
@@ -174,7 +174,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-2.1.2 (K1)** Recall good testing practices that apply to all software development lifecycles  
 **Syllabus v4.0.1:** section 2.1.2, page 25–26  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A specification will be ready in two weeks. A first draft exists today. What should the testers do?
 
@@ -195,7 +195,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-2.1.3 (K1)** Recall the examples of test-first approaches to development  
 **Syllabus v4.0.1:** section 2.1.3, page 26  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which statement about behavior-driven development (BDD) is correct?
 
@@ -216,7 +216,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-2.1.6 (K2)** Explain how retrospectives can be used as a mechanism for process improvement  
 **Syllabus v4.0.1:** section 2.1.6, page 28  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team has no retrospectives, because it "needs the time for testing". Which benefit for the testing does it miss?
 
@@ -237,7 +237,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-2.1.5 (K2)** Explain shift left  
 **Syllabus v4.0.1:** section 2.1.5, page 27  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team wants to apply shift left. Which statement is correct?
 
@@ -258,7 +258,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-2.2.2 (K2)** Distinguish the different test types  
 **Syllabus v4.0.1:** section 2.2.2, page 29–30  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team tests a delivery app. Which test checks a NON-functional characteristic?
 
@@ -279,7 +279,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-2.3.1 (K2)** Summarize maintenance testing and its triggers  
 **Syllabus v4.0.1:** section 2.3.1, page 31  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A company plans a small change in a large, old system that handles salaries. What should influence the scope of the maintenance testing?
 
@@ -300,7 +300,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-3.2.3 (K1)** Recall which responsibilities are assigned to the principal roles when performing reviews  
 **Syllabus v4.0.1:** section 3.2.3, page 36  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which task belongs to the AUTHOR in a review?
 
@@ -321,7 +321,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-3.2.5 (K1)** Recall the factors that contribute to a successful review  
 **Syllabus v4.0.1:** section 3.2.5, page 37  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which of these is a success factor for reviews?
 
@@ -342,7 +342,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-3.1.2 (K2)** Explain the value of static testing  
 **Syllabus v4.0.1:** section 3.1.2, page 33–34  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team reviews its user stories with the product owner. Besides the defects that they find, what is a benefit of this static testing?
 
@@ -363,7 +363,7 @@ Made by `node tools/build-review-pack.js`. This content was checked with AI supp
 
 **FL-3.2.4 (K2)** Compare and contrast the different review types  
 **Syllabus v4.0.1:** section 3.2.4, page 36–37  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Match each review (1–4) with its type (A–D).  
 1. The author shows a design to new colleagues and explains it  
@@ -392,7 +392,7 @@ D. Inspection
 
 **FL-4.2.1 (K3)** Use equivalence partitioning to derive test cases  
 **Syllabus v4.0.1:** section 4.2.1, page 39–40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A phone number field accepts exactly 10 characters, and all of them must be digits. The tester divides the input in two independent ways, as the table shows. Each input belongs to one partition for the length and to one partition for the characters. Two tests exist: "5551234567" and "55512". Which TWO inputs cover a partition that has no test yet? Select TWO options.
 
@@ -428,7 +428,7 @@ D. Inspection
 
 **FL-4.2.2 (K3)** Use boundary value analysis to derive test cases  
 **Syllabus v4.0.1:** section 4.2.2, page 40  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Orders of 10 to 100 items get a discount. The developer wrote: if items >= 10 and items < 100. Which test value of the 2-value boundary value analysis shows the defect?
 
@@ -456,7 +456,7 @@ D. Inspection
 
 **FL-4.2.3 (K3)** Use decision table testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.3, page 41  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A decision table has three conditions. Each one is true or false. If "Account is blocked" is true, the other two conditions are not relevant, and these rules are merged into one. How many rules does the table have now?
 
@@ -485,7 +485,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-4.2.4 (K3)** Use state transition testing to derive test cases  
 **Syllabus v4.0.1:** section 4.2.4, page 41–42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A cash machine counts wrong PINs. When a card is inserted, the counter starts at 0. The first and the second wrong PIN are the event "wrong". The third wrong PIN is the event "third wrong". Each test starts in the state Waiting. A tester has run one test: insert, wrong, correct, eject. Which additional test completes 100% valid transitions coverage?
 
@@ -523,7 +523,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-4.3.1 (K2)** Explain statement testing  
 **Syllabus v4.0.1:** section 4.3.1, page 42  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The tests use the values 40 and 90 for "points". What is the statement coverage?
 
@@ -562,7 +562,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-4.3.2 (K2)** Explain branch testing  
 **Syllabus v4.0.1:** section 4.3.2, page 43  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Two testers work on the same component. Ada's tests execute all statements. Bo's tests execute all branches. What follows from this?
 
@@ -583,7 +583,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-4.1.1 (K2)** Distinguish black-box test techniques, white-box test techniques and experience-based test techniques  
 **Syllabus v4.0.1:** section 4.1.1, page 39  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team gets an old travel app without any documents, and it has no access to the code. One tester has tested similar apps for years. Which test techniques can she use at once?
 
@@ -604,7 +604,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-4.4.2 (K2)** Explain exploratory testing  
 **Syllabus v4.0.1:** section 4.4.2, page 44  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A new team member asks how exploratory testing differs from tests with a script. What is typical for exploratory testing?
 
@@ -625,7 +625,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-4.4.3 (K2)** Explain checklist-based testing  
 **Syllabus v4.0.1:** section 4.4.3, page 44–45  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A tester wants to write a checklist for accessibility checks. Which item should she LEAVE OUT, because a tool can do it better?
 
@@ -646,7 +646,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-4.5.1 (K2)** Explain how to write user stories in collaboration with developers and business representatives  
 **Syllabus v4.0.1:** section 4.5.1, page 45  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A story is so big that the team needs three sprints for it, and nobody can estimate it. Which INVEST properties does it break?
 
@@ -667,7 +667,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-4.5.3 (K3)** Use acceptance test-driven development (ATDD) to derive test cases  
 **Syllabus v4.0.1:** section 4.5.3, page 46  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Before the sprint, the product owner, a developer and a tester write examples for the parking app. Which example has the correct expected result?
 
@@ -702,7 +702,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-5.3.1 (K1)** Recall metrics used for testing  
 **Syllabus v4.0.1:** section 5.3.1, page 54  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which metric describes DEFECTS?
 
@@ -723,7 +723,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-5.1.3 (K2)** Compare and contrast entry criteria and exit criteria  
 **Syllabus v4.0.1:** section 5.1.3, page 49  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Which TWO are typical EXIT criteria for a test level? Select TWO options.
 
@@ -745,7 +745,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-5.1.7 (K2)** Summarize the testing quadrants and their relationships with test levels and test types  
 **Syllabus v4.0.1:** section 5.1.7, page 51  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team measures the response time of its app with a tool and looks for security problems. Which testing quadrant do these tests belong to?
 
@@ -766,7 +766,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-5.2.3 (K2)** Explain how product risk analysis may influence thoroughness and test scope  
 **Syllabus v4.0.1:** section 5.2.3, page 52–53  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A product risk analysis says: a wrong medicine dose is unlikely, but its impact is very high. How should this influence the testing?
 
@@ -787,7 +787,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-5.3.2 (K2)** Summarize the purposes, content, and audiences for test reports  
 **Syllabus v4.0.1:** section 5.3.2, page 54–55  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Two reports are on the table. Report 1 was written on Friday and lists this week's progress, one problem with the environment and the plan for next week. Report 2 was written after system testing and lists the remaining risks and the lessons learned. Which statement is correct?
 
@@ -808,7 +808,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-5.4.1 (K2)** Summarize how configuration management supports testing  
 **Syllabus v4.0.1:** section 5.4.1, page 56  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** The tests passed yesterday and fail today. Nobody knows if the code, the test data or the environment has changed. Which support is missing?
 
@@ -829,7 +829,7 @@ Calculation: 2 × 2 × 2 - 4 + 1 = 5
 
 **FL-5.1.4 (K3)** Use estimation techniques to calculate the required test effort  
 **Syllabus v4.0.1:** section 5.1.4, page 49–50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team uses the average test effort per story point from its finished sprints. The next sprint has 30 story points. What is the estimated test effort?
 
@@ -865,7 +865,7 @@ Calculation: (30 + 36) ÷ (20 + 24) × 30 = 45
 
 **FL-5.1.5 (K3)** Apply test case prioritization  
 **Syllabus v4.0.1:** section 5.1.5, page 50  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Tests for more important requirements should run as early as possible. T1 can run only after T3. Which order is correct?
 
@@ -902,7 +902,7 @@ Calculation: (30 + 36) ÷ (20 + 24) × 30 = 45
 
 **FL-5.5.1 (K3)** Prepare a defect report  
 **Syllabus v4.0.1:** section 5.5.1, page 56–57  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A test lead checks the defect report in the table before it goes to the developers. Which sentence should be REMOVED?
 
@@ -940,7 +940,7 @@ Calculation: (30 + 36) ÷ (20 + 24) × 30 = 45
 
 **FL-6.1.1 (K2)** Explain how different types of test tools support testing  
 **Syllabus v4.0.1:** section 6.1.1, page 59  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** Testers in three cities want to discuss test results and share notes during the day. Which type of tool supports this MOST directly?
 
@@ -961,7 +961,7 @@ Calculation: (30 + 36) ÷ (20 + 24) × 30 = 45
 
 **FL-6.2.1 (K1)** Recall the benefits and risks of test automation  
 **Syllabus v4.0.1:** section 6.2.1, page 60  
-**Why review:** New draft, not published
+**Why review:** New or changed wording
 
 **Question:** A team expects that a new tool will find all defects after one day of training. Which risk of test automation is this?
 
