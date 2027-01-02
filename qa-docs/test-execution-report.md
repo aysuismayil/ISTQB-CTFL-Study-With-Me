@@ -22,7 +22,9 @@
 | 10 | Accessibility scan (axe-core, WCAG 2.1 A and AA), 132 page views, light and dark, desktop and phone size | 0 violations after one fix: wide tables on a phone can now be scrolled with the keyboard |
 | 11 | 14 public pages compared with the live version, light and dark, desktop and phone size | 13 are the same. The coverage page now shows the draft numbers of Chapters 04–06 |
 
-**Problem with the test server.** In two WebKit runs, one page load stopped for 30 seconds, each time in a different place. The standard Python server has only 5 places in its queue, and the site loads more than ten files at once. In a load test with 1,600 requests it dropped 1,173 connections. The new server for the tests (`tests/serve.py`) dropped none. GitHub Pages is not affected.
+**WebKit sometimes does not report the end of loading.** Three WebKit runs stopped for 30 seconds while a page was reloaded, each time in a different place. In 1,500 reloads, the "load" event was missing 11 times. The page was shown each time, and a quiz and the glossary worked each time. So visitors are not blocked. The WebKit tests now wait for the content of the page and not for this event. The reason inside WebKit is not known. A plain page without the code of the site did not show it in 320 reloads.
+
+**Test server.** The standard Python server has only 5 places in its queue and dropped connections in a load test. `tests/serve.py` has a longer queue. This was a different problem, it did not solve the one above.
 
 **Firefox and the accounts test.** Firefox reports a message about a busy lock that supabase-js handles itself. The test ignores only this message, and a new check in all browsers finds errors that nobody handles.
 

@@ -1,7 +1,7 @@
 """Local web server for the browser tests:  python3 tests/serve.py 8000
 
 Like "python3 -m http.server", but with a longer queue. The site loads more than ten files at once, and the
-standard queue has only 5 places. When it is full, a connection can hang and a test waits for 30 seconds.
+standard queue has only 5 places. When it is full, connections are dropped and have to start again.
 """
 import functools
 import os
