@@ -49,7 +49,13 @@ jobs:
         run: bash tests/run-browser-tests.sh
       - name: Weekly check of the live site
         if: github.event_name != 'pull_request' && github.event_name != 'push'
-        run: python3 tests/e2e_question_bank.py
+        run: |
+          failed=""
+          for t in question_bank smoke mock navigation; do
+            echo "== live site: $t"
+            python3 tests/e2e_$t.py || failed="$failed $t"
+          done
+          if [ -n "$failed" ]; then echo "FAILED on the live site:$failed"; exit 1; fi
         env:
           BASE_URL: https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/
 
