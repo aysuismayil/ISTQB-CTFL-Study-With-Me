@@ -75,6 +75,7 @@ jobs:
 
   tmp-diagnose:
     name: Temporary WebKit diagnosis ${{ matrix.n }}
+    timeout-minutes: 9
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false

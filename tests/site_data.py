@@ -3,6 +3,8 @@ import json
 import os
 import shutil
 
+from playwright.sync_api import Page
+
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "data")
 BROWSER = os.environ.get("BROWSER", "chromium")  # chromium, firefox or webkit
 
@@ -20,6 +22,11 @@ OPEN_MOCKS = [m for m in MOCKS if m["status"] == "Available"]
 
 
 def launch(p):
+    if BROWSER == "webkit":
+        # In about 1 of 200 reloads, WebKit shows the page but never sends the "load" event, and goto() would
+        # wait for 30 seconds. So goto() waits for the document, and each test then waits for the real content.
+        goto = Page.goto
+        Page.goto = lambda page, url, **options: goto(page, url, **{"wait_until": "domcontentloaded", **options})
     chrome = shutil.which("google-chrome") or shutil.which("chromium")
     return getattr(p, BROWSER).launch(**({"executable_path": chrome} if BROWSER == "chromium" and chrome else {}))
 
